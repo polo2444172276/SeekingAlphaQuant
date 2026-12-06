@@ -32,6 +32,7 @@ YEARS = 10
 STATEMENTS = {"income": "income-statement", "balance": "balance-sheet-statement",
               "cashflow": "cash-flow-statement"}
 EXCLUDED_SECTORS = {"Financials", "Financial Services"}
+MIN_INTERVAL = float(os.environ.get("FMP_MIN_INTERVAL", "0.06"))
 
 _lock = threading.Lock()
 _last = [0.0]
@@ -39,18 +40,27 @@ _session = requests.Session()
 _session.verify = os.environ.get("REQUESTS_CA_BUNDLE", "/root/.ccr/ca-bundle.crt")
 
 
+_pause_until = [0.0]
+STATS = {"requests": 0, "limited": 0}
+
+
 def fmp(endpoint, **params):
-    """GET an FMP endpoint, throttled to ~6 req/s, retrying on the per-minute limit."""
+    """GET an FMP endpoint. Spacing is FMP_MIN_INTERVAL seconds (default 0.06 = ~1000/min).
+    On FMP's per-minute limit, all threads pause together until the next minute starts."""
     for attempt in range(8):
         with _lock:
-            wait = _last[0] + 0.17 - time.time()
-            if wait > 0:
-                time.sleep(wait)
-            _last[0] = time.time()
+            now = time.time()
+            wait = max(_last[0] + MIN_INTERVAL - now, _pause_until[0] - now)
+            _last[0] = now + max(wait, 0)
+        if wait > 0:
+            time.sleep(wait)
         r = _session.get(FMP + endpoint, params=params, timeout=30)
         text = r.text
+        STATS["requests"] += 1
         if "Limit Reach" in text or r.status_code == 429:
-            time.sleep(15 * (attempt + 1))
+            STATS["limited"] += 1
+            with _lock:
+                _pause_until[0] = max(_pause_until[0], (int(time.time()) // 60 + 1) * 60 + 1)
             continue
         if r.status_code != 200 or text.startswith("Restricted") or text.startswith("Premium"):
             return None
@@ -231,12 +241,12 @@ def main():
     print(f"{len(secs)} members, 10Y yield {ten_year:.2%} as of {rates[0]['date']}")
 
     raws = {}
-    with cf.ThreadPoolExecutor(6) as pool:
+    with cf.ThreadPoolExecutor(16) as pool:
         futs = {pool.submit(fetch_symbol, s["symbol"]): s for s in secs}
         for i, f in enumerate(cf.as_completed(futs), 1):
             raws[futs[f]["symbol"]] = f.result()
             if i % 50 == 0:
-                print(f"fetched {i}/{len(secs)}", flush=True)
+                print(f"fetched {i}/{len(secs)}  {time.strftime('%H:%M:%S')}  {STATS}", flush=True)
 
     if not args.no_db_write:
         rows = [r for s in secs for r in save_fundamentals(s["id"], raws[s["symbol"]])]
