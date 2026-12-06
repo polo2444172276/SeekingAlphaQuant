@@ -17,9 +17,12 @@ Order of preference:
    - **Parquet in Storage bucket `market-data` + DuckDB** for bulk history
      (whole index, many years, backtests, cross-sectional scans). Look up the
      files in `data_files`, download, query locally.
-2. **Live APIs** — only when Supabase lacks the data: Yahoo chart API, FMP
-   (`financialmodelingprep.com`, key is injected by the proxy),
-   Eastmoney/Sina/Tencent for A-shares. Then upsert what you fetched into
+2. **Live APIs** — only when Supabase lacks the data. **Use EODHD first**
+   (`eodhd.com`, premium plan, 100k requests/day, global coverage incl. delisted
+   names). The proxy injects the key as a header: do **not** add `api_token=`
+   to the URL (a placeholder token there gets a 401). FMP is only a Starter
+   plan (~300 req/min, some endpoints restricted): use it only for what
+   EODHD lacks. Yahoo chart API and Eastmoney/Sina/Tencent for A-shares as before. Then upsert what you fetched into
    `prices_daily` / `securities` (or a Parquet file + `data_files` row for
    bulk history).
 3. **Web search** — only for things no data source has (news, articles,
@@ -75,6 +78,12 @@ Parquet layout: `us/sp500/prices_daily/year=YYYY.parquet` (more markets to come)
 
 - Entry prices for performance studies use the first price a reader could
   actually trade at after publication (not the pre-publication close).
+- Identify securities by CUSIP / CIK, not ticker: tickers get renamed and recycled
+  (on EODHD `ONE.US` was Bank One and is now OneSmart, `FB.US` is now an ETF,
+  Meta's history sits under `META.US`; delisted names get suffixes like `TWX1.US`).
+  EODHD `id-mapping?filter[cusip]=...` maps CUSIP to symbol + CIK.
+- Buffett / Berkshire holdings 1977-2026: Parquet `us/buffett/holdings_quarterly.parquet`
+  (built in repo PersonalityInvestment, `warren_buffett/scripts/build_quarterly_holdings.py`).
 - Delisted names: FMP fallback; LTHM is spliced through the 2.406 Arcadium
   merger ratio (`scripts/steve_cress_prices.py`).
 - Steven Cress analysis lives in `data/steve_cress/` and `scripts/steve_cress_*.py`.
