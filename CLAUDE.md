@@ -4,8 +4,11 @@
 
 All analysis and experiments should read market data from the shared
 Supabase project first. Only go to the web (Yahoo, FMP, Eastmoney, web
-search) for data the database does not have — and when you do fetch it,
-write it back to the database so the next session has it.
+search) for data the database does not have.
+
+**Do not write fetched data back to Supabase by default.** The project is on the
+free tier (500 MB database, 1 GB storage). Keep fetched data local (scratchpad /
+git for small results) and store it in Supabase only when the user asks for it.
 
 Order of preference:
 1. **Supabase** — one data source with two access paths; pick by query size,
@@ -22,9 +25,10 @@ Order of preference:
    names). The proxy injects the key as a header: do **not** add `api_token=`
    to the URL (a placeholder token there gets a 401). FMP is only a Starter
    plan (~300 req/min, some endpoints restricted): use it only for what
-   EODHD lacks. Yahoo chart API and Eastmoney/Sina/Tencent for A-shares as before. Then upsert what you fetched into
-   `prices_daily` / `securities` (or a Parquet file + `data_files` row for
-   bulk history).
+   EODHD lacks. Yahoo chart API and Eastmoney/Sina/Tencent for A-shares as before.
+   EODHD credits: a fundamentals call costs 10 (the whole US list, ~5.9k
+   stocks, is ~59k of the 100k daily credits); price and most other calls cost 1.
+   Cache responses locally so a rerun costs nothing.
 3. **Web search** — only for things no data source has (news, articles,
    corporate-action details).
 
