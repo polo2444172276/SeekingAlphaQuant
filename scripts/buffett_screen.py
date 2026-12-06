@@ -173,8 +173,41 @@ def evaluate(raw, ten_year_yield):
     res["c10"] = ev > 0 and normal / ev >= ten_year_yield + 0.02
 
     res["quality_passed"] = sum(bool(res[f"c{i}"]) for i in range(1, 10))
+
+    # ---- partial-credit scores: 1 at the original threshold, 0 at the floor, linear between ----
+    fcf5 = sum(fcf[:5])
+    acq_ratio = (-sum(acq[:5])) / fcf5 if fcf5 > 0 else (0.0 if sum(acq[:5]) >= 0 else float("inf"))
+    res["c8_acq_to_fcf_5y"] = acq_ratio
+    sc = {
+        1: ramp(res["c1_min_op_to_median"] if all(o > 0 for o in op) else 0, 0.0, 0.5),
+        2: ramp(res["c2_median_op_margin"], 0.05, 0.10),
+        3: ramp(res["c3_median_rotic"], 0.08, 0.15),
+        4: ramp(res["c4_cash_conversion"], 0.30, 0.60),
+        5: 1.0 if net_debt <= 0 else (0.0 if op[0] <= 0 else ramp(-net_debt / op[0], -4, -2)),
+        6: ramp(res["c6_cagr"], -0.05, 0.0) if res["c6_cagr"] is not None else float(res["c6"]),
+        7: ramp(-res["c7_share_change_5y"], -0.10, 0.0) if res["c7_share_change_5y"] is not None else 0.0,
+        8: ramp(-acq_ratio, -2.0, -1.0),
+        9: 0.5 * ramp(res["c9_median_gm"], 0.25, 0.40) + 0.5 * ramp(-(res["c9_gm_range"] or 1), -0.20, -0.10),
+        10: ramp(res["c10_owner_yield"], 0.03, ten_year_yield + 0.02),
+    }
+    for i, x in sc.items():
+        res[f"s{i}"] = round(x, 3)
+    res["quality_score"] = round(sum(sc[i] for i in range(1, 10)), 2)
+    res["value_score"] = round(sc[10], 2)
+    res["total_score"] = round(res["quality_score"] + res["value_score"], 2)
     res["status"] = "ok"
     return res
+
+
+def ramp(x, floor, full):
+    """0 at or below floor, 1 at or above full, linear in between. None -> 0."""
+    if x is None:
+        return 0.0
+    if x >= full:
+        return 1.0
+    if x <= floor:
+        return 0.0
+    return (x - floor) / (full - floor)
 
 
 def main():
@@ -226,13 +259,14 @@ def main():
             row.update(evaluate(raw, ten_year))
         results.append(row)
 
-    cols = ["symbol", "name", "sector", "status", "years", "quality_passed"] + \
+    cols = ["symbol", "name", "sector", "status", "years", "total_score", "quality_score",
+            "value_score", "quality_passed"] + [f"s{i}" for i in range(1, 11)] + \
         [f"c{i}" for i in range(1, 11)] + \
         ["c1_min_op_to_median", "c2_median_op_margin", "c3_median_rotic", "c4_cash_conversion",
          "c5_net_debt_to_op", "c6_owner_eps_old", "c6_owner_eps_new", "c6_cagr",
-         "c7_share_change_5y", "c8_fcf_less_acq_5y", "c9_median_gm", "c9_gm_range",
+         "c7_share_change_5y", "c8_fcf_less_acq_5y", "c8_acq_to_fcf_5y", "c9_median_gm", "c9_gm_range",
          "c10_owner_yield", "market_cap", "ev"]
-    results.sort(key=lambda r: (-(r.get("quality_passed") or -1), -(r.get("c10_owner_yield") or -9)))
+    results.sort(key=lambda r: (-(r.get("total_score") or -1), -(r.get("c10_owner_yield") or -9)))
     with open(OUT / "results.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")
         w.writeheader()
@@ -248,6 +282,11 @@ def main():
         "pass_counts": {f"c{i}": sum(bool(r[f"c{i}"]) for r in ok) for i in range(1, 11)},
         "quality_all_9": [r["symbol"] for r in ok if r["quality_passed"] == 9],
         "all_10": [r["symbol"] for r in ok if r["quality_passed"] == 9 and r["c10"]],
+        "avg_partial_score": {f"s{i}": round(st.mean(r[f"s{i}"] for r in ok), 3) for i in range(1, 11)},
+        "top30_total": [(r["symbol"], r["total_score"], r["quality_score"], r["value_score"])
+                        for r in ok[:30]],
+        "candidates_q7_v05": [r["symbol"] for r in ok
+                              if r["quality_score"] >= 7 and r["value_score"] >= 0.5],
     }
     (OUT / "summary.json").write_text(json.dumps(summary, indent=2))
     if not args.no_db_write:
