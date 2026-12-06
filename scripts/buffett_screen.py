@@ -10,7 +10,7 @@ Each criterion gets a 0/1 pass flag (original thresholds) and a 0-1 partial scor
 
 Writes data/buffett_screen/results.csv and summary.json; with --db also
   * inserts missing names into `securities`,
-  * upserts yearly statements into `fundamentals` (source 'eodhd'),
+  * packs yearly statements into Parquet in Storage (us/fundamentals/eodhd_yearly_*.parquet),
   * stores the summary in `analysis_results`.
 
 Usage: python scripts/buffett_screen.py [--db] [--limit N] [--symbols AAPL,HPE]
@@ -109,7 +109,7 @@ def z(x):
 
 
 def ramp(x, floor, full):
-    if x is None:
+    if x is None or x != x:  # None or NaN
         return 0.0
     if x >= full:
         return 1.0
@@ -161,7 +161,8 @@ def evaluate(d, ten_year_yield):
     for o, te, de, ca in zip(op, tang_eq, debt, cash):
         cap = te + de - ca
         roics.append(o / cap if cap > 0 else (float("inf") if o > 0 else float("-inf")))
-    res["c3_median_rotic"] = st.median(roics)
+    # median_low: never averages +inf and -inf into NaN (years with tangible capital <= 0)
+    res["c3_median_rotic"] = st.median_low(roics)
     res["c3"] = res["c3_median_rotic"] >= 0.15
     # 4 cash conversion
     res["c4_cash_conversion"] = sum(owner) / sum(op) if sum(op) > 0 else None
@@ -248,24 +249,12 @@ def write_db(data):
                         "the table, from EODHD exchange-symbol-list + fundamentals General"):
         if new:
             db.insert("securities", new)
-    ids = {s["symbol"]: s["id"] for s in db.select("securities", {"select": "id,symbol", "market": "eq.US"})}
-    rows = []
-    stmt = {"Income_Statement": "income", "Balance_Sheet": "balance", "Cash_Flow": "cashflow"}
-    for code, d in data.items():
-        sid = ids.get(code.replace(".", "-"))
-        if not d or not sid:
-            continue
-        for key, name in stmt.items():
-            for date, s in d["yearly"][key].items():
-                rows.append({"security_id": sid, "statement": name, "period_end": date,
-                             "fiscal_period": f"FY{date[:4]}",
-                             "accepted_at": s.get("filing_date") or date,
-                             "data": s, "source": "eodhd"})
-    with db.change_note("Buffett screen: EODHD yearly income/balance/cashflow for all US listed "
-                        "common stocks (full history EODHD returns)"):
-        db.upsert("fundamentals", rows, on_conflict="security_id,statement,period_end,accepted_at",
-                  batch=500)
-    print(f"securities added {len(new)}, fundamentals rows upserted {len(rows)}", flush=True)
+    # Yearly statements (~320k rows, ~0.5 GB as JSON) are too big for Postgres: they go to
+    # Parquet in Storage via scripts/eodhd_fundamentals_parquet.py instead.
+    import subprocess
+    subprocess.run([sys.executable, str(Path(__file__).with_name("eodhd_fundamentals_parquet.py")),
+                    str(CACHE), "us/fundamentals", "US"], check=True)
+    print(f"securities added {len(new)}", flush=True)
     return db
 
 
@@ -339,7 +328,7 @@ def main():
             wr.writerow({k: fmt(v) for k, v in r.items()})
 
     scored = [r for r in results if r.get("status") in ("ok", "ok_non_usd")]
-    usd = [r for r in scored if r["status"] == "ok"]
+    usd = sorted((r for r in scored if r["status"] == "ok"), key=lambda r: -r["total_score"])
     summary = {
         "as_of": time.strftime("%Y-%m-%d"), "universe": len(uni), "ten_year_yield": ty,
         "status_counts": {k: sum(str(r.get("status")) == k for r in results)
