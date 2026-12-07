@@ -5,8 +5,10 @@ Data: EODHD (key injected by the session proxy; outside the cloud set EODHD_API_
     NYSE ARCA / BATS (OTC and pink sheets excluded)
   * one fundamentals call per stock (10 API credits; ~6k stocks fit in the 100k daily quota)
 
-Each criterion gets a 0/1 pass flag (original thresholds) and a 0-1 partial score
-(1 at the threshold, 0 at a floor, linear in between). See docs/buffett_criteria.md.
+Scoring is in seekingalpha_quant/scoring/buffett.py: each company is routed to a branch
+(general / cyclical / bank / insurance; trusts, LPs and shells excluded) and each criterion
+scores 0-1 (1 at the threshold, 0 at a floor, linear between). Quality 0-9, value 0-1.
+Acquisition spend comes from SEC 10-K XBRL (scripts/sec_acquisitions.py, --sec) where filed.
 
 Writes data/buffett_screen/results.csv and summary.json; with --db also
   * inserts missing names into `securities`,
@@ -30,6 +32,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from seekingalpha_quant.scoring import buffett as bf  # noqa: E402
 
 EODHD = "https://eodhd.com/api/"
 TOKEN = os.environ.get("EODHD_API_TOKEN")
@@ -37,7 +40,6 @@ OUT = Path(__file__).resolve().parents[1] / "data" / "buffett_screen"
 CACHE = Path(os.environ.get("BUFFETT_CACHE", "/tmp/buffett_eodhd_cache"))
 YEARS = 10
 EXCHANGES = {"NYSE", "NASDAQ", "NYSE MKT", "NYSE ARCA", "BATS", "AMEX"}
-FINANCIAL = {"Financial Services", "Financials"}
 
 _session = requests.Session()
 _session.verify = os.environ.get("REQUESTS_CA_BUNDLE", "/root/.ccr/ca-bundle.crt")
@@ -95,134 +97,7 @@ def fetch(code):
     return keep
 
 
-# ---------- criteria ----------
-def f(x):
-    try:
-        return float(x)
-    except (TypeError, ValueError):
-        return None
-
-
-def z(x):
-    v = f(x)
-    return v if v is not None else 0.0
-
-
-def ramp(x, floor, full):
-    if x is None or x != x:  # None or NaN
-        return 0.0
-    if x >= full:
-        return 1.0
-    if x <= floor:
-        return 0.0
-    return (x - floor) / (full - floor)
-
-
-def evaluate(d, ten_year_yield):
-    y = d["yearly"]
-    inc, bal, cfs = y["Income_Statement"], y["Balance_Sheet"], y["Cash_Flow"]
-    dates = sorted((k for k in inc if k in bal and k in cfs
-                    and f(inc[k].get("totalRevenue")) and f(inc[k].get("operatingIncome")) is not None),
-                   reverse=True)[:YEARS]
-    res = {"years": len(dates), "latest_fy": dates[0] if dates else None}
-    if len(dates) < YEARS:
-        res["status"] = "insufficient_history"
-        return res
-    I = [inc[k] for k in dates]
-    B = [bal[k] for k in dates]
-    C = [cfs[k] for k in dates]
-    res["currency"] = I[0].get("currency_symbol") or d["General"].get("CurrencyCode")
-
-    op = [z(x.get("operatingIncome")) for x in I]
-    rev = [z(x.get("totalRevenue")) for x in I]
-    gp = [f(x.get("grossProfit")) for x in I]
-    sh = [z(x.get("commonStockSharesOutstanding")) for x in B]
-    fcf = [f(x.get("freeCashFlow")) if f(x.get("freeCashFlow")) is not None else
-           z(x.get("totalCashFromOperatingActivities")) + z(x.get("capitalExpenditures")) for x in C]
-    sbc = [z(x.get("stockBasedCompensation")) for x in C]
-    owner = [a - b for a, b in zip(fcf, sbc)]
-    cash = [f(x.get("cashAndShortTermInvestments")) if f(x.get("cashAndShortTermInvestments")) is not None
-            else z(x.get("cash")) for x in B]
-    debt = [f(x.get("shortLongTermDebtTotal")) if f(x.get("shortLongTermDebtTotal")) is not None
-            else z(x.get("shortTermDebt")) + z(x.get("longTermDebt")) for x in B]
-    intang = [z(x.get("goodWill")) + z(x.get("intangibleAssets")) for x in B]
-    tang_eq = [z(x.get("totalStockholderEquity")) - i for x, i in zip(B, intang)]
-
-    # 1 earnings stability
-    med_op = st.median(op)
-    res["c1_min_op_to_median"] = min(op) / med_op if med_op > 0 else None
-    res["c1"] = med_op > 0 and all(o > 0 for o in op) and min(op) >= 0.5 * med_op
-    # 2 operating margin
-    margins = [o / r for o, r in zip(op, rev) if r > 0]
-    res["c2_median_op_margin"] = st.median(margins)
-    res["c2"] = res["c2_median_op_margin"] >= 0.10
-    # 3 return on tangible invested capital
-    roics = []
-    for o, te, de, ca in zip(op, tang_eq, debt, cash):
-        cap = te + de - ca
-        roics.append(o / cap if cap > 0 else (float("inf") if o > 0 else float("-inf")))
-    # median_low: never averages +inf and -inf into NaN (years with tangible capital <= 0)
-    res["c3_median_rotic"] = st.median_low(roics)
-    res["c3"] = res["c3_median_rotic"] >= 0.15
-    # 4 cash conversion
-    res["c4_cash_conversion"] = sum(owner) / sum(op) if sum(op) > 0 else None
-    res["c4"] = res["c4_cash_conversion"] is not None and res["c4_cash_conversion"] >= 0.60
-    # 5 leverage
-    net_debt = debt[0] - cash[0]
-    res["c5_net_debt_to_op"] = net_debt / op[0] if op[0] > 0 else None
-    res["c5"] = net_debt <= 0 or (op[0] > 0 and net_debt / op[0] <= 2)
-    # 6 per-share owner earnings: latest 3y avg vs oldest 3y avg
-    pairs_new = [o / s for o, s in zip(owner[:3], sh[:3]) if s > 0]
-    pairs_old = [o / s for o, s in zip(owner[-3:], sh[-3:]) if s > 0]
-    new = st.mean(pairs_new) if pairs_new else None
-    old = st.mean(pairs_old) if pairs_old else None
-    res["c6_owner_ps_old"], res["c6_owner_ps_new"] = old, new
-    res["c6_cagr"] = (new / old) ** (1 / (YEARS - 3)) - 1 if new and old and new > 0 and old > 0 else None
-    res["c6"] = new is not None and old is not None and new > 0 and new > old
-    # 7 share count over 5 years (period-end shares outstanding)
-    res["c7_share_change_5y"] = sh[0] / sh[5] - 1 if sh[5] > 0 and sh[0] > 0 else None
-    res["c7"] = res["c7_share_change_5y"] is not None and res["c7_share_change_5y"] <= 0
-    # 8 acquisition dependence. EODHD has no acquisitions line: use the 5-year rise in
-    #   goodwill + intangibles as acquisition spend, compared with 5-year FCF.
-    acq5 = max(intang[0] - intang[5], 0.0)
-    fcf5 = sum(fcf[:5])
-    res["c8_acq_proxy_5y"], res["c8_fcf_5y"] = acq5, fcf5
-    res["c8_acq_to_fcf_5y"] = acq5 / fcf5 if fcf5 > 0 else (0.0 if acq5 == 0 else float("inf"))
-    res["c8"] = fcf5 - acq5 > 0
-    # 9 pricing power
-    gms = [g / r for g, r in zip(gp, rev) if g is not None and r > 0]
-    res["c9_median_gm"] = st.median(gms) if len(gms) >= 5 else None
-    res["c9_gm_range"] = max(gms) - min(gms) if len(gms) >= 5 else None
-    res["c9"] = res["c9_median_gm"] is not None and res["c9_median_gm"] >= 0.40 and res["c9_gm_range"] < 0.10
-    # 10 valuation (USD reporters only: market cap is in USD)
-    mcap = z(d.get("MarketCapitalization"))
-    ev = mcap + debt[0] - cash[0]
-    res["market_cap"], res["ev"] = mcap, ev
-    usd = res["currency"] in (None, "USD")
-    res["c10_owner_yield"] = st.mean(owner[:5]) / ev if usd and ev > 0 else None
-    res["c10"] = res["c10_owner_yield"] is not None and res["c10_owner_yield"] >= ten_year_yield + 0.02
-
-    res["quality_passed"] = sum(bool(res[f"c{i}"]) for i in range(1, 10))
-
-    sc = {
-        1: ramp(res["c1_min_op_to_median"] if all(o > 0 for o in op) else 0, 0.0, 0.5),
-        2: ramp(res["c2_median_op_margin"], 0.05, 0.10),
-        3: ramp(res["c3_median_rotic"], 0.08, 0.15),
-        4: ramp(res["c4_cash_conversion"], 0.30, 0.60),
-        5: 1.0 if net_debt <= 0 else (0.0 if op[0] <= 0 else ramp(-net_debt / op[0], -4, -2)),
-        6: ramp(res["c6_cagr"], -0.05, 0.0) if res["c6_cagr"] is not None else float(res["c6"]),
-        7: ramp(-res["c7_share_change_5y"], -0.10, 0.0) if res["c7_share_change_5y"] is not None else 0.0,
-        8: ramp(-res["c8_acq_to_fcf_5y"], -2.0, -1.0),
-        9: 0.5 * ramp(res["c9_median_gm"], 0.25, 0.40) + 0.5 * ramp(-(res["c9_gm_range"] or 1), -0.20, -0.10),
-        10: ramp(res["c10_owner_yield"], 0.03, ten_year_yield + 0.02),
-    }
-    for i, x in sc.items():
-        res[f"s{i}"] = round(x, 3)
-    res["quality_score"] = round(sum(sc[i] for i in range(1, 10)), 2)
-    res["value_score"] = round(sc[10], 2) if usd else None
-    res["total_score"] = round(res["quality_score"] + (res["value_score"] or 0), 2)
-    res["status"] = "ok" if usd else "ok_non_usd"
-    return res
+# ---------- criteria: seekingalpha_quant/scoring/buffett.py ----------
 
 
 def ten_year_yield():
@@ -264,6 +139,8 @@ def main():
     ap.add_argument("--limit", type=int)
     ap.add_argument("--symbols")
     ap.add_argument("--workers", type=int, default=12)
+    ap.add_argument("--sec", default=os.environ.get("BUFFETT_SEC_ACQ"),
+                    help="JSON from scripts/sec_acquisitions.py (cash paid for acquisitions, 10-K)")
     args = ap.parse_args()
     CACHE.mkdir(parents=True, exist_ok=True)
     OUT.mkdir(parents=True, exist_ok=True)
@@ -288,6 +165,8 @@ def main():
             if i % 250 == 0:
                 print(f"fetched {i}/{len(uni)} in {time.time() - t0:.0f}s", flush=True)
 
+    sec = json.loads(Path(args.sec).read_text()) if args.sec and Path(args.sec).exists() else {}
+    print(f"SEC acquisition facts for {sum(bool(v.get('tag')) for v in sec.values())} CIKs", flush=True)
     results = []
     for u in uni:
         d = data.get(u["Code"])
@@ -297,24 +176,20 @@ def main():
         else:
             g = d["General"]
             row.update(sector=g.get("GicSector") or g.get("Sector"), industry=g.get("Industry"),
-                       country=g.get("CountryISO"))
-            if (g.get("GicSector") in FINANCIAL) or (g.get("Sector") in FINANCIAL):
-                row["status"] = "excluded_financial"
-            else:
-                try:
-                    row.update(evaluate(d, ty))
-                except (ZeroDivisionError, st.StatisticsError, TypeError) as e:
-                    row["status"] = f"error: {e}"
+                       country=g.get("CountryISO"), cik=g.get("CIK"), cusip=g.get("CUSIP"))
+            cik = str(g.get("CIK") or "").zfill(10)
+            try:
+                row.update(bf.score(d, ty, sec.get(cik)))
+            except (ZeroDivisionError, st.StatisticsError, TypeError, ValueError) as e:
+                row["status"] = f"error: {e}"
         results.append(row)
 
     results.sort(key=lambda r: -(r.get("total_score") if r.get("total_score") is not None else -1))
-    cols = ["symbol", "name", "exchange", "sector", "industry", "country", "currency", "status",
-            "years", "latest_fy", "total_score", "quality_score", "value_score", "quality_passed"] + \
-        [f"s{i}" for i in range(1, 11)] + [f"c{i}" for i in range(1, 11)] + \
-        ["c1_min_op_to_median", "c2_median_op_margin", "c3_median_rotic", "c4_cash_conversion",
-         "c5_net_debt_to_op", "c6_owner_ps_old", "c6_owner_ps_new", "c6_cagr", "c7_share_change_5y",
-         "c8_acq_proxy_5y", "c8_fcf_5y", "c8_acq_to_fcf_5y", "c9_median_gm", "c9_gm_range",
-         "c10_owner_yield", "market_cap", "ev"]
+    cols = ["symbol", "name", "exchange", "sector", "industry", "country", "cik", "cusip", "currency",
+            "branch", "status", "latest_fy", "total_score", "quality_score", "value_score",
+            "quality_passed", "quality_count", "market_cap"]
+    extra = sorted({k for r in results for k in r} - set(cols), key=lambda k: (not k.startswith("q_"), k))
+    cols += extra
 
     def fmt(x):
         if isinstance(x, float):
@@ -329,29 +204,37 @@ def main():
 
     scored = [r for r in results if r.get("status") in ("ok", "ok_non_usd")]
     usd = sorted((r for r in scored if r["status"] == "ok"), key=lambda r: -r["total_score"])
+    by_branch = {}
+    for b in ("general", "cyclical", "bank", "insurance"):
+        rs = [r for r in usd if r["branch"] == b]
+        qs = sorted({k for r in rs for k in r if k.startswith("q_")})
+        by_branch[b] = {
+            "scored_usd": len(rs),
+            "all_quality_passed": [r["symbol"] for r in rs if r["quality_passed"] == r["quality_count"]],
+            "avg_criterion": {k: round(st.mean(r[k] for r in rs), 3) for k in qs} if rs else {},
+            "top20": [(r["symbol"], r["name"], r["total_score"], r["quality_score"], r["value_score"])
+                      for r in rs[:20]],
+            "candidates_q7_v05": [r["symbol"] for r in rs if r["quality_score"] >= 7 and r["value_score"] >= 0.5],
+        }
     summary = {
         "as_of": time.strftime("%Y-%m-%d"), "universe": len(uni), "ten_year_yield": ty,
         "status_counts": {k: sum(str(r.get("status")) == k for r in results)
                           for k in sorted({str(r.get("status")) for r in results})},
-        "pass_counts_scored": {f"c{i}": sum(bool(r[f"c{i}"]) for r in scored) for i in range(1, 10)},
-        "c10_pass_usd": sum(bool(r["c10"]) for r in usd),
-        "quality_all_9": [r["symbol"] for r in scored if r["quality_passed"] == 9],
-        "quality_8": [r["symbol"] for r in scored if r["quality_passed"] == 8],
-        "all_10": [r["symbol"] for r in usd if r["quality_passed"] == 9 and r["c10"]],
-        "avg_partial_score": {f"s{i}": round(st.mean(r[f"s{i}"] for r in scored), 3) for i in range(1, 10)}
-        if scored else {},
-        "top30_total": [(r["symbol"], r["name"], r["total_score"], r["quality_score"], r["value_score"])
+        "branch_counts": {k: sum(r.get("branch") == k for r in scored)
+                          for k in ("general", "cyclical", "bank", "insurance")},
+        "c8_source_counts": {k: sum(r.get("acq_source") == k for r in scored) for k in ("sec", "goodwill_proxy")},
+        "by_branch": by_branch,
+        "top30_total": [(r["symbol"], r["name"], r["branch"], r["total_score"], r["quality_score"], r["value_score"])
                         for r in usd[:30]],
-        "candidates_q7_v05": [r["symbol"] for r in usd if r["quality_score"] >= 7 and r["value_score"] >= 0.5],
     }
     (OUT / "summary.json").write_text(json.dumps(summary, indent=2))
-    print(json.dumps({k: summary[k] for k in ("status_counts", "pass_counts_scored", "c10_pass_usd")},
+    print(json.dumps({k: summary[k] for k in ("status_counts", "branch_counts", "c8_source_counts")},
                      indent=2), flush=True)
 
     if args.db:
         db = write_db(data)
         with db.change_note("Buffett 10-criteria screen summary, all US listed common stocks (EODHD)"):
-            db.insert("analysis_results", [{"analysis": "buffett_screen_us_all",
+            db.insert("analysis_results", [{"analysis": "buffett_screen_us_all_v2",
                                             "params": {"doc": "docs/buffett_criteria.md", "years": YEARS,
                                                        "source": "eodhd"},
                                             "result": summary}])
