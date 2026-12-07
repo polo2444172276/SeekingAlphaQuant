@@ -144,8 +144,16 @@ def branch(general, s):
     sector = general.get("GicSector") or general.get("Sector") or ""
     if industry == "Shell Companies":
         return "excluded_shell"
-    if not industry.startswith("REIT") and (TRUST_RE.search(name) or LP_RE.search(name)):
+    # "X Energy Trust", "Mesabi Trust": a trust outside banking / REITs / asset management is a
+    # royalty or liquidating vehicle
+    trust_word = re.search(r"\btrust\b", name, re.I) and not industry.startswith(
+        ("REIT", "Banks", "Asset Management", "Capital Markets", "Insurance"))
+    if not industry.startswith("REIT") and (TRUST_RE.search(name) or LP_RE.search(name) or trust_word):
         return "excluded_trust_mlp"
+    # closed-end funds and BDCs: portfolios of securities, not operating businesses
+    if industry == "Asset Management" and re.search(r"\b(fund|investors|trust|income|bdc|capital corp)\b",
+                                                    name, re.I):
+        return "excluded_fund"
     if industry in BANK_INDUSTRIES or industry.startswith("Banks"):
         return "bank"
     if industry.startswith("Insurance") and industry != "Insurance Brokers":

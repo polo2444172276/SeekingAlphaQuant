@@ -1,27 +1,28 @@
 {
   "as_of": "2026-12-07",
   "universe": 5868,
-  "ten_year_yield": 0.05019,
+  "ten_year_yield": 0.050339999999999996,
   "status_counts": {
+    "excluded_fund": 108,
     "excluded_shell": 304,
-    "excluded_trust_mlp": 46,
-    "insufficient_history": 1843,
-    "ok": 3363,
+    "excluded_trust_mlp": 62,
+    "insufficient_history": 1796,
+    "ok": 3286,
     "ok_non_usd": 312
   },
   "branch_counts": {
-    "general": 2257,
-    "cyclical": 935,
+    "general": 2181,
+    "cyclical": 934,
     "bank": 402,
     "insurance": 81
   },
   "c8_source_counts": {
-    "sec": 1142,
-    "goodwill_proxy": 1115
+    "sec": 1140,
+    "goodwill_proxy": 1041
   },
   "by_branch": {
     "general": {
-      "scored_usd": 2077,
+      "scored_usd": 2001,
       "all_quality_passed": [
         "ITRN",
         "NICE",
@@ -30,7 +31,6 @@
         "SNA",
         "AYI",
         "MKTX",
-        "FHI",
         "WINA",
         "FDS",
         "CPAY",
@@ -68,15 +68,15 @@
         "WAT"
       ],
       "avg_criterion": {
-        "q_1_stability": 0.343,
-        "q_2_op_margin": 0.44,
-        "q_3_rotic": 0.36,
-        "q_4_cash_conversion": 0.4,
-        "q_5_leverage": 0.557,
+        "q_1_stability": 0.349,
+        "q_2_op_margin": 0.421,
+        "q_3_rotic": 0.371,
+        "q_4_cash_conversion": 0.391,
+        "q_5_leverage": 0.561,
         "q_6_per_share_growth": 0.461,
-        "q_7_share_count": 0.449,
-        "q_8_acquisitions": 0.772,
-        "q_9_pricing_or_turnover": 0.569
+        "q_7_share_count": 0.443,
+        "q_8_acquisitions": 0.764,
+        "q_9_pricing_or_turnover": 0.563
       },
       "top20": [
         [
@@ -150,13 +150,6 @@
           1.0
         ],
         [
-          "FHI",
-          "Federated Investors Inc B",
-          9.92,
-          9.0,
-          0.92
-        ],
-        [
           "PYPL",
           "PayPal Holdings Inc",
           9.89,
@@ -218,6 +211,13 @@
           9.8,
           9.0,
           0.8
+        ],
+        [
+          "LOGI",
+          "Logitech International SA",
+          9.8,
+          8.81,
+          0.99
         ]
       ],
       "candidates_q7_v05": [
@@ -231,7 +231,6 @@
         "COLM",
         "MKTX",
         "ZD",
-        "FHI",
         "PYPL",
         "TRI",
         "WINA",
@@ -269,20 +268,20 @@
         "VRSK",
         "CPRT",
         "ROL",
-        "TEL",
         "VRSN",
         "INVA",
+        "TEL",
         "FELE",
         "RMD",
         "KFY",
         "REGN",
-        "ACIW",
         "CVSA",
+        "ACIW",
         "BMY",
         "ALLE",
-        "DCI",
         "KTB",
         "ROCK",
+        "DCI",
         "KAI",
         "EPAM",
         "LECO",
@@ -307,7 +306,6 @@
         "TROW",
         "ULTA",
         "VALU",
-        "HUBB",
         "HSY",
         "KFRC",
         "BBWI",
@@ -350,8 +348,8 @@
         "WTW",
         "AON",
         "UNH",
-        "FBIN",
         "EDU",
+        "FBIN",
         "CNXN",
         "SFM",
         "LFVN",
@@ -363,8 +361,8 @@
         "USNA",
         "STZ",
         "UG",
-        "QGEN",
         "TTEK",
+        "QGEN",
         "ENS",
         "VRRM",
         "UHS",
@@ -401,8 +399,8 @@
         "SPSC",
         "VCTR",
         "ELV",
-        "EME",
         "MCD",
+        "EME",
         "EFOR",
         "APAM",
         "FICO",
@@ -420,8 +418,8 @@
         "APOG",
         "SPGI",
         "PRG",
-        "TKR",
         "ERIE",
+        "TKR",
         "FCFS",
         "WEN",
         "IMXI",
@@ -431,8 +429,8 @@
         "TNC",
         "ABBV",
         "GIS",
-        "SBAC",
         "SANM",
+        "SBAC",
         "HCA",
         "RVLV",
         "CNMD",
@@ -446,7 +444,7 @@
       ]
     },
     "cyclical": {
-      "scored_usd": 844,
+      "scored_usd": 843,
       "all_quality_passed": [
         "GNTX",
         "TX",
@@ -459,7 +457,6 @@
         "POWI",
         "AEIS",
         "TPL",
-        "VOC",
         "SSD",
         "LNN",
         "MHO",
@@ -469,10 +466,10 @@
         "KGC"
       ],
       "avg_criterion": {
-        "q_C1_cycle_profitability": 0.597,
-        "q_C2_cycle_roic": 0.461,
-        "q_C3_low_cost": 0.318,
-        "q_C4_survive_trough": 0.406,
+        "q_C1_cycle_profitability": 0.596,
+        "q_C2_cycle_roic": 0.46,
+        "q_C3_low_cost": 0.317,
+        "q_C4_survive_trough": 0.405,
         "q_C5_capital_discipline": 0.62
       },
       "top20": [
@@ -493,16 +490,9 @@
         [
           "BHP",
           "BHP Group Limited",
-          9.95,
+          9.94,
           9.0,
-          0.95
-        ],
-        [
-          "NVR",
-          "NVR Inc",
-          9.93,
-          9.0,
-          0.93
+          0.94
         ],
         [
           "APT",
@@ -510,6 +500,13 @@
           9.92,
           8.92,
           1.0
+        ],
+        [
+          "NVR",
+          "NVR Inc",
+          9.92,
+          9.0,
+          0.92
         ],
         [
           "SWBI",
@@ -570,9 +567,9 @@
         [
           "PLAB",
           "Photronics Inc",
-          9.44,
+          9.43,
           8.89,
-          0.55
+          0.54
         ],
         [
           "MATX",
@@ -621,8 +618,8 @@
         "GNTX",
         "TX",
         "BHP",
-        "NVR",
         "APT",
+        "NVR",
         "SWBI",
         "VALE",
         "CF",
@@ -949,9 +946,9 @@
         [
           "ITIC",
           "Investors Title Company",
-          9.62,
+          9.61,
           9.0,
-          0.62
+          0.61
         ],
         [
           "AFL",
@@ -963,16 +960,16 @@
         [
           "PRI",
           "Primerica Inc",
-          9.5,
+          9.49,
           9.0,
-          0.5
+          0.49
         ],
         [
           "FNF",
           "Fidelity National Financial Inc",
-          9.45,
+          9.44,
           9.0,
-          0.45
+          0.44
         ],
         [
           "ACGL",
@@ -1026,9 +1023,9 @@
         [
           "SIGI",
           "Selective Insurance Group, Inc.",
-          8.46,
+          8.45,
           8.09,
-          0.37
+          0.36
         ],
         [
           "FAF",
@@ -1068,9 +1065,9 @@
         [
           "PGR",
           "Progressive Corp",
-          7.86,
+          7.85,
           7.62,
-          0.24
+          0.23
         ],
         [
           "WTM",
@@ -1084,7 +1081,6 @@
         "MTG",
         "ITIC",
         "AFL",
-        "PRI",
         "ACGL",
         "ESNT",
         "UNM",
@@ -1189,9 +1185,9 @@
       "BHP",
       "BHP Group Limited",
       "cyclical",
-      9.95,
+      9.94,
       9.0,
-      0.95
+      0.94
     ],
     [
       "COLM",
@@ -1226,14 +1222,6 @@
       1.0
     ],
     [
-      "NVR",
-      "NVR Inc",
-      "cyclical",
-      9.93,
-      9.0,
-      0.93
-    ],
-    [
       "APT",
       "Alpha Pro Tech Ltd",
       "cyclical",
@@ -1242,9 +1230,9 @@
       1.0
     ],
     [
-      "FHI",
-      "Federated Investors Inc B",
-      "general",
+      "NVR",
+      "NVR Inc",
+      "cyclical",
       9.92,
       9.0,
       0.92
@@ -1333,6 +1321,14 @@
       "AX",
       "Axos Financial Inc",
       "bank",
+      9.83,
+      9.0,
+      0.83
+    ],
+    [
+      "FDS",
+      "FactSet Research Systems Inc",
+      "general",
       9.83,
       9.0,
       0.83
