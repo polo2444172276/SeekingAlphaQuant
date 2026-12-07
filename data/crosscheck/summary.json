@@ -1,0 +1,33 @@
+{
+  "symbols": 499,
+  "with_both_scores": 478,
+  "field_values_compared": 63000,
+  "field_values_differ_5pct": 1949,
+  "differ_share_by_field": {
+    "capex": 0.026,
+    "cash_st": 0.019,
+    "equity": 0.029,
+    "free_cf": 0.025,
+    "goodwill_intang": 0.074,
+    "gross_profit": 0.012,
+    "net_income": 0.002,
+    "operating_cf": 0.013,
+    "operating_income": 0.013,
+    "revenue": 0.006,
+    "sbc": 0.103,
+    "total_assets": 0.005,
+    "total_debt": 0.086
+  },
+  "score_gap_abs_median": 0.01,
+  "score_gap_over_1": 4,
+  "score_gap_over_2": 0,
+  "score_corr": 0.987,
+  "mcap_differ_10pct": 25,
+  "mcap_source_counts": {
+    "eodhd=fmp": 432,
+    "eodhd_only": 38,
+    "fmp_by_sec": 25,
+    "eodhd_by_sec": 4
+  },
+  "analysts_both": 422
+}

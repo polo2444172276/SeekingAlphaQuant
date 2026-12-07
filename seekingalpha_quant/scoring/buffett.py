@@ -66,6 +66,15 @@ def first(*vals):
     return None
 
 
+def goodwill_plus_intangibles(b):
+    """EODHD's intangibleAssets sometimes already includes goodwill (checked against SEC
+    filings: Omega Flex, CompX, Cass). When it equals goodwill, count it once."""
+    g, i = z(b.get("goodWill")), z(b.get("intangibleAssets"))
+    if g > 0 and abs(i - g) <= 0.005 * g:
+        return g
+    return g + i
+
+
 def series(d, min_years=YEARS):
     """Last YEARS fiscal years (newest first) as plain lists, or None if fewer than min_years."""
     y = d["yearly"]
@@ -87,7 +96,7 @@ def series(d, min_years=YEARS):
          "eq": [z(x.get("totalStockholderEquity")) for x in B],
          "assets": [z(x.get("totalAssets")) for x in B],
          "sh": [z(x.get("commonStockSharesOutstanding")) for x in B],
-         "intang": [z(x.get("goodWill")) + z(x.get("intangibleAssets")) for x in B],
+         "intang": [goodwill_plus_intangibles(x) for x in B],
          "cash": [first(x.get("cashAndShortTermInvestments"), x.get("cash")) or 0.0 for x in B],
          "debt": [first(x.get("shortLongTermDebtTotal")) if num(x.get("shortLongTermDebtTotal")) is not None
                   else z(x.get("shortTermDebt")) + z(x.get("longTermDebt")) for x in B],
@@ -95,7 +104,9 @@ def series(d, min_years=YEARS):
                  else z(x.get("totalCashFromOperatingActivities")) - abs(z(x.get("capitalExpenditures")))
                  for x in C],
          "capex": [abs(z(x.get("capitalExpenditures"))) for x in C],
-         "sbc": [z(x.get("stockBasedCompensation")) for x in C]}
+         # EODHD sometimes fills this with negative or unrelated numbers (FMP / SEC show the
+         # real, small figure): a negative stock-based compensation is treated as none
+         "sbc": [max(z(x.get("stockBasedCompensation")), 0.0) for x in C]}
     s["owner"] = [a - b for a, b in zip(s["fcf"], s["sbc"])]
     return s
 

@@ -78,6 +78,21 @@ Parquet layout: `us/sp500/prices_daily/year=YYYY.parquet` (more markets to come)
 - Don't overwrite rows from another `source` silently; insert only missing dates,
   or say so in the note.
 
+## Cross-check data sources
+
+Never trust one vendor's fundamentals or market caps on their own. Before acting on a
+result (a screen, a ranking, a stock write-up), compare EODHD with FMP and settle
+disagreements with SEC XBRL (`data.sec.gov`, companyfacts / companyconcept; send a
+User-Agent, <= 10 req/s). `scripts/crosscheck_fmp.py` does this and writes `data/crosscheck/`.
+Known vendor errors (checked against SEC, 2026-12):
+- EODHD `intangibleAssets` often already includes goodwill (Omega Flex, CompX, Cass): don't add them twice.
+- EODHD `stockBasedCompensation` is sometimes negative or unrelated (Weis Markets -$225m, Gencor):
+  treat negatives as 0, prefer FMP.
+- FMP sometimes has an empty (all-zero) latest-year cash-flow statement (Ennis FY2026): keep EODHD.
+- Market caps: FMP undercounts ADRs (Autohome, Xunlei by the ADS ratio) and some multi-class
+  stocks (Movado); EODHD doubled Waters after its share issuance. Use `data/crosscheck/mcap_resolved.csv`.
+- Analyst counts: both are low-quality for small caps (FMP's old estimate rows are junk).
+
 ## Conventions
 
 - Entry prices for performance studies use the first price a reader could

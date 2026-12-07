@@ -139,6 +139,9 @@ def main():
     ap.add_argument("--limit", type=int)
     ap.add_argument("--symbols")
     ap.add_argument("--workers", type=int, default=12)
+    ap.add_argument("--fmp-dir", help="FMP statement cache (scripts/crosscheck_fmp.py): patch goodwill, "
+                    "intangibles and stock-based compensation from FMP where available")
+    ap.add_argument("--mcap", help="data/crosscheck/mcap_resolved.csv: market caps checked against SEC")
     ap.add_argument("--sec", default=os.environ.get("BUFFETT_SEC_ACQ"),
                     help="JSON from scripts/sec_acquisitions.py (cash paid for acquisitions, 10-K)")
     args = ap.parse_args()
@@ -167,6 +170,13 @@ def main():
 
     sec = json.loads(Path(args.sec).read_text()) if args.sec and Path(args.sec).exists() else {}
     print(f"SEC acquisition facts for {sum(bool(v.get('tag')) for v in sec.values())} CIKs", flush=True)
+    mcap_fix = {}
+    if args.mcap and Path(args.mcap).exists():
+        import pandas as pd
+        m = pd.read_csv(args.mcap).dropna(subset=["resolved_mcap"])
+        mcap_fix = dict(zip(m["symbol"].astype(str), m["resolved_mcap"]))
+    if args.fmp_dir:
+        from seekingalpha_quant.data import fmp_merge
     results = []
     for u in uni:
         d = data.get(u["Code"])
@@ -178,6 +188,12 @@ def main():
             row.update(sector=g.get("GicSector") or g.get("Sector"), industry=g.get("Industry"),
                        country=g.get("CountryISO"), cik=g.get("CIK"), cusip=g.get("CUSIP"))
             cik = str(g.get("CIK") or "").zfill(10)
+            if args.fmp_dir:
+                d = json.loads(json.dumps(d))   # don't touch the cached copy
+                d, row["fmp_patched_years"] = fmp_merge.merge(d, args.fmp_dir, u["Code"])
+            if u["Code"] in mcap_fix:
+                row["mcap_eodhd"] = d.get("MarketCapitalization")
+                d = {**d, "MarketCapitalization": mcap_fix[u["Code"]]}
             try:
                 row.update(bf.score(d, ty, sec.get(cik)))
             except (ZeroDivisionError, st.StatisticsError, TypeError, ValueError) as e:
