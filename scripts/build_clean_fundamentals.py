@@ -137,10 +137,15 @@ def load_fmp(fmp_dir, sym):
     return out
 
 
-def clean_symbol(sym, e, fmp, sec_cache, use_sec):
+def clean_symbol(sym, e, fmp, sec_cache, use_sec, sec_ciks=None):
     g = e["General"]
-    cik = g.get("CIK")
+    e_cik = int(g["CIK"]) if str(g.get("CIK") or "").isdigit() else None
+    cik = (sec_ciks or {}).get(sym) or e_cik   # SEC's ticker file wins: vendor CIKs go stale
     rows, issues = [], []
+    if e_cik and cik != e_cik:
+        issues.append({"symbol": sym, "cik": cik, "fiscal_end": None, "field": "cik",
+                       "eodhd_value": e_cik, "fmp_value": None, "sec_value": cik, "chosen_value": cik,
+                       "chosen_source": "sec_ticker_file", "issue": "eodhd_cik_wrong"})
     Y = e["yearly"]
     years = sorted(Y["Income_Statement"], reverse=True)
     for fy in years:
@@ -232,11 +237,13 @@ def main():
     sec_cache = Path(a.fmp_dir).parent / "sec_concepts"
     sec_cache.mkdir(exist_ok=True)
     rows, issues = [], []
+    from seekingalpha_quant.data.sec_ids import ticker_map
+    sec_ciks = ticker_map(sec_cache.parent)
     files = sorted(Path(a.eodhd_cache).glob("*.json.gz"))
     for i, p in enumerate(files, 1):
         sym = p.name[:-8]
         e = json.loads(gzip.decompress(p.read_bytes()))
-        r, iss = clean_symbol(sym, e, load_fmp(a.fmp_dir, sym), sec_cache, not a.no_sec)
+        r, iss = clean_symbol(sym, e, load_fmp(a.fmp_dir, sym), sec_cache, not a.no_sec, sec_ciks)
         rows += r
         issues += iss
         if i % 500 == 0:

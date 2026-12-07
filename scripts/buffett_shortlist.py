@@ -31,6 +31,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
+import sys; sys.path.insert(0, str(ROOT))
 OUT = ROOT / "data" / "buffett_screen"
 
 
@@ -97,14 +98,24 @@ def main():
     df["other_classes"] = [",".join(x for x in o.split(",") if x and x != s_)
                            for o, s_ in zip(df["other_classes"], df["symbol"])]
     df["f_single_class"] = df["other_classes"] == ""
-    # foreign companies (ADRs / non-USD reporters) are covered and traded at home
-    df["f_us_reporter"] = df["status"] == "ok"
+    # US companies only: SEC says 10-K filer (not 20-F/40-F) incorporated or based in the US.
+    # Foreign companies (ADRs, and foreign ordinary shares listed here like Ituran) are covered
+    # and traded at home. CIKs come from SEC's ticker file: vendor CIKs go stale.
+    from seekingalpha_quant.data import sec_ids
+    cache = Path(a.src) / "sec_ids"
+    tmap = sec_ids.ticker_map(cache)
+    df["cik"] = [tmap.get(s_) or c for s_, c in zip(df["symbol"], df["cik"])]
+    info = {s_: (sec_ids.filer_info(c, cache) if c == c and c else None) for s_, c in zip(df["symbol"], df["cik"])}
+    df["sec_annual_form"] = df["symbol"].map(lambda s_: (info[s_] or {}).get("annual_form"))
+    df["sec_domicile"] = df["symbol"].map(lambda s_: (info[s_] or {}).get("inc") or (info[s_] or {}).get("hq"))
+    df["f_us_company"] = [(i["us"] if i else (st == "ok" and ctry == "US"))
+                          for i, st, ctry in zip((info[s_] for s_ in df["symbol"]), df["status"], df["country"])]
     df["f_quality"] = df["quality_score"] >= a.min_quality
     df["f_value"] = df["value_score"].fillna(0) >= a.min_value
     df["f_adv"] = df["adv_usd"].between(a.min_adv, a.max_adv)
     df["f_analysts"] = df["analysts"].notna() & (df["analysts"] <= a.max_analysts)
     df["f_vol"] = df["vol_1y"] <= a.max_vol
-    flags = ["f_quality", "f_value", "f_adv", "f_analysts", "f_vol", "f_single_class", "f_us_reporter"]
+    flags = ["f_quality", "f_value", "f_adv", "f_analysts", "f_vol", "f_single_class", "f_us_company"]
     df["filters_passed"] = df[flags].sum(axis=1)
     df = df.sort_values(["filters_passed", "total_score"], ascending=False)
     lead = ["symbol", "name", "branch", "sector", "industry", "total_score", "quality_score",
@@ -115,7 +126,7 @@ def main():
     df.to_csv(OUT / "shortlist_all.csv", index=False)
     short = df[df[flags].all(axis=1)]
     short.to_csv(OUT / "shortlist.csv", index=False)
-    adr = df[df[[f for f in flags if f != "f_us_reporter"]].all(axis=1) & ~df["f_us_reporter"]]
+    adr = df[df[[f for f in flags if f != "f_us_company"]].all(axis=1) & ~df["f_us_company"]]
     print("foreign / ADR passing the rest:", ", ".join(adr["symbol"]))
     print("second share classes passing the rest:", ", ".join(
         df[df[[f for f in flags if f != "f_single_class"]].all(axis=1) & ~df["f_single_class"]]["symbol"]))
