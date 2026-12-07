@@ -1,0 +1,204 @@
+{
+  "rows": 4429,
+  "status_counts": {
+    "ok": 3283,
+    "no_statements": 437,
+    "ok_non_usd": 121,
+    "ok_no_price": 116,
+    "insufficient_history_6y": 92,
+    "insufficient_history_5y": 90,
+    "no_symbol": 79,
+    "insufficient_history_4y": 62,
+    "insufficient_history_3y": 59,
+    "insufficient_history_2y": 35,
+    "insufficient_history_1y": 25,
+    "excluded_shell": 23,
+    "insufficient_history_7y": 6,
+    "insufficient_history_15y": 1
+  },
+  "weight_coverage_by_year": {
+    "1998": {
+      "positions_scored": 15,
+      "weight_scored_pct": 66.5,
+      "w_quality": 7.96,
+      "w_value": 0.17
+    },
+    "1999": {
+      "positions_scored": 14,
+      "weight_scored_pct": 67.6,
+      "w_quality": 7.85,
+      "w_value": 0.05
+    },
+    "2000": {
+      "positions_scored": 18,
+      "weight_scored_pct": 73.9,
+      "w_quality": 7.66,
+      "w_value": 0.11
+    },
+    "2001": {
+      "positions_scored": 16,
+      "weight_scored_pct": 70.8,
+      "w_quality": 8.11,
+      "w_value": 0.15
+    },
+    "2002": {
+      "positions_scored": 18,
+      "weight_scored_pct": 73.4,
+      "w_quality": 7.96,
+      "w_value": 0.26
+    },
+    "2003": {
+      "positions_scored": 17,
+      "weight_scored_pct": 74.1,
+      "w_quality": 8.42,
+      "w_value": 0.12
+    },
+    "2004": {
+      "positions_scored": 16,
+      "weight_scored_pct": 70.9,
+      "w_quality": 8.46,
+      "w_value": 0.15
+    },
+    "2005": {
+      "positions_scored": 21,
+      "weight_scored_pct": 83.1,
+      "w_quality": 8.5,
+      "w_value": 0.31
+    },
+    "2006": {
+      "positions_scored": 28,
+      "weight_scored_pct": 84.8,
+      "w_quality": 8.24,
+      "w_value": 0.31
+    },
+    "2007": {
+      "positions_scored": 31,
+      "weight_scored_pct": 79.9,
+      "w_quality": 8.13,
+      "w_value": 0.5
+    },
+    "2008": {
+      "positions_scored": 33,
+      "weight_scored_pct": 79.1,
+      "w_quality": 7.94,
+      "w_value": 0.68
+    },
+    "2009": {
+      "positions_scored": 36,
+      "weight_scored_pct": 77.0,
+      "w_quality": 8.16,
+      "w_value": 0.52
+    },
+    "2010": {
+      "positions_scored": 21,
+      "weight_scored_pct": 89.6,
+      "w_quality": 8.09,
+      "w_value": 0.54
+    },
+    "2011": {
+      "positions_scored": 28,
+      "weight_scored_pct": 93.3,
+      "w_quality": 8.28,
+      "w_value": 0.67
+    },
+    "2012": {
+      "positions_scored": 35,
+      "weight_scored_pct": 94.7,
+      "w_quality": 8.06,
+      "w_value": 0.67
+    },
+    "2013": {
+      "positions_scored": 38,
+      "weight_scored_pct": 94.8,
+      "w_quality": 7.91,
+      "w_value": 0.57
+    },
+    "2014": {
+      "positions_scored": 40,
+      "weight_scored_pct": 95.7,
+      "w_quality": 7.77,
+      "w_value": 0.58
+    },
+    "2015": {
+      "positions_scored": 41,
+      "weight_scored_pct": 93.6,
+      "w_quality": 7.28,
+      "w_value": 0.51
+    },
+    "2016": {
+      "positions_scored": 43,
+      "weight_scored_pct": 98.8,
+      "w_quality": 6.99,
+      "w_value": 0.46
+    },
+    "2017": {
+      "positions_scored": 43,
+      "weight_scored_pct": 98.3,
+      "w_quality": 6.44,
+      "w_value": 0.46
+    },
+    "2018": {
+      "positions_scored": 43,
+      "weight_scored_pct": 98.9,
+      "w_quality": 6.87,
+      "w_value": 0.6
+    },
+    "2019": {
+      "positions_scored": 48,
+      "weight_scored_pct": 99.1,
+      "w_quality": 7.23,
+      "w_value": 0.53
+    },
+    "2020": {
+      "positions_scored": 42,
+      "weight_scored_pct": 98.2,
+      "w_quality": 7.69,
+      "w_value": 0.62
+    },
+    "2021": {
+      "positions_scored": 38,
+      "weight_scored_pct": 98.3,
+      "w_quality": 7.8,
+      "w_value": 0.56
+    },
+    "2022": {
+      "positions_scored": 44,
+      "weight_scored_pct": 99.2,
+      "w_quality": 7.18,
+      "w_value": 0.52
+    },
+    "2023": {
+      "positions_scored": 37,
+      "weight_scored_pct": 99.6,
+      "w_quality": 7.85,
+      "w_value": 0.52
+    },
+    "2024": {
+      "positions_scored": 34,
+      "weight_scored_pct": 98.4,
+      "w_quality": 7.68,
+      "w_value": 0.38
+    },
+    "2025": {
+      "positions_scored": 39,
+      "weight_scored_pct": 98.6,
+      "w_quality": 7.94,
+      "w_value": 0.37
+    },
+    "2026": {
+      "positions_scored": 26,
+      "weight_scored_pct": 98.2,
+      "w_quality": 7.98,
+      "w_value": 0.32
+    }
+  },
+  "first_buys_scored": 169,
+  "first_buys_quality_mean": 6.31,
+  "first_buys_value_mean": 0.42,
+  "first_buys_branch_counts": {
+    "general": 114,
+    "cyclical": 39,
+    "bank": 12,
+    "insurance": 4
+  }
+}
