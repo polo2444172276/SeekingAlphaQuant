@@ -150,7 +150,7 @@ def acquisitions(s, sec):
 
 
 # ---------------- branch selection ----------------
-def branch(general, s):
+def branch(general, s, fdic=None):
     name, industry = general.get("Name") or "", general.get("Industry") or ""
     sector = general.get("GicSector") or general.get("Sector") or ""
     if industry == "Shell Companies":
@@ -169,7 +169,10 @@ def branch(general, s):
         return "bank"
     if industry.startswith("Insurance") and industry != "Insurance Brokers":
         return "insurance"
-    if industry in LEVERAGE_TEST_INDUSTRIES and s and s["assets"][0] > 0 and s["eq"][0] / s["assets"][0] < 0.20:
+    # lenders and brokers carry bank-like leverage; with FDIC data checked (fdic is not None) only
+    # a company that owns an insured bank counts as one (Mastercard, Western Union do not)
+    if industry in LEVERAGE_TEST_INDUSTRIES and s and s["assets"][0] > 0 and s["eq"][0] / s["assets"][0] < 0.20 \
+            and (fdic is None or fdic):
         return "bank"
     if s is None:
         return "general"
@@ -189,10 +192,12 @@ def branch(general, s):
 
 
 # ---------------- scoring ----------------
-def score(d, ten_year_yield, sec=None, min_years=YEARS):
+def score(d, ten_year_yield, sec=None, min_years=YEARS, fdic=None):
+    """fdic: None = not checked (old v2 bank rules); {} = checked, no FDIC-insured bank found;
+    dict = seekingalpha_quant.data.fdic.metrics() for the company's banks."""
     g = d["General"]
     s = series(d, min_years)
-    br = branch(g, s)
+    br = branch(g, s, fdic)
     out = {"branch": br}
     if br.startswith("excluded"):
         out["status"] = br
@@ -208,7 +213,13 @@ def score(d, ten_year_yield, sec=None, min_years=YEARS):
     out["market_cap"] = mcap
     fn = {"general": general_scores, "cyclical": cyclical_scores,
           "bank": bank_scores, "insurance": insurance_scores}[br]
-    quality, value, detail = fn(s, mcap, ten_year_yield, sec)
+    v3 = fdic is not None   # v3 financial rules (FDIC checks, stricter thresholds) only when FDIC was checked
+    if br == "bank":
+        quality, value, detail = bank_scores(s, mcap, ten_year_yield, sec, fdic=fdic, strict=v3)
+    elif br == "insurance":
+        quality, value, detail = insurance_scores(s, mcap, ten_year_yield, sec, strict=v3)
+    else:
+        quality, value, detail = fn(s, mcap, ten_year_yield, sec)
     out.update(detail)
     for k, v in quality.items():
         out[f"q_{k}"] = round(v, 3)
@@ -306,15 +317,17 @@ def cyclical_scores(s, mcap, ty, sec):
     return q, 0.7 * c6 + 0.3 * c7, det
 
 
-def _fin_common(s, mcap, ty):
+def _fin_common(s, mcap, ty, strict=True):
     ni, eq, sh = s["ni"], s["eq"], s["sh"]
     det, q = {}, {}
     q["B1_earnings_stability"], det["min_ni_to_median"] = stability(ni)
     roe = [n / ((e0 + e1) / 2) for n, e0, e1 in zip(ni, eq, eq[1:] + eq[-1:]) if e0 + e1 > 0]
     det["median_roe"] = st.median(roe) if roe else None
-    q["B2_roe"] = ramp(det["median_roe"], 0.06, 0.12)
+    # v3 (strict): banks' leverage makes 12% ROE ordinary; full marks need 15%
+    q["B2_roe"] = ramp(det["median_roe"], 0.08, 0.15) if strict else ramp(det["median_roe"], 0.06, 0.12)
     det["bvps_cagr"], _, _ = per_share_cagr(eq, sh)
-    q["B5_book_value_growth"] = ramp(det["bvps_cagr"], 0.0, 0.06) if det["bvps_cagr"] is not None else 0.0
+    q["B5_book_value_growth"] = (ramp(det["bvps_cagr"], 0.03, 0.08) if strict else ramp(det["bvps_cagr"], 0.0, 0.06)) \
+        if det["bvps_cagr"] is not None else 0.0
     det["share_change_5y"] = sh[0] / sh[5] - 1 if sh[0] > 0 and sh[5] > 0 else None
     q["B6_share_count"] = ramp(det["share_change_5y"], 0.10, 0.0) if det["share_change_5y"] is not None else 0.0
     tbv = eq[0] - s["intang"][0]
@@ -325,17 +338,43 @@ def _fin_common(s, mcap, ty):
     return q, value, det
 
 
-def bank_scores(s, mcap, ty, sec):
-    q, value, det = _fin_common(s, mcap, ty)
+def bank_scores(s, mcap, ty, sec, fdic=None, strict=True):
+    q, value, det = _fin_common(s, mcap, ty, strict)
     roa = [n / a for n, a in zip(s["ni"], s["assets"]) if a > 0]
     det["median_roa"] = st.median(roa) if roa else None
-    q["B3_roa"] = ramp(det["median_roa"], 0.005, 0.010)
+    q["B3_roa"] = ramp(det["median_roa"], 0.007, 0.013) if strict else ramp(det["median_roa"], 0.005, 0.010)
     det["equity_to_assets"] = s["eq"][0] / s["assets"][0] if s["assets"][0] > 0 else None
-    q["B4_capital"] = ramp(det["equity_to_assets"], 0.06, 0.09)
+    q["B4_capital"] = ramp(det["equity_to_assets"], 0.07, 0.10) if strict else ramp(det["equity_to_assets"], 0.06, 0.09)
+    if fdic is None:      # v2 rules: no FDIC check
+        return q, value, det
+    # v3: what a bank's own statements hide (FDIC Call Reports). No insured bank on file -> 0:
+    # unproven counts as failed, because banks fail all at once.
+    f = fdic or {}
+    for k in ("fdic_first_year", "crisis_max_nco", "crisis_min_roa", "noncurrent", "cre_to_capital",
+              "construction_to_capital", "uninsured_share", "unrealized_to_equity", "brokered_share",
+              "efficiency", "max_nco"):
+        det[k] = f.get(k)
+    if not f:
+        q["B7_credit"], q["B8_funding_rates"] = 0.0, 0.0
+        return q, value, det
+    # B7 credit: survived 2008-11 (worst charge-offs, worst ROA), bad loans now, property-loan concentration
+    if f.get("crisis_min_roa") is not None and f.get("fdic_first_year", 9999) <= 2008:
+        crisis = 0.5 * ramp(f.get("crisis_max_nco"), 0.025, 0.008) + 0.5 * ramp(f["crisis_min_roa"], -0.005, 0.005)
+    else:
+        crisis = 0.3   # never tested by a credit cycle
+    nonc = ramp(f["noncurrent"], 0.02, 0.005) if f.get("noncurrent") is not None else 0.5
+    cre = min(ramp(f["cre_to_capital"], 4.0, 2.0) if f.get("cre_to_capital") is not None else 0.5,
+              ramp(f["construction_to_capital"], 1.0, 0.5) if f.get("construction_to_capital") is not None else 1.0)
+    q["B7_credit"] = (crisis + nonc + cre) / 3
+    # B8 funding and rates: bond losses vs equity (SVB), uninsured and brokered deposits (runs)
+    ur = ramp(f["unrealized_to_equity"], -0.30, -0.05) if f.get("unrealized_to_equity") is not None else 1.0
+    un = ramp(f["uninsured_share"], 0.50, 0.25) if f.get("uninsured_share") is not None else 0.75
+    br = ramp(f["brokered_share"], 0.15, 0.03) if f.get("brokered_share") is not None else 0.75
+    q["B8_funding_rates"] = (ur + un + br) / 3
     return q, value, det
 
 
-def insurance_scores(s, mcap, ty, sec):
+def insurance_scores(s, mcap, ty, sec, strict=True):
     # combined ratio / reserve data are not in standardized statements: ROE, stability,
     # book value growth and share count only
-    return _fin_common(s, mcap, ty)
+    return _fin_common(s, mcap, ty, strict)

@@ -17,8 +17,8 @@ stock, trading at most 10% of daily volume, needs ~$20m/day for a ten-day entry.
 
 Usage: python scripts/buffett_shortlist.py DIR [--max-adv 10e6] [--min-adv 1e5]
        [--max-analysts 3] [--max-vol 0.40] [--min-quality 7] [--min-value 0]
-Writes data/buffett_screen/shortlist_all.csv (every candidate with metrics and filter flags)
-and shortlist.csv (those passing every filter).
+Writes data/buffett_screen/shortlist_all.csv (every candidate with metrics and filter flags),
+shortlist.csv (non-banks passing every filter) and shortlist_banks.csv (banks passing every filter).
 """
 import argparse
 import glob
@@ -124,8 +124,13 @@ def main():
             "filters_passed"] + flags
     df = df[lead + [c for c in df.columns if c not in lead]]
     df.to_csv(OUT / "shortlist_all.csv", index=False)
-    short = df[df[flags].all(axis=1)]
+    passed = df[df[flags].all(axis=1)]
+    # banks get their own list: their low volatility and low coverage would otherwise fill the
+    # main list (2026-12: 35 of 53), and their risk sits in FDIC data, not in ten calm years
+    short = passed[passed["branch"] != "bank"]
     short.to_csv(OUT / "shortlist.csv", index=False)
+    passed[passed["branch"] == "bank"].to_csv(OUT / "shortlist_banks.csv", index=False)
+    print(f"banks passing every filter: {(passed['branch'] == 'bank').sum()} (shortlist_banks.csv)")
     adr = df[df[[f for f in flags if f != "f_us_company"]].all(axis=1) & ~df["f_us_company"]]
     print("foreign / ADR passing the rest:", ", ".join(adr["symbol"]))
     print("second share classes passing the rest:", ", ".join(

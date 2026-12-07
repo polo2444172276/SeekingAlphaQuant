@@ -206,23 +206,7 @@ def clean_symbol(sym, e, fmp, sec_cache, use_sec, sec_ciks=None):
     return rows, issues
 
 
-def to_eodhd_layout(clean_rows, general, mcap):
-    """Clean rows -> the dict seekingalpha_quant.scoring.buffett.score reads."""
-    Y = {"Income_Statement": {}, "Balance_Sheet": {}, "Cash_Flow": {}}
-    for r in clean_rows:
-        d = r["fiscal_end"]
-        Y["Income_Statement"][d] = {"totalRevenue": r["revenue"], "operatingIncome": r["operating_income"],
-                                    "grossProfit": r["gross_profit"], "netIncome": r["net_income"],
-                                    "depreciationAndAmortization": r["dna"], "currency_symbol": r["currency"],
-                                    "filing_date": r["filing_date"]}
-        Y["Balance_Sheet"][d] = {"totalStockholderEquity": r["equity"], "totalAssets": r["total_assets"],
-                                 "commonStockSharesOutstanding": r["shares"], "goodWill": r["goodwill"],
-                                 "intangibleAssets": r["intangibles"], "cashAndShortTermInvestments": r["cash_st"],
-                                 "shortLongTermDebtTotal": r["total_debt"], "filing_date": r["filing_date"]}
-        Y["Cash_Flow"][d] = {"freeCashFlow": r["free_cf"], "capitalExpenditures": r["capex"],
-                             "stockBasedCompensation": r["sbc"],
-                             "totalCashFromOperatingActivities": r["operating_cf"]}
-    return {"General": general, "MarketCapitalization": mcap, "yearly": Y}
+from seekingalpha_quant.data.clean_fundamentals import to_eodhd_layout  # noqa: E402,F401  (re-export)
 
 
 def main():

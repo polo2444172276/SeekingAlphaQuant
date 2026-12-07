@@ -133,6 +133,40 @@ def write_db(data):
     return db
 
 
+def fdic_metrics(uni, data, cache):
+    """{symbol: FDIC metrics} for US banks and leveraged lenders that own an FDIC-insured bank."""
+    from seekingalpha_quant.data import fdic, sec_ids
+    cache = Path(cache)
+    matcher = fdic.Matcher(fdic.institutions(cache))
+    tmap = sec_ids.ticker_map(cache / "sec_ids")
+    out, tried, unmatched = {}, 0, []
+    for u in uni:
+        d = data.get(u["Code"])
+        ind = ((d or {}).get("General") or {}).get("Industry") or ""
+        if not (ind in bf.BANK_INDUSTRIES or ind.startswith("Banks") or ind in bf.LEVERAGE_TEST_INDUSTRIES):
+            continue
+        sym = u["Code"]
+        cik = tmap.get(sym) or (int(d["General"]["CIK"]) if str(d["General"].get("CIK") or "").isdigit() else None)
+        info = sec_ids.filer_info(cik, cache / "sec_ids") if cik else None
+        if info and not info["us"]:
+            continue
+        tried += 1
+        hq = (info or {}).get("hq")
+        key = fdic.OVERRIDES.get(sym) or matcher.match(
+            [n for n in ((info or {}).get("name"), d["General"].get("Name")) if n],
+            hq if hq and len(hq) == 2 else None)
+        if not key:
+            if ind.startswith("Banks"):
+                unmatched.append(sym)
+            continue
+        m = fdic.metrics(fdic.history(key, cache))
+        if m:
+            out[sym] = {**m, "_key": f"{key[0]}:{key[1]}"}
+    print(f"FDIC: {len(out)} of {tried} US financials own an insured bank; banks not matched: "
+          f"{', '.join(unmatched) or 'none'}", flush=True)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", action="store_true", help="write securities/fundamentals/summary to Supabase")
@@ -142,6 +176,10 @@ def main():
     ap.add_argument("--fmp-dir", help="FMP statement cache (scripts/crosscheck_fmp.py): patch goodwill, "
                     "intangibles and stock-based compensation from FMP where available")
     ap.add_argument("--mcap", help="data/crosscheck/mcap_resolved.csv: market caps checked against SEC")
+    ap.add_argument("--clean", help="clean_yearly.parquet (scripts/build_clean_fundamentals.py): score the "
+                    "cross-checked statements instead of raw EODHD")
+    ap.add_argument("--fdic", help="cache dir for FDIC bank data: v3 financial rules (crisis, credit, "
+                    "funding checks; stricter ROE/ROA; lenders without an insured bank are not banks)")
     ap.add_argument("--sec", default=os.environ.get("BUFFETT_SEC_ACQ"),
                     help="JSON from scripts/sec_acquisitions.py (cash paid for acquisitions, 10-K)")
     args = ap.parse_args()
@@ -177,6 +215,12 @@ def main():
         mcap_fix = dict(zip(m["symbol"].astype(str), m["resolved_mcap"]))
     if args.fmp_dir:
         from seekingalpha_quant.data import fmp_merge
+    clean = {}
+    if args.clean:
+        from seekingalpha_quant.data import clean_fundamentals
+        clean = clean_fundamentals.load(args.clean)
+        print(f"clean statements for {len(clean)} symbols", flush=True)
+    fdic_m = fdic_metrics(uni, data, args.fdic) if args.fdic else None
     results = []
     for u in uni:
         d = data.get(u["Code"])
@@ -188,14 +232,21 @@ def main():
             row.update(sector=g.get("GicSector") or g.get("Sector"), industry=g.get("Industry"),
                        country=g.get("CountryISO"), cik=g.get("CIK"), cusip=g.get("CUSIP"))
             cik = str(g.get("CIK") or "").zfill(10)
-            if args.fmp_dir:
+            if u["Code"] in clean:
+                from seekingalpha_quant.data.clean_fundamentals import to_eodhd_layout
+                d = {**d, "yearly": to_eodhd_layout(clean[u["Code"]], g, None)["yearly"]}
+                row["fundamentals_source"] = "clean"
+            elif args.fmp_dir:
                 d = json.loads(json.dumps(d))   # don't touch the cached copy
                 d, row["fmp_patched_years"] = fmp_merge.merge(d, args.fmp_dir, u["Code"])
             if u["Code"] in mcap_fix:
                 row["mcap_eodhd"] = d.get("MarketCapitalization")
                 d = {**d, "MarketCapitalization": mcap_fix[u["Code"]]}
             try:
-                row.update(bf.score(d, ty, sec.get(cik)))
+                fd = None if fdic_m is None else fdic_m.get(u["Code"], {})
+                if fd:
+                    row["fdic_key"] = fd.pop("_key", None)
+                row.update(bf.score(d, ty, sec.get(cik), fdic=fd))
             except (ZeroDivisionError, st.StatisticsError, TypeError, ValueError) as e:
                 row["status"] = f"error: {e}"
         results.append(row)
