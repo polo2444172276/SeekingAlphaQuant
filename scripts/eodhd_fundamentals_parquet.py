@@ -1,4 +1,7 @@
-"""Pack cached EODHD yearly fundamentals into Parquet and upload to Supabase Storage.
+"""DEPRECATED (2026-12): raw vendor statements are no longer stored in Supabase; use
+scripts/build_clean_fundamentals.py --upload (us/fundamentals/clean_yearly.parquet).
+
+Pack cached EODHD yearly fundamentals into Parquet and upload to Supabase Storage.
 
 One file per statement: {prefix}/eodhd_yearly_{income,balance,cashflow}.parquet, long-to-wide:
 one row per (symbol, period_end) with every numeric field EODHD returns as a float column,

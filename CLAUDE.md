@@ -111,7 +111,8 @@ Known vendor errors (checked against SEC, 2026-12):
   and source, `issue` code). Before you "discover" a vendor error, look it up there. Issue codes:
   `eodhd_differs_from_sec`, `fmp_differs_from_sec`, `both_vendors_differ_from_sec` (SEC value used),
   `eodhd_intangibles_include_goodwill`, `eodhd_intangibles_equal_goodwill`, `eodhd_sbc_negative`,
-  `market_cap_vendors_disagree`, `unresolved_vendor_disagreement` (no SEC value; EODHD kept, treat
+  `market_cap_vendors_disagree`, `eodhd_cik_wrong`, `fmp_zero_eodhd_nonzero` (FMP has 0, usually a
+  missing item; EODHD kept), `unresolved_vendor_disagreement` (no SEC value; EODHD kept, treat
   the field as uncertain).
 - `eodhd/fundamentals/...` and `eodhd/eod/...` parts are **raw vendor downloads** (input for the
   cleaner and for point-in-time quarterly work). Don't read fundamentals from them for a screen

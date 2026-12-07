@@ -12,7 +12,6 @@ Acquisition spend comes from SEC 10-K XBRL (scripts/sec_acquisitions.py, --sec) 
 
 Writes data/buffett_screen/results.csv and summary.json; with --db also
   * inserts missing names into `securities`,
-  * packs yearly statements into Parquet in Storage (us/fundamentals/eodhd_yearly_*.parquet),
   * stores the summary in `analysis_results`.
 
 Usage: python scripts/buffett_screen.py [--db] [--limit N] [--symbols AAPL,HPE]
@@ -124,11 +123,8 @@ def write_db(data):
                         "the table, from EODHD exchange-symbol-list + fundamentals General"):
         if new:
             db.insert("securities", new)
-    # Yearly statements (~320k rows, ~0.5 GB as JSON) are too big for Postgres: they go to
-    # Parquet in Storage via scripts/eodhd_fundamentals_parquet.py instead.
-    import subprocess
-    subprocess.run([sys.executable, str(Path(__file__).with_name("eodhd_fundamentals_parquet.py")),
-                    str(CACHE), "us/fundamentals", "US"], check=True)
+    # Yearly statements are NOT uploaded raw: only the cross-checked us/fundamentals/clean_yearly.parquet
+    # (scripts/build_clean_fundamentals.py --upload) is kept in Storage. See CLAUDE.md.
     print(f"securities added {len(new)}", flush=True)
     return db
 

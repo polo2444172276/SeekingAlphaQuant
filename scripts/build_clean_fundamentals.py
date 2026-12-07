@@ -188,6 +188,8 @@ def clean_symbol(sym, e, fmp, sec_cache, use_sec, sec_ciks=None):
                     val, src, issue = f_val, "fmp", "eodhd_intangibles_include_goodwill"
                 elif field == "sbc" and e_val < 0:
                     val, src, issue = f_val, "fmp", "eodhd_sbc_negative"
+                elif f_val == 0:   # FMP often fills a missing item with 0
+                    val, src, issue = e_val, "eodhd", "fmp_zero_eodhd_nonzero"
                 else:
                     val, src, issue = e_val, "eodhd", "unresolved_vendor_disagreement"
             elif f_val is None:   # EODHD only: apply the known-error rules
