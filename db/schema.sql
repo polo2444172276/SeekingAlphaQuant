@@ -192,7 +192,8 @@ do $$
 declare t text;
 begin
   foreach t in array array['securities','prices_daily','index_membership','picks',
-                           'alpha_picks_positions','fundamentals','data_files','analysis_results'] loop
+                           'alpha_picks_positions','fundamentals','data_files','analysis_results',
+                           'data_quality_issues'] loop
     execute format('drop trigger if exists %I on %I', t || '_log_ins', t);
     execute format('drop trigger if exists %I on %I', t || '_log_upd', t);
     execute format('drop trigger if exists %I on %I', t || '_log_del', t);
