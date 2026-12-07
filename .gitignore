@@ -11,3 +11,4 @@ data/history/
 data/fundamental_analysis/
 data/volatility/
 data/sentiment/
+data/clean/   # built by scripts/build_clean_fundamentals.py, stored in Supabase Storage us/fundamentals/
