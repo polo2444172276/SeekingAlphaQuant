@@ -92,6 +92,24 @@ Known vendor errors (checked against SEC, 2026-12):
 - Market caps: FMP undercounts ADRs (Autohome, Xunlei by the ADS ratio) and some multi-class
   stocks (Movado); EODHD doubled Waters after its share issuance. Use `data/crosscheck/mcap_resolved.csv`.
 - Analyst counts: both are low-quality for small caps (FMP's old estimate rows are junk).
+- EODHD `cash_st` / short-term investments are sometimes missing a component (Gencor 2024: $25m vs SEC $115m).
+
+### Which fundamentals to use (clean vs raw)
+
+- **Use `us/fundamentals/clean_yearly.parquet`** (Storage, bucket `market-data`): one row per
+  (symbol, fiscal_end), already cross-checked EODHD vs FMP vs SEC. Built by
+  `scripts/build_clean_fundamentals.py`; `n_issues` > 0 marks rows where a vendor value was replaced.
+  Its `to_eodhd_layout()` turns clean rows back into the layout the scoring code reads.
+- **Every wrong vendor data point is logged** in `us/fundamentals/data_issues.parquet` and in the
+  table `data_quality_issues` (symbol, cik, fiscal_end, field, eodhd/fmp/sec values, chosen value
+  and source, `issue` code). Before you "discover" a vendor error, look it up there. Issue codes:
+  `eodhd_differs_from_sec`, `fmp_differs_from_sec`, `both_vendors_differ_from_sec` (SEC value used),
+  `eodhd_intangibles_include_goodwill`, `eodhd_intangibles_equal_goodwill`, `eodhd_sbc_negative`,
+  `market_cap_vendors_disagree`, `unresolved_vendor_disagreement` (no SEC value; EODHD kept, treat
+  the field as uncertain).
+- `eodhd/fundamentals/...` and `eodhd/eod/...` parts are **raw vendor downloads** (input for the
+  cleaner and for point-in-time quarterly work). Don't read fundamentals from them for a screen
+  without running them through the cleaner. Raw prices there are fine to use.
 
 ## Conventions
 

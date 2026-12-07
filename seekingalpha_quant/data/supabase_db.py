@@ -162,6 +162,15 @@ def upload(path, data, content_type="application/octet-stream"):
     log_change(f"storage:{BUCKET}", "UPLOAD", 1, {"path": path, "bytes": len(data)})
 
 
+def remove(paths):
+    """Delete objects from the market-data bucket and their data_files rows."""
+    paths = [paths] if isinstance(paths, str) else list(paths)
+    _req("DELETE", f"/storage/v1/object/{BUCKET}", json={"prefixes": paths})
+    for p in paths:
+        delete("data_files", {"path": f"eq.{p}"})
+    log_change(f"storage:{BUCKET}", "DELETE", len(paths), {"paths": paths})
+
+
 def download(path):
     return _req("GET", f"/storage/v1/object/{BUCKET}/{path}").content
 
