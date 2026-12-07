@@ -192,9 +192,10 @@ def branch(general, s, fdic=None):
 
 
 # ---------------- scoring ----------------
-def score(d, ten_year_yield, sec=None, min_years=YEARS, fdic=None):
+def score(d, ten_year_yield, sec=None, min_years=YEARS, fdic=None, ins=None):
     """fdic: None = not checked (old v2 bank rules); {} = checked, no FDIC-insured bank found;
-    dict = seekingalpha_quant.data.fdic.metrics() for the company's banks."""
+    dict = seekingalpha_quant.data.fdic.metrics() for the company's banks.
+    ins: seekingalpha_quant.scoring.insurance.metrics() (SEC underwriting data) for insurers."""
     g = d["General"]
     s = series(d, min_years)
     br = branch(g, s, fdic)
@@ -217,13 +218,16 @@ def score(d, ten_year_yield, sec=None, min_years=YEARS, fdic=None):
     if br == "bank":
         quality, value, detail = bank_scores(s, mcap, ten_year_yield, sec, fdic=fdic, strict=v3)
     elif br == "insurance":
-        quality, value, detail = insurance_scores(s, mcap, ten_year_yield, sec, strict=v3)
+        quality, value, detail = insurance_scores(s, mcap, ten_year_yield, sec, strict=v3,
+                                                  ins=ins, industry=g.get("Industry") or "")
     else:
         quality, value, detail = fn(s, mcap, ten_year_yield, sec)
     out.update(detail)
     for k, v in quality.items():
         out[f"q_{k}"] = round(v, 3)
     out["quality_score"] = round(sum(quality.values()) * 9 / len(quality), 2)
+    if detail.get("bank_veto"):
+        out["quality_score"] = min(out["quality_score"], 6.0)
     out["quality_passed"] = sum(v >= 0.999 for v in quality.values())
     out["quality_count"] = len(quality)
     out["value_score"] = round(value, 2) if usd else None
@@ -352,10 +356,10 @@ def bank_scores(s, mcap, ty, sec, fdic=None, strict=True):
     f = fdic or {}
     for k in ("fdic_first_year", "crisis_max_nco", "crisis_min_roa", "noncurrent", "cre_to_capital",
               "construction_to_capital", "uninsured_share", "unrealized_to_equity", "brokered_share",
-              "efficiency", "max_nco"):
+              "efficiency", "max_nco", "nonint_dep_share", "deposit_cost", "loan_cagr_3y", "cre_growth_3y"):
         det[k] = f.get(k)
     if not f:
-        q["B7_credit"], q["B8_funding_rates"] = 0.0, 0.0
+        q["B7_credit"] = q["B8_funding_rates"] = q["B9_deposit_franchise"] = q["B10_discipline"] = 0.0
         return q, value, det
     # B7 credit: survived 2008-11 (worst charge-offs, worst ROA), bad loans now, property-loan concentration
     if f.get("crisis_min_roa") is not None and f.get("fdic_first_year", 9999) <= 2008:
@@ -371,10 +375,45 @@ def bank_scores(s, mcap, ty, sec, fdic=None, strict=True):
     un = ramp(f["uninsured_share"], 0.50, 0.25) if f.get("uninsured_share") is not None else 0.75
     br = ramp(f["brokered_share"], 0.15, 0.03) if f.get("brokered_share") is not None else 0.75
     q["B8_funding_rates"] = (ur + un + br) / 3
+    # B9 deposit franchise (Buffett: cheap deposits): non-interest-bearing share and deposit cost
+    ni = ramp(f["nonint_dep_share"], 0.10, 0.30) if f.get("nonint_dep_share") is not None else 0.5
+    dc = ramp(f["deposit_cost"], 0.030, 0.015) if f.get("deposit_cost") is not None else 0.5
+    q["B9_deposit_franchise"] = (ni + dc) / 2
+    # B10 discipline (conservative management, lending not chasing growth): cost control, loan
+    # growth, and CRE growth where CRE is already concentrated
+    ef = ramp(f["efficiency"], 0.70, 0.55) if f.get("efficiency") is not None else 0.5
+    lg = ramp(f["loan_cagr_3y"], 0.20, 0.10) if f.get("loan_cagr_3y") is not None else 0.5
+    cg = 1.0
+    if f.get("cre_growth_3y") is not None and (f.get("cre_to_capital") or 0) > 2.0:
+        cg = ramp(f["cre_growth_3y"], 0.60, 0.30)
+    q["B10_discipline"] = (ef + lg + cg) / 3
+    # veto: bond losses above a quarter of equity is the SVB pattern; such a bank can't score high
+    if f.get("unrealized_to_equity") is not None and f["unrealized_to_equity"] <= -0.25:
+        det["bank_veto"] = "unrealized_losses_over_25pct_equity"
     return q, value, det
 
 
-def insurance_scores(s, mcap, ty, sec, strict=True):
-    # combined ratio / reserve data are not in standardized statements: ROE, stability,
-    # book value growth and share count only
-    return _fin_common(s, mcap, ty, strict)
+def insurance_scores(s, mcap, ty, sec, strict=True, ins=None, industry=""):
+    q, value, det = _fin_common(s, mcap, ty, strict)
+    from seekingalpha_quant.scoring.insurance import PC_INDUSTRIES
+    if not strict or industry not in PC_INDUSTRIES:
+        # life insurers: no combined ratio (benefits include reserve build-up); v2 has none
+        return q, value, det
+    m = ins or {}
+    for k in ("median_combined_ratio", "worst_combined_ratio", "latest_combined_ratio", "median_loss_ratio",
+              "reserve_dev", "float_cagr"):
+        det[k] = m.get(k)
+    # I1 underwriting profit (Buffett: combined ratio under 100%, also in bad years); no data -> 0.5
+    if m.get("median_combined_ratio") is not None:
+        q["I1_underwriting"] = 0.6 * ramp(m["median_combined_ratio"], 1.02, 0.95) + \
+            0.4 * ramp(m["worst_combined_ratio"], 1.15, 1.02)
+    else:
+        q["I1_underwriting"] = 0.5
+    # I2 honest reserves: prior-year claims coming in above what was booked is the classic blow-up
+    q["I2_reserves"] = ramp(m["reserve_dev"], 0.03, -0.01) if m.get("reserve_dev") is not None else 0.5
+    # I3 float growth (only worth having when underwriting is profitable)
+    if m.get("float_cagr") is not None:
+        q["I3_float_growth"] = ramp(m["float_cagr"], 0.0, 0.07) * (1.0 if q["I1_underwriting"] >= 0.5 else 0.5)
+    else:
+        q["I3_float_growth"] = 0.5
+    return q, value, det

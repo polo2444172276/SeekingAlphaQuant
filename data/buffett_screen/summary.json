@@ -670,6 +670,7 @@
       "scored_usd": 329,
       "all_quality_passed": [],
       "avg_criterion": {
+        "q_B10_discipline": 0.681,
         "q_B1_earnings_stability": 0.604,
         "q_B2_roe": 0.321,
         "q_B3_roa": 0.524,
@@ -677,175 +678,174 @@
         "q_B5_book_value_growth": 0.511,
         "q_B6_share_count": 0.52,
         "q_B7_credit": 0.552,
-        "q_B8_funding_rates": 0.548
+        "q_B8_funding_rates": 0.548,
+        "q_B9_deposit_franchise": 0.499
       },
       "top20": [
         [
-          "AX",
-          "Axos Financial Inc",
-          9.49,
-          8.66,
-          0.83
-        ],
-        [
-          "PKBK",
-          "Parke Bancorp Inc",
-          9.1,
-          8.1,
-          1.0
-        ],
-        [
-          "SYF",
-          "Synchrony Financial",
-          9.06,
-          8.16,
-          0.9
-        ],
-        [
           "TSBK",
           "Timberland Bancorp Inc",
-          9.0,
-          8.06,
+          8.94,
+          8.0,
           0.94
-        ],
-        [
-          "EWBC",
-          "East West Bancorp Inc",
-          8.76,
-          8.04,
-          0.72
-        ],
-        [
-          "UNTY",
-          "Unity Bancorp Inc",
-          8.75,
-          7.91,
-          0.84
-        ],
-        [
-          "OZK",
-          "Bank Ozk",
-          8.73,
-          7.73,
-          1.0
-        ],
-        [
-          "SRCE",
-          "1st Source Corporation",
-          8.61,
-          7.88,
-          0.73
-        ],
-        [
-          "MBWM",
-          "Mercantile Bank Corporation",
-          8.57,
-          7.71,
-          0.86
-        ],
-        [
-          "BANF",
-          "BancFirst Corporation",
-          8.48,
-          8.29,
-          0.19
-        ],
-        [
-          "RBCAA",
-          "Republic Bancorp Inc",
-          8.48,
-          7.85,
-          0.63
-        ],
-        [
-          "BSVN",
-          "Bank7 Corp",
-          8.45,
-          8.03,
-          0.42
-        ],
-        [
-          "MCBS",
-          "MetroCity Bankshares",
-          8.44,
-          7.95,
-          0.49
-        ],
-        [
-          "FSBW",
-          "FS Bancorp Inc",
-          8.4,
-          7.4,
-          1.0
-        ],
-        [
-          "RBB",
-          "RBB Bancorp",
-          8.39,
-          7.39,
-          1.0
         ],
         [
           "IBOC",
           "International Bancshares Corporation",
-          8.37,
-          7.44,
+          8.68,
+          7.75,
           0.93
+        ],
+        [
+          "AX",
+          "Axos Financial Inc",
+          8.65,
+          7.82,
+          0.83
+        ],
+        [
+          "EWBC",
+          "East West Bancorp Inc",
+          8.58,
+          7.86,
+          0.72
+        ],
+        [
+          "MBWM",
+          "Mercantile Bank Corporation",
+          8.53,
+          7.67,
+          0.86
+        ],
+        [
+          "RBCAA",
+          "Republic Bancorp Inc",
+          8.52,
+          7.89,
+          0.63
         ],
         [
           "CHCO",
           "City Holding Company",
-          8.36,
-          8.03,
+          8.51,
+          8.18,
           0.33
         ],
         [
-          "CASH",
-          "Pathward Financial, Inc.",
-          8.35,
-          7.85,
-          0.5
+          "UNTY",
+          "Unity Bancorp Inc",
+          8.47,
+          7.63,
+          0.84
         ],
         [
-          "HIFS",
-          "Hingham Institution for Savings",
+          "SRCE",
+          "1st Source Corporation",
+          8.46,
+          7.73,
+          0.73
+        ],
+        [
+          "BANF",
+          "BancFirst Corporation",
+          8.42,
+          8.23,
+          0.19
+        ],
+        [
+          "SYF",
+          "Synchrony Financial",
+          8.32,
+          7.42,
+          0.9
+        ],
+        [
+          "MCBS",
+          "MetroCity Bankshares",
           8.29,
-          7.58,
-          0.71
+          7.8,
+          0.49
+        ],
+        [
+          "RRBI",
+          "Red River Bancshares Inc",
+          8.27,
+          7.83,
+          0.44
+        ],
+        [
+          "RF",
+          "Regions Financial Corporation",
+          8.24,
+          7.43,
+          0.81
+        ],
+        [
+          "PKBK",
+          "Parke Bancorp Inc",
+          8.21,
+          7.21,
+          1.0
         ],
         [
           "CTBI",
           "Community Trust Bancorp Inc",
-          8.25,
-          7.37,
+          8.2,
+          7.32,
           0.88
+        ],
+        [
+          "IBCP",
+          "Independent Bank Corporation",
+          8.17,
+          7.37,
+          0.8
+        ],
+        [
+          "OZK",
+          "Bank Ozk",
+          8.1,
+          7.1,
+          1.0
+        ],
+        [
+          "OFG",
+          "OFG Bancorp",
+          8.07,
+          7.18,
+          0.89
+        ],
+        [
+          "CBSH",
+          "Commerce Bancshares Inc",
+          8.06,
+          7.37,
+          0.69
         ]
       ],
       "candidates_q7_v05": [
-        "AX",
-        "PKBK",
-        "SYF",
         "TSBK",
+        "IBOC",
+        "AX",
         "EWBC",
-        "UNTY",
-        "OZK",
-        "SRCE",
         "MBWM",
         "RBCAA",
-        "FSBW",
-        "RBB",
-        "IBOC",
-        "CASH",
-        "HIFS",
+        "UNTY",
+        "SRCE",
+        "SYF",
+        "RF",
+        "PKBK",
         "CTBI",
         "IBCP",
+        "OZK",
+        "OFG",
+        "CBSH",
+        "FSBW",
+        "FNRN",
+        "HIFS",
+        "BSRR",
         "CATY",
-        "LKFN",
-        "WABC",
-        "OVLY",
-        "RF",
-        "TRST",
-        "CBSH"
+        "TRST"
       ]
     },
     "insurance": {
@@ -857,14 +857,17 @@
         "q_B1_earnings_stability": 0.337,
         "q_B2_roe": 0.395,
         "q_B5_book_value_growth": 0.427,
-        "q_B6_share_count": 0.771
+        "q_B6_share_count": 0.771,
+        "q_I1_underwriting": 0.498,
+        "q_I2_reserves": 0.668,
+        "q_I3_float_growth": 0.547
       },
       "top20": [
         [
-          "MTG",
-          "MGIC Investment Corp",
-          9.84,
-          8.84,
+          "ESNT",
+          "Essent Group Ltd",
+          9.64,
+          8.64,
           1.0
         ],
         [
@@ -875,24 +878,10 @@
           0.49
         ],
         [
-          "ESNT",
-          "Essent Group Ltd",
-          9.37,
-          8.37,
-          1.0
-        ],
-        [
-          "FNF",
-          "Fidelity National Financial Inc",
-          9.01,
-          8.57,
-          0.44
-        ],
-        [
           "ACGL",
           "Arch Capital Group Ltd.",
-          8.91,
-          8.07,
+          9.31,
+          8.47,
           0.84
         ],
         [
@@ -903,74 +892,60 @@
           0.5
         ],
         [
-          "WRB",
-          "W. R. Berkley Corp",
-          8.81,
-          8.63,
-          0.18
-        ],
-        [
-          "RDN",
-          "Radian Group Inc",
-          8.25,
-          7.25,
-          1.0
-        ],
-        [
           "NMIH",
           "NMI Holdings Inc",
-          8.24,
-          7.24,
+          8.64,
+          7.64,
           1.0
         ],
         [
-          "ITIC",
-          "Investors Title Company",
-          8.18,
-          7.57,
-          0.61
+          "MTG",
+          "MGIC Investment Corp",
+          8.62,
+          7.62,
+          1.0
         ],
         [
-          "IGIC",
-          "International General Insurance Holdings Ltd",
-          8.05,
-          7.2,
-          0.85
+          "WRB",
+          "W. R. Berkley Corp",
+          8.41,
+          8.23,
+          0.18
         ],
         [
           "PGR",
           "Progressive Corp",
-          7.85,
-          7.62,
+          8.15,
+          7.92,
           0.23
-        ],
-        [
-          "AFGE",
-          "American Financial Group, Inc.",
-          7.75,
-          6.75,
-          1.0
-        ],
-        [
-          "AMSF",
-          "AMERISAFE Inc",
-          7.66,
-          6.75,
-          0.91
-        ],
-        [
-          "SIGI",
-          "Selective Insurance Group, Inc.",
-          7.57,
-          7.21,
-          0.36
         ],
         [
           "CINF",
           "Cincinnati Financial Corporation",
-          7.4,
-          6.7,
+          8.12,
+          7.42,
           0.7
+        ],
+        [
+          "KNSL",
+          "Kinsale Capital Group Inc",
+          8.02,
+          8.02,
+          0.0
+        ],
+        [
+          "SIGI",
+          "Selective Insurance Group, Inc.",
+          7.42,
+          7.06,
+          0.36
+        ],
+        [
+          "CB",
+          "Chubb Ltd",
+          7.41,
+          7.01,
+          0.4
         ],
         [
           "UNM",
@@ -980,36 +955,62 @@
           1.0
         ],
         [
-          "KNSL",
-          "Kinsale Capital Group Inc",
-          7.28,
-          7.28,
-          0.0
+          "RNR",
+          "Renaissancere Holdings Ltd",
+          7.35,
+          6.43,
+          0.92
         ],
         [
-          "TRV",
-          "The Travelers Companies Inc",
-          7.23,
-          7.06,
-          0.17
+          "AMSF",
+          "AMERISAFE Inc",
+          7.34,
+          6.43,
+          0.91
         ],
         [
           "ORI",
           "Old Republic International Corp",
-          7.22,
-          6.47,
+          7.32,
+          6.57,
           0.75
+        ],
+        [
+          "RLI",
+          "RLI Corp",
+          7.22,
+          7.04,
+          0.18
+        ],
+        [
+          "GL",
+          "Globe Life Inc",
+          7.21,
+          6.71,
+          0.5
+        ],
+        [
+          "MKL",
+          "Markel Corporation",
+          7.16,
+          6.37,
+          0.79
+        ],
+        [
+          "RDN",
+          "Radian Group Inc",
+          7.07,
+          6.07,
+          1.0
         ]
       ],
       "candidates_q7_v05": [
-        "MTG",
         "ESNT",
         "ACGL",
         "AFL",
-        "RDN",
         "NMIH",
-        "ITIC",
-        "IGIC"
+        "MTG",
+        "CINF"
       ]
     }
   },
@@ -1199,14 +1200,6 @@
       1.0
     ],
     [
-      "MTG",
-      "MGIC Investment Corp",
-      "insurance",
-      9.84,
-      8.84,
-      1.0
-    ],
-    [
       "FDS",
       "FactSet Research Systems Inc",
       "general",
@@ -1253,6 +1246,14 @@
       9.79,
       8.99,
       0.8
+    ],
+    [
+      "INFY",
+      "Infosys Ltd ADR",
+      "general",
+      9.76,
+      8.76,
+      1.0
     ]
   ]
 }

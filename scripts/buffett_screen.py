@@ -129,6 +129,25 @@ def write_db(data):
     return db
 
 
+def insurance_metrics(uni, data, cache):
+    """{symbol: underwriting metrics} from SEC companyfacts for P&C-type insurers."""
+    from seekingalpha_quant.data import sec_ids
+    from seekingalpha_quant.data.sec_facts import companyfacts
+    from seekingalpha_quant.scoring import insurance
+    tmap = sec_ids.ticker_map(Path(cache).parent / "fdic" / "sec_ids")
+    out = {}
+    for u in uni:
+        g = ((data.get(u["Code"]) or {}).get("General") or {})
+        if g.get("Industry") not in insurance.PC_INDUSTRIES:
+            continue
+        cik = tmap.get(u["Code"]) or (int(g["CIK"]) if str(g.get("CIK") or "").isdigit() else None)
+        m = insurance.metrics(companyfacts(cik, cache)) if cik else None
+        if m:
+            out[u["Code"]] = m
+    print(f"insurance underwriting data for {len(out)} insurers", flush=True)
+    return out
+
+
 def fdic_metrics(uni, data, cache):
     """{symbol: FDIC metrics} for US banks and leveraged lenders that own an FDIC-insured bank."""
     from seekingalpha_quant.data import fdic, sec_ids
@@ -217,6 +236,7 @@ def main():
         clean = clean_fundamentals.load(args.clean)
         print(f"clean statements for {len(clean)} symbols", flush=True)
     fdic_m = fdic_metrics(uni, data, args.fdic) if args.fdic else None
+    ins_m = insurance_metrics(uni, data, Path(args.fdic).parent / "sec_facts") if args.fdic else {}
     results = []
     for u in uni:
         d = data.get(u["Code"])
@@ -242,7 +262,7 @@ def main():
                 fd = None if fdic_m is None else fdic_m.get(u["Code"], {})
                 if fd:
                     row["fdic_key"] = fd.pop("_key", None)
-                row.update(bf.score(d, ty, sec.get(cik), fdic=fd))
+                row.update(bf.score(d, ty, sec.get(cik), fdic=fd, ins=ins_m.get(u["Code"])))
             except (ZeroDivisionError, st.StatisticsError, TypeError, ValueError) as e:
                 row["status"] = f"error: {e}"
         results.append(row)
@@ -274,7 +294,7 @@ def main():
         by_branch[b] = {
             "scored_usd": len(rs),
             "all_quality_passed": [r["symbol"] for r in rs if r["quality_passed"] == r["quality_count"]],
-            "avg_criterion": {k: round(st.mean(r[k] for r in rs), 3) for k in qs} if rs else {},
+            "avg_criterion": {k: round(st.mean(r[k] for r in rs if k in r), 3) for k in qs} if rs else {},
             "top20": [(r["symbol"], r["name"], r["total_score"], r["quality_score"], r["value_score"])
                       for r in rs[:20]],
             "candidates_q7_v05": [r["symbol"] for r in rs if r["quality_score"] >= 7 and r["value_score"] >= 0.5],

@@ -17,6 +17,11 @@ FINL) and state, pull every quarter since 2000 for all banks it held, and comput
   brokered_share      brokered deposits / deposits (hot money)
   efficiency          non-interest expense / revenue (lower is better)
   fdic_first_year     first year on file (< 2008 means it went through the financial crisis)
+  nonint_dep_share    non-interest-bearing deposits / deposits (cheap, sticky operating accounts)
+  deposit_cost        deposit interest expense (last full year) / average deposits
+  loan_cagr_3y        loan growth per year over the last 3 years (fast growth = loosened standards)
+  cre_growth_3y       total growth of CRE loans over the last 3 years (regulators look at > 50%
+                      together with CRE > 300% of capital)
 """
 import difflib
 import json
@@ -32,7 +37,7 @@ _S.verify = "/root/.ccr/ca-bundle.crt"
 
 FIELDS = ["CERT", "REPDTE", "RSSDHCR", "ASSET", "EQ", "DEP", "DEPUNINS", "BRO", "LNLSGR", "NTLNLS",
           "NCLNLSR", "NETINC", "RBCT1", "LNATRES", "LNRECONS", "LNREMULT", "LNRENROT", "SCAA", "SCAF",
-          "SCHA", "SCHF", "EEFFR"]
+          "SCHA", "SCHF", "EEFFR", "DEPNI", "EDEP"]
 
 ABBR = {"BANCORPORATION": "BCORP", "BANCORP": "BCORP", "FINANCIAL": "FINL", "NATIONAL": "NATL",
         "COMMUNITY": "CMTY", "COUNTY": "CNTY", "BANK": "BK", "SERVICES": "SVC", "SVCS": "SVC",
@@ -191,6 +196,20 @@ def metrics(rows):
     assets = S(last, "ASSET")
     out["efficiency"] = (sum(_f(r.get("EEFFR")) * _f(r.get("ASSET")) for r in last) / assets / 100
                          if assets else None)
+    out["nonint_dep_share"] = S(last, "DEPNI") / dep if dep > 0 and S(last, "DEPNI") > 0 else None
+    q4 = [q for q in qs if q.endswith("1231")]
+    if q4:
+        y, prev = q4[-1], [q for q in q4[:-1] if int(q[:4]) == int(q4[-1][:4]) - 1]
+        d1 = S(byq[y], "DEP")
+        d0 = S(byq[prev[0]], "DEP") if prev else d1
+        out["deposit_cost"] = S(byq[y], "EDEP") / ((d0 + d1) / 2) if d0 + d1 > 0 and S(byq[y], "EDEP") > 0 else None
+    q3y = [q for q in qs if int(q[:4]) == int(qs[-1][:4]) - 3 and q[4:] == qs[-1][4:]]
+    if q3y:
+        old = byq[q3y[0]]
+        l0 = S(old, "LNLSGR")
+        out["loan_cagr_3y"] = (loans / l0) ** (1 / 3) - 1 if l0 > 0 and loans > 0 else None
+        c0 = S(old, "LNRECONS") + S(old, "LNREMULT") + S(old, "LNRENROT")
+        out["cre_growth_3y"] = cre / c0 - 1 if c0 > 0 else None
     # annual figures from Q4 (NTLNLS and NETINC are year-to-date)
     years = {}
     for q in qs:
