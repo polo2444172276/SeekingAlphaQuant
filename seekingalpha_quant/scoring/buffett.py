@@ -66,14 +66,14 @@ def first(*vals):
     return None
 
 
-def series(d):
-    """Last YEARS fiscal years (newest first) as plain lists, or None if history is short."""
+def series(d, min_years=YEARS):
+    """Last YEARS fiscal years (newest first) as plain lists, or None if fewer than min_years."""
     y = d["yearly"]
     inc, bal, cfs = y["Income_Statement"], y["Balance_Sheet"], y["Cash_Flow"]
     dates = sorted((k for k in inc if k in bal and k in cfs
                     and (num(inc[k].get("totalRevenue")) or num(inc[k].get("netIncome")) is not None)),
                    reverse=True)[:YEARS]
-    if len(dates) < YEARS:
+    if len(dates) < min_years:
         return None
     I, B, C = [inc[k] for k in dates], [bal[k] for k in dates], [cfs[k] for k in dates]
     s = {"dates": dates,
@@ -107,7 +107,7 @@ def per_share_cagr(vals, shares):
     if not new or not old:
         return None, None, None
     n, o = st.mean(new), st.mean(old)
-    g = (n / o) ** (1 / (YEARS - 3)) - 1 if n > 0 and o > 0 else None
+    g = (n / o) ** (1 / (len(vals) - 3)) - 1 if n > 0 and o > 0 else None
     return g, n, o
 
 
@@ -170,9 +170,9 @@ def branch(general, s):
 
 
 # ---------------- scoring ----------------
-def score(d, ten_year_yield, sec=None):
+def score(d, ten_year_yield, sec=None, min_years=YEARS):
     g = d["General"]
-    s = series(d)
+    s = series(d, min_years)
     br = branch(g, s)
     out = {"branch": br}
     if br.startswith("excluded"):
@@ -183,6 +183,7 @@ def score(d, ten_year_yield, sec=None):
         return out
     out["currency"] = s["currency"]
     out["latest_fy"] = s["dates"][0]
+    out["years_used"] = len(s["dates"])
     usd = s["currency"] in (None, "USD")
     mcap = z(d.get("MarketCapitalization"))
     out["market_cap"] = mcap
