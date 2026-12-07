@@ -43,9 +43,15 @@ Order of preference:
 - Only HTTPS works from cloud sessions (no direct Postgres port / psql).
 - PostgREST returns at most ~1000 rows per page; `select()` paginates. For
   more than ~100k rows, use the Parquet files instead of REST.
-- Schema: `db/schema.sql`. Schema changes: write the SQL into that file and
-  ask the user to run it in the Supabase SQL Editor (no management token is
-  stored on purpose).
+- Schema: `db/schema.sql`. Schema changes: write the SQL into that file (new ones also as
+  `db/migrations/<date>_<name>.sql`), then run it through the Supabase Management API: the
+  proxy injects an account-level token for `api.supabase.com` (send `Authorization: Bearer
+  proxy-injected`), e.g. `POST https://api.supabase.com/v1/projects/rvqvhoypbqiyrnfatqna/database/query`
+  with `{"query": sql}`. The token reaches every project on the account: touch only this one.
+- **Deleting needs the user's explicit consent, every time.** Never drop or delete a database,
+  schema, table, view or function, never `truncate`, never delete a Storage bucket or its files,
+  and never delete rows in bulk without asking first and getting a yes in this conversation.
+  Name exactly what would go and why. A yes for one deletion doesn't cover the next.
 
 ## Tables (public schema)
 
