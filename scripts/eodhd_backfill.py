@@ -7,9 +7,14 @@ Queue, in priority order (each symbol needs `eod` = 1 credit and `fund` = 10 cre
   0  every stock Berkshire / Buffett ever held (us/buffett/holdings_quarterly.parquet)
   1  US common stocks on NYSE / NASDAQ / NYSE MKT / AMEX / NYSE ARCA / BATS, listed and delisted
      (OTC / pink sheets left out)
-  2  common stocks on every other EODHD exchange, listed and delisted, except the German
+  2  major markets, one exchange at a time (prices, then fundamentals, then the next exchange),
+     so each market can be scored as soon as it is complete: London (LSE), Toronto (TO),
+     XETRA, Paris (PA), Hong Kong (HK), Shanghai (SHG), Shenzhen (SHE), Korea (KO, KQ),
+     Australia (AU). Japan and India are not on EODHD (exchange not found, 2026-12) and
+     FMP's plan has no non-US statements, so they are missing.
+  3  common stocks on every other EODHD exchange, listed and delisted, except the German
      regional venues (F, STU, MU, DU, HM, HA, BE), which mostly repeat foreign listings
-All `eod` jobs of a priority run before its `fund` jobs, so price history lands first.
+Within a priority level, all `eod` jobs run before its `fund` jobs, so price history lands first.
 
 Storage (bucket market-data):
   eodhd/eod/exchange=EX/part-<run>-<n>.parquet           symbol, date, open, high, low, close,
@@ -21,7 +26,7 @@ Storage (bucket market-data):
   eodhd/backfill/state.json                               {symbol: {"eod": date, "fund": date}}
 A symbol is marked done only after its part file is uploaded.
 
-Usage: python scripts/eodhd_backfill.py [--reserve 3000] [--max-credits N] [--priority 0]
+Usage: python scripts/eodhd_backfill.py [--reserve 3000] [--max-credits N] [--priority 3]
        [--local DIR]   (also keep a local copy: DIR/eod/*.parquet, DIR/fund/SYMBOL.json.gz)
 """
 import argparse
@@ -45,6 +50,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from seekingalpha_quant.data import supabase_db as db  # noqa: E402
 
 EODHD = "https://eodhd.com/api/"
+# HK is served but missing from exchanges-list, so it is named here.
+MAJOR_EXCHANGES = ["LSE", "TO", "XETRA", "PA", "HK", "SHG", "SHE", "KO", "KQ", "AU"]
 US_EXCHANGES = {"NYSE", "NASDAQ", "NYSE MKT", "AMEX", "NYSE ARCA", "BATS"}
 SKIP_EXCHANGES = {"US", "F", "STU", "MU", "DU", "HM", "HA", "BE",  # US handled separately
                   "MONEY", "EUFUND", "GBOND", "FOREX", "CC"}
@@ -99,10 +106,14 @@ def build_queue(max_priority):
     q = [(0, s) for s in buffett_symbols()]
     if max_priority >= 1:
         q += [(1, f"{c}.US") for c, ex, _ in listing("US") if ex in US_EXCHANGES]
-    if max_priority >= 2:
-        exchanges = [x["Code"] for x in api("exchanges-list") or [] if x["Code"] not in SKIP_EXCHANGES]
+    if max_priority >= 2:  # 2.00, 2.01, ...: one major exchange finishes before the next starts
+        for i, ex in enumerate(MAJOR_EXCHANGES):
+            q += [(2 + i / 100, f"{c}.{ex}") for c, _, _ in listing(ex)]
+    if max_priority >= 3:
+        exchanges = [x["Code"] for x in api("exchanges-list") or []
+                     if x["Code"] not in SKIP_EXCHANGES and x["Code"] not in MAJOR_EXCHANGES]
         for ex in exchanges:
-            q += [(2, f"{c}.{ex}") for c, _, _ in listing(ex)]
+            q += [(3, f"{c}.{ex}") for c, _, _ in listing(ex)]
     seen, out = set(), []
     for p, s in q:
         if s not in seen:
@@ -154,7 +165,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--reserve", type=int, default=3000, help="credits to leave unused")
     ap.add_argument("--max-credits", type=int, help="spend at most this many credits this run")
-    ap.add_argument("--priority", type=int, default=2, help="highest priority level to queue")
+    ap.add_argument("--priority", type=int, default=3, help="highest priority level to queue")
     ap.add_argument("--kinds", default="eod,fund")
     ap.add_argument("--workers", type=int, default=10)
     ap.add_argument("--local")
