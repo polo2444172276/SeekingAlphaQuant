@@ -15,7 +15,20 @@ Buffett judges managers by behaviour, most of which leaves numbers behind:
   insider_net_buy  open-market insider buys minus sells over 3 years / market cap (EODHD
                    insider-transactions, Form 4 codes P and S; option exercises and grants ignored)
 
-mgmt_score is the average of the available 0-1 component scores. It is reported next to the
+Other ways to misuse capital (added 2026-12), all over the same window:
+  sbc_offset       stock comp / buyback dollars: buybacks that only soak up shares handed to staff
+  share_cagr       yearly change in share count (> 0: dilution, e.g. issuing stock when cheap)
+  debt_funded      part of dividends + buybacks not covered by free cash flow and matched by a
+                   rise in debt, as a share of those payouts
+  div_to_fcf_3y    dividends / free cash flow, last 3 years (> 1: dividend not earned)
+  cash_hoard       cash + short-term investments / total assets, last 3 years, when less than
+                   half of earnings went back to owners (general and cyclical branches only)
+  invest_cut       fall in (R&D + capex) / revenue, last 3 years vs years 4-8 back, counted only
+                   when the operating margin rose by 3 points or more at the same time
+
+mgmt_skill is the average of the available 0-1 scores of the first six measures; each of the
+later six that scores below 0.5 is a red flag (listed in red_flags) and takes 0.1 off:
+mgmt_score = mgmt_skill - 0.1 x n_red_flags. It is reported next to the
 Buffett score, not added to it: whether it predicts returns is for the backtest to show.
 
 Usage: python scripts/management_scores.py SCRATCH [--insiders] [--min-quality 7]
@@ -136,6 +149,54 @@ def capital_metrics(sym, rows, cf, px, acq, facts):
     return out
 
 
+def allocation_metrics(rows, cf, inc, branch):
+    """Bad-allocation checks 2, 3, 6, 7, 9, 10 (see module docstring)."""
+    rows = sorted(rows, key=lambda r: r["fiscal_end"], reverse=True)[:YEARS]
+    out = {}
+    if len(rows) < 6:
+        return out
+    yrs = [r["fiscal_end"] for r in rows]
+    c = lambda y, k: z((cf.get(y) or {}).get(k))
+    div = [abs(c(y, "dividendsPaid")) for y in yrs]
+    bb = [max(-c(y, "salePurchaseOfStock"), 0.0) for y in yrs]
+    sbc = [max(z(r["sbc"]), 0.0) for r in rows]           # negative vendor SBC is noise
+    fcf = [z(r["operating_cf"]) - abs(z(r["capex"])) for r in rows]
+    ni = [z(r["net_income"]) for r in rows]
+    if sum(bb) > 0:
+        out["sbc_offset"] = sum(sbc) / sum(bb)
+    # 2-year averages at both ends: vendor share counts have one-year glitches
+    sh = [z(r["shares"]) for r in rows]
+    s1, s0 = st.mean(sh[:2]), st.mean(sh[-2:])
+    if s1 > 0 and s0 > 0 and min(sh[:2] + sh[-2:]) > 0:
+        out["share_cagr"] = max(min((s1 / s0) ** (1 / (len(rows) - 2)) - 1, 0.5), -0.5)
+    pay = sum(div) + sum(bb)
+    if pay > 0:
+        excess = pay - sum(fcf)
+        debt_rise = z(rows[0]["total_debt"]) - z(rows[-1]["total_debt"])
+        out["debt_funded"] = min(max(min(excess, debt_rise), 0.0) / pay, 1.0)
+    if sum(div[:3]) > 0:
+        f3 = sum(fcf[:3])
+        out["div_to_fcf_3y"] = sum(div[:3]) / f3 if f3 > 0 else 9.99
+    if branch in ("general", "cyclical"):
+        ta = [z(r["total_assets"]) for r in rows[:3]]
+        if min(ta) > 0:
+            share = st.mean(z(r["cash_st"]) / t for r, t in zip(rows[:3], ta))
+            payout = pay / sum(ni) if sum(ni) > 0 else 1.0
+            out["cash_share"] = share
+            out["cash_hoard"] = share if payout < 0.5 else 0.0
+    rev = [z(r["revenue"]) for r in rows]
+    rd = [z((inc.get(y) or {}).get("researchDevelopment")) for y in yrs]
+    inv = [(abs(z(r["capex"])) + d) / v if v > 0 else None for r, d, v in zip(rows, rd, rev)]
+    om = [z(r["operating_income"]) / v if v > 0 else None for r, v in zip(rows, rev)]
+    recent, prior = [x for x in inv[:3] if x is not None], [x for x in inv[3:8] if x is not None]
+    om_r, om_p = [x for x in om[:3] if x is not None], [x for x in om[3:8] if x is not None]
+    if recent and prior and om_r and om_p and st.mean(prior) > 0.01:
+        cut = 1 - st.mean(recent) / st.mean(prior)
+        out["invest_cut_raw"] = cut
+        out["invest_cut"] = cut if st.mean(om_r) - st.mean(om_p) >= 0.03 else 0.0
+    return out
+
+
 def insider_trades(sym, cache):
     p = Path(cache) / f"{sym}.json"
     if not p.exists():
@@ -178,8 +239,31 @@ def score(m):
         comp["s_insider_pct"] = ramp(m["insider_pct"], 1.0, 10.0)
     if m.get("insider_net_buy") is not None:
         comp["s_insider_trades"] = ramp(m["insider_net_buy"], -0.005, 0.002)
-    comp["mgmt_score"] = round(st.mean(comp.values()), 3) if comp else None
-    comp["mgmt_components"] = len(comp) - 1
+    if m.get("sbc_offset") is not None and m.get("buyback_to_mcap", 0) >= 0.02:
+        comp["s_sbc_offset"] = ramp(m["sbc_offset"], 0.8, 0.3)
+    if m.get("share_cagr") is not None:
+        comp["s_dilution"] = ramp(m["share_cagr"], 0.05, 0.005)
+    if m.get("debt_funded") is not None:
+        comp["s_debt_funded"] = ramp(m["debt_funded"], 0.4, 0.05)
+    if m.get("div_to_fcf_3y") is not None:
+        comp["s_dividend_cover"] = ramp(m["div_to_fcf_3y"], 1.2, 0.8)
+    if m.get("cash_hoard") is not None:
+        comp["s_cash_hoard"] = ramp(m["cash_hoard"], 0.5, 0.25)
+    if m.get("invest_cut") is not None:
+        comp["s_invest_cut"] = ramp(m["invest_cut"], 0.4, 0.15)
+    flags = {"s_sbc_offset": "buybacks_offset_sbc", "s_dilution": "dilution",
+             "s_debt_funded": "debt_funded_payouts", "s_dividend_cover": "dividend_not_covered",
+             "s_cash_hoard": "cash_hoard", "s_invest_cut": "investment_cut"}
+    skill = [v for k, v in comp.items() if k not in flags]
+    red = [flags[k] for k in flags if k in comp and comp[k] < 0.5]
+    # most companies pass the red-flag checks: averaging them in would bunch every score near
+    # the top, so they subtract 0.1 each from the average of the skill components instead
+    base = st.mean(skill) if skill else None
+    comp["mgmt_skill"] = round(base, 3) if base is not None else None
+    comp["red_flags"] = ",".join(red)
+    comp["n_red_flags"] = len(red)
+    comp["mgmt_score"] = round(max(base - 0.1 * len(red), 0.0), 3) if base is not None else None
+    comp["mgmt_components"] = len(skill)
     return comp
 
 
@@ -221,6 +305,8 @@ def main():
         m = {"symbol": sym, "name": r.name, "branch": r.branch, "total_score": r.total_score,
              "quality_score": r.quality_score}
         m.update(capital_metrics(sym, rows_by.get(sym, []), cf, px.get(sym), acq, facts))
+        inc = (e.get("yearly") or {}).get("Income_Statement") or {}
+        m.update(allocation_metrics(rows_by.get(sym, []), cf, inc, r.branch))
         f = S / "backfill" / "fund" / f"{sym}.US.json.gz"
         if f.exists():
             ss = json.loads(gzip.decompress(f.read_bytes())).get("SharesStats") or {}
