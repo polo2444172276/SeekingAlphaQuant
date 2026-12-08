@@ -15,7 +15,7 @@ Per stock:
 Why a dollar-volume cap keeps institutions out: a fund putting 2% of $1bn ($20m) into one
 stock, trading at most 10% of daily volume, needs ~$20m/day for a ten-day entry.
 
-Usage: python scripts/buffett_shortlist.py DIR [--max-adv 10e6] [--min-adv 1e5]
+Usage: python scripts/buffett_shortlist.py DIR [--no-attention] [--max-adv 10e6] [--min-adv 1e5]
        [--max-analysts 3] [--max-vol 0.40] [--min-quality 7] [--min-value 0]
 Writes data/buffett_screen/shortlist_all.csv (every candidate with metrics and filter flags),
 shortlist.csv (non-banks passing every filter) and shortlist_banks.csv (banks passing every filter).
@@ -71,6 +71,9 @@ def main():
     ap.add_argument("--max-vol", type=float, default=0.40)
     ap.add_argument("--min-quality", type=float, default=7)
     ap.add_argument("--min-value", type=float, default=0.0)
+    ap.add_argument("--no-attention", action="store_true",
+                    help="skip the attention filters (max dollar volume, max analysts); keep the "
+                         "min dollar volume as a tradability floor. Writes shortlist_broad*.csv")
     a = ap.parse_args()
     src = Path(a.src)
 
@@ -112,8 +115,9 @@ def main():
                           for i, st, ctry in zip((info[s_] for s_ in df["symbol"]), df["status"], df["country"])]
     df["f_quality"] = df["quality_score"] >= a.min_quality
     df["f_value"] = df["value_score"].fillna(0) >= a.min_value
-    df["f_adv"] = df["adv_usd"].between(a.min_adv, a.max_adv)
-    df["f_analysts"] = df["analysts"].notna() & (df["analysts"] <= a.max_analysts)
+    df["f_adv"] = df["adv_usd"].between(a.min_adv, float("inf") if a.no_attention else a.max_adv)
+    df["f_analysts"] = (True if a.no_attention
+                        else df["analysts"].notna() & (df["analysts"] <= a.max_analysts))
     df["f_vol"] = df["vol_1y"] <= a.max_vol
     flags = ["f_quality", "f_value", "f_adv", "f_analysts", "f_vol", "f_single_class", "f_us_company"]
     df["filters_passed"] = df[flags].sum(axis=1)
@@ -123,14 +127,15 @@ def main():
             "pe", "dividend_yield", "pct_institutions", "pct_insiders", "last_close", "last_date",
             "filters_passed"] + flags
     df = df[lead + [c for c in df.columns if c not in lead]]
-    df.to_csv(OUT / "shortlist_all.csv", index=False)
+    tag = "_broad" if a.no_attention else ""
+    df.to_csv(OUT / f"shortlist{tag}_all.csv", index=False)
     passed = df[df[flags].all(axis=1)]
     # banks get their own list: their low volatility and low coverage would otherwise fill the
     # main list (2026-12: 35 of 53), and their risk sits in FDIC data, not in ten calm years
     short = passed[passed["branch"] != "bank"]
-    short.to_csv(OUT / "shortlist.csv", index=False)
-    passed[passed["branch"] == "bank"].to_csv(OUT / "shortlist_banks.csv", index=False)
-    print(f"banks passing every filter: {(passed['branch'] == 'bank').sum()} (shortlist_banks.csv)")
+    short.to_csv(OUT / f"shortlist{tag}.csv", index=False)
+    passed[passed["branch"] == "bank"].to_csv(OUT / f"shortlist{tag}_banks.csv", index=False)
+    print(f"banks passing every filter: {(passed['branch'] == 'bank').sum()} (shortlist{tag}_banks.csv)")
     adr = df[df[[f for f in flags if f != "f_us_company"]].all(axis=1) & ~df["f_us_company"]]
     print("foreign / ADR passing the rest:", ", ".join(adr["symbol"]))
     print("second share classes passing the rest:", ", ".join(
