@@ -90,5 +90,5 @@ trailed SPY by ~5%/yr after 2011), not relative to SPY.
   ~2010 (margins swung in the 2000s), 7.9 by 2015, 8.6 by 2020; value 0.98 in 2015.
 - Failures: First Republic (labelled general by EODHD's current industry) quality 6.95 in April
   2022, then -100%; Hertz (old) quality 3.4 in 2020, delisted (last price -54%; shareholders later
-  recovered); Bed Bath & Beyond quality 7.6 in 2021 (-46%) and 4.9 in 2022 (-100%); Frontier 2.7 in
+  recovered); Bed Bath & Beyond quality 8.8 and value 1.0 in 2015 and 2017 (-34%, -65%: a value trap the statements did not show), 7.6 in 2021 (-46%) and 4.9 in 2022 (-100%); Frontier 2.7 in
   2018-19 (-78%, -90%). See spot_checks.csv.
