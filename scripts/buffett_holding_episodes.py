@@ -6,8 +6,8 @@ h=pd.read_parquet('/home/user/personalityinvestment/warren_buffett/data/holdings
 h=h[h.eodhd_symbol.notna()&(h.put_call.fillna('').str.strip()=='')&h.cik.notna()].copy(); h['period']=pd.to_datetime(h.period)
 h['sym']=h.eodhd_symbol.str.replace(r'\.US$','',regex=True)
 h=h.sort_values(['cik','period'])
-# split each holding into episodes: a gap of more than 2 quarters starts a new one
-gap=h.groupby('cik').period.diff().dt.days.fillna(0)>200
+# split each holding into episodes: a gap of more than a year (13F has missing quarters around 1999-2000) starts a new one
+gap=h.groupby('cik').period.diff().dt.days.fillna(0)>400
 h['ep']=gap.groupby(h.cik).cumsum()
 g=h.groupby(['cik','ep']).agg(sym=('sym','last'),name=('issuer','last'),first=('period','min'),last=('period','max'),maxw=('weight_pct','max'))
 latest=h.period.max(); g['still']=g['last']==latest
