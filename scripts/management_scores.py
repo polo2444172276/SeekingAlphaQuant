@@ -34,6 +34,7 @@ import sys
 import time
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 import pyarrow.dataset as ds
 import requests
@@ -94,11 +95,21 @@ def capital_metrics(sym, rows, cf, px, acq, facts):
     bb = sum(-z((cf.get(y) or {}).get("salePurchaseOfStock")) for y in years[:-1])
     retained = ni - abs(div) - max(bb, 0)
     if px is not None and len(px):
+        # shares in the clean file are restated for later splits (Apple 1992: 13.7bn), so the
+        # price must be too. adjusted_close also takes out dividends; use splits only: a split
+        # shows up as a one-day jump of >= 20% in close / adjusted_close.
+        f = (px["close"] / px["adjusted_close"]).replace([np.inf, -np.inf], np.nan).ffill()
+        step = f / f.shift(1)
+        jump = step.where((step > 1.2) | (step < 1 / 1.2), 1.0).fillna(1.0)
+        split_px = px["close"] * jump[::-1].cumprod()[::-1].shift(-1, fill_value=1.0)  # jump on a split day = 1/ratio
+
         def mcap(r):
-            w = fiscal_window(px, r["fiscal_end"])
-            return w["close"].iloc[-1] * z(r["shares"]) if len(w) and z(r["shares"]) > 0 else None
+            w = split_px[split_px.index <= pd.Timestamp(r["fiscal_end"])]
+            return w.iloc[-1] * z(r["shares"]) if len(w) and z(r["shares"]) > 0 else None
         m1, m0 = mcap(rows[0]), mcap(rows[-1])
-        if m1 and m0 and retained > 0:
+        # the test says little when almost everything was paid out: a tiny denominator turns
+        # ordinary price moves into +600x / -90x. Require retained >= 10% of earnings.
+        if m1 and m0 and retained > 0 and retained >= 0.10 * ni:
             out["value_per_retained"] = (m1 - m0) / retained
         # buyback timing: price paid vs the window's average (adjusted prices, so splits don't matter)
         allp = px[(px.index > pd.Timestamp(years[-1])) & (px.index <= pd.Timestamp(years[0]))]["adjusted_close"]
