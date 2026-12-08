@@ -1,0 +1,19 @@
+spread,series,bucket,n_months,mean_fwd36_excess,hit_rate
+spread_q,QV25wide_VW,narrow (bottom third),178,0.02389,0.62360
+spread_q,QV25wide_VW,middle,216,0.02285,0.70370
+spread_q,QV25wide_VW,wide (top third),269,0.03760,0.72119
+spread_q,QV32bigwide_VW,narrow (bottom third),178,0.02156,0.72472
+spread_q,QV32bigwide_VW,middle,216,0.01202,0.66667
+spread_q,QV32bigwide_VW,wide (top third),269,0.02816,0.65056
+spread_q,QV25wide_EW,narrow (bottom third),178,0.08085,0.94382
+spread_q,QV25wide_EW,middle,216,0.02827,0.73148
+spread_q,QV25wide_EW,wide (top third),269,0.04891,0.76952
+spread_broad,QV25wide_VW,narrow (bottom third),165,0.00846,0.52727
+spread_broad,QV25wide_VW,middle,177,0.04002,0.82486
+spread_broad,QV25wide_VW,wide (top third),321,0.03372,0.69782
+spread_broad,QV32bigwide_VW,narrow (bottom third),165,0.01174,0.65455
+spread_broad,QV32bigwide_VW,middle,177,0.01917,0.77966
+spread_broad,QV32bigwide_VW,wide (top third),321,0.02704,0.62928
+spread_broad,QV25wide_EW,narrow (bottom third),165,0.05574,0.80606
+spread_broad,QV25wide_EW,middle,177,0.06296,0.86441
+spread_broad,QV25wide_EW,wide (top third),321,0.04147,0.76947
