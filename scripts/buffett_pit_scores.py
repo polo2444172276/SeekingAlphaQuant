@@ -3,9 +3,14 @@
 For each (quarter end T, holding):
   * statements: only fiscal years whose 10-K was filed by T (EODHD `filing_date`; where EODHD
     has none, the fiscal year end + 90 days)
-  * market cap: unadjusted close on the last trading day <= T times the latest quarterly
-    share count filed by T (fiscal quarter end + 45 days if no filing date), corrected for
-    splits between the two dates (from the jump in close / adjusted_close)
+  * market cap: close on the last trading day <= T times the latest quarterly share count filed
+    by T (fiscal quarter end + 45 days if no filing date). EODHD restates share counts for later
+    splits (KO FY1998: 4.9bn shares, real 2.47bn) while `close` is the unadjusted price, so the
+    close is put on today's share basis: divided by every later split (found from jumps in
+    close / adjusted_close), the same rule as scripts/buffett_screen_backtest.py. A split the
+    vendor did not restate (its share count jumps by the split ratio around it) is applied to
+    the shares instead. Before 2026-12-08 this script multiplied the raw close by the restated
+    count, which overstated market caps of later-split holdings (KO end-1998 $334bn, real ~$165bn)
   * 10-year Treasury yield: monthly close from EODHD US10Y.GBOND (1980 on)
   * 10 years of statements when available; quarters before that use 7-9 years (`years_used`)
   * SEC acquisitions are not used (they would need filing dates too): criterion 8 uses the
@@ -27,11 +32,14 @@ import statistics as st
 import sys
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from seekingalpha_quant.data import supabase_db as db  # noqa: E402
 from seekingalpha_quant.scoring import buffett as bf  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import buffett_screen_backtest as sb  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[1] / "data" / "buffett_pit"
 
@@ -73,11 +81,17 @@ def shares_at(fund, T):
 
 
 class Prices:
-    def __init__(self, df):
-        df = df.sort_values("date")
+    def __init__(self, df, fund):
+        df = df[(df["close"] > 0) & (df["adjusted_close"] > 0)].sort_values("date")
         self.dates = list(df["date"])
-        self.close = list(df["close"])
-        self.adj = list(df["adjusted_close"])
+        close = df["close"].to_numpy(float)
+        adj = df["adjusted_close"].to_numpy(float)
+        days = np.array([sb.day(x) for x in self.dates])
+        self.days = days
+        self.close = close
+        pts = sb.share_points((fund or {}).get("Financials") or {})
+        self.splits = sb.classify_splits(sb.detect_splits(close, adj), days, pts)
+        self.rclose = sb.split_basis_close(close, self.splits)   # on the restated share basis
 
     def at(self, T):
         i = bisect.bisect_right(self.dates, T) - 1
@@ -85,22 +99,17 @@ class Prices:
             return None
         return i
 
-    def factor(self, i):
-        return self.adj[i] / self.close[i] if self.close[i] else None
-
 
 def market_cap(prices, fund, T):
     i = prices.at(T)
     sh = shares_at(fund, T)
     if i is None or sh is None:
         return None, None
-    j = prices.at(d_(sh[0]))
     k = 1.0
-    if j is not None and prices.factor(i) and prices.factor(j):
-        r = prices.factor(i) / prices.factor(j)   # > 1 after a split (shares multiplied)
-        if abs(r - 1) > 0.15:
-            k = r
-    return prices.close[i] * sh[1] * k, prices.close[i]
+    for j, r, kind in prices.splits:   # a split the vendor did not restate, between share date and T
+        if kind == "as_reported" and sb.day(d_(sh[0])) < prices.days[j] <= prices.days[i]:
+            k *= r
+    return float(prices.rclose[i] * sh[1] * k), float(prices.close[i])
 
 
 def main(src):
@@ -111,11 +120,13 @@ def main(src):
     h = h.groupby(["period", "cusip"], as_index=False).agg(
         eodhd_symbol=("eodhd_symbol", "first"), issuer=("issuer", "first"),
         weight_pct=("weight_pct", "sum"), value_usd=("value_usd", "sum"))
-    eod = pd.concat(pd.read_parquet(f) for f in glob.glob(str(src / "eod" / "*.parquet")))
-    prices = {s: Prices(g) for s, g in eod.groupby("symbol")}
+    eod = pd.concat(pd.read_parquet(f, columns=["symbol", "date", "close", "adjusted_close"])
+                    for f in glob.glob(str(src / "eod" / "*.parquet")))
+    eod["date"] = pd.to_datetime(eod["date"]).dt.date
     funds = {}
     for f in glob.glob(str(src / "fund" / "*.json.gz")):
         funds[Path(f).name[:-8]] = json.loads(gzip.decompress(Path(f).read_bytes()))
+    prices = {s: Prices(g, funds.get(s)) for s, g in eod.groupby("symbol")}
     ty_m = json.loads(Path(src / "us10y_monthly.json").read_text())
     ty_dates = [d_(x["date"]) for x in ty_m]
 

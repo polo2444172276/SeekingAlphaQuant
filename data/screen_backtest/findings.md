@@ -62,9 +62,10 @@ trailed SPY by ~5%/yr after 2011), not relative to SPY.
 3. **Market cap.** EODHD restates share counts for later splits (Apple 1985: 13.7bn shares) while
    `close` is unadjusted; the backtest divides the close by every later split the vendor restated.
    Spot checks: KO April 2000 $117bn, WMT $248bn, AAPL April 2020 $1.31tn, NVDA 2016 $20bn.
-   **`scripts/buffett_pit_scores.py` doesn't do this** (raw close x restated shares: KO end-1998
-   $334bn, real ~$165bn), so its Berkshire-holdings value scores are too low before each holding's
-   later splits.
+   `scripts/buffett_pit_scores.py` used raw close x restated shares until 2026-12-08 (KO end-1998
+   $334bn, real ~$165bn); it now uses the same split rule (KO end-1998 $167bn; median value score
+   at Berkshire's first buys 0.37 -> 0.48). Known residual: GE (1:8 reverse split 2021 plus
+   spin-offs) still comes out ~40% low, because the spin-off price adjustments blur the split ratio.
 4. **Delisting returns unknown.** A stock that stops trading is valued at its last close, proceeds
    into SPY. Over 5 years 10.1% of the 0-3 quality bucket delisted (174 of 901 below $1, 277
    after a fall of more than half, i.e. distress) vs 2.4% of the 8-9 bucket (9 of 121 below $1). Distress exits are worse than the last print,
