@@ -15,3 +15,5 @@ data/sentiment/
 data/clean/
 # 17 MB, rebuilt by scripts/growth_signals_panel.py
 data/growth_signals/panel.parquet
+# rebuilt by scripts/top10_point_in_time.py
+data/top10/mcap_yearend.parquet
