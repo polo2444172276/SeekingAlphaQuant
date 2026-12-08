@@ -13,3 +13,5 @@ data/volatility/
 data/sentiment/
 # data/clean: built by scripts/build_clean_fundamentals.py, stored in Supabase Storage us/fundamentals/
 data/clean/
+# 17 MB, rebuilt by scripts/growth_signals_panel.py
+data/growth_signals/panel.parquet
