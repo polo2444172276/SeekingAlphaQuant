@@ -1,0 +1,10 @@
+rule,rows,rows_ge_50m,symbols,examples
+"panel rows (US common stocks with statements and prices, 2004-09 on)",999270,811958,7858,
+fund / ETF / closed-end fund / trust by name or industry,23607,18521,148,GBAB PMO EFR BLW DUC NTRS MORE_old TY BXSL ASRVP
+statements not in USD,4693,3133,65,ITCL AEB GRAM_old EBRB MTU ISG FLUT ENBA GYRE KYO
+ticker reused after the EODHD delisting date,18,13,7,AMRK BASE MLND LJPC
+no market cap (no share count),72994,0,1436,
+raw close < $1,51822,13720,1912,GPUS DCTH_old FUBO SBFM MDVL GWAV NXPL AULT VIVK APSG-WT
+market cap not within 1%-100x total assets or > $10tn,13996,11785,1422,SBFM DCTH_old GPUS MDVL HOT AULT WHLR ITHXU HIND BRPMU
+R6 market cap inconsistent with price history and volume,7695,5440,977,STI_old BGC_old DNA MFO HTZ_old BAS HPR C GFED HCP_old
+"second share class (same CIK and month, less traded)",39777,36817,1167,GOOG BRK-A GOOGL META BRK-B DTY FB_old CIVI MPLN CANO-WT
