@@ -1,0 +1,836 @@
+year,symbol,name,rule,in_first_year,last_valid,event_day,last_valid_adj,next_adj,market_cap,U1,U2,U3
+1999,AES.US,The AES Corporation,R5_level_break,False,2000-06-01,2000-06-02,219.181,28.2023,73609428881.74498,True,True,True
+1999,KSU.US,Kansas City Southern,R5_level_break,False,2000-07-12,2000-07-13,167.4293,5.581,6533679167.575331,True,True,True
+1999,CAMP_old.US,CalAmp Corp,R3_gap,False,2001-03-28,,115.7176,115.0,1171574000.0,True,True,True
+1999,ICON_old.US,Iconix Brand Group Inc,R3_gap,True,1999-05-12,,295.9559,126.8382,447972735.7127547,True,True,False
+1999,MDC.US,MDC Holdings Inc,R4_spike_reversal,False,2000-09-14,2000-09-15,1.8574,3.3551,311328926.2012974,True,True,False
+1999,UCB.US,"United Community Banks, Inc.",R3_gap,False,2001-08-17,,24.8456,34.1627,212506102.78712744,True,True,False
+1999,CHS.US,Chicos FAS Inc,R5_level_break,False,2001-12-18,2001-12-19,4.5784,0.7832,209286585.94439414,True,True,False
+1999,CMO.US,Capstead Mortgage Corporation,R5_level_break,True,1999-12-17,1999-12-20,0.7426,4.6499,158322270.78471786,True,True,False
+1999,CSR.US,Centerspace,R4_spike_reversal,True,1999-07-15,1999-07-16,15.4696,34.0332,138529880.86954618,True,True,False
+1999,BTN.US,Ballantyne Strong Inc,R4_spike_reversal,False,2000-12-14,2000-12-15,0.5,0.05,102085715.42,True,True,False
+1999,CZFS.US,Citizens Financial Services Inc. Common Stock,R3_gap,False,2001-02-16,,3.3762,3.4796,63798541.3815,True,False,False
+1999,BOCH.US,Bank of Commerce Holdings,R3_gap,True,1999-09-16,,3.3322,3.5358,55315519.79479113,True,False,False
+2000,AES.US,The AES Corporation,R5_level_break,True,2000-06-01,2000-06-02,219.181,28.2023,141419048657.7864,True,True,True
+2000,KSU.US,Kansas City Southern,R5_level_break,True,2000-07-12,2000-07-13,167.4293,5.581,8248731575.02536,True,True,True
+2000,EHC.US,Encompass Health Corp,R5_level_break,False,2003-03-18,2003-03-25,12.5125,0.352,2472142041.347148,True,True,True
+2000,ASRT.US,Assertio Therapeutics Inc,R4_spike_reversal,True,2000-09-20,2000-09-21,11700.0,0.216,1898737200.0,True,True,True
+2000,UCB.US,"United Community Banks, Inc.",R3_gap,False,2001-08-17,,24.8456,34.1627,478195853.82017064,True,True,False
+2000,CHS.US,Chicos FAS Inc,R5_level_break,False,2001-12-18,2001-12-19,4.5784,0.7832,316858016.0195165,True,True,False
+2000,MDC.US,MDC Holdings Inc,R4_spike_reversal,True,2000-09-14,2000-09-15,1.8574,3.3551,300193636.2401792,True,True,False
+2000,MFNC.US,Mackinac Financial Corporation,R5_level_break,False,2002-12-18,2002-12-19,41.7327,837.6887,106400098.9201879,True,False,False
+2000,VHC.US,VirnetX Holding Corp Common Stock,R4_spike_reversal,False,2002-12-20,2002-12-23,0.1625,0.3251,106319084.16249986,True,False,False
+2000,EBIX.US,Ebix Inc,R5_level_break,False,2002-09-30,2002-10-01,0.3212,0.0381,85232419.9436298,True,False,False
+2000,CLDB.US,Cortland Bancorp,R4_spike_reversal,False,2003-04-01,2003-04-02,14.5587,26.4704,69859035.0,True,False,False
+2001,EHC.US,Encompass Health Corp,R5_level_break,False,2003-03-18,2003-03-25,12.5125,0.352,4335995150.664987,True,True,True
+2001,CGRN.US,Capstone Green Energy Corp,R5_level_break,True,2001-12-18,2001-12-19,794.0,178000.0,2148856140.0,True,True,True
+2001,NATI.US,National Instruments Corporation,R5_level_break,False,2003-12-19,2003-12-22,2.6556,13.5263,838024915.9852818,True,True,False
+2001,CHS.US,Chicos FAS Inc,R5_level_break,True,2001-12-18,2001-12-19,4.5784,0.7832,815576076.8891741,True,True,False
+2001,DGICA.US,Donegal Group A Inc,R5_level_break,False,2003-07-02,2003-07-03,18.5013,3.3377,616432141.7656943,True,True,False
+2001,HOFT.US,Hooker Furniture Corporation,R5_level_break,False,2002-06-26,2002-06-27,30.7304,3.8438,493476381.1627053,True,True,False
+2001,UCB.US,"United Community Banks, Inc.",R3_gap,True,2001-08-17,,24.8456,34.1627,327792203.950469,True,True,False
+2001,CDZI.US,Cadiz Inc,R3_gap,False,2003-05-22,,3.375,2.375,327638880.0,True,True,False
+2001,AUTO.US,Autoweb Inc,R5_level_break,False,2003-12-19,2003-12-22,226.75,45.2,118055694.0,True,False,False
+2001,FONR.US,Fonar Corporation,R5_level_break,False,2003-12-18,2003-12-19,28.75,1.15,114698640.0,True,False,False
+2001,HA.US,Hawaiian Holdings Inc,R3_gap,False,2003-07-14,,0.7708,0.7708,109480800.0,True,False,False
+2001,GPOR_old.US,Gulfport Energy Corporation,R3_gap,True,2001-11-16,,4.4,4.3,71322524.60000001,True,False,False
+2001,CLDB.US,Cortland Bancorp,R4_spike_reversal,False,2003-04-01,2003-04-02,14.5587,26.4704,67782832.4646,True,False,False
+2002,FERG.US,Ferguson Enterprises Inc.,R3_gap,True,2002-09-17,,50.8598,49.9623,50287783489.965004,True,True,True
+2002,EHC.US,Encompass Health Corp,R5_level_break,True,2003-03-18,2003-03-25,12.5125,0.352,4704665572.404154,True,True,True
+2002,NATI.US,National Instruments Corporation,R5_level_break,False,2003-12-19,2003-12-22,2.6556,13.5263,1967803634.9531083,True,True,True
+2002,HOFT.US,Hooker Furniture Corporation,R5_level_break,True,2002-06-26,2002-06-27,30.7304,3.8438,1018421586.6320293,True,True,False
+2002,DGICA.US,Donegal Group A Inc,R5_level_break,False,2003-07-02,2003-07-03,18.5013,3.3377,538330922.4119208,True,True,False
+2002,CDZI.US,Cadiz Inc,R3_gap,False,2003-05-22,,3.375,2.375,394350000.0,True,True,False
+2002,AUTO.US,Autoweb Inc,R5_level_break,False,2003-12-19,2003-12-22,226.75,45.2,386797139.25,True,True,False
+2002,HA.US,Hawaiian Holdings Inc,R3_gap,False,2003-07-14,,0.7708,0.7708,106713200.0,True,False,False
+2002,CLDB.US,Cortland Bancorp,R4_spike_reversal,True,2003-04-01,2003-04-02,14.5587,26.4704,104871653.25,True,False,False
+2003,NATI.US,National Instruments Corporation,R5_level_break,True,2003-12-19,2003-12-22,2.6556,13.5263,730731089.7666831,True,True,False
+2003,DGICA.US,Donegal Group A Inc,R5_level_break,True,2003-07-02,2003-07-03,18.5013,3.3377,653092191.4008262,True,True,False
+2003,AUTO.US,Autoweb Inc,R5_level_break,True,2003-12-19,2003-12-22,226.75,45.2,599504578.75,True,True,False
+2003,MFNC.US,Mackinac Financial Corporation,R5_level_break,False,2004-12-15,2004-12-16,285.2998,14.227,289533333.1791832,True,True,False
+2003,ISIG.US,Insignia Systems Inc,R4_spike_reversal,False,2005-10-25,2005-10-26,6.4789,13.1977,259484338.07654396,True,True,False
+2003,SMBK.US,"SmartFinancial, Inc.",R5_level_break,True,2003-10-06,2003-10-07,196.9162,14.6239,242953260.6088926,True,True,False
+2003,AEY.US,ADDvantage Technologies Group Inc,R5_level_break,True,2003-11-21,2003-11-24,530.0,4740.0,199834200.0,True,False,False
+2003,TOVX.US,Theriva Biologics Inc.,R3_gap,True,2003-06-02,,999999.9999,196872.3587,75358619.22912478,True,False,False
+2004,FERG.US,Ferguson Enterprises Inc.,R3_gap,True,2005-02-17,,125.6472,121.7645,71626924628.8695,True,True,True
+2004,MGI.US,Moneygram Int,R5_level_break,False,2005-12-16,2005-12-19,1713.2681,211.3209,16426342400.0,True,True,True
+2004,JNP.US,Juniper Pharmaceuticals Inc,R4_spike_reversal,True,2004-06-01,2004-06-02,82.0,198.4,1583398796.096,True,True,False
+2004,MFNC.US,Mackinac Financial Corporation,R5_level_break,True,2004-12-15,2004-12-16,285.2998,14.227,284779704.7597342,True,False,False
+2004,GNTY.US,"Guaranty Bancshares, Inc.",R3_gap,False,2006-04-03,,58.5171,55.3395,273563472.0,True,False,False
+2004,SMTI.US,Sanara Medtech Inc,R3_gap,True,2004-06-18,,130.0,130.0,88113240.0,True,False,False
+2004,ABEO.US,Abeona Therapeutics Inc,R4_spike_reversal,False,2006-10-05,2006-10-06,1500.0,3312.5,87532500.0,True,False,False
+2004,MOFG.US,MidWestOne Financial Group Inc,R3_gap,True,2004-10-07,,11.5715,11.3685,64678489.49275545,True,False,False
+2005,FERG.US,Ferguson Enterprises Inc.,R3_gap,True,2005-10-13,,120.2686,129.8422,102648084456.511,True,True,True
+2005,MGI.US,Moneygram Int,R5_level_break,True,2005-12-16,2005-12-19,1713.2681,211.3209,13126195199.999998,True,True,True
+2005,JNP.US,Juniper Pharmaceuticals Inc,R4_spike_reversal,True,2005-09-12,2005-09-13,92.88,197.76,654670231.04,True,True,False
+2005,ALR.US,Alerislife Inc,R5_level_break,False,2006-12-15,2006-12-18,1081.0,10700.0,536034000.0,True,True,False
+2005,KERX.US,Keryx Biopharmaceuticals Inc,R5_level_break,False,2008-03-07,2008-03-10,5.26,0.6383,492660000.0,True,True,False
+2005,IO.US,ION Geophysical Corporation,R5_level_break,False,2007-12-17,2007-12-18,234.45,3465.0,398406161.4,True,False,False
+2005,GNTY.US,"Guaranty Bancshares, Inc.",R3_gap,True,2006-04-03,,58.5171,55.3395,285624016.0,True,False,False
+2005,FONR.US,Fonar Corporation,R5_level_break,True,2005-12-16,2005-12-19,20.5,0.79,151753000.0,True,False,False
+2005,ADES.US,Advanced Emissions Solutions Inc,R4_spike_reversal,False,2006-07-20,2006-07-21,2.9906,5.9811,70405959.90171912,True,False,False
+2006,LJPC.US,La Jolla Pharmaceutical Co,R5_level_break,False,2009-02-11,2009-02-12,999999.9999,100000.0,4248703037.2211924,True,True,True
+2006,CNO.US,CNO Financial Group Inc,R4_spike_reversal,False,2008-09-17,2008-09-18,3.3578,6.067,3825905250.0,True,True,True
+2006,PPC.US,Pilgrims Pride Corp,R4_spike_reversal,False,2008-11-25,2008-11-26,0.3458,0.6531,1739101303.29,True,True,False
+2006,AI_old1.US,Arlington Asset Investment Corp,R4_spike_reversal,False,2008-11-20,2008-11-21,1.1596,2.2511,1729632429.5358086,True,True,False
+2006,LIME_old.US,Lime Energy Co,R4_spike_reversal,False,2008-01-28,2008-01-29,3333.3333,465.5007,1317299195.7013948,True,True,False
+2006,DS.US,Drive Shack Inc,R4_spike_reversal,False,2008-11-19,2008-11-20,4.1241,0.4947,985255408.1555142,True,True,False
+2006,JMBA.US,Jamba Inc,R5_level_break,True,2006-11-28,2006-11-29,294.25,57.5,846000000.0,True,True,False
+2006,IO.US,ION Geophysical Corporation,R5_level_break,False,2007-12-17,2007-12-18,234.45,3465.0,797674651.1999999,True,True,False
+2006,IMH.US,Impac Mortgage Holdings Inc,R5_level_break,False,2008-12-16,2008-12-17,0.61,14.0,723073500.0,True,True,False
+2006,IDT.US,IDT Corporation,R4_spike_reversal,False,2009-03-03,2009-03-04,0.2999,0.5668,635175889.5707386,True,False,False
+2006,ACLS.US,Axcelis Technologies Inc,R4_spike_reversal,False,2009-02-25,2009-02-26,0.68,1.4048,590772890.0,True,False,False
+2006,KERX.US,Keryx Biopharmaceuticals Inc,R5_level_break,False,2008-03-07,2008-03-10,5.26,0.6383,579020000.0,True,False,False
+2006,QUIT.US,"Achieve Life Sciences, Inc.",R5_level_break,False,2007-09-21,2007-09-24,172260.0,27720.0,171587592.00000006,True,False,False
+2006,HBP.US,Huttig Building Products Inc,R4_spike_reversal,False,2008-10-16,2008-10-17,1.05,1.974,167600000.00000003,True,False,False
+2006,DVAX.US,Dynavax Technologies Corporation,R5_level_break,False,2008-12-16,2008-12-17,2.6,17.4,149264640.0,True,False,False
+2006,DYAI.US,Dyadic International Inc,R3_gap,False,2007-05-22,,5.3,0.8,138325987.5,True,False,False
+2006,GEOR.US,GeoPetro Resources Company,R4_spike_reversal,True,2006-05-12,2006-05-15,4.6,9.0,126000000.0,True,False,False
+2006,CHCI.US,Comstock Holding Companies Inc,R4_spike_reversal,False,2008-09-02,2008-09-03,2.59,5.11,121364862.92000002,True,False,False
+2006,CLDB.US,Cortland Bancorp,R4_spike_reversal,False,2009-03-06,2009-03-09,3.1615,6.6383,83831577.6,True,False,False
+2006,AEY.US,ADDvantage Technologies Group Inc,R5_level_break,True,2006-12-15,2006-12-18,26.6,2690.0,66568412.4,True,False,False
+2006,ADES.US,Advanced Emissions Solutions Inc,R4_spike_reversal,True,2006-07-20,2006-07-21,2.9906,5.9811,64990722.985857055,True,False,False
+2007,ALR.US,Alerislife Inc,R5_level_break,False,2009-12-17,2009-12-18,3390.0,348.0,31494105000.0,True,True,True
+2007,ACH.US,Accendra Health Inc,R5_level_break,False,2010-03-31,2010-04-01,391.5713,22.6682,24193174508.173023,True,True,True
+2007,GSAT.US,"Globalstar, Inc. Common Stock",R4_spike_reversal,False,2008-12-09,2008-12-10,3.45,7.05,10683157037.400002,True,True,True
+2007,CNO.US,CNO Financial Group Inc,R4_spike_reversal,False,2008-09-17,2008-09-18,3.3578,6.067,2670057840.0,True,True,False
+2007,PPC.US,Pilgrims Pride Corp,R4_spike_reversal,False,2008-11-25,2008-11-26,0.3458,0.6531,2429949811.83,True,True,False
+2007,MAXR.US,Maxar Technologies Inc,R3_gap,False,2008-08-05,,22.9973,21.8134,1833906632.5,True,True,False
+2007,DS.US,Drive Shack Inc,R4_spike_reversal,False,2008-11-19,2008-11-20,4.1241,0.4947,1297994587.8607235,True,True,False
+2007,IO.US,ION Geophysical Corporation,R5_level_break,True,2007-12-17,2007-12-18,234.45,3465.0,1122227436.0,True,True,False
+2007,AI_old1.US,Arlington Asset Investment Corp,R4_spike_reversal,False,2008-11-20,2008-11-21,1.1596,2.2511,999018730.9818876,True,True,False
+2007,ACLS.US,Axcelis Technologies Inc,R4_spike_reversal,False,2009-02-25,2009-02-26,0.68,1.4048,775411650.0,True,False,False
+2007,AUTO.US,Autoweb Inc,R5_level_break,False,2009-12-17,2009-12-18,23.5,4.25,737797038.75,True,False,False
+2007,IDT.US,IDT Corporation,R4_spike_reversal,False,2009-03-03,2009-03-04,0.2999,0.5668,532507459.64727247,True,False,False
+2007,KERX.US,Keryx Biopharmaceuticals Inc,R5_level_break,True,2008-03-07,2008-03-10,5.26,0.6383,428399999.99999994,True,False,False
+2007,IMH.US,Impac Mortgage Holdings Inc,R5_level_break,False,2008-12-16,2008-12-17,0.61,14.0,422266200.0,True,False,False
+2007,VNDA.US,Vanda Pharmaceuticals Inc,R5_level_break,False,2009-05-06,2009-05-07,1.08,7.84,344199040.65000004,True,False,False
+2007,ECHO_old.US,Echo Global Logistics Inc,R3_gap,True,2008-02-29,,16.98,14.06,282982879.04,True,False,False
+2007,ISBA.US,Isabella Bank Corporation,R3_gap,True,2007-05-14,,18.5885,18.8022,259638644.0,True,False,False
+2007,QUIT.US,"Achieve Life Sciences, Inc.",R5_level_break,True,2007-09-21,2007-09-24,172260.0,27720.0,204027120.00000003,True,False,False
+2007,MEIP.US,MEI Pharma Inc,R4_spike_reversal,False,2009-05-15,2009-05-18,503.3571,978.75,173325560.79512194,True,False,False
+2007,NATR.US,Natures Sunshine Products Inc,R3_gap,False,2009-01-21,,3.324,2.2225,168780000.0,True,False,False
+2007,DVAX.US,Dynavax Technologies Corporation,R5_level_break,False,2008-12-16,2008-12-17,2.6,17.4,156197370.0,True,False,False
+2007,NECB.US,Northeast Community Bancorp Inc,R3_gap,True,2007-12-13,,6.1003,5.9522,153348300.0,True,False,False
+2007,HBP.US,Huttig Building Products Inc,R4_spike_reversal,False,2008-10-16,2008-10-17,1.05,1.974,140423684.94,True,False,False
+2007,EBIX.US,Ebix Inc,R5_level_break,False,2009-12-16,2009-12-17,13.7669,1.4999,86410032.56509307,True,False,False
+2007,CLDB.US,Cortland Bancorp,R4_spike_reversal,False,2009-03-06,2009-03-09,3.1615,6.6383,84074067.0,True,False,False
+2007,PCB.US,PCB Bancorp,R3_gap,True,2008-01-23,,18.1848,18.0938,82354438.20594406,True,False,False
+2007,CASM.US,CAS Medical Systems Inc,R4_spike_reversal,False,2009-08-24,2009-08-25,1.426,2.61,79440000.0,True,False,False
+2007,PLX.US,Protalix Biotherapeutics Inc,R5_level_break,True,2007-10-23,2007-10-25,360.6,63.1,79054098.0,True,False,False
+2008,FERG.US,Ferguson Enterprises Inc.,R3_gap,True,2008-09-19,,48.9409,26.9258,54754459075.26,True,True,True
+2008,ACH.US,Accendra Health Inc,R5_level_break,False,2010-03-31,2010-04-01,391.5713,22.6682,31241827566.333996,True,True,True
+2008,CNO.US,CNO Financial Group Inc,R4_spike_reversal,True,2008-09-17,2008-09-18,3.3578,6.067,2019807100.0,True,True,False
+2008,PPC.US,Pilgrims Pride Corp,R4_spike_reversal,True,2008-11-25,2008-11-26,0.3458,0.6531,1608652066.6100001,True,True,False
+2008,CBB.US,Cincinnati Bell Inc,R5_level_break,False,2010-12-17,2010-12-20,59.5,11.7,1144688000.0,True,True,False
+2008,ACLS.US,Axcelis Technologies Inc,R4_spike_reversal,True,2009-02-25,2009-02-26,0.68,1.4048,550211400.0,True,False,False
+2008,DS.US,Drive Shack Inc,R4_spike_reversal,True,2008-11-19,2008-11-20,4.1241,0.4947,508272779.9451209,True,False,False
+2008,AI_old1.US,Arlington Asset Investment Corp,R4_spike_reversal,True,2008-11-20,2008-11-21,1.1596,2.2511,398407469.89307714,True,False,False
+2008,LIME_old.US,Lime Energy Co,R4_spike_reversal,True,2008-05-06,2008-05-07,394.9407,2765.686,377300700.0,True,False,False
+2008,GSAT.US,"Globalstar, Inc. Common Stock",R4_spike_reversal,True,2008-12-09,2008-12-10,3.45,7.05,375042020.40000004,True,False,False
+2008,AUTO.US,Autoweb Inc,R5_level_break,False,2009-12-17,2009-12-18,23.5,4.25,370690000.0,True,False,False
+2008,LJPC.US,La Jolla Pharmaceutical Co,R5_level_break,True,2009-02-11,2009-02-12,999999.9999,100000.0,329166666.6008333,True,False,False
+2008,EBIX.US,Ebix Inc,R5_level_break,False,2009-12-16,2009-12-17,13.7669,1.4999,289107009.8274112,True,False,False
+2008,IDT.US,IDT Corporation,R4_spike_reversal,True,2009-03-03,2009-03-04,0.2999,0.5668,171521122.4054119,True,False,False
+2008,MEIP.US,MEI Pharma Inc,R4_spike_reversal,False,2009-05-15,2009-05-18,503.3571,978.75,164734338.54719147,True,False,False
+2008,NATR.US,Natures Sunshine Products Inc,R3_gap,True,2009-01-21,,3.324,2.2225,131835000.0,True,False,False
+2008,APPS.US,Digital Turbine Inc,R3_gap,False,2010-09-16,,1.95,1.4,106381380.0,True,False,False
+2008,VNDA.US,Vanda Pharmaceuticals Inc,R5_level_break,False,2009-05-06,2009-05-07,1.08,7.84,93051424.80999999,True,False,False
+2008,DVAX.US,Dynavax Technologies Corporation,R5_level_break,True,2008-12-16,2008-12-17,2.6,17.4,77504700.0,True,False,False
+2008,EPSN.US,Epsilon Energy Ltd,R4_spike_reversal,True,2008-11-18,2008-11-19,0.9258,0.0749,77235181.05577123,True,False,False
+2009,ACH.US,Accendra Health Inc,R5_level_break,True,2010-03-31,2010-04-01,391.5713,22.6682,24290604870.06334,True,True,True
+2009,LB_old2.US,L Brands Inc.,R3_gap,False,2011-06-28,,13.9134,25.5526,3609000399.9999995,True,True,True
+2009,MAXR.US,Maxar Technologies Inc,R3_gap,True,2009-05-19,,20.8537,21.008,1047050824.8199999,True,True,False
+2009,CBB.US,Cincinnati Bell Inc,R5_level_break,False,2010-12-17,2010-12-20,59.5,11.7,625797000.0,True,True,False
+2009,FVE.US,Five Star Senior Living Inc,R5_level_break,False,2011-12-16,2011-12-19,279.0,2710.0,538180500.0000001,True,True,False
+2009,ALXA.US,Alexza Pharmaceuticals Inc,R4_spike_reversal,False,2011-12-09,2011-12-12,6.25,63.0,536130199.99999994,True,True,False
+2009,RILY.US,"BRC Group Holdings, Inc.",R3_gap,False,2012-02-02,,1.6216,1.3899,380029318.65313697,True,False,False
+2009,EBIX.US,Ebix Inc,R5_level_break,True,2009-12-16,2009-12-17,13.7669,1.4999,275975696.41541374,True,False,False
+2009,LIME_old.US,Lime Energy Co,R5_level_break,False,2010-12-16,2010-12-17,197.764,1372.553,181299999.99999997,True,False,False
+2009,LMST.US,Limestone Bancorp Inc,R5_level_break,False,2011-12-16,2011-12-19,10.7721,54.9972,131443276.4738583,True,False,False
+2009,AUTO.US,Autoweb Inc,R5_level_break,True,2009-12-17,2009-12-18,23.5,4.25,120149122.5,True,False,False
+2009,FMBH.US,First Mid Illinois Bancshares Inc,R3_gap,False,2011-08-23,,12.9512,12.9374,101306320.5,True,False,False
+2009,QUBT.US,Quantum Computing Inc,R4_spike_reversal,False,2010-12-27,2010-12-28,4.0,8.0,87624500.0,True,False,False
+2010,CBB.US,Cincinnati Bell Inc,R5_level_break,True,2010-12-17,2010-12-20,59.5,11.7,3385165000.0,True,True,True
+2010,MAXR.US,Maxar Technologies Inc,R3_gap,False,2012-02-29,,36.8459,36.9482,1592974635.2800002,True,True,False
+2010,ALXA.US,Alexza Pharmaceuticals Inc,R4_spike_reversal,False,2011-12-09,2011-12-12,6.25,63.0,1289540600.0,True,True,False
+2010,DOOR.US,Masonite International Corp,R3_gap,True,2010-06-03,,43.0,42.0,1261500000.0,True,True,False
+2010,FVE.US,Five Star Senior Living Inc,R5_level_break,False,2011-12-16,2011-12-19,279.0,2710.0,1012882400.0000002,True,True,False
+2010,ADD.US,Color Star Technology Co. Ltd.,R5_level_break,True,2010-12-16,2010-12-17,999999.9999,0.8333,831000180.7419214,True,True,False
+2010,LIME_old.US,Lime Energy Co,R5_level_break,True,2010-12-16,2010-12-17,197.764,1372.553,617400000.0,True,False,False
+2010,LMST.US,Limestone Bancorp Inc,R5_level_break,False,2011-12-16,2011-12-19,10.7721,54.9972,128512260.97608824,True,False,False
+2010,PPSI.US,Pioneer Power Solutions Inc. ,R3_gap,True,2011-02-11,,6.2461,6.6365,110331303.07369637,True,False,False
+2010,ALRS.US,Alerus Financial Corp,R4_spike_reversal,False,2012-01-27,2012-01-31,5.7509,13.1448,105065103.52818245,True,False,False
+2010,FMBH.US,First Mid Illinois Bancshares Inc,R3_gap,False,2011-08-23,,12.9512,12.9374,104040839.10000001,True,False,False
+2011,IO.US,ION Geophysical Corporation,R5_level_break,False,2013-12-16,2013-12-17,731.25,46.65,27355244364.0,True,True,True
+2011,LCI.US,Lannett Company Inc,R4_spike_reversal,False,2013-12-13,2013-12-16,118.52,472.16,9517678331.519999,True,True,True
+2011,CSCW.US,Color Star Technology Co Ltd,R5_level_break,True,2011-12-16,2011-12-19,1094.4,529920.0,4906842796.8,True,True,True
+2011,LIME_old.US,Lime Energy Co,R5_level_break,False,2013-10-09,2013-10-10,171.57,23.527,4879413000.0,True,True,True
+2011,FTO.US,FRONTIER OIL CORP,R5_level_break,True,2011-11-16,2011-11-17,45.7049,256.0,4759130031.425,True,True,True
+2011,FVE.US,Five Star Senior Living Inc,R5_level_break,True,2011-12-16,2011-12-19,279.0,2710.0,3260574200.000001,True,True,False
+2011,MAXR.US,Maxar Technologies Inc,R3_gap,True,2012-02-29,,36.8459,36.9482,2463531797.4695997,True,True,False
+2011,JNP.US,Juniper Pharmaceuticals Inc,R5_level_break,False,2013-08-08,2013-08-09,45.76,5.82,2336993790.7200003,True,True,False
+2011,ALXA.US,Alexza Pharmaceuticals Inc,R4_spike_reversal,True,2011-12-09,2011-12-12,6.25,63.0,892278100.0000001,True,False,False
+2011,CBB.US,Cincinnati Bell Inc,R5_level_break,False,2013-12-13,2013-12-16,16.65,85.75,591422000.0,True,False,False
+2011,CGRN.US,Capstone Green Energy Corp,R5_level_break,True,2011-12-16,2011-12-19,230.0,43200.0,474355400.0,True,False,False
+2011,IMBI.US,iMedia Brands Inc,R5_level_break,False,2013-12-13,2013-12-16,63.6,670.0,212621156.0,True,False,False
+2011,CUBI.US,"Customers Bancorp, Inc.",R3_gap,True,2011-05-10,,10.6706,10.909,138172552.5185,True,False,False
+2011,BHRB.US,Burke & Herbert Financial Services Corp.,R3_gap,False,2013-09-09,,22.4116,21.6646,123754413.58634378,True,False,False
+2011,FMBH.US,First Mid Illinois Bancshares Inc,R3_gap,True,2011-08-23,,12.9512,12.9374,112343137.0,True,False,False
+2011,ALRS.US,Alerus Financial Corp,R4_spike_reversal,True,2012-01-27,2012-01-31,5.7509,13.1448,111247540.31386174,True,False,False
+2011,IOVA.US,Iovance Biotherapeutics Inc,R4_spike_reversal,False,2013-04-03,2013-04-04,2.0,4.0,91365070.0,True,False,False
+2011,LMST.US,Limestone Bancorp Inc,R5_level_break,True,2011-12-16,2011-12-19,10.7721,54.9972,81944783.03453322,True,False,False
+2012,LPI.US,Laredo Petroleum Holdings Inc,R5_level_break,False,2013-12-16,2013-12-17,10396.0,507.6,66050000000.0,True,True,True
+2012,FTO.US,FRONTIER OIL CORP,R5_level_break,True,2012-09-24,2012-09-25,256.0,42.2129,27252533504.0,True,True,True
+2012,FVE.US,Five Star Senior Living Inc,R5_level_break,True,2012-12-14,2012-12-17,4630.0,490.0,15446662000.0,True,True,True
+2012,IO.US,ION Geophysical Corporation,R5_level_break,False,2013-12-16,2013-12-17,731.25,46.65,14535565773.75,True,True,True
+2012,AMBO.US,Ambow Education Holding Ltd,R3_gap,True,2013-03-22,,284.91,75.0,5112199656.0,True,True,True
+2012,LIME_old.US,Lime Energy Co,R5_level_break,False,2013-10-09,2013-10-10,171.57,23.527,2954406000.0,True,True,False
+2012,LCI.US,Lannett Company Inc,R4_spike_reversal,False,2013-12-13,2013-12-16,118.52,472.16,1813879990.08,True,True,False
+2012,MAXR.US,Maxar Technologies Inc,R3_gap,True,2012-05-24,,36.2888,46.4383,1695992113.326,True,True,False
+2012,LEAF.US,Leaf Group Ltd,R5_level_break,False,2013-12-16,2013-12-17,54.575,10.895,1294631129.0,True,False,False
+2012,BVH.US,Bluegreen Vacations Holding Corp,R5_level_break,False,2014-12-16,2014-12-17,319.0398,9.9324,1252316529.9847848,True,False,False
+2012,CBB.US,Cincinnati Bell Inc,R5_level_break,False,2013-12-13,2013-12-16,16.65,85.75,742140000.0,True,False,False
+2012,DS.US,Drive Shack Inc,R5_level_break,False,2014-11-06,2014-11-07,18.4493,3.3407,579914399.2900279,True,False,False
+2012,JNP.US,Juniper Pharmaceuticals Inc,R5_level_break,False,2013-08-08,2013-08-09,45.76,5.82,509721250.57600003,True,False,False
+2012,MNGA.US,Taronis Technologies Inc,R5_level_break,True,2012-06-25,2012-06-26,306000.0,31350.0,359727059.68,True,False,False
+2012,KITDQ.US,KIT digital Inc,R5_level_break,False,2013-08-05,2013-08-06,0.34,0.02,321372671.22,True,False,False
+2012,JAXB.US,Jacksonville Bancorp Inc,R5_level_break,False,2013-10-23,2013-10-24,203.64,10.25,308626672.8,True,False,False
+2012,DRS.US,"Leonardo DRS, Inc. Common Stock",R4_spike_reversal,False,2014-09-05,2014-09-08,4.9482,11.7226,307613723.8773909,True,False,False
+2012,COCP.US,Cocrystal Pharma Inc,R5_level_break,True,2012-07-20,2012-07-23,1440.0,219.6,198408038.4,True,False,False
+2012,ESGC.US,Eros STX Global Corp,R3_gap,True,2012-05-16,,82.002,60.36,181216267.794,True,False,False
+2012,DRS_old.US,Leonardo DRS Inc. Common Stock,R4_spike_reversal,False,2014-09-05,2014-09-08,5.04,11.94,161462880.0,True,False,False
+2012,ATX.US,Costa Inc,R5_level_break,False,2013-12-13,2013-12-16,22.09,2471.1899,140388920.0,True,False,False
+2012,FMBH.US,First Mid Illinois Bancshares Inc,R3_gap,True,2012-08-23,,18.0397,17.3323,136951769.5,True,False,False
+2012,BHRB.US,Burke & Herbert Financial Services Corp.,R3_gap,False,2013-09-09,,22.4116,21.6646,116719952.18248844,True,False,False
+2012,BGDE.US,"Big Digital Energy, Inc.",R4_spike_reversal,True,2012-09-18,2012-09-19,309744.0,53136.0,108563328.00000001,True,False,False
+2012,BWFG.US,Bankwell Financial Group Inc,R3_gap,True,2012-05-09,,9.9197,10.3165,97041666.0,True,False,False
+2012,AMBTQ.US,Ambient Corporation,R5_level_break,False,2014-07-28,2014-07-29,0.385,0.0721,79545785.9616,True,False,False
+2012,IMBI.US,iMedia Brands Inc,R5_level_break,False,2013-12-13,2013-12-16,63.6,670.0,75251041.20000002,True,False,False
+2013,LPI.US,Laredo Petroleum Holdings Inc,R5_level_break,True,2013-12-16,2013-12-17,10396.0,507.6,43756800000.0,True,True,True
+2013,EGLE_old.US,Eagle Bulk Shipping Inc,R5_level_break,False,2015-12-16,2015-12-17,52079.2379,368.6533,31535887967.268475,True,True,True
+2013,ICON_old.US,Iconix Brand Group Inc,R5_level_break,False,2015-12-16,2015-12-17,608.8235,63.6849,20129096093.030987,True,True,True
+2013,IO.US,ION Geophysical Corporation,R5_level_break,True,2013-12-16,2013-12-17,731.25,46.65,15234879816.0,True,True,True
+2013,FERG.US,Ferguson Enterprises Inc.,R3_gap,True,2013-05-10,,33.2204,30.7188,12157245156.8799,True,True,True
+2013,HK.US,Halcón Resources Corporation,R5_level_break,False,2015-12-30,2016-01-04,4237.069,218.9655,7991701924.14,True,True,True
+2013,LCI.US,Lannett Company Inc,R4_spike_reversal,True,2013-12-13,2013-12-16,118.52,472.16,5284982898.719999,True,True,True
+2013,ACRX.US,AcelRx Pharmaceuticals Inc,R5_level_break,False,2014-12-16,2014-12-17,2332.0,122.6,2593005464.0,True,True,False
+2013,FVE.US,Five Star Senior Living Inc,R5_level_break,True,2013-12-13,2013-12-16,463.0,5210.0,2268129600.0000005,True,True,False
+2013,MAXR.US,Maxar Technologies Inc,R3_gap,True,2013-09-25,,68.2692,66.312,2258554620.46,True,True,False
+2013,IGOI.US,iGo Inc,R5_level_break,False,2014-07-17,2014-07-18,800.0,4.0,1867500000.0,True,True,False
+2013,DS.US,Drive Shack Inc,R5_level_break,False,2014-11-06,2014-11-07,18.4493,3.3407,1652268443.663247,True,True,False
+2013,LEAF.US,Leaf Group Ltd,R5_level_break,True,2013-12-16,2013-12-17,54.575,10.895,1496550735.0,True,False,False
+2013,IPAS.US,iPass Inc,R5_level_break,False,2015-12-31,2016-01-04,100.0,9.501,1158000000.0,True,False,False
+2013,LIME_old.US,Lime Energy Co,R5_level_break,True,2013-10-09,2013-10-10,171.57,23.527,988232000.0,True,False,False
+2013,FCSC.US,Fibrocell Science Inc,R5_level_break,True,2013-05-16,2013-05-17,1057.5,75.0,897750000.0,True,False,False
+2013,ELON_old.US,Echelon Corp,R5_level_break,False,2015-12-07,2015-12-08,60.12,5.95,884000000.0,True,False,False
+2013,CBB.US,Cincinnati Bell Inc,R5_level_break,True,2013-12-13,2013-12-16,16.65,85.75,703648000.0,True,False,False
+2013,HMTV.US,Hemisphere Media Group Inc,R3_gap,True,2013-05-10,,14.2,13.82,608054850.0,True,False,False
+2013,JNP.US,Juniper Pharmaceuticals Inc,R5_level_break,True,2013-08-08,2013-08-09,45.76,5.82,432303115.52,True,False,False
+2013,BHRB.US,Burke & Herbert Financial Services Corp.,R3_gap,True,2013-09-09,,22.4116,21.6646,273067559.18869203,True,False,False
+2013,EPSN.US,Epsilon Energy Ltd,R4_spike_reversal,False,2015-06-03,2015-06-04,4.7787,0.4747,214067586.08833247,True,False,False
+2013,IMBI.US,iMedia Brands Inc,R5_level_break,True,2013-12-13,2013-12-16,63.6,670.0,210161812.0,True,False,False
+2013,HTM.US,U.S. Geothermal Inc,R5_level_break,False,2015-12-31,2016-01-04,22.5,3.72,199175890.968,True,False,False
+2013,CMRX.US,Chimerix Inc,R5_level_break,False,2015-12-24,2015-12-28,35.57,6.62,186724170.0,True,False,False
+2013,DRS.US,"Leonardo DRS, Inc. Common Stock",R4_spike_reversal,False,2014-09-05,2014-09-08,4.9482,11.7226,185229769.21649346,True,False,False
+2013,ATX.US,Costa Inc,R5_level_break,True,2013-12-13,2013-12-16,22.09,2471.1899,159163440.0,True,False,False
+2013,HGEN.US,Humanigen Inc,R5_level_break,False,2015-11-18,2015-11-19,10.35,52.0,144767280.0,True,False,False
+2013,DFFN.US,Diffusion Pharmaceuticals Inc,R5_level_break,False,2015-12-16,2015-12-17,999999.9999,11812.5,137803762.26727745,True,False,False
+2013,ISIG.US,Insignia Systems Inc,R5_level_break,False,2015-12-16,2015-12-17,76.2048,14.5656,99233222.24390398,True,False,False
+2013,DRS_old.US,Leonardo DRS Inc. Common Stock,R4_spike_reversal,False,2014-09-05,2014-09-08,5.04,11.94,97216279.19999999,True,False,False
+2014,ASRT.US,Assertio Therapeutics Inc,R5_level_break,False,2016-12-15,2016-12-16,66132.0,1.236,48955955580.0,True,True,True
+2014,ICON_old.US,Iconix Brand Group Inc,R5_level_break,False,2015-12-16,2015-12-17,608.8235,63.6849,25304725141.750183,True,True,True
+2014,FVE.US,Five Star Senior Living Inc,R5_level_break,True,2014-12-16,2014-12-17,4410.0,419.0,23315144160.0,True,True,True
+2014,FERG.US,Ferguson Enterprises Inc.,R3_gap,False,2015-05-08,,43.3904,43.7741,13768507857.9075,True,True,True
+2014,ESGC.US,Eros STX Global Corp,R5_level_break,True,2014-12-16,2014-12-17,7668.0,391.8,12868608000.0,True,True,True
+2014,ACRX.US,AcelRx Pharmaceuticals Inc,R5_level_break,True,2014-12-16,2014-12-17,2332.0,122.6,8601177224.0,True,True,True
+2014,HK.US,Halcón Resources Corporation,R5_level_break,False,2015-12-30,2016-01-04,4237.069,218.9655,8263842928.32,True,True,True
+2014,JONE_old.US,Jones Energy Inc,R5_level_break,False,2015-12-31,2016-01-04,1409.0287,69.1705,6188000000.0,True,True,False
+2014,CBB.US,Cincinnati Bell Inc,R5_level_break,False,2015-12-16,2015-12-17,91.25,17.7,3448825000.0,True,True,False
+2014,ARDM.US,Aradigm Corporation,R5_level_break,True,2014-05-22,2014-05-23,320.0,7.8,3222252000.0000005,True,True,False
+2014,EGLE_old.US,Eagle Bulk Shipping Inc,R5_level_break,False,2015-12-16,2015-12-17,52079.2379,368.6533,2933303919.4319735,True,True,False
+2014,MAXR.US,Maxar Technologies Inc,R3_gap,False,2016-06-16,,58.5502,58.1294,2756598246.0,True,True,False
+2014,IMBI.US,iMedia Brands Inc,R5_level_break,False,2015-12-16,2015-12-17,159.0,15.7,2316828852.0,True,True,False
+2014,ACER.US,Acer Therapeutics Inc,R5_level_break,False,2015-09-28,2015-09-29,2471.4188,260.5848,1990671606.879511,True,False,False
+2014,SLS.US,Sellas Life Sciences Group Inc,R5_level_break,False,2016-06-28,2016-06-29,60899.94,10499.991,1988466773.5725017,True,False,False
+2014,NGNE.US,Neurogene Inc,R5_level_break,False,2015-08-06,2015-08-07,35.8,208.4,1834264476.0000002,True,False,False
+2014,ALBO.US,Albireo Pharma Inc,R5_level_break,False,2015-12-16,2015-12-17,220.5,6.9,1485677520.0,True,False,False
+2014,HTBX.US,Heat Biologics Inc.,R5_level_break,False,2015-12-16,2015-12-17,9996.0,144.2,1437821582.3999996,True,False,False
+2014,DS.US,Drive Shack Inc,R5_level_break,True,2014-11-06,2014-11-07,18.4493,3.3407,1271912186.3166742,True,False,False
+2014,CASC.US,Cascadian Therapeutics Inc,R5_level_break,False,2016-06-08,2016-06-09,43.554,7.2,1213747374.84,True,False,False
+2014,ELON_old.US,Echelon Corp,R5_level_break,False,2015-12-07,2015-12-08,60.12,5.95,1036000000.0,True,False,False
+2014,IPAS.US,iPass Inc,R5_level_break,False,2015-12-31,2016-01-04,100.0,9.501,972000000.0,True,False,False
+2014,NVAX.US,Novavax Inc,R5_level_break,False,2016-09-15,2016-09-16,166.8,25.8,743102040.0,True,False,False
+2014,IO.US,ION Geophysical Corporation,R5_level_break,True,2014-12-15,2014-12-16,35.4,560.25,697429854.0,True,False,False
+2014,HTM.US,U.S. Geothermal Inc,R5_level_break,False,2015-12-31,2016-01-04,22.5,3.72,462213801.0,True,False,False
+2014,CMRX.US,Chimerix Inc,R5_level_break,False,2015-12-24,2015-12-28,35.57,6.62,373019393.04,True,False,False
+2014,MFLX_old.US,Multi-Fineline Electronix Inc,R3_gap,False,2016-07-26,,23.09,16.5029,361235675.8765605,True,False,False
+2014,ISEE.US,IVERIC bio Inc,R5_level_break,False,2016-12-09,2016-12-12,38.77,5.29,306011970.0,True,False,False
+2014,CBMX.US,CombiMatrix Corp,R5_level_break,False,2015-12-31,2016-01-04,109.575,10.3515,304239265.0,True,False,False
+2014,DRS.US,"Leonardo DRS, Inc. Common Stock",R4_spike_reversal,True,2014-09-05,2014-09-08,4.9482,11.7226,246421746.54694217,True,False,False
+2014,EPSN.US,Epsilon Energy Ltd,R4_spike_reversal,False,2015-06-03,2015-06-04,4.7787,0.4747,188125447.41737798,True,False,False
+2014,FNCX.US,Function(x) Inc,R5_level_break,False,2016-06-10,2016-06-13,167.56,7.258,162673925.58426738,True,False,False
+2014,ISIG.US,Insignia Systems Inc,R5_level_break,False,2015-12-16,2015-12-17,76.2048,14.5656,137667937.91385597,True,False,False
+2014,DRS_old.US,Leonardo DRS Inc. Common Stock,R4_spike_reversal,True,2014-09-05,2014-09-08,5.04,11.94,129343920.0,True,False,False
+2014,GNMX_old.US,Aevi Genomic Medicine LLC,R4_spike_reversal,False,2016-12-15,2016-12-16,5.57,17.75,117359999.99999999,True,False,False
+2014,KOR.US,Corvus Gold Inc,R5_level_break,False,2016-09-28,2016-09-29,0.6619,23.9431,100841361.59879999,True,False,False
+2014,ISR.US,IsoRay Inc,R4_spike_reversal,False,2015-05-19,2015-05-20,1.61,3.12,92590999.82000001,True,False,False
+2014,NECB.US,Northeast Community Bancorp Inc,R3_gap,False,2017-02-08,,5.0595,4.79,89783640.0,True,False,False
+2015,EGLE_old.US,Eagle Bulk Shipping Inc,R5_level_break,True,2015-12-16,2015-12-17,52079.2379,368.6533,44000224946.632256,True,True,True
+2015,ICON_old.US,Iconix Brand Group Inc,R5_level_break,True,2015-12-16,2015-12-17,608.8235,63.6849,14352758899.678244,True,True,True
+2015,FERG.US,Ferguson Enterprises Inc.,R3_gap,True,2015-05-08,,43.3904,43.7741,13985783909.971498,True,True,True
+2015,HK.US,Halcón Resources Corporation,R5_level_break,True,2015-12-30,2016-01-04,4237.069,218.9655,13381976675.16,True,True,True
+2015,IO.US,ION Geophysical Corporation,R5_level_break,True,2015-12-16,2015-12-17,112.3875,7.275,5611871673.0,True,True,False
+2015,JONE_old.US,Jones Energy Inc,R5_level_break,True,2015-12-31,2016-01-04,1409.0287,69.1705,4104000000.0,True,True,False
+2015,CBB.US,Cincinnati Bell Inc,R5_level_break,True,2015-12-16,2015-12-17,91.25,17.7,3579205000.0,True,True,False
+2015,IMBI.US,iMedia Brands Inc,R5_level_break,True,2015-12-16,2015-12-17,159.0,15.7,3186136136.0,True,True,False
+2015,MAXR.US,Maxar Technologies Inc,R3_gap,False,2016-06-16,,58.5502,58.1294,2890786640.4300003,True,True,False
+2015,NVAX.US,Novavax Inc,R5_level_break,False,2016-09-15,2016-09-16,166.8,25.8,1745805040.0000002,True,False,False
+2015,ISEE.US,IVERIC bio Inc,R5_level_break,False,2016-12-09,2016-12-12,38.77,5.29,1505922240.0,True,False,False
+2015,SLS.US,Sellas Life Sciences Group Inc,R5_level_break,False,2016-06-28,2016-06-29,60899.94,10499.991,1450343876.0928113,True,False,False
+2015,GVP.US,GSE Systems Inc,R3_gap,True,2015-12-31,,1474.757,36.9,1312389357.336,True,False,False
+2015,NGNE.US,Neurogene Inc,R5_level_break,True,2015-08-06,2015-08-07,35.8,208.4,1171830722.3999999,True,False,False
+2015,CMRX.US,Chimerix Inc,R5_level_break,True,2015-12-24,2015-12-28,35.57,6.62,1122126276.0,True,False,False
+2015,CASC.US,Cascadian Therapeutics Inc,R5_level_break,False,2016-06-08,2016-06-09,43.554,7.2,956496505.976,True,False,False
+2015,CATX.US,Perspective Therapeutics Inc.,R4_spike_reversal,True,2015-05-19,2015-05-20,16.1,31.2,938506909.5000001,True,False,False
+2015,ACER.US,Acer Therapeutics Inc,R5_level_break,True,2015-09-28,2015-09-29,2471.4188,260.5848,911643331.3160654,True,False,False
+2015,FNCX.US,Function(x) Inc,R5_level_break,False,2016-06-10,2016-06-13,167.56,7.258,860957812.0,True,False,False
+2015,ALBO.US,Albireo Pharma Inc,R5_level_break,True,2015-12-16,2015-12-17,220.5,6.9,808527510.0,True,False,False
+2015,CVCY.US,Central Valley Community Bancorp,R3_gap,True,2015-12-31,,135.2097,3.6124,807039051.2088,True,False,False
+2015,IPAS.US,iPass Inc,R5_level_break,True,2015-12-31,2016-01-04,100.0,9.501,720000000.0,True,False,False
+2015,MFLX_old.US,Multi-Fineline Electronix Inc,R3_gap,False,2016-07-26,,23.09,16.5029,682204370.1125997,True,False,False
+2015,DHCP.US,Ditech Holding Corporation,R5_level_break,False,2018-02-09,2018-02-12,0.6,10.25,664219668.03,True,False,False
+2015,CSCW.US,Color Star Technology Co Ltd,R5_level_break,True,2015-12-15,2015-12-16,66.4,2784.0,591449801.4,True,False,False
+2015,ACTA.US,Actua Corporation,R5_level_break,False,2018-02-01,2018-02-02,15.55,0.85,585227689.76,True,False,False
+2015,LLEX.US,Lilis Energy Inc,R4_spike_reversal,True,2015-09-17,2015-09-18,6.2,31.5,445305960.0,True,False,False
+2015,ELON_old.US,Echelon Corp,R5_level_break,True,2015-12-07,2015-12-08,60.12,5.95,360000000.0,True,False,False
+2015,ARAV.US,Aravive Inc,R5_level_break,False,2017-09-21,2017-09-22,129.6,16.05,323188306.55999994,True,False,False
+2015,HTM.US,U.S. Geothermal Inc,R5_level_break,True,2015-12-31,2016-01-04,22.5,3.72,313052296.796,True,False,False
+2015,CBMX.US,CombiMatrix Corp,R5_level_break,True,2015-12-31,2016-01-04,109.575,10.3515,221916222.5,True,False,False
+2015,GNMX_old.US,Aevi Genomic Medicine LLC,R4_spike_reversal,False,2016-12-15,2016-12-16,5.57,17.75,195250000.0,True,False,False
+2015,BIOC.US,Biocept Inc,R5_level_break,True,2015-12-16,2015-12-17,999999.9999,38880.0,163999999.98360005,True,False,False
+2015,EPSN.US,Epsilon Energy Ltd,R4_spike_reversal,True,2015-06-03,2015-06-04,4.7787,0.4747,157056253.7286214,True,False,False
+2015,AYRO.US,AYRO Inc,R4_spike_reversal,True,2015-06-30,2015-07-01,23654.4,46387.2,120350361.60000001,True,False,False
+2015,ISIG.US,Insignia Systems Inc,R5_level_break,True,2015-12-16,2015-12-17,76.2048,14.5656,114468540.54854397,True,False,False
+2015,NECB.US,Northeast Community Bancorp Inc,R3_gap,False,2017-02-08,,5.0595,4.79,91445600.0,True,False,False
+2015,TONX.US,TON Strategy Co,R5_level_break,True,2015-10-26,2015-10-27,36000.0,6000.0,78780000.0,True,False,False
+2016,MAXR.US,Maxar Technologies Inc,R3_gap,True,2016-06-16,,58.5502,58.1294,2566191899.3399997,True,True,False
+2016,NGNE.US,Neurogene Inc,R5_level_break,False,2018-06-26,2018-06-27,306.2,46.8,2057440189.2,True,False,False
+2016,ISEE.US,IVERIC bio Inc,R5_level_break,True,2016-12-09,2016-12-12,38.77,5.29,1616269200.0,True,False,False
+2016,NVAX.US,Novavax Inc,R5_level_break,True,2016-09-15,2016-09-16,166.8,25.8,1374179520.0000002,True,False,False
+2016,INDP.US,Indaptus Therapeutics Inc,R4_spike_reversal,True,2016-05-18,2016-05-19,8108.8,158368.0112,1086659347.2000003,True,False,False
+2016,CASC.US,Cascadian Therapeutics Inc,R5_level_break,True,2016-06-08,2016-06-09,43.554,7.2,740512576.482,True,False,False
+2016,MFLX_old.US,Multi-Fineline Electronix Inc,R3_gap,True,2016-07-26,,23.09,16.5029,709034567.5628768,True,False,False
+2016,AMRH.US,Enveric Biosciences Inc,R3_gap,True,2016-10-20,,651.0,651.0,651000000.0,True,False,False
+2016,BPI_old.US,BPI,R5_level_break,False,2019-04-12,2019-04-16,6.39,81.2,438430361.93999994,True,False,False
+2016,ACTA.US,Actua Corporation,R5_level_break,False,2018-02-01,2018-02-02,15.55,0.85,381613693.32,True,False,False
+2016,FNCX.US,Function(x) Inc,R5_level_break,True,2016-06-10,2016-06-13,167.56,7.258,283939049.34000003,True,False,False
+2016,ARAV.US,Aravive Inc,R5_level_break,False,2017-09-21,2017-09-22,129.6,16.05,262414311.12,True,False,False
+2016,DHCP.US,Ditech Holding Corporation,R5_level_break,False,2018-02-09,2018-02-12,0.6,10.25,257907186.25,True,False,False
+2016,GALE.US,Galena Biopharma Inc,R5_level_break,True,2016-06-28,2016-06-29,40.6,7.0,250810254.17999998,True,False,False
+2016,PDSB.US,PDS Biotechnology Corp,R5_level_break,False,2018-03-27,2018-03-28,311.8,26.2,224514400.00000003,True,False,False
+2016,IMUX.US,Immunic Inc,R5_level_break,False,2018-09-11,2018-09-12,2520.0,180.0,215559496.00000003,True,False,False
+2016,GLF.US,Gulfmark Offshore Inc,R5_level_break,False,2017-11-15,2017-11-16,0.3357,7.26,169500000.0,True,False,False
+2016,TARA.US,Protara Therapeutics Inc,R5_level_break,False,2019-03-27,2019-03-28,139.2,20.04,160064000.0,True,False,False
+2016,PCB.US,PCB Bancorp,R3_gap,True,2016-05-23,,7.3432,7.7708,137437695.1,True,False,False
+2016,GNMX_old.US,Aevi Genomic Medicine LLC,R4_spike_reversal,True,2016-12-15,2016-12-16,5.57,17.75,128789999.99999999,True,False,False
+2016,AGRX.US,Agile Thrpe,R4_spike_reversal,False,2018-09-10,2018-09-11,618.0,1340.0,127472640.0,True,False,False
+2016,ORKA.US,"Oruka Therapeutics, Inc.",R4_spike_reversal,False,2018-09-28,2018-10-01,65.055,118.493,91905560.86156671,True,False,False
+2016,IMBI.US,iMedia Brands Inc,R5_level_break,True,2016-12-14,2016-12-15,17.2,166.0,87786652.8,True,False,False
+2016,NECB.US,Northeast Community Bancorp Inc,R3_gap,True,2017-02-08,,5.0595,4.79,80797500.0,True,False,False
+2017,ALR.US,Alerislife Inc,R5_level_break,False,2019-07-29,2019-07-30,5099.0,509.9,23998401900.0,True,True,True
+2017,KEG.US,Key Energy Services Inc,R5_level_break,False,2019-11-27,2019-11-29,13.3,290.0,23794211008.0,True,True,True
+2017,FBNK.US,Facebank Group Inc,R5_level_break,False,2018-10-01,2018-10-02,869.7,11.4,12734056098.0,True,True,True
+2017,NGNE.US,Neurogene Inc,R5_level_break,False,2018-06-26,2018-06-27,306.2,46.8,6877036840.000001,True,True,False
+2017,CHK.US,Chesapeake Energy Corporation,R4_spike_reversal,False,2020-03-12,2020-03-13,25.3039,49.5831,4018630880.7504144,True,True,False
+2017,MFA.US,MFA Financial Inc,R5_level_break,False,2020-03-23,2020-03-24,4.306,0.5741,3087176477.217807,True,True,False
+2017,LPI.US,Laredo Petroleum Holdings Inc,R4_spike_reversal,False,2020-03-09,2020-03-10,8.406,17.724,2900084320.0,True,True,False
+2017,GPOR_old.US,Gulfport Energy Corporation,R5_level_break,False,2020-03-12,2020-03-13,0.4,2.74,1952491512.0800002,True,False,False
+2017,BABY.US,"PishPosh, Inc. Common Stock",R5_level_break,False,2019-07-25,2019-07-26,26.75,0.6,1150334605.0,True,False,False
+2017,CUR.US,Seneca Biopharma Inc,R5_level_break,False,2019-10-31,2019-11-01,1.52,0.23,1045914938.4000001,True,False,False
+2017,IMBI.US,iMedia Brands Inc,R5_level_break,False,2018-12-14,2018-12-17,44.35,4.5,836984260.0,True,False,False
+2017,HK.US,Halcón Resources Corporation,R5_level_break,False,2019-07-22,2019-07-23,0.1596,30.395,623007359.1,True,False,False
+2017,BPI_old.US,BPI,R5_level_break,False,2019-04-12,2019-04-16,6.39,81.2,567499091.8,True,False,False
+2017,ARAV.US,Aravive Inc,R5_level_break,True,2017-09-21,2017-09-22,129.6,16.05,566426630.4,True,False,False
+2017,ACTA.US,Actua Corporation,R5_level_break,True,2018-02-01,2018-02-02,15.55,0.85,476744128.0,True,False,False
+2017,DMPI.US,Kintara Therapeutics Inc,R4_spike_reversal,False,2019-05-30,2019-05-31,1.69,4.08,306175719.3,True,False,False
+2017,PDSB.US,PDS Biotechnology Corp,R5_level_break,True,2018-03-27,2018-03-28,311.8,26.2,299566800.00000006,True,False,False
+2017,VIVS.US,"VivoSim Labs, Inc.",R4_spike_reversal,False,2019-05-29,2019-05-30,95.064,193.32,293406456.0,True,False,False
+2017,GVP.US,GSE Systems Inc,R5_level_break,True,2017-11-24,2017-11-27,779.7,3.3,265465951.8,True,False,False
+2017,CLD.US,Cloud Peak Energy Inc,R3_gap,False,2019-03-26,,0.1565,7.32,252937321.45000002,True,False,False
+2017,CRR.US,CARBO Ceramics Inc,R5_level_break,False,2019-12-20,2019-12-23,0.297,15.12,186451655.73,True,False,False
+2017,ICD.US,Independence Contract Drilling Inc,R4_spike_reversal,False,2020-04-09,2020-04-13,6.25,12.93,173087060.0,True,False,False
+2017,NECB.US,Northeast Community Bancorp Inc,R3_gap,True,2017-06-07,,5.1084,5.0361,139300190.0,True,False,False
+2017,PHUN.US,Phunware Inc,R4_spike_reversal,False,2019-01-08,2019-01-09,4250.0,11000.0,135800601.5,True,False,False
+2017,CLSK.US,CleanSpark Inc,R3_gap,True,2017-05-23,,34.2787,34.2787,133784759.55636951,True,False,False
+2017,IMUX.US,Immunic Inc,R5_level_break,False,2018-09-11,2018-09-12,2520.0,180.0,125548800.00000001,True,False,False
+2017,ASTI.US,"Ascent Solar Technologies, Inc.",R4_spike_reversal,False,2019-09-24,2019-09-25,9000.0,20000.0,110000000.0,True,False,False
+2017,AMBO.US,Ambow Education Holding Ltd,R3_gap,True,2017-08-07,,45.0,45.0,106266930.0,True,False,False
+2017,CLUB_old.US,Town Sports International Holdings Inc,R4_spike_reversal,False,2020-03-12,2020-03-13,0.515,1.0501,104106026.7,True,False,False
+2017,AGRX.US,Agile Thrpe,R4_spike_reversal,False,2018-09-10,2018-09-11,618.0,1340.0,101496480.0,True,False,False
+2017,DRAD.US,Star Equity Holdings Inc,R4_spike_reversal,False,2020-03-05,2020-03-06,3.19,6.84,94314900.0,True,False,False
+2017,MNI.US,The McClatchy Company,R5_level_break,False,2020-02-12,2020-02-20,0.7498,0.025,83545000.0,True,False,False
+2017,ORKA.US,"Oruka Therapeutics, Inc.",R4_spike_reversal,False,2018-09-28,2018-10-01,65.055,118.493,83402810.28284971,True,False,False
+2018,KEG.US,Key Energy Services Inc,R5_level_break,False,2019-11-27,2019-11-29,13.3,290.0,16204439261.5,True,True,True
+2018,ESGC.US,Eros STX Global Corp,R5_level_break,True,2018-12-14,2018-12-17,3280.0,156.6,14461285400.0,True,True,True
+2018,NGNE.US,Neurogene Inc,R5_level_break,True,2018-06-26,2018-06-27,306.2,46.8,5722578434.0,True,True,False
+2018,MDR.US,McDermott International Inc,R3_gap,False,2020-01-17,,0.7032,0.41,5623373447.999999,True,True,False
+2018,BBX.US,Bluegreen Vacations Holding Corporation,R5_level_break,False,2020-09-30,2020-10-01,13.39,0.43,5189600000.000001,True,True,False
+2018,MCC.US,PhenixFIN Corporation,R5_level_break,False,2020-12-31,2021-01-04,28.31,1.0212,4719600000.0,True,True,False
+2018,THRY.US,Thryv Holdings Inc,R5_level_break,False,2020-08-25,2020-08-26,46.92,5.865,3944456817.632693,True,True,False
+2018,MFA.US,MFA Financial Inc,R5_level_break,False,2020-03-23,2020-03-24,4.306,0.5741,2926080959.591862,True,True,False
+2018,CPE.US,Callon Petroleum Company,R4_spike_reversal,False,2020-06-05,2020-06-08,13.8,25.1,2811238820.0,True,False,False
+2018,CHK.US,Chesapeake Energy Corporation,R4_spike_reversal,False,2020-03-12,2020-03-13,25.3039,49.5831,2690813893.889682,True,False,False
+2018,LPI.US,Laredo Petroleum Holdings Inc,R4_spike_reversal,False,2020-03-09,2020-03-10,8.406,17.724,2641342000.0,True,False,False
+2018,CHRD.US,Chord Energy Corp,R5_level_break,False,2020-11-19,2020-11-20,0.0723,18.666,2623761250.0,True,False,False
+2018,IMUX.US,Immunic Inc,R5_level_break,True,2018-09-11,2018-09-12,2520.0,180.0,2302345960.0000005,True,False,False
+2018,FTSI.US,FTS International Inc,R4_spike_reversal,False,2020-04-08,2020-04-09,4.4,8.4,2123800713.1999998,True,False,False
+2018,GTXI.US,GTx Inc,R5_level_break,True,2018-09-20,2018-09-21,163.03,12.6,2075512320.0,True,False,False
+2018,PBI.US,Pitney Bowes Inc,R4_spike_reversal,False,2021-01-25,2021-01-26,6.0272,10.9098,1915585700.0000002,True,False,False
+2018,HTZ_old.US,Hertz Global Holdings Inc,R5_level_break,False,2020-05-22,2020-05-26,2.84,0.555,1839599999.9999998,True,False,False
+2018,AKRX.US,Akorn Inc,R3_gap,False,2020-05-29,,0.09,0.2151,1807127211.6299999,True,False,False
+2018,GPORQ.US,Gulfport Energy Corporation,R5_level_break,False,2020-03-12,2020-03-13,0.4,2.74,1702743128.7,True,False,False
+2018,GME.US,GameStop Corp.,R4_spike_reversal,False,2021-01-25,2021-01-26,19.1975,36.995,1385475000.0,True,False,False
+2018,DNR.US,Denbury Resources Inc,R4_spike_reversal,False,2020-06-05,2020-06-08,0.3648,0.75,1302840000.0,True,False,False
+2018,FET.US,Forum Energy Technologies Inc,R4_spike_reversal,False,2020-06-05,2020-06-08,10.4,19.0,1243620000.0,True,False,False
+2018,BABY.US,"PishPosh, Inc. Common Stock",R5_level_break,False,2019-07-25,2019-07-26,26.75,0.6,1095952145.3999999,True,False,False
+2018,HK.US,Halcón Resources Corporation,R5_level_break,False,2019-07-22,2019-07-23,0.1596,30.395,851610095.7,True,False,False
+2018,CHAP.US,Chaparral Energy Inc,R5_level_break,False,2020-08-17,2020-08-18,0.392,0.0604,843750000.0,True,False,False
+2018,APG.US,Api Group Corp,R3_gap,True,2018-06-22,,6.5333,6.0667,762504749.9999999,True,False,False
+2018,IMBI.US,iMedia Brands Inc,R5_level_break,True,2018-12-14,2018-12-17,44.35,4.5,742032164.0,True,False,False
+2018,FOSL.US,Fossil Group Inc,R4_spike_reversal,False,2021-01-26,2021-01-27,12.65,23.66,724596600.0,True,False,False
+2018,EXPR.US,Express Inc,R4_spike_reversal,False,2021-01-26,2021-01-27,60.8,191.0,618340800.0,True,False,False
+2018,FVE.US,Five Star Senior Living Inc,R5_level_break,False,2019-07-29,2019-07-30,45.2,4.52,590448000.0000001,True,False,False
+2018,CUR.US,Seneca Biopharma Inc,R5_level_break,False,2019-10-31,2019-11-01,1.52,0.23,500280462.0,True,False,False
+2018,MNOV.US,MediciNova Inc,R4_spike_reversal,False,2020-07-24,2020-07-27,5.64,11.0,441019037.47999996,True,False,False
+2018,ABVC.US,ABVC Biopharma Inc,R5_level_break,False,2019-05-07,2019-05-08,225.0,12.5,428040000.0,True,False,False
+2018,WATT.US,Energous Corporation,R4_spike_reversal,False,2021-02-18,2021-02-19,2232.0,4338.0,383323872.0,True,False,False
+2018,CSU.US,Capital Senior Living Corporation,R4_spike_reversal,False,2020-06-05,2020-06-08,9.7723,20.7802,346074514.8837347,True,False,False
+2018,DSS.US,DSS Inc,R4_spike_reversal,False,2020-03-11,2020-03-12,80.5003,145.1508,297121538.7660496,True,False,False
+2018,GNC.US,GNC Holdings Inc,R4_spike_reversal,False,2020-06-05,2020-06-08,0.72,1.48,294650000.0,True,False,False
+2018,ASNS_old.US,Arsanis Inc,R3_gap,True,2019-03-13,,3.11,3.11,277044945.0,True,False,False
+2018,BURG.US,Chanticleer Holdings Inc,R4_spike_reversal,False,2020-03-25,2020-03-26,10.4,20.54,270041425.94,True,False,False
+2018,PHUN.US,Phunware Inc,R4_spike_reversal,True,2019-01-08,2019-01-09,4250.0,11000.0,257255120.0,True,False,False
+2018,CLUB_old.US,Town Sports International Holdings Inc,R4_spike_reversal,False,2020-03-12,2020-03-13,0.515,1.0501,253009076.10000002,True,False,False
+2018,CLD.US,Cloud Peak Energy Inc,R3_gap,True,2019-03-26,,0.1565,7.32,241713295.67,True,False,False
+2018,CRR.US,CARBO Ceramics Inc,R5_level_break,False,2019-12-20,2019-12-23,0.297,15.12,238680000.0,True,False,False
+2018,ALBT.US,Avalon GloboCare Corp.,R4_spike_reversal,True,2019-01-18,2019-01-22,840.0,1882.5,190222899.75,True,False,False
+2018,NAGE.US,"Niagen Bioscience, Inc.",R4_spike_reversal,False,2021-02-24,2021-02-25,9.74,18.74,179637110.64,True,False,False
+2018,FRAN.US,Francesca's Holdings Corporation,R5_level_break,False,2020-12-14,2020-12-15,2.22,102.64,178200000.00000003,True,False,False
+2018,ICD.US,Independence Contract Drilling Inc,R4_spike_reversal,False,2020-04-09,2020-04-13,6.25,12.93,174989160.0,True,False,False
+2018,BPI_old.US,BPI,R5_level_break,True,2019-04-12,2019-04-16,6.39,81.2,158602638.24,True,False,False
+2018,CDXC.US,Chromadex Corp,R4_spike_reversal,False,2021-02-24,2021-02-25,9.74,18.74,156542065.29,True,False,False
+2018,ETHZ.US,ETHZilla Corporation,R3_gap,False,2020-01-31,,40736.0,40357.14,150480000.0,True,False,False
+2018,AKU.US,Akumin Inc,R3_gap,True,2018-12-21,,3.1515,3.2754,145358721.0,True,False,False
+2018,INDP.US,Indaptus Therapeutics Inc,R5_level_break,False,2019-07-19,2019-07-22,6697.6,1232.0,134279040.00000003,True,False,False
+2018,VIVS.US,"VivoSim Labs, Inc.",R4_spike_reversal,False,2019-05-29,2019-05-30,95.064,193.32,133108444.80000001,True,False,False
+2018,LBY.US,Libbey Inc,R5_level_break,False,2020-06-01,2020-06-02,0.7957,0.126,125947970.72,True,False,False
+2018,GV_old.US,The Goldfield Corporation,R5_level_break,False,2020-12-24,2020-12-28,6.99,0.772,106895686.80000001,True,False,False
+2018,AGRX.US,Agile Thrpe,R4_spike_reversal,True,2018-09-10,2018-09-11,618.0,1340.0,87560200.0,True,False,False
+2019,ALR.US,Alerislife Inc,R5_level_break,True,2019-07-29,2019-07-30,5099.0,509.9,25335401300.0,True,True,True
+2019,EXPR.US,Express Inc,R4_spike_reversal,False,2021-01-26,2021-01-27,60.8,191.0,5019225600.000001,True,True,False
+2019,THRY.US,Thryv Holdings Inc,R5_level_break,False,2020-08-25,2020-08-26,46.92,5.865,4896169949.361693,True,True,False
+2019,KEG.US,Key Energy Services Inc,R5_level_break,True,2019-11-27,2019-11-29,13.3,290.0,4255908382.0,True,True,False
+2019,MCC.US,PhenixFIN Corporation,R5_level_break,False,2020-12-31,2021-01-04,28.31,1.0212,3618000000.0,True,True,False
+2019,MFA.US,MFA Financial Inc,R5_level_break,True,2020-03-23,2020-03-24,4.306,0.5741,3167475757.5070086,True,True,False
+2019,MLND.US,Millendo Therapeutics Inc,R2b_after_delisting,False,2021-06-25,,15.9,13.36,3113749566.9,True,True,False
+2019,BBX.US,Bluegreen Vacations Holding Corporation,R5_level_break,False,2020-09-30,2020-10-01,13.39,0.43,2714600000.0,True,False,False
+2019,CHK.US,Chesapeake Energy Corporation,R4_spike_reversal,True,2020-03-12,2020-03-13,25.3039,49.5831,2645765996.114304,True,False,False
+2019,MIC_old.US,Macquarie Infrastructure Co,R5_level_break,False,2021-10-07,2021-10-08,40.7,3.71,2513171127.2328877,True,False,False
+2019,BPI_old.US,BPI,R5_level_break,True,2019-06-07,2019-06-28,81.8,6.39,2305770494.95,True,False,False
+2019,GTT.US,GTT Communications Inc,R3_gap,False,2021-09-02,,0.35,0.0111,2127631804.0500002,True,False,False
+2019,CLNC.US,BrightSpire Capital Inc,R3_gap,False,2021-08-26,,9.4996,9.0876,1987130880.0,True,False,False
+2019,CHRD.US,Chord Energy Corp,R5_level_break,False,2020-11-19,2020-11-20,0.0723,18.666,1920164100.0,True,False,False
+2019,ACET.US,Adicet Bio Inc,R5_level_break,True,2019-11-14,2019-11-15,890.4,122.08,1679132627.2000003,True,False,False
+2019,CPE.US,Callon Petroleum Company,R4_spike_reversal,False,2020-06-05,2020-06-08,13.8,25.1,1635152299.9999998,True,False,False
+2019,FFG.US,FBL Financial Group Inc,R5_level_break,False,2021-05-25,2021-05-26,60.99,0.075,1544184373.05,True,False,False
+2019,HTZ_old.US,Hertz Global Holdings Inc,R5_level_break,False,2020-05-22,2020-05-26,2.84,0.555,1527120000.0,True,False,False
+2019,MDR.US,McDermott International Inc,R3_gap,True,2020-01-17,,0.7032,0.41,1472380000.0,True,False,False
+2019,WDR.US,Waddell & Reed Financial Inc,R5_level_break,False,2021-04-30,2021-05-07,24.98,0.27,1438276700.0,True,False,False
+2019,PBI.US,Pitney Bowes Inc,R4_spike_reversal,False,2021-01-25,2021-01-26,6.0272,10.9098,1339396020.0,True,False,False
+2019,FTSI.US,FTS International Inc,R4_spike_reversal,True,2020-04-08,2020-04-09,4.4,8.4,1078470000.0,True,False,False
+2019,KNL.US,Knoll Inc,R5_level_break,False,2021-07-19,2021-07-20,25.04,0.67,1074925335.12,True,False,False
+2019,GPOR_old.US,Gulfport Energy Corporation,R5_level_break,True,2020-03-12,2020-03-13,0.4,2.74,1067558594.75,True,False,False
+2019,DNR.US,Denbury Resources Inc,R4_spike_reversal,False,2020-06-05,2020-06-08,0.3648,0.75,1016880000.0,True,False,False
+2019,BABY.US,"PishPosh, Inc. Common Stock",R5_level_break,True,2019-07-25,2019-07-26,26.75,0.6,903882902.88,True,False,False
+2019,GME.US,GameStop Corp.,R4_spike_reversal,False,2021-01-25,2021-01-26,19.1975,36.995,883165000.0,True,False,False
+2019,ALLK.US,Allakos Inc,R5_level_break,False,2021-12-21,2021-12-22,84.39,8.55,777651930.0,True,False,False
+2019,LPI.US,Laredo Petroleum Holdings Inc,R4_spike_reversal,True,2020-03-09,2020-03-10,8.406,17.724,695173800.0,True,False,False
+2019,FET.US,Forum Energy Technologies Inc,R4_spike_reversal,False,2020-06-05,2020-06-08,10.4,19.0,650450580.0,True,False,False
+2019,FOSL.US,Fossil Group Inc,R4_spike_reversal,False,2021-01-26,2021-01-27,12.65,23.66,642991720.0,True,False,False
+2019,CVIA.US,Covia Holdings Corporation,R5_level_break,False,2020-07-01,2020-07-02,0.48,0.035,606060000.0,True,False,False
+2019,HPR.US,HighPoint Resources Corporation,R4_spike_reversal,False,2021-03-23,2021-03-24,4.95,10.83,574427300.0,True,False,False
+2019,MNOV.US,MediciNova Inc,R4_spike_reversal,False,2020-07-24,2020-07-27,5.64,11.0,475640535.99999994,True,False,False
+2019,DSS.US,DSS Inc,R4_spike_reversal,True,2020-03-11,2020-03-12,80.5003,145.1508,383931190.1124082,True,False,False
+2019,DCAR.US,DropCar Inc,R5_level_break,False,2020-05-22,2020-05-26,95.2,1.23,379076016.79999995,True,False,False
+2019,AKRX.US,Akorn Inc,R3_gap,False,2020-05-29,,0.09,0.2151,338829407.1,True,False,False
+2019,CHAP.US,Chaparral Energy Inc,R5_level_break,False,2020-08-17,2020-08-18,0.392,0.0604,320160000.0,True,False,False
+2019,KOD.US,Kodiak Sciences Inc,R5_level_break,False,2022-02-22,2022-02-23,50.35,9.86,266163153.90000004,True,False,False
+2019,NAGE.US,"Niagen Bioscience, Inc.",R4_spike_reversal,False,2021-02-24,2021-02-25,9.74,18.74,245653350.0,True,False,False
+2019,CDXC.US,Chromadex Corp,R4_spike_reversal,False,2021-02-24,2021-02-25,9.74,18.74,244776700.0,True,False,False
+2019,HK.US,Halcón Resources Corporation,R5_level_break,True,2019-07-22,2019-07-23,0.1596,30.395,208340308.8,True,False,False
+2019,PHUN.US,Phunware Inc,R5_level_break,False,2021-10-21,2021-10-22,76.5,437.0,207003600.0,True,False,False
+2019,LEAF.US,Leaf Group Ltd,R5_level_break,False,2021-06-11,2021-06-14,8.49,0.37,206234590.0,True,False,False
+2019,INDP.US,Indaptus Therapeutics Inc,R5_level_break,True,2019-07-19,2019-07-22,6697.6,1232.0,202719104.00000003,True,False,False
+2019,GNC.US,GNC Holdings Inc,R4_spike_reversal,False,2020-06-05,2020-06-08,0.72,1.48,190920000.00000003,True,False,False
+2019,NECB.US,Northeast Community Bancorp Inc,R3_gap,True,2019-08-12,,7.0243,7.3389,181102500.0,True,False,False
+2019,BURG.US,Chanticleer Holdings Inc,R4_spike_reversal,True,2020-03-25,2020-03-26,10.4,20.54,142004269.68,True,False,False
+2019,ICD.US,Independence Contract Drilling Inc,R4_spike_reversal,True,2020-04-09,2020-04-13,6.25,12.93,134651400.0,True,False,False
+2019,WATT.US,Energous Corporation,R4_spike_reversal,False,2021-02-18,2021-02-19,2232.0,4338.0,128703978.0,True,False,False
+2019,CSU.US,Capital Senior Living Corporation,R4_spike_reversal,False,2020-06-05,2020-06-08,9.7723,20.7802,125211010.11840615,True,False,False
+2019,VRSA.US,Versa Bancorp,R3_gap,True,2019-06-13,,5.0713,5.167,118291930.39999999,True,False,False
+2019,VIVS.US,"VivoSim Labs, Inc.",R4_spike_reversal,True,2019-05-29,2019-05-30,95.064,193.32,116256480.0,True,False,False
+2019,BTBT.US,Bit Digital Inc,R4_spike_reversal,True,2019-08-12,2019-08-13,0.562,1.019,96821760.0,True,False,False
+2019,CLUB_old.US,Town Sports International Holdings Inc,R4_spike_reversal,True,2020-03-12,2020-03-13,0.515,1.0501,94380000.0,True,False,False
+2019,NRXP.US,NRX Pharmaceuticals Inc,R4_spike_reversal,False,2021-05-19,2021-05-20,191.9,360.8,92908833.6,True,False,False
+2019,AVCT.US,American Virtual Cloud Technologies Inc,R4_spike_reversal,False,2021-12-08,2021-12-09,15.45,28.2,89168767.2,True,False,False
+2020,LCI.US,Lannett Company Inc,R5_level_break,False,2023-04-28,2023-05-01,0.141,0.0221,6190697257.919999,True,True,False
+2020,ALLK.US,Allakos Inc,R5_level_break,False,2021-12-21,2021-12-22,84.39,8.55,2971760160.0,True,True,False
+2020,EXPR.US,Express Inc,R4_spike_reversal,True,2021-01-26,2021-01-27,60.8,191.0,2649351600.0,True,True,False
+2020,KOD.US,Kodiak Sciences Inc,R5_level_break,False,2022-02-22,2022-02-23,50.35,9.86,2064914752.8000002,True,False,False
+2020,MIC_old.US,Macquarie Infrastructure Co,R5_level_break,False,2021-10-07,2021-10-08,40.7,3.71,1730799470.5669084,True,False,False
+2020,THRY.US,Thryv Holdings Inc,R5_level_break,True,2020-08-25,2020-08-26,46.92,5.865,1716317303.1711204,True,False,False
+2020,IAS_old.US,IAS,R3_gap,True,2020-07-01,,5.8,7.0,1146969061.7,True,False,False
+2020,AVYA.US,Avaya Holdings Corp,R5_level_break,False,2023-02-15,2023-02-16,0.2753,0.021,1083460000.0,True,False,False
+2020,WDR.US,Waddell & Reed Financial Inc,R5_level_break,True,2021-04-30,2021-05-07,24.98,0.27,1001723850.0,True,False,False
+2020,BBX.US,Bluegreen Vacations Holding Corporation,R5_level_break,True,2020-09-30,2020-10-01,13.39,0.43,996400000.0000001,True,False,False
+2020,FFG.US,FBL Financial Group Inc,R5_level_break,False,2021-05-25,2021-05-26,60.99,0.075,963877522.1999999,True,False,False
+2020,BBBY_old.US,Bed Bath & Beyond Inc,R4_spike_reversal,False,2023-02-03,2023-02-06,3.05,5.86,763517930.0,True,False,False
+2020,GTT.US,GTT Communications Inc,R3_gap,False,2021-09-02,,0.35,0.0111,639172285.76,True,False,False
+2020,APRE.US,Aprea Therapeutics Inc,R4_spike_reversal,False,2023-02-10,2023-02-13,9.48,0.474,638892531.1999999,True,False,False
+2020,CLNC.US,BrightSpire Capital Inc,R3_gap,False,2021-08-26,,9.4996,9.0876,618272590.0,True,False,False
+2020,PBI.US,Pitney Bowes Inc,R4_spike_reversal,True,2021-01-25,2021-01-26,6.0272,10.9098,605704739.85,True,False,False
+2020,KNL.US,Knoll Inc,R5_level_break,False,2021-07-19,2021-07-20,25.04,0.67,576668620.0,True,False,False
+2020,HTZ_old.US,Hertz Global Holdings Inc,R5_level_break,True,2020-05-22,2020-05-26,2.84,0.555,472680000.0,True,False,False
+2020,GME.US,GameStop Corp.,R4_spike_reversal,True,2021-01-25,2021-01-26,19.1975,36.995,376461000.0,True,False,False
+2020,CDXC.US,Chromadex Corp,R4_spike_reversal,True,2021-02-24,2021-02-25,9.74,18.74,298250000.0,True,False,False
+2020,NAGE.US,"Niagen Bioscience, Inc.",R4_spike_reversal,True,2021-02-24,2021-02-25,9.74,18.74,298250000.0,True,False,False
+2020,HIND.US,"Vyome Holdings, Inc.",R4_spike_reversal,False,2022-12-30,2023-01-03,39092.0,90828.0,267449192.30654448,True,False,False
+2020,IVC.US,Invacare Corporation,R5_level_break,False,2023-02-01,2023-02-02,0.6598,0.0572,252987840.0,True,False,False
+2020,SYRE.US,Spyre Therapeutics Inc.,R4_spike_reversal,False,2022-08-18,2022-08-19,12.625,22.75,252708954.75000003,True,False,False
+2020,MNOV.US,MediciNova Inc,R4_spike_reversal,True,2020-07-24,2020-07-27,5.64,11.0,226338848.65,True,False,False
+2020,FOSL.US,Fossil Group Inc,R4_spike_reversal,True,2021-01-26,2021-01-27,12.65,23.66,198910800.0,True,False,False
+2020,CHKAQ.US,Chesapeake Energy Corp,R4_spike_reversal,True,2020-06-05,2020-06-08,24.8,69.92,170564940.0,True,False,False
+2020,FNHC.US,Fednat Holding Co,R4_spike_reversal,False,2022-11-11,2022-11-14,0.018,0.0375,157838760.0,True,False,False
+2020,FREQ.US,Frequency Therapeutics Inc,R5_level_break,False,2023-02-10,2023-02-13,196.5,38.245,137609487.95,True,False,False
+2020,NECB.US,Northeast Community Bancorp Inc,R3_gap,True,2020-10-06,,6.0261,8.4566,134702200.0,True,False,False
+2020,AGRX.US,Agile Thrpe,R4_spike_reversal,False,2022-06-27,2022-06-28,63.5,120.5,119872600.0,True,False,False
+2020,AI_old1.US,Arlington Asset Investment Corp,R5_level_break,True,2020-12-08,2020-12-09,3.8,92.49,101880000.0,True,False,False
+2021,MTBL.US,Moatable Inc.,R5_level_break,False,2022-12-21,2022-12-22,33.86,1.82,11532953400.99,True,True,False
+2021,CMPO.US,"CompoSecure, Inc.",R5_level_break,True,2021-12-27,2021-12-28,468.6261,9.1265,7468897608.981924,True,True,False
+2021,KOD.US,Kodiak Sciences Inc,R5_level_break,True,2022-02-22,2022-02-23,50.35,9.86,5527444549.800001,True,True,False
+2021,FIXX_old.US,Homology Medicines Inc,R5_level_break,False,2024-03-19,2024-03-20,16.2036,0.9049,5511390369.659999,True,True,False
+2021,ALLK.US,Allakos Inc,R5_level_break,True,2021-12-21,2021-12-22,84.39,8.55,5400567040.0,True,True,False
+2021,ESGC.US,Eros STX Global Corp,R4_spike_reversal,False,2022-08-18,2022-08-19,0.5,2.0,5380741470.0,True,True,False
+2021,EMBK.US,Embark Technology Inc,R4_spike_reversal,False,2022-08-11,2022-08-12,11.58,21.4,4580945681.4,True,False,False
+2021,DSGR.US,Distribution Solutions Group Inc,R5_level_break,False,2023-08-31,2023-09-01,206.12,24.84,4297742885.5199995,True,False,False
+2021,NEGG.US,Newegg Commerce Inc,R4_spike_reversal,True,2021-07-06,2021-07-07,544.0,1351.4,4231292870.0,True,False,False
+2021,CLOV.US,Clover Health Investments Corp,R4_spike_reversal,True,2021-06-07,2021-06-08,11.7662,21.8642,3983741968.6499996,True,False,False
+2021,CIDM.US,Cinedigm Corp,R5_level_break,False,2023-06-01,2023-06-02,6.268,126.0,3941742873.5999994,True,False,False
+2021,INPX.US,Inpixon,R4_spike_reversal,False,2022-10-14,2022-10-17,478.0,911.0,3340852200.0,True,False,False
+2021,BBBY_old.US,Bed Bath & Beyond Inc,R4_spike_reversal,False,2023-02-03,2023-02-06,3.05,5.86,2969681520.0,True,False,False
+2021,AMRS.US,Amyris Inc,R5_level_break,False,2023-08-09,2023-08-10,0.3424,0.0659,2964396678.88,True,False,False
+2021,MIC_old.US,Macquarie Infrastructure Co,R5_level_break,True,2021-10-07,2021-10-08,40.7,3.71,2896359195.02,True,False,False
+2021,LCI.US,Lannett Company Inc,R5_level_break,False,2023-04-28,2023-05-01,0.141,0.0221,2757885394.7200003,True,False,False
+2021,AVYA.US,Avaya Holdings Corp,R5_level_break,False,2023-02-15,2023-02-16,0.2753,0.021,2410926000.0,True,False,False
+2021,FGEN.US,FibroGen Inc,R5_level_break,False,2023-06-23,2023-06-26,401.25,67.75,2005541280.0,True,False,False
+2021,KYNB.US,"Kyntra Bio, Inc.",R5_level_break,False,2023-06-23,2023-06-26,401.25,67.75,2005541280.0,True,False,False
+2021,FFG.US,FBL Financial Group Inc,R5_level_break,True,2021-05-25,2021-05-26,60.99,0.075,1382982142.1799998,True,False,False
+2021,BZFD.US,BuzzFeed Inc,R4_spike_reversal,False,2023-01-26,2023-01-27,8.36,15.48,1312763989.04,True,False,False
+2021,KNL.US,Knoll Inc,R5_level_break,True,2021-07-19,2021-07-20,25.04,0.67,1174350400.0,True,False,False
+2021,CLNC.US,BrightSpire Capital Inc,R3_gap,True,2021-08-26,,9.4996,9.0876,1117082120.0,True,False,False
+2021,ISUN.US,iSun Inc,R5_level_break,False,2024-04-25,2024-04-26,3.444,0.168,1081500084.0,True,False,False
+2021,ATRA.US,Atara Biotherapeutics Inc,R5_level_break,False,2023-11-08,2023-11-09,30.25,6.0,1040060380.0,True,False,False
+2021,ACRS.US,Aclaris Therapeutics Inc,R5_level_break,False,2023-11-10,2023-11-13,4.755,0.6449,1014562138.0500001,True,False,False
+2021,IRNT.US,Ironnet Inc,R5_level_break,False,2023-10-13,2023-10-16,0.127,0.0002,840858727.32,True,False,False
+2021,AVCO.US,Avalon Globocare Corp,R5_level_break,False,2022-12-13,2022-12-14,3.902,43.15,810983119.8,True,False,False
+2021,AUGO.US,Aura Minerals Inc. Common Shares,R3_gap,False,2023-06-29,,5.5553,5.4266,796439814.1868,True,False,False
+2021,SPRB.US,"Spruce Biosciences, Inc. Common Stock",R5_level_break,False,2024-03-13,2024-03-14,389.25,60.795,734064120.0,True,False,False
+2021,FSRD.US,Fast Radius Inc,R4_spike_reversal,False,2022-11-09,2022-11-10,0.1018,0.2608,723107444.4,True,False,False
+2021,MIMOQ.US,Airspan Networks Holdings Inc,R4_spike_reversal,False,2023-08-10,2023-08-11,0.154,0.282,719884247.8149999,True,False,False
+2021,HGEN.US,Humanigen Inc,R5_level_break,False,2023-07-24,2023-07-25,0.1912,0.0361,711907957.8000001,True,False,False
+2021,CASA.US,Casa Systems Inc,R5_level_break,False,2024-04-04,2024-04-05,0.035,0.0068,669005910.0,True,False,False
+2021,SYM.US,Symbotic Inc,R4_spike_reversal,False,2022-06-07,2022-06-08,9.1,20.07,531466891.54,True,False,False
+2021,BFX.US,BowFlex Inc.,R5_level_break,False,2024-03-05,2024-03-06,0.195,0.0155,499129560.00000006,True,False,False
+2021,TSHA.US,Taysha Gene Therapies Inc,R4_spike_reversal,False,2022-10-24,2022-10-25,1.51,2.98,455951278.22999996,True,False,False
+2021,SYRE.US,Spyre Therapeutics Inc.,R4_spike_reversal,False,2022-08-18,2022-08-19,12.625,22.75,449731263.50000006,True,False,False
+2021,BAER.US,"Bridger Aerospace Group Holdings, Inc. Common Stock",R4_spike_reversal,False,2023-01-24,2023-01-25,10.19,22.08,426750577.5,True,False,False
+2021,AGIL.US,AgileThought Inc,R4_spike_reversal,False,2023-08-29,2023-08-30,0.155,0.2837,419289440.85,True,False,False
+2021,MRNS.US,Marinus Pharmaceuticals Inc,R5_level_break,False,2024-04-12,2024-04-15,7.52,1.3,401142509.05,True,False,False
+2021,FREQ.US,Frequency Therapeutics Inc,R5_level_break,False,2023-02-10,2023-02-13,196.5,38.245,374459965.46999997,True,False,False
+2021,OKUR.US,"OnKure Therapeutics, Inc.",R5_level_break,False,2023-12-13,2023-12-14,77.5,13.4,362133936.0,True,False,False
+2021,GRND.US,Grindr Inc,R4_spike_reversal,False,2022-11-17,2022-11-18,11.63,36.5,348450000.0,True,False,False
+2021,ATNX.US,Athenex Inc,R5_level_break,False,2023-07-20,2023-07-21,0.0905,0.0021,341182268.59999996,True,False,False
+2021,GLS.US,Gelesis Holdings Inc,R5_level_break,False,2023-04-10,2023-04-11,0.1586,0.028,340504143.0,True,False,False
+2021,LTCHW.US,Latch Inc,R4_spike_reversal,False,2023-10-19,2023-11-06,0.01,0.0001,331961747.3,True,False,False
+2021,MLND.US,Millendo Therapeutics Inc,R2b_after_delisting,True,2021-06-25,,15.9,13.36,327744842.25,True,False,False
+2021,FCUV.US,Focus Universal Inc,R3_gap,True,2021-05-05,,1653.3342,1333.334,327678027.9254593,True,False,False
+2021,IDAI.US,T Stamp Inc.,R4_spike_reversal,True,2022-04-27,2022-04-28,157.5,352.5,311769330.0,True,False,False
+2021,IVC.US,Invacare Corporation,R5_level_break,False,2023-02-01,2023-02-02,0.6598,0.0572,310406250.0,True,False,False
+2021,APGN.US,Apexigen Inc.,R4_spike_reversal,False,2022-07-28,2022-07-29,10.08,22.71,307288876.85,True,False,False
+2021,LOCL.US,Local Bounti Corp,R4_spike_reversal,False,2023-03-16,2023-03-17,4.563,9.62,294369471.76,True,False,False
+2021,OTLK.US,OUTLOOK THERAPEUTICS INC,R5_level_break,False,2023-08-29,2023-08-30,28.2,5.37,289741199.99999994,True,False,False
+2021,VRSA.US,Versa Bancorp,R3_gap,True,2021-06-17,,10.1254,10.1479,254471290.5612,True,False,False
+2021,LEAF.US,Leaf Group Ltd,R5_level_break,True,2021-06-11,2021-06-14,8.49,0.37,239361759.99999997,True,False,False
+2021,HYRE.US,HyreCar Inc,R5_level_break,False,2023-02-24,2023-02-27,0.1411,0.0235,235275431.20000002,True,False,False
+2021,FRBK.US,Republic First Bancorp Inc,R4_spike_reversal,False,2023-09-11,2023-09-12,0.1715,0.4,234847410.0,True,False,False
+2021,MSGM.US,Motorsport Games Inc.,R5_level_break,False,2023-01-30,2023-01-31,2.63,21.4,213100000.0,True,False,False
+2021,ENVB.US,Enveric Biosciences Inc,R4_spike_reversal,False,2022-08-02,2022-08-03,1144.8007,2358.0018,209251814.35737205,True,False,False
+2021,HZN_old.US,Horizon Global Corp,R5_level_break,False,2023-02-07,2023-02-08,1.76,0.15,207928083.74,True,False,False
+2021,VTGN.US,VistaGen Therapeutics Inc,R5_level_break,False,2022-07-21,2022-07-22,32.1,4.497,205147681.2,True,False,False
+2021,IMPL.US,Impel Neuropharma Inc,R4_spike_reversal,False,2023-12-19,2023-12-20,0.2411,0.04,199711720.79999998,True,False,False
+2021,INFI.US,Infinity Pharmaceuticals Inc,R5_level_break,False,2023-09-29,2023-10-02,0.0447,0.008,199326673.8,True,False,False
+2021,AGRX.US,Agile Thrpe,R4_spike_reversal,False,2022-06-27,2022-06-28,63.5,120.5,156661700.0,True,False,False
+2021,JAX.US,J. Alexander's Holdings Inc,R5_level_break,True,2021-09-29,2021-09-30,14.0,0.06,151174400.0,True,False,False
+2021,LHDX.US,Lucira Health Inc,R5_level_break,False,2022-12-30,2023-01-03,0.1111,0.6,143309754.32,True,False,False
+2021,AVCT.US,American Virtual Cloud Technologies Inc,R4_spike_reversal,True,2021-12-08,2021-12-09,15.45,28.2,141320971.1865,True,False,False
+2021,CNXA.US,Connexa Sports Technologies Inc. Common Stock,R4_spike_reversal,False,2023-09-18,2023-09-19,3.028,7.876,136655519.99999997,True,False,False
+2021,CDAK.US,Codiak BioSciences Inc,R4_spike_reversal,False,2023-05-22,2023-05-23,0.0091,0.02,125390251.80000001,True,False,False
+2021,HAACW.US,Health Assurance Acquisition Corp,R4_spike_reversal,False,2022-10-05,2022-10-06,0.011,0.0407,121275000.0,True,False,False
+2021,LGVN.US,Longeveron LLC,R4_spike_reversal,True,2021-11-23,2021-11-24,1722.0,4230.0,103693920.0,True,False,False
+2021,CFRX.US,ContraFect Corp,R5_level_break,False,2022-07-13,2022-07-14,227.6,38.432,100842393.6,True,False,False
+2021,AGFY.US,Agrify Corp,R4_spike_reversal,False,2022-10-11,2022-10-12,1521.0,2862.0,99480960.0,True,False,False
+2021,APRE.US,Aprea Therapeutics Inc,R4_spike_reversal,False,2023-02-10,2023-02-13,9.48,0.474,99116771.60000001,True,False,False
+2021,HIND.US,"Vyome Holdings, Inc.",R4_spike_reversal,False,2022-12-30,2023-01-03,39092.0,90828.0,98921281.87013206,True,False,False
+2021,VVOS.US,Vivos Therapeutics Inc,R5_level_break,False,2023-11-28,2023-11-29,4.39,41.0,95924942.5,True,False,False
+2021,GTT.US,GTT Communications Inc,R3_gap,True,2021-09-02,,0.35,0.0111,92188115.39,True,False,False
+2021,GDC.US,GD Culture Group Limited,R5_level_break,False,2023-04-28,2023-05-01,625.0,7750.0,91340550.0,True,False,False
+2022,BETR.US,Better Home & Finance Holding Company,R5_level_break,False,2023-08-23,2023-08-24,872.15,57.5,17114551807.5,True,True,True
+2022,BHIL.US,"Benson Hill, Inc. Common Stock",R4_spike_reversal,False,2025-01-29,2025-01-30,1.8,3.95,15040430300.0,True,True,True
+2022,BRDS.US,Bird Global,R5_level_break,False,2023-05-18,2023-05-19,70.0,2.4,12268076625.0,True,True,False
+2022,BURU.US,Nuburu Inc.,R4_spike_reversal,False,2024-12-11,2024-12-12,49.5008,99.8399,11875884392.257229,True,True,False
+2022,GLT.US,Glatfelter,R4_spike_reversal,False,2024-10-30,2024-10-31,24.57,1.81,6377228000.000001,True,True,False
+2022,BNED.US,Barnes & Noble Education Inc,R4_spike_reversal,False,2024-05-21,2024-05-22,53.3105,111.5572,6323559678.453603,True,True,False
+2022,BLUE.US,Bluebird bio Inc,R4_spike_reversal,False,2024-12-03,2024-12-04,7.17,14.726,5002866000.0,True,True,False
+2022,DSGR.US,Distribution Solutions Group Inc,R5_level_break,False,2023-08-31,2023-09-01,206.12,24.84,3130639194.7200003,True,False,False
+2022,EQC.US,Equity Commonwealth,R5_level_break,False,2024-12-06,2024-12-09,20.39,1.5,3124074150.0,True,False,False
+2022,YDKG.US,Yueda Digital Holding,R5_level_break,False,2024-08-05,2024-08-06,239.0,44.0,2063865120.0,True,False,False
+2022,DRCT.US,Direct Digital Holdings Inc,R5_level_break,False,2024-12-20,2024-12-23,121.0,1210.0,1971200000.0000002,True,False,False
+2022,FIXX_old.US,Homology Medicines Inc,R5_level_break,False,2024-03-19,2024-03-20,16.2036,0.9049,1651865541.84,True,False,False
+2022,BJDX.US,Bluejay Diagnostics Inc,R4_spike_reversal,False,2025-04-04,2025-04-07,56.48,120.0,1176511593.9672005,True,False,False
+2022,EMBK.US,Embark Technology Inc,R4_spike_reversal,True,2022-08-11,2022-08-12,11.58,21.4,1017429528.6000001,True,False,False
+2022,AMRS.US,Amyris Inc,R5_level_break,False,2023-08-09,2023-08-10,0.3424,0.0659,1003849974.33,True,False,False
+2022,ETAO.US,"Etao International Co., Ltd. Ordinary Shares",R4_spike_reversal,False,2024-05-31,2024-06-03,0.4,0.87,988400000.0,True,False,False
+2022,AMRK.US,"Gold.com, Inc.",R3_gap,False,2023-12-14,,28.381,28.2916,960735658.1085889,True,False,False
+2022,EDIT.US,Editas Medicine Inc,R4_spike_reversal,False,2025-02-18,2025-02-19,1.74,3.2,895280697.12,True,False,False
+2022,FGEN.US,FibroGen Inc,R5_level_break,False,2023-06-23,2023-06-26,401.25,67.75,858845700.0000001,True,False,False
+2022,KYNB.US,"Kyntra Bio, Inc.",R5_level_break,False,2023-06-23,2023-06-26,401.25,67.75,858845700.0000001,True,False,False
+2022,FLNA.US,"Filana Therapeutics, Inc.",R5_level_break,False,2024-11-22,2024-11-25,26.48,4.3,822382350.0,True,False,False
+2022,AVYA.US,Avaya Holdings Corp,R5_level_break,True,2023-02-15,2023-02-16,0.2753,0.021,783475000.0,True,False,False
+2022,ACRS.US,Aclaris Therapeutics Inc,R5_level_break,False,2023-11-10,2023-11-13,4.755,0.6449,698920782.5600001,True,False,False
+2022,BZFD.US,BuzzFeed Inc,R4_spike_reversal,True,2023-01-26,2023-01-27,8.36,15.48,673899500.0,True,False,False
+2022,RYM.US,"RYTHM, Inc.",R4_spike_reversal,True,2022-10-11,2022-10-12,1521.0,2862.0,641753400.0000001,True,False,False
+2022,MONDQ.US,Mondee Holdings Inc.,R5_level_break,False,2024-12-05,2024-12-06,0.1565,0.0231,598880000.0,True,False,False
+2022,ATRA.US,Atara Biotherapeutics Inc,R5_level_break,False,2023-11-08,2023-11-09,30.25,6.0,595741200.0,True,False,False
+2022,AUGO.US,Aura Minerals Inc. Common Shares,R3_gap,False,2023-06-29,,5.5553,5.4266,580439643.75,True,False,False
+2022,HLVX.US,Hillevax Inc,R5_level_break,False,2024-07-05,2024-07-08,14.06,1.64,576354952.31,True,False,False
+2022,ISUN.US,iSun Inc,R5_level_break,False,2024-04-25,2024-04-26,3.444,0.168,568054219.2,True,False,False
+2022,VBIO.US,Valion Bio Inc,R4_spike_reversal,False,2023-08-15,2023-08-16,6290.0,11390.0,534245399.9999998,True,False,False
+2022,GHLD.US,Guild Holdings Co,R3_gap,False,2023-12-14,,13.1349,13.9667,531610500.0,True,False,False
+2022,RGFC.US,"The Real Good Food Company, Inc.",R4_spike_reversal,False,2025-01-08,2025-01-10,0.25,0.04,530116519.1999999,True,False,False
+2022,SYM.US,Symbotic Inc,R4_spike_reversal,True,2022-06-07,2022-06-08,9.1,20.07,502588328.32,True,False,False
+2022,AUUD.US,Auddia Inc,R4_spike_reversal,False,2023-06-09,2023-06-12,20092.2598,56610.9844,473672176.10036856,True,False,False
+2022,LOCL.US,Local Bounti Corp,R4_spike_reversal,True,2023-03-16,2023-03-17,4.563,9.62,449108569.0,True,False,False
+2022,RLMD.US,Relmada Therapeutics Inc,R4_spike_reversal,False,2025-04-22,2025-04-23,0.378,0.69,440749251.18,True,False,False
+2022,CASA.US,Casa Systems Inc,R5_level_break,False,2024-04-04,2024-04-05,0.035,0.0068,432278000.00000006,True,False,False
+2022,GCTS.US,GCT Semiconductor Holding Inc,R4_spike_reversal,False,2024-03-26,2024-03-27,6.58,44.0,428662500.0,True,False,False
+2022,BAER.US,"Bridger Aerospace Group Holdings, Inc. Common Stock",R4_spike_reversal,True,2023-01-24,2023-01-25,10.19,22.08,423918750.0,True,False,False
+2022,DAIC.US,"CID HoldCo, Inc.",R3_gap,False,2023-12-04,,267.5,267.5,415074000.0,True,False,False
+2022,EXOD.US,"Exodus Movement, Inc.",R4_spike_reversal,False,2023-12-01,2023-12-04,2.31,4.55,403849088.0,True,False,False
+2022,LLFLQ.US,"LL Flooring Holdings, Inc.",R5_level_break,False,2024-08-12,2024-08-13,0.84,0.11,402050530.0,True,False,False
+2022,GLS.US,Gelesis Holdings Inc,R5_level_break,True,2023-04-10,2023-04-11,0.1586,0.028,373347931.0,True,False,False
+2022,DFLI.US,Dragonfly Energy Holdings Corp.,R4_spike_reversal,True,2022-10-04,2022-10-05,7653.6001,15508.7998,367522776.0,True,False,False
+2022,GRND.US,Grindr Inc,R4_spike_reversal,True,2022-11-17,2022-11-18,11.63,36.5,353970000.0,True,False,False
+2022,AIRJ.US,AirJoule Technologies Corporation,R4_spike_reversal,False,2024-03-08,2024-03-11,10.4,29.27,353265625.0,True,False,False
+2022,CXAI.US,CXApp Inc.,R4_spike_reversal,True,2023-04-13,2023-04-14,356.5,692.5,347418450.0,True,False,False
+2022,SOAR.US,"SOAR AI, Inc.",R4_spike_reversal,False,2023-11-28,2023-11-29,286.2122,710.7016,342236724.3702807,True,False,False
+2022,DNZ.US,D and Z Media Acquisition Corp,R5_level_break,True,2023-01-27,2023-01-30,10.16,1.41,330911126.01,True,False,False
+2022,DZSI.US,DZS Inc,R4_spike_reversal,False,2024-08-22,2024-08-23,0.2,0.41,322706280.0,True,False,False
+2022,FRBK.US,Republic First Bancorp Inc,R4_spike_reversal,False,2023-09-11,2023-09-12,0.1715,0.4,317719320.0,True,False,False
+2022,LYLT.US,Loyalty Ventures Inc,R4_spike_reversal,True,2023-03-17,2023-03-20,0.0859,0.218,314518890.0,True,False,False
+2022,AVTE.US,Aerovate Therapeutics Inc,R5_level_break,False,2024-06-14,2024-06-17,839.6522,56.2724,304533966.75,True,False,False
+2022,AMOD.US,"Alpha Modus Holdings, Inc",R4_spike_reversal,False,2025-02-12,2025-02-13,73.6,144.8,303747000.0,True,False,False
+2022,OTLK.US,OUTLOOK THERAPEUTICS INC,R5_level_break,False,2023-08-29,2023-08-30,28.2,5.37,291648000.0,True,False,False
+2022,SAFX.US,"XCF Global, Inc. Class A Common Stock",R3_gap,False,2024-10-29,,10.41,10.34,283762500.0,True,False,False
+2022,AJX.US,Great Ajax Corp,R4_spike_reversal,False,2024-11-26,2024-11-27,3.02,0.01,281743567.77000004,True,False,False
+2022,FREE.US,Whole Earth Brands Inc,R5_level_break,False,2024-08-07,2024-08-08,4.87,0.01,271563000.0,True,False,False
+2022,VTGN.US,VistaGen Therapeutics Inc,R5_level_break,True,2022-07-21,2022-07-22,32.1,4.497,256957220.4,True,False,False
+2022,DMTK.US,DermTech Inc,R5_level_break,False,2024-08-14,2024-08-15,0.05,0.007,246965672.70000002,True,False,False
+2022,MRNS.US,Marinus Pharmaceuticals Inc,R5_level_break,False,2024-04-12,2024-04-15,7.52,1.3,242935272.02,True,False,False
+2022,IRNT.US,Ironnet Inc,R5_level_break,False,2023-10-13,2023-10-16,0.127,0.0002,233638197.76000002,True,False,False
+2022,CERO_old.US,Concero Inc,R4_spike_reversal,False,2024-03-27,2024-03-28,1.63,3.07,230272125.0,True,False,False
+2022,AKTSQ.US,"Akoustis Technologies, Inc.",R5_level_break,False,2024-12-17,2024-12-18,0.037,0.007,227486792.16000003,True,False,False
+2022,DLA.US,"Delta Apparel, Inc.",R5_level_break,False,2024-07-01,2024-07-03,0.58,0.051,205323300.0,True,False,False
+2022,ALLK.US,Allakos Inc,R5_level_break,False,2025-01-24,2025-01-27,1.21,0.2363,202946640.0,True,False,False
+2022,OPTX.US,Syntec Optics Holdings Inc.,R4_spike_reversal,False,2024-12-16,2024-12-17,1.78,3.53,191858336.67,True,False,False
+2022,ADGM.US,"Adagio Medical Holdings, Inc Common Stock",R4_spike_reversal,False,2025-04-16,2025-04-17,27.696,53.4,188411430.0,True,False,False
+2022,MIMO.US,Airspan Networks Holdings Inc,R4_spike_reversal,False,2023-08-10,2023-08-11,0.1537,0.282,181180743.13,True,False,False
+2022,AGIL.US,AgileThought Inc,R4_spike_reversal,False,2023-08-29,2023-08-30,0.155,0.2837,174712917.6,True,False,False
+2022,MNTN_old.US,Everest Consolidator Acquisition Corporation,R4_spike_reversal,False,2025-01-15,2025-01-16,11.0,1.0,172327490.01,True,False,False
+2022,COSO.US,"CoastalSouth Bancshares, Inc.",R3_gap,True,2022-05-11,,16.4793,16.4793,150571560.0,True,False,False
+2022,BOXD.US,Boxed Inc,R4_spike_reversal,True,2023-03-22,2023-03-23,0.1799,0.3443,149838138.54000002,True,False,False
+2022,AXH.US,Industrial Human Capital Inc,R5_level_break,True,2022-11-16,2022-11-17,10.22,2.0,144037500.0,True,False,False
+2022,SVRN.US,"SVRN, Inc.",R5_level_break,True,2022-12-20,2022-12-21,147000.0,17300.0,142881000.0,True,False,False
+2022,MNPR.US,Monopar Therapeutics Inc,R5_level_break,False,2024-10-23,2024-10-24,4.63,32.66,142180799.99999997,True,False,False
+2022,CMCT.US,Creative Media & Community Trust Corporation,R5_level_break,False,2025-01-03,2025-01-06,425.0,4200.0,138377575.0,True,False,False
+2022,TSHA.US,Taysha Gene Therapies Inc,R4_spike_reversal,True,2022-10-24,2022-10-25,1.51,2.98,137801071.56,True,False,False
+2022,APLM.US,Apollomics Inc. Class A Ordinary Shares,R4_spike_reversal,True,2023-03-29,2023-03-30,1081.0,2940.0,134879237.5,True,False,False
+2022,LIAN.US,LianBio ADR,R5_level_break,False,2024-03-14,2024-03-15,4.99,0.3478,131731402.26,True,False,False
+2022,ENJY.US,Enjoy Technology Inc,R4_spike_reversal,True,2022-07-01,2022-07-05,0.1708,0.31,111101578.57000001,True,False,False
+2022,HGEN.US,Humanigen Inc,R5_level_break,False,2023-07-24,2023-07-25,0.1912,0.0361,110043237.55999999,True,False,False
+2022,HZN_old.US,Horizon Global Corp,R5_level_break,True,2023-02-07,2023-02-08,1.76,0.15,101506152.0,True,False,False
+2022,LHDX.US,Lucira Health Inc,R5_level_break,True,2022-12-30,2023-01-03,0.1111,0.6,98394973.86,True,False,False
+2022,MTEMQ.US,MTEMQ,R4_spike_reversal,False,2024-11-13,2024-11-14,0.3221,0.61,95718559.5,True,False,False
+2023,EXAS.US,EXACT Sciences Corporation,R3_gap,False,2025-11-19,,86.18,103.3663,11298808569.999998,True,True,False
+2023,BLUE.US,Bluebird bio Inc,R4_spike_reversal,False,2024-12-03,2024-12-04,7.17,14.726,6836895000.0,True,True,False
+2023,DSGR.US,Distribution Solutions Group Inc,R5_level_break,True,2023-08-31,2023-09-01,206.12,24.84,6551368458.24,True,True,False
+2023,LNW.US,Light & Wonder Inc,R3_gap,False,2025-12-04,,99.0,113.3,5727550000.0,True,True,False
+2023,BNED.US,Barnes & Noble Education Inc,R4_spike_reversal,False,2024-05-21,2024-05-22,53.3105,111.5572,3765163030.5376506,True,False,False
+2023,GLT.US,Glatfelter,R4_spike_reversal,False,2024-10-30,2024-10-31,24.57,1.81,2634093280.0,True,False,False
+2023,GWH.US,ESS Tech Inc,R4_spike_reversal,False,2025-10-10,2025-10-13,4.16,9.05,2450452207.5,True,False,False
+2023,EQC.US,Equity Commonwealth,R5_level_break,False,2024-12-06,2024-12-09,20.39,1.5,2303463120.0,True,False,False
+2023,LAZR_old.US,Luminar Technologies,R4_spike_reversal,False,2025-12-18,2025-12-19,0.22,0.6044,2144715300.0,True,False,False
+2023,LAZRQ.US,Luminar Technologies Inc. Class A,R4_spike_reversal,False,2025-12-18,2025-12-19,0.22,0.604,2144715300.0,True,False,False
+2023,AMLX.US,Amylyx Pharmaceuticals Inc,R5_level_break,True,2024-03-07,2024-03-08,18.97,3.36,1857834620.8,True,False,False
+2023,FGEN.US,FibroGen Inc,R5_level_break,True,2023-06-23,2023-06-26,401.25,67.75,1602123840.0,True,False,False
+2023,KYNB.US,"Kyntra Bio, Inc.",R5_level_break,True,2023-06-23,2023-06-26,401.25,67.75,1602123840.0,True,False,False
+2023,ELME.US,Elme Communities,R5_level_break,False,2026-01-07,2026-01-08,17.33,2.77,1510192270.0,True,False,False
+2023,QTI.US,"QT Imaging Holdings, Inc. Common Stock",R5_level_break,False,2025-10-24,2025-10-27,31.35,6.19,1474971936.9,True,False,False
+2023,MBIO.US,Mustang Bio Inc,R5_level_break,False,2024-06-14,2024-06-17,6.5,37.5,1461847272.0,True,False,False
+2023,TVRD.US,"Tvardi Therapeutics, Inc.",R5_level_break,False,2025-10-10,2025-10-13,41.6,6.69,1414557950.3999999,True,False,False
+2023,YDKG.US,Yueda Digital Holding,R5_level_break,False,2024-08-05,2024-08-06,239.0,44.0,1376067159.0,True,False,False
+2023,OKUR.US,"OnKure Therapeutics, Inc.",R5_level_break,True,2023-12-13,2023-12-14,77.5,13.4,1363288417.4,True,False,False
+2023,CTOR.US,"Citius Oncology, Inc.",R5_level_break,False,2024-08-12,2024-08-13,40.5,3.2,938565600.0,True,False,False
+2023,FLNA.US,"Filana Therapeutics, Inc.",R5_level_break,False,2024-11-22,2024-11-25,26.48,4.3,933490440.0,True,False,False
+2023,MODV.US,ModivCare Inc,R4_spike_reversal,False,2025-08-21,2025-08-22,0.56,1.07,890303773.2,True,False,False
+2023,AMRK_old.US,Amark Preci,R5_level_break,False,2025-11-28,2025-12-01,28.71,3405.0,885391279.9999999,True,False,False
+2023,AMRK.US,"Gold.com, Inc.",R3_gap,True,2023-12-14,,28.381,28.2916,885391279.9999999,True,False,False
+2023,MONDQ.US,Mondee Holdings Inc.,R5_level_break,False,2024-12-05,2024-12-06,0.1565,0.0231,851454756.0,True,False,False
+2023,BASE.US,Couchbase Inc,R2b_after_delisting,False,2025-10-03,,23.72,23.87,687928320.0,True,False,False
+2023,GHLD.US,Guild Holdings Co,R3_gap,True,2023-12-14,,13.1349,13.9667,610358280.0,True,False,False
+2023,PROK.US,ProKidney Corp.,R5_level_break,False,2025-07-07,2025-07-08,0.6065,3.73,580939780.64,True,False,False
+2023,ACRS.US,Aclaris Therapeutics Inc,R5_level_break,True,2023-11-10,2023-11-13,4.755,0.6449,579751962.1600001,True,False,False
+2023,EDIT.US,Editas Medicine Inc,R4_spike_reversal,False,2025-02-18,2025-02-19,1.74,3.2,560304947.52,True,False,False
+2023,HLVX.US,Hillevax Inc,R5_level_break,False,2024-07-05,2024-07-08,14.06,1.64,527184518.0,True,False,False
+2023,AVTE.US,Aerovate Therapeutics Inc,R5_level_break,False,2024-06-14,2024-06-17,839.6522,56.2724,513180020.88,True,False,False
+2023,GCTS.US,GCT Semiconductor Holding Inc,R4_spike_reversal,True,2024-03-26,2024-03-27,6.58,44.0,453467834.12,True,False,False
+2023,CMBM.US,Cambium Networks Corp,R4_spike_reversal,False,2026-04-13,2026-04-14,0.0788,0.15,424302708.92,True,False,False
+2023,APLM.US,Apollomics Inc. Class A Ordinary Shares,R4_spike_reversal,False,2024-11-15,2024-11-18,9.6,19.4,402732511.99999994,True,False,False
+2023,ESLA.US,Estrella Immunopharma Inc.,R4_spike_reversal,True,2023-08-31,2023-09-01,7.3,21.25,376301170.08,True,False,False
+2023,AIRJ.US,AirJoule Technologies Corporation,R4_spike_reversal,True,2024-03-08,2024-03-11,10.4,29.27,370515625.0,True,False,False
+2023,MRNS.US,Marinus Pharmaceuticals Inc,R5_level_break,True,2024-04-12,2024-04-15,7.52,1.3,355560650.9,True,False,False
+2023,EVTV.US,Envirotech Vehicles Inc,R5_level_break,False,2026-01-09,2026-01-12,0.4631,2.51,351493459.2,True,False,False
+2023,LIMN.US,"Liminatus Pharma, Inc. Class A Common Stock",R4_spike_reversal,False,2025-06-04,2025-06-05,635.5,1230.0,351168149.99999994,True,False,False
+2023,AMOD.US,"Alpha Modus Holdings, Inc",R4_spike_reversal,False,2025-02-12,2025-02-13,73.6,144.8,307500000.0,True,False,False
+2023,PRLD.US,Prelude Therapeutics Inc,R4_spike_reversal,False,2025-10-31,2025-11-03,1.59,3.98,306020464.94,True,False,False
+2023,ASRT.US,Assertio Therapeutics Inc,R5_level_break,True,2023-12-14,2023-12-15,16.65,1.0395,301226189.99999994,True,False,False
+2023,RGFC.US,"The Real Good Food Company, Inc.",R4_spike_reversal,False,2025-01-08,2025-01-10,0.25,0.04,292062681.71999997,True,False,False
+2023,FLYX.US,"flyExclusive, Inc.",R4_spike_reversal,False,2026-01-07,2026-01-08,3.14,7.23,287156250.0,True,False,False
+2023,ATRA.US,Atara Biotherapeutics Inc,R5_level_break,True,2023-11-08,2023-11-09,30.25,6.0,276392900.0,True,False,False
+2023,ALLK.US,Allakos Inc,R5_level_break,False,2025-01-24,2025-01-27,1.21,0.2363,268957000.0,True,False,False
+2023,OPTX.US,Syntec Optics Holdings Inc.,R4_spike_reversal,False,2024-12-16,2024-12-17,1.78,3.53,260179173.5,True,False,False
+2023,FUSE.US,Fusemachines Inc. Common stock,R5_level_break,False,2025-10-21,2025-10-22,19.24,3.4,247149375.0,True,False,False
+2023,LIAN.US,LianBio ADR,R5_level_break,True,2024-03-14,2024-03-15,4.99,0.3478,240668950.07999998,True,False,False
+2023,OTLK.US,OUTLOOK THERAPEUTICS INC,R5_level_break,True,2023-08-29,2023-08-30,28.2,5.37,238781550.0,True,False,False
+2023,SOAR.US,"SOAR AI, Inc.",R4_spike_reversal,True,2023-11-28,2023-11-29,286.2122,710.7016,235294229.8828705,True,False,False
+2023,XBP.US,XBP Europe Holdings Inc,R4_spike_reversal,False,2025-07-29,2025-07-30,9.0,16.3,233506702.8,True,False,False
+2023,CRML.US,Critical Metals Corp. Ordinary Shares,R4_spike_reversal,True,2024-02-26,2024-02-27,10.2,22.5,228591300.0,True,False,False
+2023,SAFX.US,"XCF Global, Inc. Class A Common Stock",R3_gap,False,2024-10-29,,10.41,10.34,228038058.29999998,True,False,False
+2023,MNTN_old.US,Everest Consolidator Acquisition Corporation,R4_spike_reversal,False,2025-01-15,2025-01-16,11.0,1.0,226621875.0,True,False,False
+2023,MOBX.US,Mobix Labs Inc,R5_level_break,False,2026-03-02,2026-03-03,12.39,78.4,220045030.45,True,False,False
+2023,ADGM.US,"Adagio Medical Holdings, Inc Common Stock",R4_spike_reversal,False,2025-04-16,2025-04-17,27.696,53.4,201448656.74999997,True,False,False
+2023,ETAO.US,"Etao International Co., Ltd. Ordinary Shares",R4_spike_reversal,False,2024-05-31,2024-06-03,0.4,0.87,194431440.00000003,True,False,False
+2023,DZSI.US,DZS Inc,R4_spike_reversal,False,2024-08-22,2024-08-23,0.2,0.41,190978000.0,True,False,False
+2023,BHIL.US,"Benson Hill, Inc. Common Stock",R4_spike_reversal,False,2025-01-29,2025-01-30,1.8,3.95,190659014.70000002,True,False,False
+2023,NUWE.US,Nuwellis Inc,R4_spike_reversal,False,2024-11-01,2024-11-04,17992.8,37176.3,187301832.6071691,True,False,False
+2023,BIRD.US,"Smartbird, Inc.",R5_level_break,False,2026-04-14,2026-04-15,2.1775,14.8577,185944550.97749498,True,False,False
+2023,ECDA.US,ECD Automotive Design Inc,R5_level_break,False,2026-01-15,2026-01-16,0.241,0.016,173388410.0,True,False,False
+2023,AKTSQ.US,"Akoustis Technologies, Inc.",R5_level_break,False,2024-12-17,2024-12-18,0.037,0.007,162676138.95000002,True,False,False
+2023,KTRA.US,Kintara Therapeutics Inc,R4_spike_reversal,False,2024-10-11,2024-10-14,6.223,0.1979,159288850.0,True,False,False
+2023,MSAI.US,"MultiSensor AI Holdings, Inc.",R4_spike_reversal,False,2025-10-22,2025-10-23,26.76,54.0,159078500.0,True,False,False
+2023,GRML.US,Greenland Mines Ltd,R3_gap,True,2023-12-22,,535.0,538.5,153565020.0,True,False,False
+2023,AJX.US,Great Ajax Corp,R4_spike_reversal,False,2024-11-26,2024-11-27,3.02,0.01,149883530.16,True,False,False
+2023,EONR.US,EON Resources Inc.,R4_spike_reversal,True,2023-11-27,2023-11-28,1.73,3.64,122477062.5,True,False,False
+2023,PSQH.US,PSQ Holdings Inc.,R4_spike_reversal,True,2023-07-19,2023-07-20,208.35,447.0,116591127.70500001,True,False,False
+2023,CASA.US,Casa Systems Inc,R5_level_break,True,2024-04-04,2024-04-05,0.035,0.0068,114495000.0,True,False,False
+2023,IPX.US,IperionX Limited American Depositary Share,R4_spike_reversal,True,2023-06-12,2023-06-13,6.635,13.21,109250668.80000001,True,False,False
+2023,GOSS.US,Gossamer Bio Inc,R5_level_break,False,2026-02-20,2026-02-23,170.4,33.864,109101595.2,True,False,False
+2023,CMCT.US,Creative Media & Community Trust Corporation,R5_level_break,False,2025-01-03,2025-01-06,425.0,4200.0,105817600.00000001,True,False,False
+2023,FREE.US,Whole Earth Brands Inc,R5_level_break,False,2024-08-07,2024-08-08,4.87,0.01,99554589.6,True,False,False
+2024,EXAS.US,EXACT Sciences Corporation,R3_gap,False,2025-11-19,,86.18,103.3663,10691546400.0,True,True,False
+2024,LNW.US,Light & Wonder Inc,R3_gap,False,2025-12-04,,99.0,113.3,8211920000.0,True,True,False
+2024,CENN.US,Cenntro Electric Group Ltd,R5_level_break,False,2026-11-02,2026-11-03,1.985,0.2977,2626611885.5999994,True,False,False
+2024,EQC.US,Equity Commonwealth,R5_level_break,True,2024-12-06,2024-12-09,20.39,1.5,2022040799.9999998,True,False,False
+2024,DGLY.US,Digital Ally Inc,R5_level_break,False,2025-05-06,2025-05-07,156.0,14.7,1772868420.0000002,True,False,False
+2024,GETY.US,Getty Images Holdings Inc.,R4_spike_reversal,False,2026-11-23,2026-11-24,0.0035,0.008,1514301692.0,True,False,False
+2024,NMRA.US,"Neumora Therapeutics, Inc.",R5_level_break,True,2024-12-31,2025-01-02,10.6,1.97,1443764700.0,True,False,False
+2024,ELME.US,Elme Communities,R5_level_break,False,2026-01-07,2026-01-08,17.33,2.77,1330062600.0,True,False,False
+2024,SRTM.US,Stratum Holdings Corp.,R4_spike_reversal,False,2025-07-02,2025-07-03,34560.0,64800.0,1193940000.0000005,True,False,False
+2024,BASE.US,Couchbase Inc,R2b_after_delisting,False,2025-10-03,,23.72,23.87,1138804500.0,True,False,False
+2024,YDKG.US,Yueda Digital Holding,R5_level_break,True,2024-08-05,2024-08-06,239.0,44.0,1109754367.9999998,True,False,False
+2024,CTOR.US,"Citius Oncology, Inc.",R5_level_break,True,2024-08-12,2024-08-13,40.5,3.2,996027400.0,True,False,False
+2024,AMRK_old.US,Amark Preci,R5_level_break,False,2025-11-28,2025-12-01,28.71,3405.0,964224445.0,True,False,False
+2024,FLNA.US,"Filana Therapeutics, Inc.",R5_level_break,True,2024-11-22,2024-11-25,26.48,4.3,928793800.0,True,False,False
+2024,GLT.US,Glatfelter,R4_spike_reversal,True,2024-10-30,2024-10-31,24.57,1.81,837628220.0000001,True,False,False
+2024,EYPT.US,"EyePoint, Inc",R5_level_break,False,2026-10-16,2026-10-19,2.99,0.44,684710400.0,True,False,False
+2024,NCLX.US,Northann Corp.,R5_level_break,False,2025-06-05,2025-06-06,86.4,16.64,615744000.0,True,False,False
+2024,ATCH.US,"AtlasClear Holdings, Inc.",R4_spike_reversal,True,2025-02-21,2025-02-24,2.35,5.56,613971510.5999999,True,False,False
+2024,LAZR_old.US,Luminar Technologies,R4_spike_reversal,False,2025-12-18,2025-12-19,0.22,0.6044,602428050.0,True,False,False
+2024,LAZRQ.US,Luminar Technologies Inc. Class A,R4_spike_reversal,False,2025-12-18,2025-12-19,0.22,0.604,572373900.0,True,False,False
+2024,HLVX.US,Hillevax Inc,R5_level_break,True,2024-07-05,2024-07-08,14.06,1.64,535899962.4,True,False,False
+2024,AVTE.US,Aerovate Therapeutics Inc,R5_level_break,True,2024-06-14,2024-06-17,839.6522,56.2724,526895916.3,True,False,False
+2024,INV.US,"Innventure, Inc.",R5_level_break,False,2026-12-02,2026-12-03,0.0509,0.275,467094611.96,True,False,False
+2024,EDIT.US,Editas Medicine Inc,R4_spike_reversal,True,2025-02-18,2025-02-19,1.74,3.2,395780947.93,True,False,False
+2024,APLT.US,Applied Therapeutics Inc,R4_spike_reversal,False,2025-09-25,2025-09-26,0.5602,1.24,372358480.0,True,False,False
+2024,MODV.US,ModivCare Inc,R4_spike_reversal,False,2025-08-21,2025-08-22,0.56,1.07,332662770.78999996,True,False,False
+2024,EVTV.US,Envirotech Vehicles Inc,R5_level_break,False,2026-01-09,2026-01-12,0.4631,2.51,323831817.5,True,False,False
+2024,GMGI.US,Golden Matrix Group Inc,R5_level_break,False,2026-02-20,2026-02-23,6.6552,73.44,299675939.2799999,True,False,False
+2024,PRLD.US,Prelude Therapeutics Inc,R4_spike_reversal,False,2025-10-31,2025-11-03,1.59,3.98,227546086.04,True,False,False
+2024,MNTN_old.US,Everest Consolidator Acquisition Corporation,R4_spike_reversal,True,2025-01-15,2025-01-16,11.0,1.0,224600490.0,True,False,False
+2024,FREE.US,Whole Earth Brands Inc,R5_level_break,True,2024-08-07,2024-08-08,4.87,0.01,206553715.76000002,True,False,False
+2024,CETX.US,Cemtrex Inc,R4_spike_reversal,False,2025-12-05,2025-12-08,30.7,70.5,180268183.4357672,True,False,False
+2024,MONDQ.US,Mondee Holdings Inc.,R5_level_break,True,2024-12-05,2024-12-06,0.1565,0.0231,169097788.38,True,False,False
+2024,ABOS.US,Acumen Pharmaceuticals Inc,R5_level_break,False,2026-10-29,2026-10-30,2.29,0.21,156520980.0,True,False,False
+2024,ATEK-UN.US,Athena Technology Acquisition Corp. II,R5_level_break,True,2024-12-11,2024-12-12,11.5,1.0,149209683.6,True,False,False
+2024,VTGN.US,VistaGen Therapeutics Inc,R5_level_break,False,2025-12-16,2025-12-17,4.36,0.86,141944450.55,True,False,False
+2024,RZLT.US,Rezolute Inc,R5_level_break,False,2025-12-10,2025-12-11,10.94,1.4,137773440.0,True,False,False
+2024,DBGI.US,"Digital Brands Group, Inc. Common Stock",R4_spike_reversal,False,2026-09-09,2026-09-10,3.75,6.79,125698680.0,True,False,False
+2024,PROK.US,ProKidney Corp.,R5_level_break,False,2025-07-07,2025-07-08,0.6065,3.73,123652916.55499999,True,False,False
+2024,KPTI.US,Karyopharm Therapeutics Inc,R5_level_break,False,2026-10-30,2026-11-02,0.662,0.112,117647624.85000001,True,False,False
+2024,GLYC.US,GlycoMimetics Inc,R5_level_break,True,2024-05-03,2024-05-06,1.83,0.3155,114016437.0,True,False,False
+2024,CBIO.US,"Crescent Biopharma, Inc.",R5_level_break,True,2024-05-03,2024-05-06,183.0,32.0,114016320.0,True,False,False
+2024,GRML.US,Greenland Mines Ltd,R4_spike_reversal,True,2024-06-25,2024-06-26,82.5,181.0,111964960.0,True,False,False
+2024,RLMD.US,Relmada Therapeutics Inc,R4_spike_reversal,True,2025-04-22,2025-04-23,0.378,0.69,109560360.0,True,False,False
+2024,OPTX.US,Syntec Optics Holdings Inc.,R4_spike_reversal,True,2024-12-16,2024-12-17,1.78,3.53,106824432.42,True,False,False
+2024,FUSE.US,Fusemachines Inc. Common stock,R5_level_break,False,2025-10-21,2025-10-22,19.24,3.4,106007538.18,True,False,False
+2025,EXAS.US,EXACT Sciences Corporation,R3_gap,True,2025-11-19,,86.18,103.3663,8406751080.0,True,True,False
+2025,LNW.US,Light & Wonder Inc,R3_gap,True,2025-12-04,,99.0,113.3,7684200000.0,True,True,False
+2025,ELME.US,Elme Communities,R5_level_break,True,2026-01-07,2026-01-08,17.33,2.77,1368914400.0,True,False,False
+2025,NCLX.US,Northann Corp.,R5_level_break,True,2025-06-05,2025-06-06,86.4,16.64,1288539648.0,True,False,False
+2025,BASE.US,Couchbase Inc,R2b_after_delisting,True,2025-10-03,,23.72,23.87,905108400.0,True,False,False
+2025,GETY.US,Getty Images Holdings Inc.,R4_spike_reversal,False,2026-11-23,2026-11-24,0.0035,0.008,791531070.43,True,False,False
+2025,AMRK.US,"Gold.com, Inc.",R2b_after_delisting,True,2025-12-01,,29.4667,33.625,584657931.36,True,False,False
+2025,AMRK_old.US,Amark Preci,R5_level_break,True,2025-11-28,2025-12-01,28.71,3405.0,583821504.0,True,False,False
+2025,SION.US,"Sionna Therapeutics, Inc. Common Stock",R5_level_break,False,2026-08-07,2026-08-10,51.04,4.5,530816459.82,True,False,False
+2025,EYPT.US,"EyePoint, Inc",R5_level_break,False,2026-10-16,2026-10-19,2.99,0.44,383952360.0,True,False,False
+2025,PAVS.US,Paranovus Entertainment Technology Ltd.,R5_level_break,True,2025-11-28,2025-12-01,126000.0,9360.0,334154520.0,True,False,False
+2025,ONFO.US,Onfolio Holdings Inc,R4_spike_reversal,False,2026-11-12,2026-11-13,0.3384,0.7745,274315632.5,True,False,False
+2025,RZLT.US,Rezolute Inc,R5_level_break,True,2025-12-10,2025-12-11,10.94,1.4,262974399.99999997,True,False,False
+2025,ATYR.US,"aTyr Pharma, Inc.",R5_level_break,True,2025-09-12,2025-09-15,241.2,40.6,257686641.60000002,True,False,False
+2025,AMCI.US,AMC Robotics Corporation,R4_spike_reversal,True,2025-12-15,2025-12-16,7.27,14.65,245879687.94,True,False,False
+2025,GMGI.US,Golden Matrix Group Inc,R5_level_break,True,2026-02-20,2026-02-23,6.6552,73.44,242864400.95999995,True,False,False
+2025,GOSS.US,Gossamer Bio Inc,R5_level_break,True,2026-02-20,2026-02-23,170.4,33.864,230752559.99999997,True,False,False
+2025,MEDS.US,"DataMEDS AI, Inc.",R4_spike_reversal,False,2026-05-15,2026-05-18,4.175,8.7,225438479.0,True,False,False
+2025,INV.US,"Innventure, Inc.",R5_level_break,False,2026-12-02,2026-12-03,0.0509,0.275,187308046.8,True,False,False
+2025,FUSE.US,Fusemachines Inc. Common stock,R5_level_break,True,2025-10-21,2025-10-22,19.24,3.4,131137901.16000001,True,False,False
+2025,LAZR_old.US,Luminar Technologies,R4_spike_reversal,True,2025-12-18,2025-12-19,0.22,0.6044,122793550.0,True,False,False
+2025,LAZRQ.US,Luminar Technologies Inc. Class A,R4_spike_reversal,True,2025-12-18,2025-12-19,0.22,0.604,122793550.0,True,False,False
+2025,SHFS.US,SHF Holdings Inc,R4_spike_reversal,False,2026-10-21,2026-10-22,0.1542,0.3429,121590574.56,True,False,False
+2025,DAIC.US,"CID HoldCo, Inc.",R4_spike_reversal,True,2025-06-20,2025-06-23,426.25,912.5,112010307.5,True,False,False
+2026,SUJA.US,"Suja Life, Inc. Class A Common Stock",R5_level_break,True,2026-05-06,2026-05-07,614.25,17.85,14043819523.5,True,True,False
+2026,SION.US,"Sionna Therapeutics, Inc. Common Stock",R5_level_break,True,2026-08-07,2026-08-10,51.04,4.5,1546535708.1000001,True,False,False
+2026,EYPT.US,"EyePoint, Inc",R5_level_break,True,2026-10-16,2026-10-19,2.99,0.44,966913200.0,True,False,False
+2026,TENX.US,Tenax Therapeutics Inc,R5_level_break,True,2026-08-07,2026-08-10,13.44,1.375,514138068.84,True,False,False
+2026,INV.US,"Innventure, Inc.",R5_level_break,True,2026-12-02,2026-12-03,0.0509,0.275,354280566.78,True,False,False
+2026,GDC.US,GD Culture Group Limited,R5_level_break,True,2026-05-06,2026-05-07,310.0,37.75,259148000.0,True,False,False
+2026,ABOS.US,Acumen Pharmaceuticals Inc,R5_level_break,True,2026-10-29,2026-10-30,2.29,0.21,144742788.04000002,True,False,False

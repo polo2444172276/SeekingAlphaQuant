@@ -1,0 +1,85 @@
+variant,why,test,removed,period,cost,excess_cagr,t_annual,ir,hit_rate,full_excess_cagr
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,MAIN 2012-latest,gross,0.01024,0.01544,0.1583,0.4286,0.02548
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,2012-2018,gross,0.01497,1.232,0.6363,0.5714,0.01997
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,2019-latest,gross,0.005871,-0.8263,0.07212,0.2857,0.03063
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,MAIN 2012-latest,net,0.009067,-0.08392,0.1399,0.4286,0.02447
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,2012-2018,net,0.0143,1.178,0.6086,0.5714,0.01932
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,2019-latest,net,0.004227,-0.9118,0.05337,0.2857,0.02927
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,MAIN 2012-latest,gross,-0.02929,-2.192,-0.4151,0.2857,0.02548
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2012-2018,gross,-0.0001045,-0.04044,-0.01824,0.5714,0.01997
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2019-latest,gross,-0.05572,-2.803,-0.5918,0,0.03063
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,MAIN 2012-latest,net,-0.03027,-2.235,-0.4277,0.2857,0.02447
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2012-2018,net,-0.0008285,-0.1054,-0.04438,0.5714,0.01932
+U3/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2019-latest,net,-0.05694,-2.835,-0.6032,0,0.02927
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,MAIN 2012-latest,gross,-0.0102,-1.236,-0.1624,0.3571,-0.001541
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,2012-2018,gross,0.01505,1.323,0.6149,0.5714,0.01862
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,2019-latest,gross,-0.03317,-2.054,-0.3827,0.1429,-0.01995
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,MAIN 2012-latest,net,-0.01118,-1.283,-0.1765,0.3571,-0.002549
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,2012-2018,net,0.01434,1.267,0.5856,0.5714,0.01791
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,2019-latest,net,-0.03437,-2.088,-0.3953,0.1429,-0.02122
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,MAIN 2012-latest,gross,-0.02648,-2.043,-0.3828,0.2857,-0.001541
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2012-2018,gross,0.001589,0.1118,0.04293,0.5714,0.01862
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2019-latest,gross,-0.05194,-2.628,-0.5621,0,-0.01995
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,MAIN 2012-latest,net,-0.02748,-2.087,-0.3959,0.2857,-0.002549
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2012-2018,net,0.0008477,0.04626,0.01618,0.5714,0.01791
+U3/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2019-latest,net,-0.05317,-2.66,-0.5739,0,-0.02122
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,MAIN 2012-latest,gross,0.009927,0.02643,0.1586,0.4286,0.02455
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,2012-2018,gross,0.01466,1.267,0.6608,0.5714,0.01956
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,2019-latest,gross,0.005545,-0.8492,0.07078,0.2857,0.0292
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,MAIN 2012-latest,net,0.008764,-0.07754,0.1398,0.3571,0.02353
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,2012-2018,net,0.014,1.21,0.631,0.5714,0.0189
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-one-out (largest contributor),AAPL,2019-latest,net,0.003927,-0.9385,0.05178,0.1429,0.02785
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,MAIN 2012-latest,gross,-0.02667,-2.188,-0.3879,0.2857,0.02455
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2012-2018,gross,0.0002567,-0.006257,-0.003773,0.5714,0.01956
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2019-latest,gross,-0.05112,-2.832,-0.5563,0,0.0292
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,MAIN 2012-latest,net,-0.02766,-2.234,-0.4009,0.2857,0.02353
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2012-2018,net,-0.00047,-0.07519,-0.03062,0.5714,0.0189
+U2/gc/S3_q7_v0.5/cw/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2019-latest,net,-0.05234,-2.866,-0.5682,0,0.02785
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,MAIN 2012-latest,gross,-0.008359,-1.197,-0.1367,0.4286,0.0001145
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,2012-2018,gross,0.01507,1.407,0.6431,0.5714,0.01841
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,2019-latest,gross,-0.02969,-2.061,-0.3503,0.2857,-0.01662
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,MAIN 2012-latest,net,-0.009336,-1.248,-0.1513,0.4286,-0.0008971
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,2012-2018,net,0.01435,1.348,0.6125,0.5714,0.0177
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-one-out (largest contributor),GOOGL,2019-latest,net,-0.0309,-2.098,-0.3634,0.2857,-0.0179
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,MAIN 2012-latest,gross,-0.02444,-2.062,-0.3608,0.2857,0.0001145
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2012-2018,gross,0.001592,0.1209,0.04543,0.5714,0.01841
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2019-latest,gross,-0.04809,-2.68,-0.5311,0,-0.01662
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,MAIN 2012-latest,net,-0.02545,-2.109,-0.3743,0.2857,-0.0008971
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2012-2018,net,0.000849,0.05117,0.01805,0.5714,0.0177
+U2/gc/S3_q7_v0.5/cw5/1,natural (pre-registered),leave-five-out (extra diagnostic),AAPL GOOGL META MSFT V,2019-latest,net,-0.04933,-2.715,-0.5432,0,-0.0179
+U1/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,MAIN 2012-latest,gross,0.009437,0.1603,0.2816,0.5,0.01872
+U1/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2012-2018,gross,0.01055,1.358,0.4905,0.7143,0.01183
+U1/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2019-latest,gross,0.008399,-0.4993,0.1923,0.2857,0.02516
+U1/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,MAIN 2012-latest,net,0.00892,0.1055,0.2647,0.5,0.01818
+U1/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2012-2018,net,0.01012,1.297,0.4715,0.7143,0.01139
+U1/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2019-latest,net,0.007804,-0.5326,0.1763,0.2857,0.02451
+U1/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,MAIN 2012-latest,gross,-0.01659,-2.077,-0.3488,0.2857,0.01872
+U1/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2012-2018,gross,-0.004573,-0.5516,-0.2086,0.4286,0.01183
+U1/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2019-latest,gross,-0.02764,-2.217,-0.4404,0.1429,0.02516
+U1/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,MAIN 2012-latest,net,-0.01702,-2.11,-0.3568,0.2857,0.01818
+U1/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2012-2018,net,-0.004953,-0.5921,-0.2236,0.4286,0.01139
+U1/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2019-latest,net,-0.02811,-2.238,-0.4471,0.1429,0.02451
+U2/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,MAIN 2012-latest,gross,0.009797,0.1815,0.2869,0.5,0.01918
+U2/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2012-2018,gross,0.01061,1.323,0.4798,0.7143,0.01191
+U2/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2019-latest,gross,0.00904,-0.4629,0.2046,0.2857,0.02597
+U2/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,MAIN 2012-latest,net,0.009279,0.1278,0.2702,0.5,0.01863
+U2/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2012-2018,net,0.01018,1.264,0.4612,0.7143,0.01147
+U2/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2019-latest,net,0.008442,-0.4953,0.1888,0.2857,0.02532
+U2/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,MAIN 2012-latest,gross,-0.01655,-2.045,-0.3468,0.2857,0.01918
+U2/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2012-2018,gross,-0.004772,-0.5541,-0.2167,0.4286,0.01191
+U2/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2019-latest,gross,-0.02738,-2.163,-0.4347,0.1429,0.02597
+U2/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,MAIN 2012-latest,net,-0.01698,-2.077,-0.3548,0.2857,0.01863
+U2/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2012-2018,net,-0.005152,-0.5932,-0.2316,0.4286,0.01147
+U2/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2019-latest,net,-0.02785,-2.184,-0.4414,0.1429,0.02532
+U3/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,MAIN 2012-latest,gross,0.01056,0.2172,0.2898,0.5714,0.02028
+U3/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2012-2018,gross,0.01077,1.248,0.445,0.7143,0.01213
+U3/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2019-latest,gross,0.01037,-0.3897,0.223,0.4286,0.0279
+U3/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,MAIN 2012-latest,net,0.01003,0.1656,0.2739,0.5714,0.01972
+U3/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2012-2018,net,0.01033,1.193,0.4276,0.7143,0.01168
+U3/gc/S5/cw/1,best by result (post hoc),leave-one-out (largest contributor),NVDA,2019-latest,net,0.009755,-0.4207,0.2077,0.4286,0.02724
+U3/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,MAIN 2012-latest,gross,-0.01703,-1.989,-0.3511,0.3571,0.02028
+U3/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2012-2018,gross,-0.005522,-0.5812,-0.2417,0.4286,0.01213
+U3/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2019-latest,gross,-0.02761,-2.056,-0.432,0.2857,0.0279
+U3/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,MAIN 2012-latest,net,-0.01747,-2.019,-0.3592,0.3571,0.01972
+U3/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2012-2018,net,-0.005908,-0.6175,-0.2563,0.4286,0.01168
+U3/gc/S5/cw/1,best by result (post hoc),leave-five-out (extra diagnostic),AAPL AMZN GOOGL MSFT NVDA,2019-latest,net,-0.0281,-2.076,-0.4389,0.2857,0.02724

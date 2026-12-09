@@ -1,0 +1,9 @@
+rule,stock_years,names,stock_years_ge_floor,names_ge_floor,examples,note
+R1a scorer flag fund/trust/MLP/shell,4276,875,3661,773,BLW EPD ET MPLX CEQP LHC_old DUC CQP MORE_old NTRS ARES MCEP,
+R1b name/industry fund or trust,84,6,70,5,FSCO NXDT LEO CXE CMU,
+R2a delisted before rebalance but priced (ticker reuse),0,0,0,0,,
+R6 market cap inconsistent with price history and volume,778,471,471,305,BGC_old STI_old GRAM_old HTZ_old GPOR_old MR TDW HPR ANGI BWLA CBS LAZR_old,80 of them ranked in the top 500 by (wrong) market cap
+R2b_after_delisting (series ends at last valid price),3,3,3,3,BASE AMRK MLND,within 1-year windows; 6 hits within 3-year windows
+R3_gap (series ends at last valid price),62,45,62,45,FERG EXAS LNW AMBO MAXR MDR GVP DOOR IAS_old CLNC AMRK CVCY,within 1-year windows; 109 hits within 3-year windows
+R4_spike_reversal (series ends at last valid price),87,85,87,85,LCI NEGG CLOV EXPR CHK CNO ASRT PPC JNP INDP FTSI EMBK,within 1-year windows; 281 hits within 3-year windows
+R5_level_break (series ends at last valid price),159,137,159,137,AES EGLE_old LPI FTO ALR ACH FVE IO ESGC ICON_old SUJA HK,within 1-year windows; 439 hits within 3-year windows
