@@ -19,7 +19,10 @@
 
 ## 模型：景气度 / Seeking Alpha 量化评级
 
-- ⏳ **复刻 Seeking Alpha 量化评级**，覆盖全部美股，包括小盘和微盘（`scripts/sa_quant_replica.py`，后台任务进行中）。
+- ✅ **复刻 Seeking Alpha 量化评级（第一版）**：`scripts/sa_quant_replica.py`，结果见 `data/sa_quant_replica/summary_zh.md`。方向复刻得出来，但 2012 年以来扣成本后，各市值档的做多策略都没有显著超额；微盘的纸面收益被成本和容量吃光。稳定有用的是避开 Strong Sell（每年落后同档 10–15%）。
+- ☐ **修订（Revisions）维度缺真实数据**：现在用 SUE、FMP 评级变动等时点代理，单独测试在各档都是负的，是和 SA 方法差得最远的一块。需要历史一致预期修订数据（如 Zacks、LSEG I/B/E/S、FactSet），或者从现在起每月存一份 EODHD Earnings.Trend 快照。
+- ☐ **股票池补 ADR 和外国注册公司**：CLS、FN、CRDO 等 22 只真实 Alpha Picks 不在复刻股票池里（目前约 3,300 只，SA 约 5,600 只）。
+- ☐ **实时榜单里剔除基金**：小盘前 30 里混入了封闭式基金（如 ECF），资产管理行业已用 `check_fund` 列标出，需要人工看。
 - ⏸ **用 Seeking Alpha 的真实评级校准复刻模型**，需要用户提供：
   - 筛选器导出的全市场评级和 5 个维度等级，最好每月导出一次；
   - 10–20 只股票的维度详情页截图；
