@@ -1,0 +1,19 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,1181,,,
+universe,no yearly income statement,342,,,
+universe,not a primary listing (foreign issuer / secondary line),144,,,
+universe,fund / investment trust / VCT / ETF / SPAC,106,,,
+universe,preferred / warrant / right / depositary receipt / note,28,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",1110,168145.0,120216.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",136,9102.0,7047.0,WFG.TO WFT.TO AG.TO FR.TO BAM.TO BNRE.TO BDGI.TO AKG.TO BAD.TO GAU.TO
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",0,0.0,0.0,
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,74,5205.0,2018.0,WEED.TO TLG.TO IMV.TO BU.TO JAG.TO WRG.TO ELEF.TO OBE.TO DN.TO SGLD.TO
+panel,market cap > $1.5tn (no listing here is that large),5,114.0,114.0,BDI.TO GH.TO LIF.TO NVCN.TO WLLW.TO
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),110,3198.0,3198.0,NVCN.TO LYD.TO CGT.TO WLLW.TO HEXO.TO HSE.TO AMM.TO HNL.TO GCM.TO ATD.TO
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),244,10641.0,0.0,
+panel,close < $0.05,201,4637.0,333.0,AIM.TO AVL.TO TRIL.TO BNAU.TO LMNL.TO COP.TO CGG.TO IVN.TO WLLW.TO APS.TO
+panel,market cap not within 1%-100x total assets or > $10tn,53,391.0,122.0,CGT.TO APS.TO AVL.TO PSK.TO DFY.TO LUNR.TO CWEB.TO CUB.TO VLE.TO GURU.TO
+panel,R6 market cap inconsistent with price history and volume,264,3512.0,1501.0,BNAU.TO LMNL.TO HSE.TO SJR-B.TO PMT.TO AUP.TO OSB.TO CNE.TO ATRL.TO APS.TO
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

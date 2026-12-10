@@ -1,0 +1,19 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,711,,,
+universe,not a primary listing (foreign issuer / secondary line),541,,,
+universe,no yearly income statement,339,,,
+universe,fund / investment trust / VCT / ETF / SPAC,17,,,
+universe,preferred / warrant / right / depositary receipt / note,7,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",681,101060.0,72707.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",97,6546.0,3624.0,1U1.XETRA BMW3.XETRA DRI.XETRA CAP.XETRA ECV.XETRA VBX_old.XETRA DIC.XETRA BRNK.XETRA ERAG.XETRA WAF1.XETRA
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",2,507.0,507.0,KSB3.XETRA QBY.XETRA
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,20,1486.0,622.0,2INV.XETRA B8FK.XETRA WDL.XETRA UMD.XETRA HPBK.XETRA MPCG.XETRA SNG.XETRA BNT1.XETRA HABA.XETRA WBAH.XETRA
+panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),116,3789.0,3789.0,DIS.XETRA VOW.XETRA GS7.XETRA BAYA.XETRA UN0.XETRA HEN.XETRA HLAG.XETRA SRT.XETRA 2FI.XETRA ECF.XETRA
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),138,5358.0,0.0,
+panel,close < $0.05,16,223.0,0.0,
+panel,market cap not within 1%-100x total assets or > $10tn,48,364.0,179.0,DBK.XETRA CBK.XETRA TMV.XETRA UN0.XETRA H2O.XETRA TLIK.XETRA ACT.XETRA PBB.XETRA PAG.XETRA UBK.XETRA
+panel,R6 market cap inconsistent with price history and volume,93,1289.0,534.0,UN0.XETRA C0M.XETRA SFQ.XETRA N4G.XETRA ECX.XETRA VQT.XETRA 1U1.XETRA GGS.XETRA SHWK.XETRA S4A.XETRA
+panel,"second share class (same CIK and month, less traded)",6,307.0,266.0,VOW.XETRA VOW3.XETRA SRT.XETRA BYW.XETRA

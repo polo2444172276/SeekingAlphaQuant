@@ -317,7 +317,7 @@ class Eodhd:
         """Daily series [{date, close, adjusted_close}], cached; refreshed when older than max_age_days."""
         p = self.cache / f"{sym}.json"
         if p.exists() and (time.time() - p.stat().st_mtime) < max_age_days * 86400:
-            return json.loads(p.read_text())
+            return json.loads(p.read_text()) or None        # [] = vendor has no such series (cached)
         for i in range(4):
             try:
                 r = self.s.get(EODHD + f"eod/{sym}", params={"fmt": "json", "period": "d"}, timeout=120)
@@ -331,11 +331,13 @@ class Eodhd:
                     p.write_text(json.dumps([{k: v.get(k) for k in ("date", "close", "adjusted_close")} for v in x]))
                     return json.loads(p.read_text())
                 break
+            if r.status_code == 404 and not p.exists():
+                p.write_text("[]")
             if r.status_code in (402, 403, 404):
                 break
             time.sleep(2 ** i)
         if p.exists():                      # stale cache beats nothing
-            return json.loads(p.read_text())
+            return json.loads(p.read_text()) or None
         return None
 
 
