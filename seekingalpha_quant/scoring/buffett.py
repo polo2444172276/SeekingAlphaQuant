@@ -192,8 +192,10 @@ def branch(general, s, fdic=None):
 
 
 # ---------------- scoring ----------------
-def score(d, ten_year_yield, sec=None, min_years=YEARS, fdic=None, ins=None):
-    """fdic: None = not checked (old v2 bank rules); {} = checked, no FDIC-insured bank found;
+def score(d, ten_year_yield, sec=None, min_years=YEARS, fdic=None, ins=None, any_currency=False):
+    """any_currency: d["MarketCapitalization"] is already in the statement currency (non-US markets,
+    scripts/market_models.py), so the value score is computed for any currency.
+    fdic: None = not checked (old v2 bank rules); {} = checked, no FDIC-insured bank found;
     dict = seekingalpha_quant.data.fdic.metrics() for the company's banks.
     ins: seekingalpha_quant.scoring.insurance.metrics() (SEC underwriting data) for insurers."""
     g = d["General"]
@@ -209,7 +211,7 @@ def score(d, ten_year_yield, sec=None, min_years=YEARS, fdic=None, ins=None):
     out["currency"] = s["currency"]
     out["latest_fy"] = s["dates"][0]
     out["years_used"] = len(s["dates"])
-    usd = s["currency"] in (None, "USD")
+    usd = any_currency or s["currency"] in (None, "USD")
     mcap = z(d.get("MarketCapitalization"))
     out["market_cap"] = mcap
     fn = {"general": general_scores, "cyclical": cyclical_scores,

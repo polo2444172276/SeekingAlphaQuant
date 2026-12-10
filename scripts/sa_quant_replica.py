@@ -391,6 +391,7 @@ def stage_fmp(a):
 
 # ---------------------------------------------------------------- stage: panel
 PRICES, SPY, CFG = {}, None, {}
+AVAIL = sb.available     # when a statement counts as public; scripts/market_models.py swaps it for non-US data
 BUY_WORDS = ("buy", "outperform", "overweight", "positive", "accumulate", "add", "top pick")
 SELL_WORDS = ("sell", "underperform", "underweight", "reduce", "negative", "below average", "cautious")
 IS_F = {"rev": ("totalRevenue",), "gp": ("grossProfit",), "op": ("operatingIncome", "ebit"),
@@ -432,7 +433,7 @@ def statement_table(fin, per, lag):
             continue
         e, c, b = inc.get(d) or {}, cfs.get(d) or {}, bal.get(d) or {}
         cur = e.get("currency_symbol") or b.get("currency_symbol") or c.get("currency_symbol")
-        av = [sb.available(x, d, lag) for x in (e, b, c) if x]
+        av = [AVAIL(x, d, lag) for x in (e, b, c) if x]
         r = {"pend": day(d), "avail": day(max(av)), "cur": cur}
         for k, ks in IS_F.items():
             r[k] = pick(e, ks)
@@ -456,8 +457,8 @@ def growth(x0, x1):
 
 def fundamental_states(fin):
     """States (one per filing): TTM flows, flows a year earlier, balance sheet, 3y revenue CAGR."""
-    q = statement_table(fin, "quarterly", 45)
-    y = statement_table(fin, "yearly", 90)
+    q = statement_table(fin, "quarterly", CFG.get("lag_q", 45))
+    y = statement_table(fin, "yearly", CFG.get("lag_y", 90))
     st = []
     if len(q) >= 4:
         q = q.sort_values("pend").reset_index(drop=True)
@@ -670,25 +671,32 @@ def process(sym, f):
                         if day(end) < dates[j] <= dates[i[m]]:
                             kk *= r
                     mcap[m] = close[i[m]] * sh * kk
+    # currency (scripts/market_models.py sets CFG["fx"] for non-US markets): k_st = statement-currency
+    # units per unit of the listing currency, k_usd = USD per unit of the listing currency (GBX = GBP / 100);
+    # both are 1 in the US flow, so the US panel is unchanged
+    k_st = k_usd = np.ones(n)
+    if CFG.get("fx") is not None:
+        k_st, k_usd = CFG["fx"](g, st["cur"].values, ME)
+    mcap_st = mcap * k_st
     o = pd.DataFrame({"me": ME.astype(np.int32)})
     o["symbol"] = sym
-    o["close"] = close[i]
+    o["close"] = close[i] * k_usd
     o["adj"] = adj[i]
-    o["mcap"] = mcap
+    o["mcap"] = mcap * k_usd
     o["pend"] = st["pend"].values
     o["fsrc"] = st["src"].values
     o["cur"] = st["cur"].values
     # ---- valuation, growth, profitability
     F = {c: st[c].values.astype(float) for c in st.columns if c not in ("src", "cur")}
-    ev = mcap + np.nan_to_num(F["debt"]) - np.nan_to_num(F["cash"])
-    ev = np.where(np.isfinite(ev), np.maximum(ev, 0.1 * mcap), np.nan)
+    ev = mcap_st + np.nan_to_num(F["debt"]) - np.nan_to_num(F["cash"])
+    ev = np.where(np.isfinite(ev), np.maximum(ev, 0.1 * mcap_st), np.nan)
     with np.errstate(all="ignore"):
-        o["v_ey"] = F["ni"] / mcap
+        o["v_ey"] = F["ni"] / mcap_st
         o["v_ebitda_ev"] = F["ebitda"] / ev
         o["v_ebit_ev"] = F["op"] / ev
         o["v_sales_ev"] = F["rev"] / ev
-        o["v_bp"] = F["equity"] / mcap
-        o["v_cfp"] = F["cfo"] / mcap
+        o["v_bp"] = F["equity"] / mcap_st
+        o["v_cfp"] = F["cfo"] / mcap_st
         eps0, eps1 = F["ni"] / F["sh"], F["ni1"] / F["sh1"]
         geps = growth(eps0, eps1)
         o["v_inv_peg"] = np.where(np.isfinite(geps) & np.isfinite(o["v_ey"]),
@@ -713,9 +721,9 @@ def process(sym, f):
         cap = F["equity"] + np.nan_to_num(F["debt"])
         o["p_rotc"] = F["op"] / np.where(cap > 0, cap, np.nan)
         o["p_at"] = F["rev"] / assets
-        o["p_cfo"] = F["cfo"]
-    o["assets"] = F["assets"]
-    o["rev_ttm"] = F["rev"]
+        o["p_cfo"] = F["cfo"] / k_st * k_usd
+    o["assets"] = F["assets"] / k_st * k_usd
+    o["rev_ttm"] = F["rev"] / k_st * k_usd
     # ---- momentum and liquidity
     for mo, lab in ((3, "m_r3"), (6, "m_r6"), (9, "m_r9"), (12, "m_r12")):
         tgt = dates[i] - int(round(mo * 30.44))
@@ -723,7 +731,7 @@ def process(sym, f):
         okj = (j >= 0) & (tgt - dates[np.maximum(j, 0)] <= 10)
         o[lab] = np.where(okj, adj[i] / adj[np.maximum(j, 0)] - 1, np.nan)
     dv = sclose * vol
-    o["adv"] = [float(np.median(dv[max(x - 59, 0):x + 1])) for x in i]
+    o["adv"] = np.array([float(np.median(dv[max(x - 59, 0):x + 1])) for x in i]) * k_usd
     lr = np.diff(np.log(adj), prepend=np.log(adj[0]))
     o["sig"] = [float(np.std(lr[max(x - 59, 1):x + 1])) for x in i]
     hi = pd.Series(adj).rolling(252, min_periods=20).max().values
@@ -770,7 +778,7 @@ def process(sym, f):
                 continue
             a_, e_, ra, re_ = er[j, 1:]
             if np.isfinite(e_) and close[i[m]] > 0:
-                o.at[m, "r_sue"] = (a_ - e_) / close[i[m]]
+                o.at[m, "r_sue"] = (a_ - e_) / (close[i[m]] * k_st[m])
             last4 = er[max(j - 3, 0):j + 1]
             last4 = last4[(ME[m] - last4[:, 0] <= 400) & np.isfinite(last4[:, 2])]
             if len(last4) >= 2:
@@ -916,8 +924,10 @@ def sector_rank(df, cols, key="sector_r"):
     return pd.DataFrame(out, index=df.index)
 
 
-def clean_panel(P, meta, a):
-    """Cleaning rules (counts in cleaning.csv) and the rating universe."""
+def clean_panel(P, meta, a, usd_only=True, min_close=1.0):
+    """Cleaning rules (counts in cleaning.csv) and the rating universe. For non-US markets
+    (scripts/market_models.py): usd_only=False keeps statements in any currency (converted there) and
+    min_close sets the price floor in USD (pence-quoted UK large caps trade below $1)."""
     P = P.merge(meta[["symbol", "name", "industry", "sector", "is_delisted"]], on="symbol", how="left")
     P["ym"] = pd.to_datetime(P["me"], unit="D").dt.strftime("%Y-%m")
     P = P[P["ym"] >= "2004-09"]
@@ -936,10 +946,11 @@ def clean_panel(P, meta, a):
                "rows_ge_50m": int((P["mcap"] >= MIN_MCAP).sum()), "symbols": P["symbol"].nunique()})
     drop("fund / ETF / closed-end fund / trust by name or industry",
          np.array([is_fund(n, i) for n, i in zip(P["name"], P["industry"])]))
-    drop("statements not in USD", P["cur"].fillna("USD") != "USD")
+    if usd_only:
+        drop("statements not in USD", P["cur"].fillna("USD") != "USD")
     drop("ticker reused after the EODHD delisting date", P["after_delist"].astype(bool))
     drop("no market cap (no share count)", ~np.isfinite(P["mcap"]) | (P["mcap"] <= 0))
-    drop("raw close < $1", P["close"] < 1)
+    drop("raw close < $1" if min_close == 1.0 else f"close < ${min_close:g}", P["close"] < min_close)
     drop("market cap not within 1%-100x total assets or > $10tn",
          (P["assets"] > 0) & ((P["mcap"] < 0.01 * P["assets"]) | (P["mcap"] > 100 * P["assets"])) | (P["mcap"] > 1e13))
     # R6 monthly
@@ -992,9 +1003,14 @@ class Engine:
         self.months = months
         self.spy = spy_m
         self.d = {}
+        # optional extra one-way costs on buys / sells (stamp duty, transaction taxes): columns c_buy,
+        # c_sell (scripts/market_models.py); absent in the US flow
+        self.extra = {}
         for m, g in R.groupby("me"):
             self.d[m] = {s: (r, rh, c, a, sg) for s, r, rh, c, a, sg in
                          zip(g["symbol"], g["ret"], g["ret_h"], g["c_rate"], g["adv"], g["sig"])}
+            if "c_buy" in g:
+                self.extra[m] = {s: (b, sl) for s, b, sl in zip(g["symbol"], g["c_buy"], g["c_sell"]) if b or sl}
 
     def run(self, W, cost=True, hair=False, impact_aum=None):
         prev, prev_c = {}, {}
@@ -1014,6 +1030,9 @@ class Engine:
                 to += t
                 if cost:
                     c += t * rate_
+                    ex = self.extra.get(m, {}).get(s)
+                    if ex is not None:
+                        c += t * (ex[0] if w.get(s, 0.0) > prev.get(s, 0.0) else ex[1])
                     if impact_aum and x is not None:
                         sg = x[4] if np.isfinite(x[4]) and x[4] > 0 else 0.03
                         c += t * sg * math.sqrt(t * impact_aum / max(x[3], 1e3))
