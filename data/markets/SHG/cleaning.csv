@@ -1,0 +1,19 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,2455,,,
+universe,no yearly income statement,41,,,
+universe,fund / investment trust / VCT / ETF / SPAC,1,,,
+universe,not a primary listing (foreign issuer / secondary line),1,,,
+universe,preferred / warrant / right / depositary receipt / note,1,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",2446,360630.0,343123.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",1,44.0,27.0,900907.SHG
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",1,75.0,75.0,689009.SHG
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,7,652.0,512.0,600691.SHG 600610.SHG 600233.SHG 600873.SHG 600715.SHG 600503.SHG 600340.SHG
+panel,market cap > $1.5tn (no listing here is that large),14,94.0,94.0,601975.SHG 603033.SHG 603037.SHG 603086.SHG 603101.SHG 603187.SHG 603305.SHG 603638.SHG 603659.SHG 603663.SHG
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),653,5971.0,5971.0,603730.SHG 603383.SHG 601857.SHG 603229.SHG 603078.SHG 603939.SHG 603336.SHG 603990.SHG 601939.SHG 601398.SHG
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),129,14497.0,0.0,
+panel,close < $0.05,25,38.0,19.0,600811.SHG 600225.SHG 900952.SHG 600157.SHG 600687.SHG 600145.SHG 600856.SHG 600614.SHG 600090.SHG 600555.SHG
+panel,market cap not within 1%-100x total assets or > $10tn,42,189.0,137.0,603680.SHG 688808.SHG 603499.SHG 600355.SHG 600556.SHG 600617.SHG 600094.SHG 603912.SHG 600743.SHG 600868.SHG
+panel,R6 market cap inconsistent with price history and volume,211,1599.0,1472.0,600292.SHG 600760.SHG 600346.SHG 603268.SHG 600755.SHG 600157.SHG 600732.SHG 600221.SHG 600862.SHG 600390.SHG
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

@@ -1,0 +1,19 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,3170,,,
+universe,no yearly income statement,961,,,
+universe,not a primary listing (foreign issuer / secondary line),43,,,
+universe,fund / investment trust / VCT / ETF / SPAC,20,,,
+universe,preferred / warrant / right / depositary receipt / note,4,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",3058,447627.0,303627.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",68,4235.0,2090.0,2957_old1.HK 80700.HK 1481.HK 8063.HK 8008.HK 1686.HK 2549.HK 2882.HK 80941.HK 8142.HK
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",26,5164.0,2732.0,3848.HK 0876.HK 0928.HK 2723.HK 8206.HK 0689.HK 0989.HK 0858.HK 0271.HK 2160.HK
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,183,17640.0,8772.0,0764.HK 0451.HK 0263.HK 0273.HK 0653.HK 0910.HK 8093.HK 8221.HK 8158.HK 8120.HK
+panel,market cap > $1.5tn (no listing here is that large),7,174.0,174.0,0328.HK 0445.HK 0764.HK 1469.HK 1492.HK 8075.HK 9939.HK
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),410,10606.0,10606.0,1469.HK 9939.HK 8560.HK 0261.HK 0985.HK 2148.HK 1821.HK 2217.HK 1288.HK 2038.HK
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),334,18938.0,0.0,
+panel,close < $0.05,1644,124847.0,40577.0,0764.HK 0381.HK 1250.HK 0204.HK 0263.HK 0607.HK 0910.HK 0136.HK 1282.HK 0265.HK
+panel,market cap not within 1%-100x total assets or > $10tn,152,1136.0,810.0,0764.HK 2148.HK 0136.HK 8346.HK 0985.HK 0204.HK 8293.HK 0456.HK 0286.HK 0982.HK
+panel,R6 market cap inconsistent with price history and volume,384,4551.0,2912.0,0788.HK 2038.HK 0330.HK 1776.HK 0607.HK 0698.HK 0670.HK 0910.HK 1093.HK 0902.HK
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

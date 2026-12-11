@@ -1285,7 +1285,7 @@ def write_summary(out_dir, M, RES, live, bl, cl, cfg):
             L.append(f"- 巴菲特 {BUFF_ZH[key]}:年化 {pc(r['cagr_net'])},相对基准 {pc(r['exc_bench'], sign=True)},"
                      f"平均 {f2(r['avg_names'], 0)} 只。")
     ts = RES[(RES["period"] == PERIODS[0][0]) & ~RES["variant"].astype(str).str.contains("ex_top5")
-             & ~RES["strategy"].isin(["EW", "CW", "BENCH"])]["ff_alpha_t"].dropna()
+             & ~RES["strategy"].isin(["EW", "CW", "BENCH"])].get("ff_alpha_t", pd.Series(dtype=float)).dropna()
     if len(ts):
         L.append(f"- 因子回归({M['factors']}):{len(ts)} 个策略中 |t| > 2 的有 {int((ts.abs() > 2).sum())} 个,"
                  f"|t| > 3 的 {int((ts.abs() > 3).sum())} 个。")
