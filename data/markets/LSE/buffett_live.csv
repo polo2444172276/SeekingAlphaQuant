@@ -391,8 +391,8 @@ rating_date,symbol,name,isin,sector,industry,branch,status,market_cap,adv_usd,vo
 2026-12-08,GLEN.LSE,Glencore PLC,JE00B4T3BW64,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.54964e+10,1.85634e+08,0.330142,4.45,0.31,4.76,1,,,,,0.051318,USD,2025-12-31,True,False,False
 2026-12-08,LGEN.LSE,Legal & General Group PLC,GB0005603997,Financial Services,Asset Management,general,ok,2.35656e+10,6.34507e+07,0.208974,4.76,0,4.76,4,0.0400595,0.0400595,0.0310622,inf,0.051318,GBP,2025-12-31,True,False,False
 2026-12-08,TRI.LSE,Trifast plc,GB0008883927,Industrials,Tools & Accessories,cyclical,ok,1.14604e+08,114616,0.491695,4.23,0.53,4.76,1,,,,,0.051318,GBP,2026-03-31,False,False,False
-2026-12-08,HVT.LSE,Heavitree Brewery,GB0004182506,Consumer Cyclical,Restaurants,general,ok,1.76104e+07,0,0.214744,4.76,0,4.76,3,0.0078936,0.0078936,0.187924,0.0722228,0.051318,GBP,2025-10-31,False,False,False
 2026-12-08,CFYN.LSE,Caffyns PLC,GB0001615219,Consumer Cyclical,Auto & Truck Dealerships,cyclical,ok,1.72137e+07,0,0.439835,4.46,0.3,4.76,1,,,,,0.051318,GBP,2026-03-31,False,False,False
+2026-12-08,HVTA.LSE,Heavitree Brewery A,GB0004182720,Consumer Cyclical,Restaurants,general,ok,1.22037e+07,0,0.286985,4.76,0,4.76,3,0.011666,0.011666,0.187924,0.0722228,0.051318,GBP,2025-10-31,False,False,False
 2026-12-08,FGP.LSE,FirstGroup PLC,GB0003452173,Industrials,Railroads,cyclical,ok,1.61753e+09,3.84148e+06,0.232854,4.05,0.7,4.75,1,,,,,0.051318,GBP,2026-03-31,True,False,False
 2026-12-08,GWI.LSE,Globalworth REIT,GG00B979FD04,Real Estate,Real Estate Services,general,ok,6.1392e+08,39.8948,0.382863,4.74,0,4.74,3,0.0514989,0.0439582,0.618343,0.0456269,0.051318,EUR,2025-12-31,True,False,False
 2026-12-08,TPT.LSE,Topps Tiles PLC,GB00B18P5K83,Consumer Cyclical,Home Improvement Retail,cyclical,ok,8.11794e+07,112629,0.484104,4.01,0.7,4.71,0,,,,,0.051318,GBP,2025-09-30,False,False,False
