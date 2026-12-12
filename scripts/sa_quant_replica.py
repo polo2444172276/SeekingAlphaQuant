@@ -1094,6 +1094,9 @@ def holdings_ap(R, univ, months, rating_col="rating", score_col="score", max_hol
     allm = sorted(rat)
     pos = {m: k for k, m in enumerate(allm)}
     for m in months:
+        if m not in pos:  # no rated stocks this month (thin early history in small markets)
+            W[m] = None
+            continue
         k = pos[m]
         rm = rat[m]
         for s in list(held):
