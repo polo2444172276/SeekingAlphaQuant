@@ -1,0 +1,266 @@
+code,exchange,start_date,end_date,source
+000001,SZSE,2006-10-09,2007-06-19,szse_name_history
+000009,SZSE,2006-10-09,2008-05-15,szse_name_history
+000010,SZSE,2006-10-09,2013-07-18,szse_name_history
+000011,SZSE,2006-10-09,2009-11-02,szse_name_history
+000017,SZSE,2006-10-09,2010-03-17,szse_name_history
+000020,SZSE,2006-10-09,2007-05-17,szse_name_history
+000026,SZSE,2006-10-09,2007-11-08,szse_name_history
+000030,SZSE,2006-10-09,2008-12-28,szse_name_history
+000034,SZSE,2006-10-09,2008-07-13,szse_name_history
+000035,SZSE,2006-10-09,2007-01-15,szse_name_history
+000038,SZSE,2006-10-09,2010-01-03,szse_name_history
+000068,SZSE,2006-10-09,2008-01-13,szse_name_history
+000150,SZSE,2006-10-09,2007-11-01,szse_name_history
+000403,SZSE,2006-10-09,2013-02-07,szse_name_history
+000404,SZSE,2006-10-09,2006-12-19,szse_name_history
+000421,SZSE,2006-10-09,2007-01-08,szse_name_history
+000423,SZSE,2006-10-09,2007-05-31,szse_name_history
+000425,SZSE,2006-10-09,2006-12-27,szse_name_history
+000430,SZSE,2006-10-09,2009-06-07,szse_name_history
+000502,SZSE,2006-10-09,2007-01-09,szse_name_history
+000504,SZSE,2006-10-09,2007-01-14,szse_name_history
+000506,SZSE,2006-10-09,2009-06-04,szse_name_history
+000507,SZSE,2006-10-09,2006-12-25,szse_name_history
+000509,SZSE,2006-10-09,2014-01-08,szse_name_history
+000513,SZSE,2006-10-09,2006-12-10,szse_name_history
+000518,SZSE,2006-10-09,2006-12-05,szse_name_history
+000521,SZSE,2006-10-09,2007-08-26,szse_name_history
+000533,SZSE,2006-10-09,2007-02-14,szse_name_history
+000536,SZSE,2006-10-09,2009-04-08,szse_name_history
+000540,SZSE,2006-10-09,2007-05-08,szse_name_history
+000544,SZSE,2006-10-09,2007-01-15,szse_name_history
+000549,SZSE,2006-10-09,2007-04-27,szse_name_history
+000554,SZSE,2006-10-09,2007-03-18,szse_name_history
+000561,SZSE,2006-10-09,2009-09-28,szse_name_history
+000571,SZSE,2006-10-09,2006-11-12,szse_name_history
+000578,SZSE,2006-10-09,2008-03-10,szse_name_history
+000582,SZSE,2006-10-09,2007-05-21,szse_name_history
+000587,SZSE,2006-10-09,2011-08-17,szse_name_history
+000591,SZSE,2006-10-09,2007-01-31,szse_name_history
+000609,SZSE,2006-10-09,2007-01-28,szse_name_history
+000613,SZSE,2006-10-09,2007-08-07,szse_name_history
+000617,SZSE,2006-10-09,2007-03-05,szse_name_history
+000620,SZSE,2010-01-04,2011-06-06,szse_name_history
+000622,SZSE,2010-01-04,2013-02-07,szse_name_history
+000626,SZSE,2006-10-09,2006-12-27,szse_name_history
+000633,SZSE,2006-10-09,2009-11-23,szse_name_history
+000637,SZSE,2006-10-09,2008-02-24,szse_name_history
+000657,SZSE,2006-10-09,2006-10-25,szse_name_history
+000661,SZSE,2006-10-09,2007-01-18,szse_name_history
+000665,SZSE,2006-10-09,2006-12-11,szse_name_history
+000668,SZSE,2006-10-09,2009-01-22,szse_name_history
+000670,SZSE,2006-10-09,2014-07-14,szse_name_history
+000672,SZSE,2006-10-09,2007-04-22,szse_name_history
+000673,SZSE,2006-10-09,2007-02-14,szse_name_history
+000682,SZSE,2006-10-09,2006-10-15,szse_name_history
+000686,SZSE,2006-10-09,2007-08-26,szse_name_history
+000688,SZSE,2006-10-09,2010-03-31,szse_name_history
+000693,SZSE,2006-10-09,2013-12-30,szse_name_history
+000703,SZSE,2006-10-09,2006-11-23,szse_name_history
+000716,SZSE,2006-10-09,2006-11-26,szse_name_history
+000719,SZSE,2006-10-09,2011-06-28,szse_name_history
+000721,SZSE,2006-10-09,2007-03-04,szse_name_history
+000723,SZSE,2006-10-09,2007-09-04,szse_name_history
+000728,SZSE,2006-10-09,2007-10-29,szse_name_history
+000731,SZSE,2006-10-09,2007-03-22,szse_name_history
+000732,SZSE,2006-10-09,2010-01-03,szse_name_history
+000736,SZSE,2006-10-09,2008-12-04,szse_name_history
+000750,SZSE,2006-10-09,2011-08-08,szse_name_history
+000757,SZSE,2006-10-09,2007-01-07,szse_name_history
+000776,SZSE,2006-10-09,2010-02-11,szse_name_history
+000779,SZSE,2006-10-09,2007-02-11,szse_name_history
+000783,SZSE,2006-10-09,2007-12-26,szse_name_history
+000787,SZSE,2006-10-09,2007-02-08,szse_name_history
+000797,SZSE,2006-10-09,2006-10-12,szse_name_history
+000799,SZSE,2006-10-09,2008-01-10,szse_name_history
+000810,SZSE,2006-10-09,2006-11-16,szse_name_history
+000819,SZSE,2006-10-09,2007-03-27,szse_name_history
+000833,SZSE,2006-10-09,2007-04-12,szse_name_history
+000838,SZSE,2006-10-09,2007-10-18,szse_name_history
+000852,SZSE,2006-10-09,2007-03-18,szse_name_history
+000856,SZSE,2006-10-09,2007-01-14,szse_name_history
+000863,SZSE,2006-10-09,2007-01-30,szse_name_history
+000885,SZSE,2006-10-09,2007-08-06,szse_name_history
+000887,SZSE,2006-10-09,2006-12-21,szse_name_history
+000892,SZSE,2006-10-09,2009-04-07,szse_name_history
+000895,SZSE,2006-10-09,2007-06-28,szse_name_history
+000902,SZSE,2006-10-09,2007-03-25,szse_name_history
+000905,SZSE,2006-10-09,2006-10-16,szse_name_history
+000906,SZSE,2006-10-09,2008-06-12,szse_name_history
+000908,SZSE,2006-10-09,2008-06-09,szse_name_history
+000918,SZSE,2006-10-09,2009-04-29,szse_name_history
+000921,SZSE,2006-10-09,2007-03-28,szse_name_history
+000922,SZSE,2006-10-09,2007-04-10,szse_name_history
+000923,SZSE,2006-10-09,2008-05-04,szse_name_history
+000925,SZSE,2006-10-09,2009-04-29,szse_name_history
+000929,SZSE,2006-10-09,2006-11-30,szse_name_history
+000931,SZSE,2006-10-09,2007-01-08,szse_name_history
+000935,SZSE,2006-10-09,2007-06-05,szse_name_history
+000953,SZSE,2006-10-09,2006-11-12,szse_name_history
+000963,SZSE,2006-10-09,2006-10-31,szse_name_history
+000965,SZSE,2006-10-09,2007-09-26,szse_name_history
+000975,SZSE,2006-10-09,2008-01-23,szse_name_history
+000981,SZSE,2006-10-09,2011-05-31,szse_name_history
+000982,SZSE,2006-10-09,2008-01-27,szse_name_history
+000985,SZSE,2006-10-09,2006-10-15,szse_name_history
+000999,SZSE,2006-10-09,2008-12-04,szse_name_history
+600003,SSE,2006-10-31,2007-02-05,sse_announcement_titles (first to last S-prefixed title; approximate)
+600006,SSE,2006-10-11,2006-11-08,sse_announcement_titles (first to last S-prefixed title; approximate)
+600029,SSE,2006-10-13,2007-06-30,sse_announcement_titles (first to last S-prefixed title; approximate)
+600035,SSE,2006-10-13,2006-12-21,sse_announcement_titles (first to last S-prefixed title; approximate)
+600039,SSE,2006-10-28,2006-12-29,sse_announcement_titles (first to last S-prefixed title; approximate)
+600052,SSE,2006-10-09,2007-04-10,sse_announcement_titles (first to last S-prefixed title; approximate)
+600053,SSE,2006-10-12,2006-12-28,sse_announcement_titles (first to last S-prefixed title; approximate)
+600065,SSE,2006-10-30,2006-12-27,sse_announcement_titles (first to last S-prefixed title; approximate)
+600077,SSE,2006-10-10,2006-12-12,sse_announcement_titles (first to last S-prefixed title; approximate)
+600081,SSE,2006-10-10,2007-01-05,sse_announcement_titles (first to last S-prefixed title; approximate)
+600083,SSE,2006-10-25,2007-01-12,sse_announcement_titles (first to last S-prefixed title; approximate)
+600092,SSE,2006-10-13,2006-11-27,sse_announcement_titles (first to last S-prefixed title; approximate)
+600093,SSE,2006-10-09,2006-12-01,sse_announcement_titles (first to last S-prefixed title; approximate)
+600094,SSE,2006-10-30,2007-03-12,sse_announcement_titles (first to last S-prefixed title; approximate)
+600101,SSE,2006-10-09,2007-02-14,sse_announcement_titles (first to last S-prefixed title; approximate)
+600102,SSE,2006-10-25,2007-01-15,sse_announcement_titles (first to last S-prefixed title; approximate)
+600103,SSE,2006-10-24,2006-12-26,sse_announcement_titles (first to last S-prefixed title; approximate)
+600107,SSE,2006-10-18,2007-02-13,sse_announcement_titles (first to last S-prefixed title; approximate)
+600109,SSE,2006-10-09,2007-03-27,sse_announcement_titles (first to last S-prefixed title; approximate)
+600115,SSE,2006-10-13,2007-01-09,sse_announcement_titles (first to last S-prefixed title; approximate)
+600116,SSE,2006-10-11,2006-12-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600127,SSE,2006-10-11,2006-11-21,sse_announcement_titles (first to last S-prefixed title; approximate)
+600131,SSE,2006-10-11,2007-01-17,sse_announcement_titles (first to last S-prefixed title; approximate)
+600133,SSE,2006-10-25,2007-08-09,sse_announcement_titles (first to last S-prefixed title; approximate)
+600135,SSE,2006-10-10,2008-03-10,sse_announcement_titles (first to last S-prefixed title; approximate)
+600136,SSE,2006-10-11,2006-10-17,sse_announcement_titles (first to last S-prefixed title; approximate)
+600137,SSE,2006-10-11,2007-04-11,sse_announcement_titles (first to last S-prefixed title; approximate)
+600139,SSE,2006-10-10,2007-02-12,sse_announcement_titles (first to last S-prefixed title; approximate)
+600145,SSE,2006-10-09,2006-11-06,sse_announcement_titles (first to last S-prefixed title; approximate)
+600149,SSE,2006-10-23,2007-03-12,sse_announcement_titles (first to last S-prefixed title; approximate)
+600157,SSE,2006-10-13,2007-12-20,sse_announcement_titles (first to last S-prefixed title; approximate)
+600158,SSE,2006-10-10,2007-01-29,sse_announcement_titles (first to last S-prefixed title; approximate)
+600162,SSE,2006-10-17,2006-11-10,sse_announcement_titles (first to last S-prefixed title; approximate)
+600167,SSE,2006-10-28,2007-03-21,sse_announcement_titles (first to last S-prefixed title; approximate)
+600173,SSE,2006-10-09,2007-09-26,sse_announcement_titles (first to last S-prefixed title; approximate)
+600181,SSE,2006-10-12,2007-05-30,sse_announcement_titles (first to last S-prefixed title; approximate)
+600182,SSE,2006-10-23,2020-09-28,sse_announcement_titles (first to last S-prefixed title; approximate)
+600184,SSE,2006-10-19,2006-11-21,sse_announcement_titles (first to last S-prefixed title; approximate)
+600186,SSE,2006-10-17,2007-03-17,sse_announcement_titles (first to last S-prefixed title; approximate)
+600187,SSE,2006-10-19,2009-04-14,sse_announcement_titles (first to last S-prefixed title; approximate)
+600205,SSE,2006-10-09,2007-04-26,sse_announcement_titles (first to last S-prefixed title; approximate)
+600211,SSE,2006-10-09,2007-09-07,sse_announcement_titles (first to last S-prefixed title; approximate)
+600213,SSE,2006-10-25,2007-06-05,sse_announcement_titles (first to last S-prefixed title; approximate)
+600215,SSE,2006-10-25,2006-12-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600225,SSE,2006-10-23,2009-10-26,sse_announcement_titles (first to last S-prefixed title; approximate)
+600234,SSE,2006-10-31,2007-02-06,sse_announcement_titles (first to last S-prefixed title; approximate)
+600239,SSE,2006-10-09,2007-11-27,sse_announcement_titles (first to last S-prefixed title; approximate)
+600242,SSE,2006-10-31,2008-12-26,sse_announcement_titles (first to last S-prefixed title; approximate)
+600243,SSE,2006-10-21,2006-12-20,sse_announcement_titles (first to last S-prefixed title; approximate)
+600248,SSE,2006-10-26,2007-03-28,sse_announcement_titles (first to last S-prefixed title; approximate)
+600252,SSE,2006-10-16,2006-12-15,sse_announcement_titles (first to last S-prefixed title; approximate)
+600258,SSE,2006-10-09,2007-04-21,sse_announcement_titles (first to last S-prefixed title; approximate)
+600259,SSE,2006-10-28,2009-01-13,sse_announcement_titles (first to last S-prefixed title; approximate)
+600270,SSE,2006-10-11,2006-10-31,sse_announcement_titles (first to last S-prefixed title; approximate)
+600272,SSE,2006-10-09,2007-04-12,sse_announcement_titles (first to last S-prefixed title; approximate)
+600275,SSE,2006-10-19,2006-11-02,sse_announcement_titles (first to last S-prefixed title; approximate)
+600282,SSE,2006-10-10,2006-10-20,sse_announcement_titles (first to last S-prefixed title; approximate)
+600283,SSE,2006-10-09,2006-12-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600286,SSE,2006-10-12,2007-05-29,sse_announcement_titles (first to last S-prefixed title; approximate)
+600290,SSE,2006-10-10,2007-01-29,sse_announcement_titles (first to last S-prefixed title; approximate)
+600296,SSE,2006-10-17,2007-04-26,sse_announcement_titles (first to last S-prefixed title; approximate)
+600297,SSE,2006-10-27,2006-11-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600313,SSE,2006-10-19,2007-12-19,sse_announcement_titles (first to last S-prefixed title; approximate)
+600318,SSE,2006-10-18,2007-07-13,sse_announcement_titles (first to last S-prefixed title; approximate)
+600333,SSE,2006-10-24,2006-12-19,sse_announcement_titles (first to last S-prefixed title; approximate)
+600335,SSE,2006-10-19,2006-12-05,sse_announcement_titles (first to last S-prefixed title; approximate)
+600338,SSE,2006-10-18,2006-12-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600353,SSE,2006-10-10,2006-10-24,sse_announcement_titles (first to last S-prefixed title; approximate)
+600378,SSE,2006-10-12,2006-11-06,sse_announcement_titles (first to last S-prefixed title; approximate)
+600379,SSE,2006-10-17,2007-10-31,sse_announcement_titles (first to last S-prefixed title; approximate)
+600380,SSE,2006-10-10,2006-11-25,sse_announcement_titles (first to last S-prefixed title; approximate)
+600381,SSE,2006-10-10,2006-11-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600387,SSE,2006-10-10,2006-10-11,sse_announcement_titles (first to last S-prefixed title; approximate)
+600406,SSE,2006-10-16,2006-12-13,sse_announcement_titles (first to last S-prefixed title; approximate)
+600462,SSE,2006-10-18,2007-03-19,sse_announcement_titles (first to last S-prefixed title; approximate)
+600466,SSE,2006-10-21,2007-01-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600478,SSE,2006-10-30,2007-03-26,sse_announcement_titles (first to last S-prefixed title; approximate)
+600503,SSE,2006-10-18,2008-07-11,sse_announcement_titles (first to last S-prefixed title; approximate)
+600505,SSE,2006-10-18,2007-03-05,sse_announcement_titles (first to last S-prefixed title; approximate)
+600515,SSE,2006-10-10,2007-04-16,sse_announcement_titles (first to last S-prefixed title; approximate)
+600516,SSE,2006-10-10,2007-01-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600539,SSE,2006-10-21,2007-05-18,sse_announcement_titles (first to last S-prefixed title; approximate)
+600576,SSE,2006-10-25,2007-01-23,sse_announcement_titles (first to last S-prefixed title; approximate)
+600579,SSE,2006-10-09,2006-10-31,sse_announcement_titles (first to last S-prefixed title; approximate)
+600582,SSE,2006-10-13,2007-04-16,sse_announcement_titles (first to last S-prefixed title; approximate)
+600599,SSE,2006-10-09,2007-01-12,sse_announcement_titles (first to last S-prefixed title; approximate)
+600600,SSE,2006-10-09,2006-12-15,sse_announcement_titles (first to last S-prefixed title; approximate)
+600608,SSE,2006-10-09,2007-06-25,sse_announcement_titles (first to last S-prefixed title; approximate)
+600610,SSE,2006-10-13,2014-11-25,sse_announcement_titles (first to last S-prefixed title; approximate)
+600615,SSE,2006-10-24,2007-02-27,sse_announcement_titles (first to last S-prefixed title; approximate)
+600617,SSE,2006-10-09,2007-01-31,sse_announcement_titles (first to last S-prefixed title; approximate)
+600627,SSE,2006-10-16,2006-11-02,sse_announcement_titles (first to last S-prefixed title; approximate)
+600629,SSE,2006-10-12,2007-10-18,sse_announcement_titles (first to last S-prefixed title; approximate)
+600643,SSE,2006-10-12,2008-01-24,sse_announcement_titles (first to last S-prefixed title; approximate)
+600644,SSE,2006-10-11,2006-12-30,sse_announcement_titles (first to last S-prefixed title; approximate)
+600645,SSE,2006-10-10,2007-01-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600656,SSE,2006-10-26,2008-07-01,sse_announcement_titles (first to last S-prefixed title; approximate)
+600664,SSE,2006-10-27,2008-09-01,sse_announcement_titles (first to last S-prefixed title; approximate)
+600667,SSE,2006-10-16,2006-12-29,sse_announcement_titles (first to last S-prefixed title; approximate)
+600671,SSE,2006-10-27,2006-12-14,sse_announcement_titles (first to last S-prefixed title; approximate)
+600681,SSE,2006-10-17,2011-09-01,sse_announcement_titles (first to last S-prefixed title; approximate)
+600682,SSE,2006-10-16,2008-05-10,sse_announcement_titles (first to last S-prefixed title; approximate)
+600688,SSE,2006-10-09,2013-08-14,sse_announcement_titles (first to last S-prefixed title; approximate)
+600691,SSE,2006-10-24,2007-05-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600694,SSE,2006-10-13,2006-11-14,sse_announcement_titles (first to last S-prefixed title; approximate)
+600697,SSE,2006-10-09,2006-10-24,sse_announcement_titles (first to last S-prefixed title; approximate)
+600698,SSE,2006-10-17,2008-11-04,sse_announcement_titles (first to last S-prefixed title; approximate)
+600701,SSE,2006-10-31,2007-02-08,sse_announcement_titles (first to last S-prefixed title; approximate)
+600703,SSE,2006-10-10,2008-07-01,sse_announcement_titles (first to last S-prefixed title; approximate)
+600705,SSE,2006-10-09,2012-08-23,sse_announcement_titles (first to last S-prefixed title; approximate)
+600711,SSE,2006-10-11,2007-01-17,sse_announcement_titles (first to last S-prefixed title; approximate)
+600712,SSE,2006-10-28,2006-12-28,sse_announcement_titles (first to last S-prefixed title; approximate)
+600715,SSE,2006-10-16,2006-11-09,sse_announcement_titles (first to last S-prefixed title; approximate)
+600721,SSE,2006-10-30,2008-01-21,sse_announcement_titles (first to last S-prefixed title; approximate)
+600722,SSE,2006-10-16,2006-11-15,sse_announcement_titles (first to last S-prefixed title; approximate)
+600724,SSE,2006-10-24,2006-12-19,sse_announcement_titles (first to last S-prefixed title; approximate)
+600728,SSE,2006-10-09,2010-06-04,sse_announcement_titles (first to last S-prefixed title; approximate)
+600733,SSE,2006-10-28,2018-09-26,sse_announcement_titles (first to last S-prefixed title; approximate)
+600734,SSE,2006-10-09,2008-12-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600735,SSE,2006-10-25,2007-08-10,sse_announcement_titles (first to last S-prefixed title; approximate)
+600737,SSE,2006-10-20,2007-01-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600743,SSE,2006-10-23,2008-08-25,sse_announcement_titles (first to last S-prefixed title; approximate)
+600745,SSE,2006-10-31,2008-07-01,sse_announcement_titles (first to last S-prefixed title; approximate)
+600751,SSE,2006-10-10,2013-05-28,sse_announcement_titles (first to last S-prefixed title; approximate)
+600757,SSE,2006-10-27,2007-04-23,sse_announcement_titles (first to last S-prefixed title; approximate)
+600758,SSE,2006-10-25,2007-02-05,sse_announcement_titles (first to last S-prefixed title; approximate)
+600759,SSE,2006-10-28,2007-11-14,sse_announcement_titles (first to last S-prefixed title; approximate)
+600762,SSE,2006-10-31,2007-11-19,sse_announcement_titles (first to last S-prefixed title; approximate)
+600763,SSE,2006-10-11,2006-11-06,sse_announcement_titles (first to last S-prefixed title; approximate)
+600767,SSE,2006-10-11,2006-12-25,sse_announcement_titles (first to last S-prefixed title; approximate)
+600768,SSE,2006-10-09,2006-12-21,sse_announcement_titles (first to last S-prefixed title; approximate)
+600772,SSE,2006-10-10,2006-11-27,sse_announcement_titles (first to last S-prefixed title; approximate)
+600773,SSE,2006-10-10,2007-03-28,sse_announcement_titles (first to last S-prefixed title; approximate)
+600782,SSE,2006-10-12,2006-10-23,sse_announcement_titles (first to last S-prefixed title; approximate)
+600786,SSE,2006-10-31,2007-03-21,sse_announcement_titles (first to last S-prefixed title; approximate)
+600789,SSE,2006-10-11,2006-10-26,sse_announcement_titles (first to last S-prefixed title; approximate)
+600790,SSE,2006-10-21,2006-12-20,sse_announcement_titles (first to last S-prefixed title; approximate)
+600800,SSE,2006-10-09,2009-02-28,sse_announcement_titles (first to last S-prefixed title; approximate)
+600805,SSE,2006-10-10,2006-10-18,sse_announcement_titles (first to last S-prefixed title; approximate)
+600806,SSE,2006-10-10,2007-03-02,sse_announcement_titles (first to last S-prefixed title; approximate)
+600807,SSE,2006-10-11,2007-01-10,sse_announcement_titles (first to last S-prefixed title; approximate)
+600825,SSE,2006-10-10,2006-10-12,sse_announcement_titles (first to last S-prefixed title; approximate)
+600829,SSE,2006-10-16,2006-11-07,sse_announcement_titles (first to last S-prefixed title; approximate)
+600830,SSE,2006-10-10,2006-10-19,sse_announcement_titles (first to last S-prefixed title; approximate)
+600840,SSE,2006-10-18,2006-10-25,sse_announcement_titles (first to last S-prefixed title; approximate)
+600844,SSE,2006-10-30,2007-04-24,sse_announcement_titles (first to last S-prefixed title; approximate)
+600848,SSE,2006-10-16,2006-10-23,sse_announcement_titles (first to last S-prefixed title; approximate)
+600853,SSE,2006-10-10,2006-10-10,sse_announcement_titles (first to last S-prefixed title; approximate)
+600859,SSE,2006-10-10,2006-12-15,sse_announcement_titles (first to last S-prefixed title; approximate)
+600862,SSE,2006-10-10,2008-01-17,sse_announcement_titles (first to last S-prefixed title; approximate)
+600865,SSE,2006-10-12,2008-05-13,sse_announcement_titles (first to last S-prefixed title; approximate)
+600871,SSE,2006-10-09,2013-08-17,sse_announcement_titles (first to last S-prefixed title; approximate)
+600889,SSE,2006-10-11,2006-10-27,sse_announcement_titles (first to last S-prefixed title; approximate)
+600890,SSE,2006-10-09,2007-01-04,sse_announcement_titles (first to last S-prefixed title; approximate)
+600891,SSE,2006-10-09,2011-02-22,sse_announcement_titles (first to last S-prefixed title; approximate)
+600892,SSE,2006-10-10,2009-02-25,sse_announcement_titles (first to last S-prefixed title; approximate)
+600893,SSE,2006-10-26,2008-11-17,sse_announcement_titles (first to last S-prefixed title; approximate)
+600898,SSE,2006-10-10,2007-07-07,sse_announcement_titles (first to last S-prefixed title; approximate)
+600988,SSE,2006-10-19,2007-04-18,sse_announcement_titles (first to last S-prefixed title; approximate)

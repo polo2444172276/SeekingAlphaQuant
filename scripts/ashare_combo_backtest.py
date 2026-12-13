@@ -16,6 +16,14 @@ Universe: EODHD Shanghai (SHG) + Shenzhen (SHE) common A-shares, incl. delisted 
   signal date if its price moves look like the 5% ST limit regime (main board, last 60 trading days:
   at least two closes at high/low with a 4.85%-5.15% move and no move larger than 5.15%).
 
+EXCHANGE DATA (added 2026-12-13, after the pre-registered run; --meta exchange, the default when present): the
+  SZSE / SSE listing dates, ST / *ST / PT / 退市整理 periods, share-reform "S" periods and delisting dates in
+  data/ashare_meta/ (scripts/ashare_exchange_meta.py) replace the inferences above: 次新 uses the exchange listing
+  date; ST status is excluded point in time (no more current-name exclusion); main-board ST / *ST and "S" days use
+  the 5% limit (ST from 2026-07-06: 10%); EODHD rows after the exchange delisting date are dropped and delisted
+  stocks are never "alive". Symbols the exchange lists do not match keep the old inference. --meta inferred
+  reproduces the original run; --compare <its results.csv> adds its numbers as *_inferred columns.
+
 Signal dates: calendar month ends (2007-12 ... latest); trades at the close of the next trading day.
 
   N  次新 (recent IPO): first EODHD trading day (stands in for the IPO date) 3-36 months before the
@@ -90,7 +98,8 @@ Multiple testing: number of strategy variants, Bonferroni |t| threshold on the f
   universe, given the number and dispersion of all variants tried.
 
 Usage
-  python scripts/ashare_combo_backtest.py [--scratch DIR] [--workers 4] [--rebuild]
+  python scripts/ashare_combo_backtest.py [--scratch DIR] [--workers 4] [--rebuild] [--meta auto|exchange|inferred]
+      [--out DIR] [--compare RESULTS_CSV]
 Reads the cached EODHD parts in SCRATCH/markets/{SHG,SHE}/{eod,fund} (same files as Storage
 eodhd/{eod,fundamentals}/exchange=SHG|SHE/), the benchmark / index series cached by market_models'
 Eodhd class (a few credits at most), writes nothing to Supabase. Intermediate panel cached in
@@ -333,7 +342,54 @@ def growth_part(path):
 
 
 # ------------------------------------------------------------------ stage 1c: daily matrices
-def daily_matrices(scr, symbols, first_trade):
+# ------------------------------------------------------------------ exchange metadata (scripts/ashare_exchange_meta.py)
+META_DIR = ROOT / "data" / "ashare_meta"
+ST10_FROM = "2026-07-06"    # main-board risk-warning stocks: price limit 5% -> 10% from this day (seen in the prices:
+                            # 5% limit closes of exchange-listed ST stocks vanish, 10% ones appear; ashare_exchange_meta)
+
+
+def load_exchange_meta(symbols):
+    """Listing / delisting dates and ST periods from the exchanges, keyed by EODHD symbol. None if absent."""
+    if not (META_DIR / "st_periods.csv").exists() or not (META_DIR / "listings.csv").exists():
+        return None
+    L = pd.read_csv(META_DIR / "listings.csv", dtype=str).fillna("")
+    L = L[L["board"] != "B"].copy()
+    L["symbol"] = L["code"] + np.where(L["exchange"] == "SSE", ".SHG", ".SHE")
+    # one row per symbol: the latest listing (a code delisted and relisted keeps the newer one)
+    L = L.sort_values(["symbol", "list_date"]).drop_duplicates("symbol", keep="last").set_index("symbol")
+    ST = pd.read_csv(META_DIR / "st_periods.csv", dtype=str).fillna("")
+    ST["symbol"] = ST["code"] + np.where(ST["exchange"] == "SSE", ".SHG", ".SHE")
+    syms = set(symbols)
+    matched = sorted(syms & set(L.index))
+    SR = pd.DataFrame(columns=["symbol", "start_date", "end_date"])
+    if (META_DIR / "share_reform_periods.csv").exists():
+        SR = pd.read_csv(META_DIR / "share_reform_periods.csv", dtype=str).fillna("")
+        SR["symbol"] = SR["code"] + np.where(SR["exchange"] == "SSE", ".SHG", ".SHE")
+        SR = SR[SR["symbol"].isin(syms)]
+    return {"L": L, "ST": ST[ST["symbol"].isin(syms)], "SR": SR, "matched": set(matched),
+            "list_day": {s: saq.day(L.at[s, "list_date"]) for s in matched if L.at[s, "list_date"]},
+            "delist_day": {s: saq.day(L.at[s, "delist_date"]) for s in matched if L.at[s, "delist_date"]}}
+
+
+def _interval_mask(sym, d, IV):
+    """Rows (sorted by symbol, day) inside any [start, end] interval of IV (symbol, start, end as day ints)."""
+    m = np.zeros(len(sym), bool)
+    if not len(IV):
+        return m
+    us, lo = np.unique(sym, return_index=True)
+    hi = np.r_[lo[1:], len(sym)]
+    pos = {s_: (a_, b_) for s_, a_, b_ in zip(us, lo, hi)}
+    for s_, a, b in zip(IV["symbol"].values, IV["a"].values, IV["b"].values):
+        if s_ not in pos:
+            continue
+        lo_, hi_ = pos[s_]
+        i0 = lo_ + np.searchsorted(d[lo_:hi_], a, side="left")
+        i1 = lo_ + np.searchsorted(d[lo_:hi_], b, side="right")
+        m[i0:i1] = True
+    return m
+
+
+def daily_matrices(scr, symbols, first_trade, xmeta=None):
     files = [str(scr / "markets" / ex / "eod" / "*.parquet") for ex in EXCHANGES]
     con = duckdb.connect()
     con.execute(f"PRAGMA threads={os.cpu_count()}")
@@ -343,6 +399,12 @@ def daily_matrices(scr, symbols, first_trade):
         and symbol in (select symbol from syms)""").df()
     df = df.sort_values(["symbol", "date"]).drop_duplicates(["symbol", "date"], keep="last").reset_index(drop=True)
     df["d"] = df["date"].values.astype("datetime64[D]").astype(np.int64)
+    n_after_delist = 0
+    if xmeta is not None:           # rows after the exchange's delisting date are vendor leftovers
+        dl = df["symbol"].map(xmeta["delist_day"]).values
+        bad = np.isfinite(dl) & (df["d"].values > np.nan_to_num(dl, nan=9e9))
+        n_after_delist = int(bad.sum())
+        df = df[~bad].reset_index(drop=True)
     # vendor glitches: a > 80% one-day move that reverses within 5 days (R4 of sa_quant_replica) is
     # flattened; a > 5x / < 0.2x move without a suspension gap (> 30 days) is a split error -> 0 return
     sym = df["symbol"].values
@@ -399,7 +461,23 @@ def daily_matrices(scr, symbols, first_trade):
     mx = g["_ar"].transform(lambda x: x.rolling(60, min_periods=20).max()).values
     h5 = g["_h5"].transform(lambda x: x.rolling(60, min_periods=20).sum()).values
     st_reg = main & (mx <= 0.0515) & (h5 >= 2)
-    lim = np.where(st_reg, 0.05, lim)
+    st_lim = st_reg
+    if xmeta is not None:
+        # exchange ST / *ST periods: 5% limit on the main board until ST10_FROM; exclusion uses every risk-warning
+        # type (ST, *ST, PT, 退市整理). Symbols the exchange lists do not match keep the price inference.
+        IV = xmeta["ST"].assign(a=lambda x: x["start_date"].map(saq.day),
+                                b=lambda x: x["end_date"].map(lambda v: saq.day(v) if v else 10 ** 6))
+        sym_v, d_v = df["symbol"].values, df["d"].values
+        in_st = _interval_mask(sym_v, d_v, IV[IV["st_type"].isin(["ST", "*ST"])])
+        in_any = _interval_mask(sym_v, d_v, IV)
+        # "S" names (share reform not finished, from 2006-10-09): 5% limit too, but not ST, so not excluded
+        SRI = xmeta["SR"].assign(a=lambda x: x["start_date"].map(saq.day),
+                                 b=lambda x: x["end_date"].map(lambda v: saq.day(v) if v else 10 ** 6))
+        in_s = _interval_mask(sym_v, d_v, SRI)
+        known = df["symbol"].isin(xmeta["matched"]).values
+        st_lim = np.where(known, main & (in_st | in_s) & (d_v < saq.day(ST10_FROM)), st_reg)
+        st_excl = np.where(known, in_any, st_reg)
+    lim = np.where(st_lim, 0.05, lim)
     ret = df["ret"].values
     old = df["d"].values < saq.day("1996-12-16")
     early = df["nrow"].values < 5                       # IPO days: no / different limits
@@ -423,15 +501,25 @@ def daily_matrices(scr, symbols, first_trade):
     LD[di, sj] = ld
     STM = np.zeros((nd, ns), bool)
     STM[di, sj] = st_reg
+    STX = STM.copy()
+    if xmeta is not None:
+        STX[:] = False
+        STX[di, sj] = st_excl
     EARLY = np.zeros((nd, ns), bool)
     EARLY[di, sj] = early
     # still listed if the series reaches the last 10 calendar days of data
     alive = D[np.maximum(last, 0)] >= D[-1] - 10
+    if xmeta is not None:
+        alive &= ~pd.Series(S).isin(list(xmeta["delist_day"])).values
     stats = {"glitch_fixes": int(n_fix), "limit_up_days": int(lu.sum()), "limit_down_days": int(ld.sum()),
              "st_regime_days": int(st_reg.sum()), "rows": int(len(df)), "zero_volume_rows": int((~trad).sum())}
+    if xmeta is not None:
+        stats.update({"st_limit_days_used": int(st_lim.sum()), "st_excluded_days": int(st_excl.sum()),
+                      "rows_after_exchange_delisting_dropped": n_after_delist,
+                      "symbols_matched_to_exchange": int(pd.Series(S).isin(list(xmeta["matched"])).sum())})
     del df
-    return dict(D=D, S=S, R=R, TR=TR, LU=LU, LD=LD, ST=STM, EARLY=EARLY, first=first, last=last, alive=alive,
-                code=code, stats=stats)
+    return dict(D=D, S=S, R=R, TR=TR, LU=LU, LD=LD, ST=STM, STX=STX, EARLY=EARLY, first=first, last=last,
+                alive=alive, code=code, stats=stats)
 
 
 # ------------------------------------------------------------------ engine
@@ -648,24 +736,39 @@ def build(a):
 
 
 def main():
+    global OUT
     ap = argparse.ArgumentParser()
     ap.add_argument("--scratch", default=os.environ.get("SA_SCRATCH", "scratch"))
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--rebuild", action="store_true")
+    ap.add_argument("--meta", choices=["auto", "exchange", "inferred"], default="auto",
+                    help="exchange: list dates, ST periods and delisting dates from data/ashare_meta/ (default when "
+                         "present); inferred: the original EODHD first day + price-inferred ST regime")
+    ap.add_argument("--out", default=str(ROOT / "data" / "ashare_combo"))
+    ap.add_argument("--compare", default=None,
+                    help="results.csv of an --meta inferred run; its numbers become *_inferred columns")
     a = ap.parse_args()
+    OUT = Path(a.out)
     t_start = time.time()
     P, info, cl, meta, bench = build(a)
     print(f"panel {len(P)} rows, {P['symbol'].nunique()} symbols, {time.time() - t_start:.0f}s", flush=True)
     scr = Path(a.scratch)
     univ_syms = sorted(set(meta.loc[(meta["rule"] == "") & meta["symbol"].str.match(A_CODE), "symbol"]))
-    mpath = scr / "ashare_combo" / "daily.npz"
-    if mpath.exists() and not a.rebuild:
+    xmeta = None if a.meta == "inferred" else load_exchange_meta(univ_syms)
+    if a.meta == "exchange" and xmeta is None:
+        raise SystemExit(f"no exchange metadata in {META_DIR}; run scripts/ashare_exchange_meta.py first")
+    a.meta_used = "exchange" if xmeta is not None else "inferred"
+    mpath = scr / "ashare_combo" / ("daily_exch.npz" if xmeta is not None else "daily.npz")
+    stale = xmeta is not None and mpath.exists() and mpath.stat().st_mtime < (META_DIR / "st_periods.csv").stat().st_mtime
+    if mpath.exists() and not a.rebuild and not stale:
         z = np.load(mpath, allow_pickle=True)
         M = {k: z[k] for k in z.files}
         M["stats"] = M["stats"].item()
+        M.setdefault("STX", M["ST"])
     else:
-        M = daily_matrices(scr, univ_syms, None)
+        M = daily_matrices(scr, univ_syms, None, xmeta)
         np.savez(mpath, **M)
+    M["xmeta"] = xmeta
     D, S = M["D"], M["S"]
     nd, ns = M["R"].shape
     si = {s: i for i, s in enumerate(S)}
@@ -698,14 +801,24 @@ def run_all(a, P, info, cl, meta, bench, M, si, t_start):
     P["sidx"] = P["symbol"].map(si).astype(int)
     # first EODHD trading day over the whole history (series before 2003-06 also count)
     fd_all = first_trading_days(Path(a.scratch))
-    P["first_day"] = P["symbol"].map(fd_all).astype(int)
+    xm = M.get("xmeta")
+    P["first_day_eod"] = P["symbol"].map(fd_all).astype(int)
+    P["first_day"] = P["first_day_eod"]
+    if xm is not None:      # exact A-share listing date from the exchange where matched
+        P["first_day"] = P["symbol"].map(xm["list_day"]).fillna(P["first_day_eod"]).astype(int)
     P["age_m"] = (P["me"] - P["first_day"]) / 30.44
+    P["age_m_eod"] = (P["me"] - P["first_day_eod"]) / 30.44
     # day index of the signal date (last trading day <= me) and of the trade (next day)
     P["di"] = np.searchsorted(D, P["me"].values, side="right") - 1
     P["t1"] = np.searchsorted(D, P["me"].values, side="right")
     P["st_now"] = P["cur_name"].str.upper().str.replace(" ", "").str.match(r"^\*?ST")
     P["st_inf"] = M["ST"][P["di"].clip(0, nd - 1).values, P["sidx"].values]
-    P["excluded"] = P["st_now"] | P["st_inf"]
+    P["excluded_inferred"] = P["st_now"] | P["st_inf"]
+    if xm is not None:      # point-in-time exchange risk-warning status (price inference for unmatched symbols)
+        P["st_x"] = M["STX"][P["di"].clip(0, nd - 1).values, P["sidx"].values]
+        P["excluded"] = P["st_x"]
+    else:
+        P["excluded"] = P["excluded_inferred"]
     P["pe"] = np.where(P["v_ey"] > 0, 1 / P["v_ey"], np.nan)
     # size
     P["mcap_pct"] = P.groupby("me")["mcap_cny"].rank(pct=True)
@@ -716,6 +829,21 @@ def run_all(a, P, info, cl, meta, bench, M, si, t_start):
     # recent IPO
     for k in (12, 24, 36):
         P[f"N{k}"] = (P["age_m"] >= 3) & (P["age_m"] <= k)
+    P["N36_eod"] = (P["age_m_eod"] >= 3) & (P["age_m_eod"] <= 36)
+    sm = P[P["ym"] >= "2008-01"]
+    xstats = {"meta_source": a.meta_used,
+              "stock_months_2008on": int(len(sm)),
+              "excluded_inferred": int(sm["excluded_inferred"].sum()),
+              "excluded_used": int(sm["excluded"].sum()),
+              "excluded_both": int((sm["excluded"] & sm["excluded_inferred"]).sum()),
+              "N36_eod": int(sm["N36_eod"].sum()), "N36_used": int(sm["N36"].sum()),
+              "N36_changed": int((sm["N36"] != sm["N36_eod"]).sum()),
+              "list_date_matched_share": float(P["symbol"].isin(list(xm["list_day"])).mean()) if xm is not None else 0.0}
+    if xm is not None:
+        dl_ = xm["L"][xm["L"]["delist_date"] != ""]
+        inu = dl_.index.isin(list(S))
+        xstats.update({"exch_delisted": int(len(dl_)), "exch_delisted_in_universe": int(inu.sum()),
+                       "exch_delisted_missing_by_year": dl_[~inu]["delist_date"].str[:4].value_counts().sort_index().to_dict()})
     # quality
     P["Qpe"] = (P["pe"] > 0) & (P["pe"] <= 30)
     P["Qroe"] = P["Qpe"] & (P["p_roe"] > 0)
@@ -1045,8 +1173,10 @@ def run_all(a, P, info, cl, meta, bench, M, si, t_start):
     YR = pd.DataFrame(yr_rows)
     # ---------------- live list
     LIVE, live_state = live_list(P, info, M, D, dd_csi, dd_ew, Path(a.scratch), si)
+    live_state["xstats"] = xstats
     # ---------------- coverage
     cov = coverage(M, D, S, info, P)
+    RES = add_comparison(RES, a.compare)
     write_outputs(RES, PERS, EP, YR, LIVE, live_state, cov, cl, M, n_var, bonf, sr_var, len(srs), months, D, t_start,
                   BEL)
 
@@ -1091,7 +1221,9 @@ def live_list(P, info, M, D, dd_csi, dd_ew, scr, si):
     last = P["me"].max()
     x = P[P["me"] == last].copy()
     # IPOs too young for the panel (market_models needs 130 trading days): add from EODHD Highlights
-    fd = first_trading_days(scr)
+    fd = dict(first_trading_days(scr))
+    if M.get("xmeta") is not None:
+        fd.update({s: d for s, d in M["xmeta"]["list_day"].items() if s in fd})
     have = set(x["symbol"])
     G = pd.read_parquet(scr / "ashare_combo" / "growth_all.parquet")
     G = G[G["me"] == G["me"].max()].set_index("symbol")
@@ -1109,7 +1241,8 @@ def live_list(P, info, M, D, dd_csi, dd_ew, scr, si):
         pe = i["hl_mcap_cny"] / g["ttm0"] if np.isfinite(g["ttm0"]) and g["ttm0"] > 0 else np.nan
         extra.append({"symbol": s, "me": last, "mcap_cny": i["hl_mcap_cny"], "pe": pe, "age_m": age,
                       "g_tr": g["g_tr"], "g_ttm": g["g_ttm"], "industry": i["industry"], "themes": i["themes"],
-                      "cur_name": i["name"], "source": "EODHD Highlights (younger than the panel)"})
+                      "cur_name": i["name"], "source": "EODHD Highlights (younger than the panel)",
+                      "excluded": bool(M["STX"][-1, si[s]]) if M.get("xmeta") is not None else False})
     if extra:
         x = pd.concat([x.assign(source="panel"), pd.DataFrame(extra)], ignore_index=True)
     x["mcap_pct"] = x["mcap_cny"].rank(pct=True)
@@ -1165,6 +1298,22 @@ def coverage(M, D, S, info, P):
             "st_name_now": int(info["name"].str.upper().str.replace(" ", "").str.match(r"^\*?ST").sum())}
 
 
+CMP_COLS = ["cagr_net", "exc_csi300", "exc_smallew", "sharpe", "mdd", "avg_names", "alpha_yr", "alpha_t"]
+
+
+def add_comparison(RES, path):
+    """Attach the numbers of the original run (EODHD first day as listing date, price-inferred ST) as *_inferred."""
+    if not path or not Path(path).exists():
+        return RES
+    C = pd.read_csv(path)
+    k = ["key", "period", "group", "fill", "cost_mult"]
+    for df in (RES, C):
+        df["cost_mult"] = df["cost_mult"].round(3)
+        df["group"] = df["group"].fillna("")
+    C = C[k + CMP_COLS].drop_duplicates(k).rename(columns={c: c + "_inferred" for c in CMP_COLS})
+    return RES.merge(C, on=k, how="left")
+
+
 def write_outputs(RES, PERS, EP, YR, LIVE, live_state, cov, cl, M, n_var, bonf, sr_var, n_sr, months, D, t_start,
                   BEL):
     OUT.mkdir(parents=True, exist_ok=True)
@@ -1198,37 +1347,101 @@ VAR_ZH = {"N12": "次新≤12个月", "N24": "次新≤24个月", "S10bn": "小�
           "Goracle": "高成长=【先知】未来3年CAGR≥30%", "H12": "风口=12个月行业动量", "Hcal": "风口=题材日历(后见之明)",
           "Hcal6": "风口=题材日历延迟6个月"}
 TIMING_ZH = {"dd20": "回撤≥20%", "dd30": "回撤≥30%", "w20": "首次跌破20%后6个月内", "w30": "首次跌破30%后6个月内"}
-# written after reading the results of the pre-registered run; the numbers are from that run (2026-12-12)
+# written after reading the results of the pre-registered run (2026-12-12); numbers updated to the rerun with the
+# exchange listing dates / ST periods / delisting dates (2026-12-13, section 交易所数据修正后的变化)
 VERDICT_ZH = """
 **一句话:五个条件同时满足的组合本身不赚钱(扣成本后跑输简单的小盘等权 12-17 个百分点/年);「大跌后才买」没有稳定改善结果;
 赚钱的几乎全是「小盘」这一条。** 细节:
 
-1. **五条全满足(可交易版)**:2008 年至今年化 6.3%,2012 年至今 5.0%,2018 年至今 0.9%;同期沪深 300 为 -0.3% / 5.3% / 1.1%,
-   小盘等权(不扣成本)为 18.8% / 21.8% / 12.8%。平均只买到 6 只,30% 的月份一只都没有。去掉贡献最大的 5 只后只剩 1.9%;
-   因子 alpha +2.0%/年,t 只有 0.3。结论:**这个组合没有证据能赚钱。**
+1. **五条全满足(可交易版)**:2008 年至今年化 6.6%,2012 年至今 5.0%,2018 年至今 0.9%;同期沪深 300 为 -0.3% / 5.3% / 1.1%,
+   小盘等权(不扣成本)为 18.7% / 22.2% / 13.4%。平均只买到 6 只,30% 的月份一只都没有。去掉贡献最大的 5 只后只剩 2.3%;
+   因子 alpha +2.3%/年,t 只有 0.4。结论:**这个组合没有证据能赚钱。**
 2. **哪个条件在起作用**(第 2 节两张表):
    - 小盘:唯一真正有用的条件。只用小盘(全部等权)年化 17.7%,和小盘等权基准一样;A 股小盘溢价本身很大(2024 年初的小盘暴跌也在里面)。
-   - 次新:单独用是负的(全部次新等权 5.1%/年,比小盘等权低 13.6 个百分点/年,因子 alpha -5.0%,t -2.7)。在五条里去掉次新,年化从 6.3% 升到 11.3%。
-   - 过去的高增长:单独用是负的(alpha -1.9%,t -2.6)。原因见第 6 节:过去 3 年净利润 CAGR ≥30% 的公司,未来 3 年继续 ≥30% 的只有 16%,
+   - 次新:单独用是负的(全部次新等权 5.1%/年,比小盘等权低 13.7 个百分点/年,因子 alpha -4.9%,t -2.7)。在五条里去掉次新,年化从 6.6% 升到 11.3%。
+   - 过去的高增长:单独用是负的(alpha -1.9%,t -2.5)。原因见第 6 节:过去 3 年净利润 CAGR ≥30% 的公司,未来 3 年继续 ≥30% 的只有 16%,
      比全体的 18% 还低;TTM 同比 ≥30% 稍好(22%)。**A 股 30% 的高增长几乎不持续**,所以用过去的增长代替「未来 3 年高增长」基本无效。
-   - 市盈率 < 30:单独略好于全 A 等权(10.4% vs 6.8%),但这主要是价值因子(E/P),扣掉因子后 alpha ≈ 0。
-   - 风口(行业动量 / 行业利润增速,点时版):单独是负的;在五条里**去掉风口反而从 6.3% 升到 17.2%**。题材日历版(后见之明)只有 13.1%,
-     延迟 6 个月(只用已经公认的题材)只剩 4.2%:**追已经公认的风口不赚钱**。
-   - 真正值钱的是**准确预测未来 3 年的增长**:如果能完美预测(先知版,不可交易),小盘 + PE<30 + 未来高增长年化 40%,比小盘等权高 21 个百分点/年。
+   - 市盈率 < 30:单独略好于全 A 等权(10.2% vs 6.7%),但这主要是价值因子(E/P),扣掉因子后 alpha ≈ 0。
+   - 风口(行业动量 / 行业利润增速,点时版):单独是负的;在五条里**去掉风口反而从 6.6% 升到 17.5%**。题材日历版(后见之明)只有 13.4%,
+     延迟 6 个月(只用已经公认的题材)只剩 4.4%:**追已经公认的风口不赚钱**。
+   - 真正值钱的是**准确预测未来 3 年的增长**:如果能完美预测(先知版,不可交易),小盘 + PE<30 + 未来高增长年化 41%,比小盘等权高 22 个百分点/年。
      问题是,从历史数据看,这种预测做不到(第 6 节)。没有分析师一致预期数据,无法检验「用一致预期」能否接近这个上限。
 3. **大跌后再买**:
    - 你说「五个条件同时满足的时候通常在大跌之后」有一半对:回撤 ≥20% 的月份,满足四个条件(不含风口)的股票平均 22 只,其他月份约 10 只;
      但两种月份里「至少有一只」的比例差不多(约 91%)。而 2008 年初、2015 年 7 月这两次最大的下跌刚开始时,一只都没有(估值还太高)。
-   - 收益上,择时没有稳定的帮助:不择时的「次新+小盘+绩优+高成长」年化 17.2%,16 个择时版本(两个指数 × 两种门槛 × 两种规则 × 持有 6 / 12 个月)
-     在 -0.1% 到 16.8% 之间,没有一个更高。小盘等权也一样(不择时 18.8%,择时版最高 17.8%)。五条全满足里有几个择时版本好一些
-     (例如全 A 等权回撤 ≥20%、持有 12 个月:10.9% vs 6.3%),但同类的其他版本更差(最差 -3.3%),95 个变体里这种差异在随机范围内(DSR ≈ 0)。
+   - 收益上,择时没有稳定的帮助:不择时的「次新+小盘+绩优+高成长」年化 17.5%,16 个择时版本(两个指数 × 两种门槛 × 两种规则 × 持有 6 / 12 个月)
+     在 0.0% 到 17.1% 之间,没有一个更高。小盘等权也一样(不择时 18.7%,择时版最高 17.8%)。五条全满足里有几个择时版本好一些
+     (例如全 A 等权回撤 ≥20%、持有 12 个月:11.2% vs 6.6%),但同类的其他版本更差(最差 -3.1%),95 个变体里这种差异在随机范围内(DSR ≈ 0)。
      最接近「暴跌后半年内买入」的规则(首次跌破 20% / 30% 后 6 个月内)全部比不择时差:A 股暴跌后常常还有第二段下跌(2008、2015-16、2018)。
-   - 不择时一直持有的小盘组合,最大回撤也有 -65% 左右,择时没有明显降低回撤。
-4. **唯一看起来不错的变体**:把「过去 3 年增长」换成「TTM 净利润同比 ≥30%」,次新 + 小盘 + PE<30 + TTM 同比 ≥30%:年化 35.3%(2018 年至今 22.9%),
-   2 倍成本 31.7%,去掉前 5 名 28.1%,因子 alpha +16%/年,t 2.3。但这是 95 个变体里挑出来的最好一个,
-   Bonferroni 需要 t > 3.5,DSR 只有约 10%;2021 年一年贡献了 +188%。只能当作值得以后实盘外跟踪的假设,不是已经证明的规律。
+   - 不择时一直持有的小盘组合,最大回撤也有 -65% 到 -70%,择时没有明显降低回撤。
+4. **唯一看起来不错的变体**:把「过去 3 年增长」换成「TTM 净利润同比 ≥30%」,次新 + 小盘 + PE<30 + TTM 同比 ≥30%:年化 35.4%(2018 年至今 22.9%),
+   2 倍成本 31.7%,去掉前 5 名 28.2%,因子 alpha +16%/年,t 2.3。但这是 95 个变体里挑出来的最好一个,
+   Bonferroni 需要 t > 3.5,DSR 只有约 3%;2021 年一年贡献了 +188%。只能当作值得以后实盘外跟踪的假设,不是已经证明的规律。
 5. **现在**:截至 2026-12-10,沪深 300 距 2 年高点 -19.6%,全 A 等权 -23.9%(10 月已跌破 -20%),按你的标准算「大跌之后」。
    但今天同时满足次新 + 小盘 + PE<30 + 高成长的只有 2 只,都不属于 AI / 机器人题材(见第 10 节)。
+"""
+
+
+def xmeta_section(RES, meta):
+    """Before / after table: exchange listing dates + ST periods + delisting dates vs the original inference."""
+    if "cagr_net_inferred" not in RES.columns:
+        return []
+    xs = meta["live_state"].get("xstats", {})
+    ds = meta["daily_stats"]
+    L = ["## 交易所数据修正后的变化", ""]
+    L.append(f"""这一版用深交所 / 上交所官网的数据(`data/ashare_meta/`,由 `scripts/ashare_exchange_meta.py` 生成)替换了三处推断:
+- **次新**:用交易所的准确上市日期代替 EODHD 第一个交易日(回测股票里 {pc(xs.get('list_date_matched_share'), 1)} 匹配到上市日期)。
+  2008 年起的股票-月里,次新 N36 标记变化的有 {xs.get('N36_changed', 0):,} 个(原 {xs.get('N36_eod', 0):,} → 现 {xs.get('N36_used', 0):,})。
+- **ST**:按交易所的历史 ST / *ST / 退市整理区间逐月剔除(点时,不再用「现在的名字」剔除全部历史);ST / *ST 期间主板按 5% 涨跌停
+  (2026-07-06 起 10%,从价格数据看出来的),2006-10 起未完成股改的「S」股同样按 5%(但不剔除)。匹配不到交易所数据的股票仍用价格推断。2008 年起被剔除的股票-月:原 {xs.get('excluded_inferred', 0):,},
+  现 {xs.get('excluded_used', 0):,}(两者重合 {xs.get('excluded_both', 0):,})。按 5% 处理的股票-日:原推断 {ds.get('st_regime_days', 0):,},
+  现 {ds.get('st_limit_days_used', 0):,}。
+- **退市**:交易所退市日期之后的 EODHD 行删除({ds.get('rows_after_exchange_delisting_dropped', 0)} 行),交易所列为已退市的股票按已退市处理。
+  交易所终止上市列表里的 {xs.get('exch_delisted', 0)} 只 A 股,回测股票池里有 {xs.get('exch_delisted_in_universe', 0)} 只;
+  缺的(EODHD 有价格但没有财报,进不了股票池)按退市年份:{xs.get('exch_delisted_missing_by_year', {})}。
+""")
+    R0 = RES[(RES["fill"] == "cash")]
+
+    def g(k, per, grp=None, cost=1.0):
+        x = R0[(R0["key"] == k) & (R0["period"] == per) & (R0["cost_mult"].round(2) == cost)]
+        if grp:
+            x = x[x["group"] == grp]
+        return x.iloc[0] if len(x) else None
+    rows = []
+    for k, grp, cost, lab in (("NSQGH", "all5", 1.0, None), ("NSQGH-H", "minus1", 1.0, None), ("N", "alone", 1.0, None),
+                              ("S", "alone", 1.0, None), ("G", "alone", 1.0, None), ("EW_small", "benchmark", 0.0, None),
+                              ("NSQG[G=Gttm]", "variant", 1.0, None),
+                              ("NSQG[G=Gttm]", "cost2x", 2.0, "次新+小盘+绩优+TTM 同比≥30%,2 倍成本"),
+                              ("NSQG[G=Gttm]|ex_top5", "ex_top5", 1.0, None)):
+        for per in [p[0] for p in PERIODS]:
+            r = g(k, per, grp, cost)
+            if r is None:
+                continue
+            rows.append([(lab or key_zh(k)) if per == PERIODS[0][0] else "", per,
+                         f"{pc(r['cagr_net_inferred'])} → {pc(r['cagr_net'])}",
+                         f"{pc(r['exc_smallew_inferred'], sign=True)} → {pc(r['exc_smallew'], sign=True)}"
+                         if np.isfinite(r["exc_smallew"]) else "",
+                         f"{f2(r['alpha_t_inferred'], 1)} → {f2(r['alpha_t'], 1)}",
+                         f"{r['avg_names_inferred']:.0f} → {r['avg_names']:.0f}" if np.isfinite(r["avg_names_inferred"]) else ""])
+    L.append(md_table(["策略", "区间", "年化(原 → 现)", "超额 vs 小盘等权", "alpha t", "平均持股"], rows))
+    L.append("")
+    L.append(XMETA_VERDICT_ZH.strip())
+    L.append("")
+    return L
+
+
+# written after reading the rerun with exchange data (numbers from that run, 2026-12-13)
+XMETA_VERDICT_ZH = """
+**结论:换成交易所数据后,结论一个都没变,数字只差零点几个百分点。**
+- 五条全满足 2008 年至今 6.3% → 6.6%,2012 年至今和 2018 年至今不变(5.0%、0.9%);仍然跑输小盘等权 12-17 个百分点/年。
+- 事后挑出的「次新 + 小盘 + PE<30 + TTM 同比 ≥30%」:2008 年至今 35.3% → 35.4%,2018 年至今 22.9% → 22.9%,
+  2 倍成本 31.7% 不变,去掉前 5 名 28.1% → 28.2%,alpha t 2.3 不变;DSR 4% → 3%(变体离散度略变)。仍然是没通过多重检验的假设。
+- 变化最大的是「小盘 S30 单独(前 30 只)」:14.2% → 15.2%(2018 年至今 9.4% → 11.6%)。差别来自剔除规则:原来用「现在名字带 ST」
+  剔除了后来才变成 ST 的股票的全部历史(前视偏差),同时漏掉了很多历史 ST;现在按当时的状态剔除(没有再逐项拆分哪一项贡献多少)。
+- 为什么变化这么小:EODHD 第一个交易日和交易所上市日 97% 是同一天,次新标记只变了 0.2%;组合本来就要求 PE 0-30 和
+  净利润增长,当时是 ST 的公司多半亏损,本来就很少能入选。ST 的 5% 涨跌停现在覆盖了全部 ST 日(原推断只认出 53%),
+  但入选股票很少碰到。
+- 新发现:主板 ST 股票的涨跌幅从 2026-07-06 起是 10%(价格数据里 5% 涨跌停消失、10% 出现),回测已按此处理。
 """
 
 
@@ -1273,9 +1486,11 @@ def write_summary(RES, PERS, EP, YR, LIVE, meta, BEL):
     L.append("")
     L.append(VERDICT_ZH.strip() or "(待填写)")
     L.append("")
+    L += xmeta_section(RES, meta)
     L.append("## 1. 怎么定义的(预先登记)")
     L.append("")
-    L.append("""- **次新**:首个交易日(代替上市日)距信号日 3-36 个月(3 个月已经跳过上市后约 20 个交易日的连续涨停);变体 3-12、3-24 个月。
+    exch = meta["live_state"].get("xstats", {}).get("meta_source") == "exchange"
+    L.append(("- **次新**:交易所上市日期(匹配不到时用 EODHD 首个交易日)" if exch else "- **次新**:首个交易日(代替上市日)") + """距信号日 3-36 个月(3 个月已经跳过上市后约 20 个交易日的连续涨停);变体 3-12、3-24 个月。
 - **小盘**:当月全 A 总市值最低的 30%;变体:总市值 < 100 亿元(按全市场总市值平减到今天的规模)。
 - **绩优**:TTM 归母净利润计算的市盈率 0-30;变体:再加 ROE>0;再加最近两个财年都盈利。
 - **高成长**:你的定义是「未来 3 年」净利润年均增速 >30%,但没有历史一致预期数据,所以分三种:
@@ -1289,8 +1504,10 @@ def write_summary(RES, PERS, EP, YR, LIVE, meta, BEL):
 - **抄底择时**:指数距离过去 2 年最高点的回撤。指数两种:沪深 300(2009 年前用上证综指,2012-05-28 起用 510300 ETF 含分红)和本文自建的全 A 等权指数。
   变体:回撤 ≥20%、≥30%(信号日状态);首次跌破 20% / 30% 后 6 个月内。择时版在信号出现后至少持有 6 或 12 个月(期间每月按名单调仓),其余时间持现金或沪深 300。
 - **组合**:每月等权买入全部符合条件的股票,最多 30 只(先按增长率从高到低,再按市盈率从低到高);没有股票符合时持现金(另报告持沪深 300)。
-- **A 股交易现实**:涨停收盘买不进、跌停收盘卖不出(按价格推断:涨跌幅到板且收盘 = 最高 / 最低;主板 10%、科创板 20%、创业板 2020-08-24 起 20%、推断的 ST 5%),顺延到下一个能成交的日子;停牌不能交易;退市股保留到最后一个价格并按最后收盘价清算;成本单边 0.3% + 卖出印花税(0.1%,2023-08-28 起 0.05%),关键结果另报 2 倍成本。
-- **ST**:EODHD 只有当前名称。名称以 ST / *ST 开头的股票全程剔除;另外按价格推断 5% 涨跌停制度(主板、过去 60 个交易日至少两次 4.85%-5.15% 收在最高 / 最低价且没有超过 5.15% 的涨跌)的股票在当月剔除。""")
+- **A 股交易现实**:涨停收盘买不进、跌停收盘卖不出(按价格推断:涨跌幅到板且收盘 = 最高 / 最低;主板 10%、科创板 20%、创业板 2020-08-24 起 20%、""" + ("交易所 ST / *ST 区间和 2006-10 起未股改「S」区间内主板 5%(ST 2026-07-06 起 10%)" if exch else "推断的 ST 5%") + """),顺延到下一个能成交的日子;停牌不能交易;退市股保留到最后一个价格并按最后收盘价清算;成本单边 0.3% + 卖出印花税(0.1%,2023-08-28 起 0.05%),关键结果另报 2 倍成本。
+""" + ("- **ST**:按交易所历史 ST / *ST / PT / 退市整理区间(深市简称变更历史;沪市由公告重建,见 `data/ashare_meta/README_zh.md`)在信号日点时剔除;"
+       "匹配不到交易所数据的股票仍按价格推断。" if exch else
+       "- **ST**:EODHD 只有当前名称。名称以 ST / *ST 开头的股票全程剔除;另外按价格推断 5% 涨跌停制度(主板、过去 60 个交易日至少两次 4.85%-5.15% 收在最高 / 最低价且没有超过 5.15% 的涨跌)的股票在当月剔除。"))
     L.append("")
     L.append("## 2. 主要结果(扣成本,空仓时持现金)")
     L.append("")
@@ -1524,22 +1741,32 @@ def write_summary(RES, PERS, EP, YR, LIVE, meta, BEL):
     L.append("")
     L.append("## 11. 数据局限")
     L.append("")
+    ST_GAP = ("- **ST 历史**:深市用深交所简称变更历史(精确);沪市没有官方简称历史接口,ST 区间由公告重建,边界可能差几天,"
+              "2020 年中以后只靠实施 / 撤销公告(细节和核对见 `data/ashare_meta/README_zh.md`)。创业板 2020-08 以前没有 ST 制度。"
+              if exch else
+              f"- **ST 历史**:EODHD 只有现在的名称(现在名称带 ST 的只有 {cov['st_name_now']} 只,远少于实际),历史 ST / *ST 状态未知;\n"
+              "  只能按价格推断 5% 涨跌停制度。需要 Tushare `namechange` / `stock_st`、东方财富或 Wind 的 ST 历史。")
+    LIST_GAP = ("- **上市日期**:用交易所的 A 股上市日期;匹配不到的少数股票仍用 EODHD 第一个交易日。" if exch else
+                f"- **上市日期**:用 EODHD 第一个交易日代替。EODHD 有 IPODate 且 2005 年后上市的 {cov['ipo_date_n']} 家里,"
+                f"第一个交易日与 IPODate 相差 7 天以内的占\n  {pc(cov['ipo_date_within_7d'], 0)},31 天以内 "
+                f"{pc(cov['ipo_date_within_31d'], 0)}。准确的上市日可用 Tushare `stock_basic.list_date` / 交易所数据。")
+    xs_ = meta["live_state"].get("xstats", {})
+    DELIST_NOTE = (f"交易所终止上市列表有 {xs_.get('exch_delisted', 0)} 只 A 股,股票池里只有 {xs_.get('exch_delisted_in_universe', 0)} 只:"
+                   "2019 年前退市的 EODHD 有价格但没有财报,进不了股票池。" if exch else "实际 A 股退市数量远多于这里,")
     dl = cov["delisted_by_year"]
     dls = ",".join(f"{y}: {n}" for y, n in sorted(dl.items()))
     lm = cov["listed_mid_year"]
     L.append(f"""- **没有一致预期**:你的「高成长」是对未来 3 年的预期,A 股历史一致预期(朝阳永续、Wind、Choice、Tushare Pro 的 report_rc)这里没有。
   可交易的只能用过去的增长代理,先知版只是上限。
-- **ST 历史**:EODHD 只有现在的名称(现在名称带 ST 的只有 {cov['st_name_now']} 只,远少于实际),历史 ST / *ST 状态未知;
-  只能按价格推断 5% 涨跌停制度。需要 Tushare `namechange` / `stock_st`、东方财富或 Wind 的 ST 历史。
+{ST_GAP}
 - **概念板块**:没有点时的概念板块成分(东方财富 / 同花顺概念板块、Wind 概念指数)。EODHD 行业是当前分类、而且很粗(如「Specialty Industrial
   Machinery」434 家),题材靠公司现在的英文简介关键词,有后见之明。
-- **上市日期**:用 EODHD 第一个交易日代替。EODHD 有 IPODate 且 2005 年后上市的 {cov['ipo_date_n']} 家里,第一个交易日与 IPODate 相差 7 天以内的占
-  {pc(cov['ipo_date_within_7d'], 0)},31 天以内 {pc(cov['ipo_date_within_31d'], 0)}。准确的上市日可用 Tushare `stock_basic.list_date` / 交易所数据。
-- **退市股**:EODHD 的退市股集中在 2019 年以后(价格序列提前结束的股票按年:{dls})。实际 A 股退市数量远多于这里,
+{LIST_GAP}
+- **退市股**:回测股票池里的退市股集中在 2019 年以后(价格序列提前结束的股票按年:{dls})。{DELIST_NOTE}
   2019 年前的结果会偏好(尤其小盘)。各年中有价格的股票数:{', '.join(f'{y}: {n}' for y, n in lm.items() if y % 3 == 2)}。
 - **财报公布日**:EODHD 的 A 股 filing_date 基本等于期末日,这里一律按期末 + 30 天(季报 / 中报)和 + 120 天(年报)才算公开,
   可能比实际晚(年报最晚 4 月 30 日、一季报 4 月 30 日、中报 8 月 31 日、三季报 10 月 31 日),也就是说偏保守。
-- **涨跌停是推断的**:没有交易所的涨跌停价,按复权收益和收盘 = 最高 / 最低判断;推断的 ST 也可能错。新股上市前 5 天不判断。
+- **涨跌停是推断的**:没有交易所的涨跌停价,按复权收益和收盘 = 最高 / 最低判断;{"ST 区间来自交易所数据(沪市为重建)" if exch else "推断的 ST 也可能错"}。新股上市前 5 天不判断。
   跌停打开 / 封单量、盘中能否成交都没有模拟。
 - **市值**:EODHD 股本有错,按 `market_models.py` 的规则修补;单一数据源,没有与交易所或 Wind 核对。
 - **基准**:2012-05-28 前沪深 300 用价格指数(不含分红),2009 年前用上证综指代替。
