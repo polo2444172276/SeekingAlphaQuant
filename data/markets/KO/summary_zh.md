@@ -1,6 +1,6 @@
 # Korea (KOSPI)(KO):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange KO`,运行日期 2026-12-12,代码版本 `0a846a5`。价格 1983-05-04 至 2026-12-11;实时评级日 2026-12-11。基准 KODEX 200 (069500.KO)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange KO`,运行日期 2026-12-13,代码版本 `c8aeb19`。价格 1983-05-04 至 2026-12-11;实时评级日 2026-12-11。基准 KODEX 200 (069500.KO)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -48,7 +48,7 @@ Storage 中 1120 个代码(EODHD 普通股,含退市),通过股票池规则 954 
 | 小盘 $300m-$2bn | 102.4 | 100% | 95% | 99% | 99% | 57% | 51% | 56% | 97% |
 | 中盘 $2bn-$10bn | 51.1 | 100% | 98% | 99% | 99% | 88% | 85% | 87% | 99% |
 | 大盘 >$10bn | 19.4 | 100% | 98% | 98% | 99% | 96% | 95% | 95% | 99% |
-| 全部 (>= $50m) | 307.8 | 100% | 97% | 99% | 99% | 44% | 40% | 42% | 97% |
+| 全部 (>= $50m) | 307.7 | 100% | 97% | 99% | 99% | 44% | 40% | 42% | 97% |
 
 ## 2. 景气度模型(SA Quant 式五因子评级):2012 年至今,扣成本
 
@@ -170,51 +170,51 @@ Storage 中 1120 个代码(EODHD 普通股,含退市),通过股票池规则 954 
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 034730.KO | SK Holdings Co Ltd | Industrials | large | 23,660 | Strong Buy | B+ | A | B+ | A | B+ |
-| 2 | 032640.KO | LG Uplus | Communication Services | mid | 4,879 | Strong Buy | A- | B | B+ | A | A |
-| 3 | 402340.KO | SK Square Co Ltd | Financial Services | large | 67,955 | Strong Buy | B+ | A+ | A+ | C+ | A- |
-| 4 | 077500.KO | Uniquest | Technology | micro | 185 | Strong Buy | A+ | A- | B+ | A+ | C+ |
-| 5 | 003160.KO | D I Corp | Technology | small | 540 | Strong Buy | B- | A | A | B- | A+ |
-| 6 | 089590.KO | Jeju Air Co Ltd | Industrials | small | 598 | Strong Buy | B | A+ | B+ | A+ | C+ |
-| 7 | 010950.KO | S-Oil Corp | Energy | mid | 8,750 | Strong Buy | B- | A+ | A | C+ | A+ |
-| 8 | 194370.KO | JS Corp | Consumer Cyclical | micro | 256 | Strong Buy | A- | A | B+ | B+ | C+ |
-| 9 | 078930.KO | GS Holdings | Industrials | mid | 6,067 | Strong Buy | A- | B+ | A | B+ | C+ |
-| 10 | 000660.KO | SK Hynix Inc | Technology | large | 623,020 | Strong Buy | B | A+ | A+ | C+ | B- |
-| 11 | 161890.KO | Korea Kolmar | Consumer Defensive | mid | 2,440 | Strong Buy | C- | A- | A- | A+ | B+ |
-| 12 | 192820.KO | Cosmax Inc | Consumer Defensive | mid | 2,921 | Strong Buy | D | A | B+ | A+ | A+ |
-| 13 | 005940.KO | NH Investment & Securities C | Financial Services | mid | 7,095 | Strong Buy | B- | A+ | A- | C+ | A |
-| 14 | 002900.KO | TYM Corporation | Industrials | micro | 202 | Strong Buy | A | B | A- | B+ | C+ |
-| 15 | 000370.KO | Hanwha General | Financial Services | small | 568 | Strong Buy | A+ | B | A- | B | C+ |
-| 16 | 028050.KO | Samsung Engineering Co. Ltd. | Industrials | mid | 9,662 | Strong Buy | C- | B | B+ | A+ | A+ |
-| 17 | 005830.KO | DB Insurance Co Ltd | Financial Services | mid | 7,473 | Strong Buy | B- | C+ | A+ | A | B+ |
-| 18 | 005950.KO | Isu Chemical Co Ltd | Basic Materials | micro | 172 | Strong Buy | A | A+ | A- | C+ | C+ |
-| 19 | 004170.KO | Shinsegae | Consumer Cyclical | small | 1,659 | Strong Buy | B+ | A- | B+ | C- | A+ |
-| 20 | 007340.KO | DTR Automotive | Consumer Cyclical | small | 1,629 | Buy | C | A+ | A+ | A- | C+ |
+| 1 | 034730.KO | SK Holdings Co Ltd | Industrials | large | 23,529 | Strong Buy | B+ | A | B+ | A | B+ |
+| 2 | 032640.KO | LG Uplus | Communication Services | mid | 4,852 | Strong Buy | A- | B | B+ | A | A |
+| 3 | 402340.KO | SK Square Co Ltd | Financial Services | large | 67,581 | Strong Buy | B+ | A+ | A+ | C+ | A- |
+| 4 | 077500.KO | Uniquest | Technology | micro | 184 | Strong Buy | A+ | A- | B+ | A+ | C+ |
+| 5 | 003160.KO | D I Corp | Technology | small | 538 | Strong Buy | B- | A | A | B- | A+ |
+| 6 | 089590.KO | Jeju Air Co Ltd | Industrials | small | 595 | Strong Buy | B | A+ | B+ | A+ | C+ |
+| 7 | 010950.KO | S-Oil Corp | Energy | mid | 8,701 | Strong Buy | B- | A+ | A | C+ | A+ |
+| 8 | 194370.KO | JS Corp | Consumer Cyclical | micro | 255 | Strong Buy | A- | A | B+ | B+ | C+ |
+| 9 | 078930.KO | GS Holdings | Industrials | mid | 6,034 | Strong Buy | A- | B+ | A | B+ | C+ |
+| 10 | 000660.KO | SK Hynix Inc | Technology | large | 619,595 | Strong Buy | B | A+ | A+ | C+ | B- |
+| 11 | 161890.KO | Korea Kolmar | Consumer Defensive | mid | 2,427 | Strong Buy | C- | A- | A- | A+ | B+ |
+| 12 | 192820.KO | Cosmax Inc | Consumer Defensive | mid | 2,905 | Strong Buy | D | A | B+ | A+ | A+ |
+| 13 | 005940.KO | NH Investment & Securities C | Financial Services | mid | 7,056 | Strong Buy | B- | A+ | A- | C+ | A |
+| 14 | 002900.KO | TYM Corporation | Industrials | micro | 201 | Strong Buy | A | B | A- | B+ | C+ |
+| 15 | 000370.KO | Hanwha General | Financial Services | small | 565 | Strong Buy | A+ | B | A- | B | C+ |
+| 16 | 028050.KO | Samsung Engineering Co. Ltd. | Industrials | mid | 9,608 | Strong Buy | C- | B | B+ | A+ | A+ |
+| 17 | 005830.KO | DB Insurance Co Ltd | Financial Services | mid | 7,432 | Strong Buy | B- | C+ | A+ | A | B+ |
+| 18 | 005950.KO | Isu Chemical Co Ltd | Basic Materials | micro | 171 | Strong Buy | A | A+ | A- | C+ | C+ |
+| 19 | 004170.KO | Shinsegae | Consumer Cyclical | small | 1,650 | Strong Buy | B+ | A- | B+ | C- | A+ |
+| 20 | 007340.KO | DTR Automotive | Consumer Cyclical | small | 1,620 | Buy | C | A+ | A+ | A- | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 033270.KO | United Pharm | general | 203 | 8.68 | 1.00 | 9.68 | 是 |  |
-| 2 | 009970.KO | Youngone Holdi | general | 1,484 | 8.54 | 1.00 | 9.54 |  | 是 |
-| 3 | 234080.KO | Jw Life Science Corp | general | 129 | 8.48 | 1.00 | 9.48 |  |  |
-| 4 | 000990.KO | DB HiTek Co Ltd | general | 2,433 | 8.41 | 1.00 | 9.41 |  | 是 |
-| 5 | 035420.KO | Naver Corporation | general | 18,032 | 8.34 | 1.00 | 9.34 |  | 是 |
-| 6 | 030000.KO | Cheil Worldwide | general | 1,457 | 8.30 | 1.00 | 9.30 | 是 | 是 |
-| 7 | 002790.KO | Amore Group | general | 1,824 | 8.29 | 1.00 | 9.29 |  | 是 |
-| 8 | 192400.KO | Cuckoo Electronics Co Ltd | general | 627 | 8.24 | 1.00 | 9.24 | 是 |  |
-| 9 | 051600.KO | Kepco Plant S& | general | 1,206 | 8.19 | 1.00 | 9.19 |  | 是 |
-| 10 | 051900.KO | LG Household & Healthcare | general | 3,196 | 8.13 | 1.00 | 9.13 |  | 是 |
-| 11 | 111770.KO | Youngone | general | 2,308 | 8.11 | 1.00 | 9.11 |  | 是 |
-| 12 | 241560.KO | Doosan Bobcat Inc | cyclical | 3,369 | 8.10 | 1.00 | 9.10 |  | 是 |
-| 13 | 069260.KO | Huchems | cyclical | 311 | 8.10 | 1.00 | 9.10 |  |  |
-| 14 | 012750.KO | S-1 Corp | general | 2,656 | 8.25 | 0.73 | 8.98 |  | 是 |
-| 15 | 035720.KO | Kakao Corp | general | 10,184 | 7.95 | 1.00 | 8.95 |  | 是 |
-| 16 | 005610.KO | SPC Samlip Co Ltd | general | 247 | 7.93 | 1.00 | 8.93 |  |  |
-| 17 | 011780.KO | Kumho Petro Chemical | cyclical | 1,888 | 7.89 | 1.00 | 8.89 |  | 是 |
-| 18 | 161390.KO | Hankook Tire Co. | cyclical | 5,541 | 7.86 | 1.00 | 8.86 |  | 是 |
-| 19 | 064960.KO | SNT Motiv Co Ltd | cyclical | 481 | 7.91 | 0.92 | 8.83 |  |  |
-| 20 | 081660.KO | Fila Holdings Corp | general | 1,348 | 7.72 | 1.00 | 8.72 |  | 是 |
+| 1 | 033270.KO | United Pharm | general | 202 | 8.68 | 1.00 | 9.68 | 是 |  |
+| 2 | 009970.KO | Youngone Holdi | general | 1,476 | 8.54 | 1.00 | 9.54 |  | 是 |
+| 3 | 234080.KO | Jw Life Science Corp | general | 128 | 8.48 | 1.00 | 9.48 |  |  |
+| 4 | 000990.KO | DB HiTek Co Ltd | general | 2,419 | 8.41 | 1.00 | 9.41 |  | 是 |
+| 5 | 035420.KO | Naver Corporation | general | 17,933 | 8.34 | 1.00 | 9.34 |  | 是 |
+| 6 | 030000.KO | Cheil Worldwide | general | 1,449 | 8.30 | 1.00 | 9.30 | 是 | 是 |
+| 7 | 002790.KO | Amore Group | general | 1,814 | 8.29 | 1.00 | 9.29 |  | 是 |
+| 8 | 192400.KO | Cuckoo Electronics Co Ltd | general | 623 | 8.24 | 1.00 | 9.24 | 是 |  |
+| 9 | 051600.KO | Kepco Plant S& | general | 1,200 | 8.19 | 1.00 | 9.19 |  | 是 |
+| 10 | 051900.KO | LG Household & Healthcare | general | 3,178 | 8.13 | 1.00 | 9.13 |  | 是 |
+| 11 | 111770.KO | Youngone | general | 2,295 | 8.11 | 1.00 | 9.11 |  | 是 |
+| 12 | 241560.KO | Doosan Bobcat Inc | cyclical | 3,351 | 8.10 | 1.00 | 9.10 |  | 是 |
+| 13 | 069260.KO | Huchems | cyclical | 309 | 8.10 | 1.00 | 9.10 |  |  |
+| 14 | 012750.KO | S-1 Corp | general | 2,642 | 8.25 | 0.73 | 8.98 |  | 是 |
+| 15 | 035720.KO | Kakao Corp | general | 10,128 | 7.95 | 1.00 | 8.95 |  | 是 |
+| 16 | 005610.KO | SPC Samlip Co Ltd | general | 246 | 7.93 | 1.00 | 8.93 |  |  |
+| 17 | 011780.KO | Kumho Petro Chemical | cyclical | 1,878 | 7.89 | 1.00 | 8.89 |  | 是 |
+| 18 | 161390.KO | Hankook Tire Co. | cyclical | 5,511 | 7.86 | 1.00 | 8.86 |  | 是 |
+| 19 | 064960.KO | SNT Motiv Co Ltd | cyclical | 478 | 7.91 | 0.92 | 8.83 |  |  |
+| 20 | 081660.KO | Fila Holdings Corp | general | 1,340 | 7.72 | 1.00 | 8.72 |  | 是 |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

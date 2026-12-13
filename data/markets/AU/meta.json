@@ -1,8 +1,8 @@
 {
  "exchange": "AU",
  "market": "Australia",
- "run_date": "2026-12-12",
- "git_sha": "c0ed69e",
+ "run_date": "2026-12-13",
+ "git_sha": "c8aeb19",
  "script": "scripts/market_models.py",
  "data_fingerprint": "dfb8082316a0cf19",
  "storage_parts": {
@@ -20,20 +20,21 @@
   "2026-12-12"
  ],
  "panel_rows": 445825,
- "clean_panel_rows": 219355,
- "rated_rows": 127496,
+ "clean_panel_rows": 219497,
+ "rated_rows": 127530,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
  "live_rating_date": "2026-12-11",
- "live_rated": 580,
- "rated_per_month_2012": 555.0,
+ "live_rated": 577,
+ "rated_per_month_2012": 554.7,
  "buffett_rows": 22864,
  "buffett_scored_ok_live": 671,
  "buffett_rebalance_month": 10,
  "buffett_large_n": 200,
  "benchmark": "STW.AU",
  "benchmark_name": "SPDR S&P/ASX 200 (STW.AU)",
+ "benchmark_spliced": null,
  "ten_year": "AU10Y.GBOND",
  "ten_year_first": "1980-01-02",
  "fx_currencies": [
@@ -64,25 +65,25 @@
   "interim": 60,
   "annual": 90
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
-   "stock_months": 11437,
+   "stock_months": 11426,
    "avg_names": 63.5,
    "valuation": 0.922,
-   "growth": 0.948,
-   "profitability": 0.889,
+   "growth": 0.947,
+   "profitability": 0.888,
    "momentum": 0.967,
-   "revisions": 0.18,
-   "r_sue": 0.149,
+   "revisions": 0.179,
+   "r_sue": 0.148,
    "r_beats": 0.139,
-   "r_ear": 0.5
+   "r_ear": 0.501
   },
   "small": {
-   "stock_months": 18141,
-   "avg_names": 100.8,
+   "stock_months": 18132,
+   "avg_names": 100.7,
    "valuation": 0.93,
-   "growth": 0.967,
+   "growth": 0.968,
    "profitability": 0.917,
    "momentum": 0.988,
    "revisions": 0.417,
@@ -91,8 +92,8 @@
    "r_ear": 0.576
   },
   "mid": {
-   "stock_months": 13324,
-   "avg_names": 74.0,
+   "stock_months": 13330,
+   "avg_names": 74.1,
    "valuation": 0.959,
    "growth": 0.981,
    "profitability": 0.924,
@@ -100,22 +101,22 @@
    "revisions": 0.53,
    "r_sue": 0.457,
    "r_beats": 0.492,
-   "r_ear": 0.582
+   "r_ear": 0.581
   },
   "large": {
-   "stock_months": 5545,
+   "stock_months": 5544,
    "avg_names": 30.8,
    "valuation": 0.929,
    "growth": 0.949,
-   "profitability": 0.877,
+   "profitability": 0.878,
    "momentum": 0.995,
-   "revisions": 0.634,
-   "r_sue": 0.517,
-   "r_beats": 0.606,
-   "r_ear": 0.682
+   "revisions": 0.638,
+   "r_sue": 0.52,
+   "r_beats": 0.609,
+   "r_ear": 0.685
   },
   "all": {
-   "stock_months": 48447,
+   "stock_months": 48432,
    "avg_names": 269.1,
    "valuation": 0.936,
    "growth": 0.964,
@@ -123,10 +124,10 @@
    "momentum": 0.986,
    "revisions": 0.417,
    "r_sue": 0.346,
-   "r_beats": 0.373,
+   "r_beats": 0.374,
    "r_ear": 0.572
   }
  },
  "n_variants": 35,
- "runtime_s": 144
+ "runtime_s": 142
 }

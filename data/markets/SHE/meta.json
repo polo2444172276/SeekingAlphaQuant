@@ -1,8 +1,8 @@
 {
  "exchange": "SHE",
  "market": "Shenzhen",
- "run_date": "2026-12-12",
- "git_sha": "1f6c1f5",
+ "run_date": "2026-12-13",
+ "git_sha": "c8aeb19",
  "script": "scripts/market_models.py",
  "data_fingerprint": "776eb7522514cfe7",
  "storage_parts": {
@@ -20,20 +20,21 @@
   "2026-12-12"
  ],
  "panel_rows": 470624,
- "clean_panel_rows": 436932,
- "rated_rows": 435474,
+ "clean_panel_rows": 436884,
+ "rated_rows": 435427,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
  "live_rating_date": "2026-12-10",
  "live_rated": 2881,
- "rated_per_month_2012": 2090.1,
+ "rated_per_month_2012": 2089.8,
  "buffett_rows": 26039,
  "buffett_scored_ok_live": 2308,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 300,
  "benchmark": "159919.SHE",
  "benchmark_name": "CSI 300 ETF (159919.SHE)",
+ "benchmark_spliced": null,
  "ten_year": "CN10Y.GBOND",
  "ten_year_first": "2002-12-03",
  "fx_currencies": [
@@ -63,7 +64,7 @@
  "eodhd_credits_this_run": 1,
  "coverage_2012": {
   "micro": {
-   "stock_months": 38372,
+   "stock_months": 38373,
    "avg_names": 215.6,
    "valuation": 0.965,
    "growth": 0.976,
@@ -75,8 +76,8 @@
    "r_ear": 0.763
   },
   "small": {
-   "stock_months": 266687,
-   "avg_names": 1481.6,
+   "stock_months": 266645,
+   "avg_names": 1481.4,
    "valuation": 0.953,
    "growth": 0.986,
    "profitability": 0.991,
@@ -111,8 +112,8 @@
    "r_ear": 0.923
   },
   "all": {
-   "stock_months": 368172,
-   "avg_names": 2045.4,
+   "stock_months": 368131,
+   "avg_names": 2045.2,
    "valuation": 0.956,
    "growth": 0.986,
    "profitability": 0.992,
@@ -124,5 +125,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 177
+ "runtime_s": 255
 }

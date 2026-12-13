@@ -157,7 +157,6 @@ rating_date,symbol,name,isin,sector,industry,branch,status,market_cap,adv_usd,vo
 2026-12-09,CNQ.TO,Canadian Natural Resources Ltd,CA1363851017,Energy,Oil & Gas E&P,cyclical,ok,9.88495e+10,5.99898e+08,0.322966,5.34,0.38,5.72,2,,,,,0.036287,CAD,2025-12-31,True,False,False
 2026-12-09,HPS-A.TO,Hammond Power Solutions Inc,CA4085491039,Industrials,Electrical Equipment & Parts,general,ok,1.54782e+09,1.13972e+07,0.683885,5.72,0,5.72,3,0.00252248,0.00252248,0.0646605,0.204642,0.036287,CAD,2025-12-31,True,False,False
 2026-12-09,MRE.TO,Martinrea International Inc.,CA5734591046,Consumer Cyclical,Auto Parts,cyclical,ok,5.14416e+08,707628,0.364686,5.35,0.37,5.72,1,,,,,0.036287,CAD,2025-12-31,False,False,False
-2026-12-09,MPC.TO,Madison Pacific Properties Inc.,CA5579031017,Real Estate,Real Estate Services,general,ok,1.87187e+08,0,0.23346,5.72,0,5.72,4,0.00309631,0.0168832,0.724032,0.0404453,0.036287,CAD,2025-08-31,False,False,False
 2026-12-09,NOA.TO,North American Construction Group Ltd,CA6568111067,Energy,Oil & Gas Equipment & Services,cyclical,ok,2.50403e+08,1.1183e+06,0.510264,5.36,0.3,5.66,1,,,,,0.036287,CAD,2025-12-31,False,False,False
 2026-12-09,FLNT.TO,FLINT Corp.,,Energy,Oil & Gas Equipment & Services,cyclical,ok,8.61855e+07,238.197,0.819982,4.66,1,5.66,1,,,,,0.036287,CAD,2025-12-31,False,False,False
 2026-12-09,ACO-X.TO,ATCO Ltd,CA0467894006,Utilities,Utilities - Diversified,general,ok,7.2771e+09,1.51392e+07,0.201464,5.65,0,5.65,4,0.00931164,0.00931164,0.273448,0.0934285,0.036287,CAD,2025-12-31,True,False,False

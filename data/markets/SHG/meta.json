@@ -1,8 +1,8 @@
 {
  "exchange": "SHG",
  "market": "Shanghai",
- "run_date": "2026-12-11",
- "git_sha": "e139848",
+ "run_date": "2026-12-13",
+ "git_sha": "c8aeb19",
  "script": "scripts/market_models.py",
  "data_fingerprint": "f38c29c4e61d1c02",
  "storage_parts": {
@@ -34,6 +34,7 @@
  "buffett_large_n": 300,
  "benchmark": "510300.SHG",
  "benchmark_name": "CSI 300 ETF (510300.SHG)",
+ "benchmark_spliced": null,
  "ten_year": "CN10Y.GBOND",
  "ten_year_first": "2002-12-03",
  "fx_currencies": [
@@ -128,5 +129,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 150
+ "runtime_s": 205
 }

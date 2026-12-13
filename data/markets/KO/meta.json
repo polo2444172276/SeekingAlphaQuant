@@ -1,8 +1,8 @@
 {
  "exchange": "KO",
  "market": "Korea (KOSPI)",
- "run_date": "2026-12-12",
- "git_sha": "0a846a5",
+ "run_date": "2026-12-13",
+ "git_sha": "c8aeb19",
  "script": "scripts/market_models.py",
  "data_fingerprint": "fdcd9bccdd25e8aa",
  "storage_parts": {
@@ -34,6 +34,7 @@
  "buffett_large_n": 200,
  "benchmark": "069500.KO",
  "benchmark_name": "KODEX 200 (069500.KO)",
+ "benchmark_spliced": null,
  "ten_year": "KR10Y.GBOND",
  "ten_year_first": "2000-10-26",
  "fx_currencies": [
@@ -60,10 +61,10 @@
   "interim": 45,
   "annual": 90
  },
- "eodhd_credits_this_run": 2,
+ "eodhd_credits_this_run": 0,
  "coverage_2012": {
   "micro": {
-   "stock_months": 24999,
+   "stock_months": 24998,
    "avg_names": 138.9,
    "valuation": 0.995,
    "growth": 0.969,
@@ -75,7 +76,7 @@
    "r_ear": 0.966
   },
   "small": {
-   "stock_months": 17716,
+   "stock_months": 17715,
    "avg_names": 102.4,
    "valuation": 0.995,
    "growth": 0.954,
@@ -111,8 +112,8 @@
    "r_ear": 0.991
   },
   "all": {
-   "stock_months": 55395,
-   "avg_names": 307.8,
+   "stock_months": 55393,
+   "avg_names": 307.7,
    "valuation": 0.996,
    "growth": 0.966,
    "profitability": 0.991,
@@ -124,5 +125,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 67
+ "runtime_s": 76
 }

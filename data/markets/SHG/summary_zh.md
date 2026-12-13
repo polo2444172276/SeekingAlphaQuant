@@ -1,6 +1,6 @@
 # Shanghai(SHG):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange SHG`,运行日期 2026-12-11,代码版本 `e139848`。价格 1990-04-02 至 2026-12-10;实时评级日 2026-12-10。基准 CSI 300 ETF (510300.SHG)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange SHG`,运行日期 2026-12-13,代码版本 `c8aeb19`。价格 1990-04-02 至 2026-12-10;实时评级日 2026-12-10。基准 CSI 300 ETF (510300.SHG)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -171,50 +171,50 @@ Storage 中 2499 个代码(EODHD 普通股,含退市),通过股票池规则 2455
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 600233.SHG | YTO Express Group Co Ltd | Industrials | large | 10,073 | Strong Buy | A+ | B+ | B+ | A+ | A+ |
-| 2 | 688019.SHG | Anji Microelectronics Tech C | Technology | mid | 8,437 | Strong Buy | B- | A- | A+ | A+ | A+ |
-| 3 | 600428.SHG | COSCO SHIPPING Specialized C | Industrials | mid | 4,929 | Strong Buy | A+ | A+ | A+ | A+ | C+ |
-| 4 | 601233.SHG | TongKun Group Co Ltd | Consumer Cyclical | mid | 6,938 | Strong Buy | A+ | A+ | B | B | A+ |
-| 5 | 688002.SHG | Raytron Technology Co Ltd | Technology | mid | 8,501 | Strong Buy | A- | A+ | A+ | B+ | B |
-| 6 | 601156.SHG | Eastern Air Logistics Co Ltd | Industrials | mid | 4,940 | Strong Buy | A+ | B | A | A+ | B+ |
-| 7 | 600989.SHG | Ningxia Baofeng Energy Group | Basic Materials | large | 23,336 | Strong Buy | B+ | A | A+ | A- | B |
-| 8 | 603129.SHG | Zhejiang CFMoto Power Co Ltd | Consumer Cyclical | mid | 7,057 | Strong Buy | B | A+ | A+ | A+ | B+ |
-| 9 | 603444.SHG | G-bits Network Technology Xi | Communication Services | mid | 3,597 | Strong Buy | A- | A | A+ | C+ | A+ |
-| 10 | 600267.SHG | Zhejiang Hisun Pharmaceutica | Healthcare | mid | 2,223 | Strong Buy | A+ | C+ | A- | A+ | A |
-| 11 | 603236.SHG | Quectel Wireless Solutions C | Technology | mid | 4,818 | Strong Buy | B+ | B+ | B | A- | A+ |
-| 12 | 600754.SHG | Shanghai Jin Jiang Internati | Consumer Cyclical | mid | 3,718 | Strong Buy | B+ | B+ | B | A | A |
-| 13 | 603369.SHG | Jiangsu King's Luck Brewery  | Consumer Defensive | mid | 6,446 | Strong Buy | B | B | A- | A | A+ |
-| 14 | 600018.SHG | Shanghai International Port  | Industrials | large | 20,613 | Strong Buy | A- | B- | B+ | A+ | A+ |
-| 15 | 601872.SHG | China Merchants Energy Shipp | Energy | large | 19,295 | Strong Buy | B | A+ | A+ | B+ | B+ |
-| 16 | 601728.SHG | China Telecom Corp Ltd | Communication Services | large | 94,048 | Strong Buy | A+ | B+ | B+ | A- | B+ |
-| 17 | 600801.SHG | Huaxin Cement Co Ltd A | Basic Materials | mid | 8,369 | Strong Buy | B+ | B | B+ | A+ | B+ |
-| 18 | 601900.SHG | Southern Publishing&Media Co | Communication Services | mid | 2,003 | Strong Buy | A+ | B+ | A+ | A- | C+ |
-| 19 | 600639.SHG | Shanghai Jinqiao Export Proc | Real Estate | small | 1,522 | Strong Buy | A- | A+ | A+ | A | C+ |
+| 1 | 600233.SHG | YTO Express Group Co Ltd | Industrials | large | 10,067 | Strong Buy | A+ | B+ | B+ | A+ | A+ |
+| 2 | 688019.SHG | Anji Microelectronics Tech C | Technology | mid | 8,432 | Strong Buy | B- | A- | A+ | A+ | A+ |
+| 3 | 600428.SHG | COSCO SHIPPING Specialized C | Industrials | mid | 4,926 | Strong Buy | A+ | A+ | A+ | A+ | C+ |
+| 4 | 601233.SHG | TongKun Group Co Ltd | Consumer Cyclical | mid | 6,933 | Strong Buy | A+ | A+ | B | B | A+ |
+| 5 | 688002.SHG | Raytron Technology Co Ltd | Technology | mid | 8,496 | Strong Buy | A- | A+ | A+ | B+ | B |
+| 6 | 601156.SHG | Eastern Air Logistics Co Ltd | Industrials | mid | 4,937 | Strong Buy | A+ | B | A | A+ | B+ |
+| 7 | 600989.SHG | Ningxia Baofeng Energy Group | Basic Materials | large | 23,322 | Strong Buy | B+ | A | A+ | A- | B |
+| 8 | 603129.SHG | Zhejiang CFMoto Power Co Ltd | Consumer Cyclical | mid | 7,053 | Strong Buy | B | A+ | A+ | A+ | B+ |
+| 9 | 603444.SHG | G-bits Network Technology Xi | Communication Services | mid | 3,595 | Strong Buy | A- | A | A+ | C+ | A+ |
+| 10 | 600267.SHG | Zhejiang Hisun Pharmaceutica | Healthcare | mid | 2,221 | Strong Buy | A+ | C+ | A- | A+ | A |
+| 11 | 603236.SHG | Quectel Wireless Solutions C | Technology | mid | 4,815 | Strong Buy | B+ | B+ | B | A- | A+ |
+| 12 | 600754.SHG | Shanghai Jin Jiang Internati | Consumer Cyclical | mid | 3,715 | Strong Buy | B+ | B+ | B | A | A |
+| 13 | 603369.SHG | Jiangsu King's Luck Brewery  | Consumer Defensive | mid | 6,442 | Strong Buy | B | B | A- | A | A+ |
+| 14 | 600018.SHG | Shanghai International Port  | Industrials | large | 20,601 | Strong Buy | A- | B- | B+ | A+ | A+ |
+| 15 | 601872.SHG | China Merchants Energy Shipp | Energy | large | 19,284 | Strong Buy | B | A+ | A+ | B+ | B+ |
+| 16 | 601728.SHG | China Telecom Corp Ltd | Communication Services | large | 93,991 | Strong Buy | A+ | B+ | B+ | A- | B+ |
+| 17 | 600801.SHG | Huaxin Cement Co Ltd A | Basic Materials | mid | 8,364 | Strong Buy | B+ | B | B+ | A+ | B+ |
+| 18 | 601900.SHG | Southern Publishing&Media Co | Communication Services | mid | 2,002 | Strong Buy | A+ | B+ | A+ | A- | C+ |
+| 19 | 600639.SHG | Shanghai Jinqiao Export Proc | Real Estate | small | 1,521 | Strong Buy | A- | A+ | A+ | A | C+ |
 | 20 | 605189.SHG | Wuhu Fuchun Dye and Weave Co | Consumer Cyclical | small | 507 | Strong Buy | A+ | A+ | B+ | A | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 601225.SHG | Shaanxi Coal Industry Co Ltd | cyclical | 42,413 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 2 | 601216.SHG | Inner Mongolia Junzheng Ener | cyclical | 6,182 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 3 | 600085.SHG | Beijing Tongrentang Co Ltd | general | 5,125 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 4 | 601001.SHG | Jinneng Holding Shanxi Coal  | cyclical | 3,829 | 9.00 | 1.00 | 10.00 |  |  |
-| 5 | 600285.SHG | Henan Lingrui Pharmaceutical | general | 2,209 | 9.00 | 1.00 | 10.00 |  |  |
-| 6 | 603587.SHG | Dazzle Fashion Co Ltd | general | 1,131 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 7 | 603519.SHG | Jiangsu Liba Enterprise Join | cyclical | 524 | 9.00 | 1.00 | 10.00 |  |  |
+| 1 | 601225.SHG | Shaanxi Coal Industry Co Ltd | cyclical | 42,388 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 2 | 601216.SHG | Inner Mongolia Junzheng Ener | cyclical | 6,178 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 3 | 600085.SHG | Beijing Tongrentang Co Ltd | general | 5,121 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 4 | 601001.SHG | Jinneng Holding Shanxi Coal  | cyclical | 3,827 | 9.00 | 1.00 | 10.00 |  |  |
+| 5 | 600285.SHG | Henan Lingrui Pharmaceutical | general | 2,208 | 9.00 | 1.00 | 10.00 |  |  |
+| 6 | 603587.SHG | Dazzle Fashion Co Ltd | general | 1,130 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 7 | 603519.SHG | Jiangsu Liba Enterprise Join | cyclical | 523 | 9.00 | 1.00 | 10.00 |  |  |
 | 8 | 603886.SHG | Ganso Co Ltd | general | 478 | 8.97 | 1.00 | 9.97 |  |  |
-| 9 | 603444.SHG | G-bits Network Technology Xi | general | 3,597 | 8.96 | 1.00 | 9.96 |  |  |
-| 10 | 600750.SHG | Jiangzhong Pharmaceutical Co | general | 2,191 | 8.97 | 0.98 | 9.95 |  |  |
+| 9 | 603444.SHG | G-bits Network Technology Xi | general | 3,595 | 8.96 | 1.00 | 9.96 |  |  |
+| 10 | 600750.SHG | Jiangzhong Pharmaceutical Co | general | 2,190 | 8.97 | 0.98 | 9.95 |  |  |
 | 11 | 600449.SHG | Ningxia Building Materials G | cyclical | 730 | 8.95 | 1.00 | 9.95 |  |  |
-| 12 | 600299.SHG | Bluestar Adisseo Co | cyclical | 3,904 | 8.93 | 1.00 | 9.93 |  |  |
-| 13 | 600211.SHG | Tibet Rhodiola Pharmaceutica | general | 1,777 | 8.91 | 1.00 | 9.91 |  |  |
-| 14 | 600582.SHG | Tian Di Science & Technology | cyclical | 3,361 | 8.90 | 1.00 | 9.90 |  |  |
-| 15 | 601699.SHG | Shanxi LuAn Environmental En | cyclical | 5,678 | 8.89 | 1.00 | 9.89 |  | 是 |
-| 16 | 600557.SHG | Jiangsu Kanion Pharmaceutica | general | 973 | 8.88 | 1.00 | 9.88 | 是 |  |
-| 17 | 603365.SHG | Shanghai Shuixing Home Texti | general | 656 | 8.88 | 1.00 | 9.88 | 是 |  |
-| 18 | 601019.SHG | Shandong Publishing & Media | general | 2,264 | 8.85 | 1.00 | 9.85 |  |  |
-| 19 | 601928.SHG | Jiangsu Phoenix Publishing & | general | 3,527 | 8.86 | 0.98 | 9.84 |  |  |
+| 12 | 600299.SHG | Bluestar Adisseo Co | cyclical | 3,901 | 8.93 | 1.00 | 9.93 |  |  |
+| 13 | 600211.SHG | Tibet Rhodiola Pharmaceutica | general | 1,776 | 8.91 | 1.00 | 9.91 |  |  |
+| 14 | 600582.SHG | Tian Di Science & Technology | cyclical | 3,359 | 8.90 | 1.00 | 9.90 |  |  |
+| 15 | 601699.SHG | Shanxi LuAn Environmental En | cyclical | 5,675 | 8.89 | 1.00 | 9.89 |  | 是 |
+| 16 | 600557.SHG | Jiangsu Kanion Pharmaceutica | general | 972 | 8.88 | 1.00 | 9.88 | 是 |  |
+| 17 | 603365.SHG | Shanghai Shuixing Home Texti | general | 655 | 8.88 | 1.00 | 9.88 | 是 |  |
+| 18 | 601019.SHG | Shandong Publishing & Media | general | 2,262 | 8.85 | 1.00 | 9.85 |  |  |
+| 19 | 601928.SHG | Jiangsu Phoenix Publishing & | general | 3,525 | 8.86 | 0.98 | 9.84 |  |  |
 | 20 | 600389.SHG | Nantong Jiangshan Agrochemic | cyclical | 929 | 8.83 | 1.00 | 9.83 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)

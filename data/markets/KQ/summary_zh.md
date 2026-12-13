@@ -1,6 +1,6 @@
 # Korea (KOSDAQ)(KQ):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange KQ`,运行日期 2026-12-12,代码版本 `c0ed69e`。价格 1996-09-24 至 2026-12-11;实时评级日 2026-12-11。基准 KODEX KOSDAQ 150 (229200.KQ)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange KQ`,运行日期 2026-12-13,代码版本 `c8aeb19`。价格 1996-09-24 至 2026-12-11;实时评级日 2026-12-11。基准 KODEX KOSDAQ 150 (229200.KQ)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 2189 个代码(EODHD 普通股,含退市),通过股票池规则 1853 个,其中有价格 1853 个;价格序列在最新日前结束(退市/停牌)的 251 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 607.6 只,最新一期 806 只。
+Storage 中 2189 个代码(EODHD 普通股,含退市),通过股票池规则 1853 个,其中有价格 1853 个;价格序列在最新日前结束(退市/停牌)的 251 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 607.6 只,最新一期 802 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -170,51 +170,51 @@ Storage 中 2189 个代码(EODHD 普通股,含退市),通过股票池规则 1853
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 032580.KQ | Fidelix Co. Ltd | Technology | micro | 118 | Strong Buy | A | A+ | A+ | B+ | C+ |
-| 2 | 100120.KQ | Vieworks Co. Ltd | Healthcare | micro | 177 | Strong Buy | A+ | B+ | A | A+ | C+ |
-| 3 | 104830.KQ | WONIK Materials Co.Ltd | Basic Materials | micro | 293 | Strong Buy | A | B | A- | B- | A+ |
-| 4 | 001540.KQ | Ahn-Gook Pharmaceutical Co.  | Healthcare | micro | 90 | Strong Buy | A+ | B+ | B+ | A | C+ |
-| 5 | 019210.KQ | YG-1 Co. Ltd | Industrials | small | 328 | Strong Buy | A | A+ | A | B+ | C+ |
-| 6 | 170920.KQ | LTC Co.Ltd | Basic Materials | micro | 261 | Strong Buy | A- | A | A | B+ | C+ |
-| 7 | 461300.KQ | i-Scream Media CO., LTD. | Consumer Defensive | micro | 166 | Strong Buy | B | A+ | A+ | B+ | C+ |
-| 8 | 214450.KQ | Pharma Reaserch Prod Co Ltd | Healthcare | small | 1,891 | Strong Buy | B | B+ | A+ | C+ | A+ |
+| 1 | 032580.KQ | Fidelix Co. Ltd | Technology | micro | 117 | Strong Buy | A | A+ | A+ | B+ | C+ |
+| 2 | 100120.KQ | Vieworks Co. Ltd | Healthcare | micro | 176 | Strong Buy | A+ | B+ | A | A+ | C+ |
+| 3 | 104830.KQ | WONIK Materials Co.Ltd | Basic Materials | micro | 291 | Strong Buy | A | B | A- | B- | A+ |
+| 4 | 001540.KQ | Ahn-Gook Pharmaceutical Co.  | Healthcare | micro | 89 | Strong Buy | A+ | B+ | B+ | A | C+ |
+| 5 | 019210.KQ | YG-1 Co. Ltd | Industrials | small | 326 | Strong Buy | A | A+ | A | B+ | C+ |
+| 6 | 170920.KQ | LTC Co.Ltd | Basic Materials | micro | 259 | Strong Buy | A- | A | A | B+ | C+ |
+| 7 | 461300.KQ | i-Scream Media CO., LTD. | Consumer Defensive | micro | 165 | Strong Buy | B | A+ | A+ | B+ | C+ |
+| 8 | 214450.KQ | Pharma Reaserch Prod Co Ltd | Healthcare | small | 1,881 | Strong Buy | B | B+ | A+ | C+ | A+ |
 | 9 | 323350.KQ | Dawon Nexview Co., Ltd. | Industrials | micro | 91 | Strong Buy | C+ | A+ | A+ | A | C+ |
-| 10 | 086450.KQ | DongKook Pharmaceutical Co.  | Healthcare | small | 893 | Strong Buy | B+ | B+ | A- | A+ | C+ |
-| 11 | 041830.KQ | InBody Co.Ltd | Healthcare | small | 434 | Strong Buy | B+ | A | A+ | B+ | C+ |
-| 12 | 078340.KQ | Com2uS Corporation | Communication Services | micro | 256 | Strong Buy | A+ | B | A- | B | B+ |
-| 13 | 039830.KQ | Aurora World Corporation | Consumer Cyclical | micro | 120 | Strong Buy | B+ | A- | A | B+ | C+ |
-| 14 | 340570.KQ | T&L Co. Ltd | Healthcare | small | 351 | Strong Buy | B+ | B | A+ | A | C+ |
-| 15 | 031330.KQ | SAMT Co. Ltd | Technology | small | 534 | Strong Buy | A+ | A+ | B+ | B- | C+ |
+| 10 | 086450.KQ | DongKook Pharmaceutical Co.  | Healthcare | small | 888 | Strong Buy | B+ | B+ | A- | A+ | C+ |
+| 11 | 041830.KQ | InBody Co.Ltd | Healthcare | small | 432 | Strong Buy | B+ | A | A+ | B+ | C+ |
+| 12 | 078340.KQ | Com2uS Corporation | Communication Services | micro | 255 | Strong Buy | A+ | B | A- | B | B+ |
+| 13 | 340570.KQ | T&L Co. Ltd | Healthcare | small | 349 | Strong Buy | B+ | B | A+ | A | C+ |
+| 14 | 039830.KQ | Aurora World Corporation | Consumer Cyclical | micro | 119 | Strong Buy | B+ | A- | A | B+ | C+ |
+| 15 | 031330.KQ | SAMT Co. Ltd | Technology | small | 531 | Strong Buy | A+ | A+ | B+ | B- | C+ |
 | 16 | 064850.KQ | FnGuide Inc. | Financial Services | micro | 121 | Strong Buy | B- | B+ | A+ | C+ | A+ |
-| 17 | 053610.KQ | Protec Co. Ltd | Technology | small | 483 | Strong Buy | B | B+ | A | B+ | C+ |
-| 18 | 011560.KQ | Sebo Manufacturing Engineeri | Industrials | micro | 173 | Strong Buy | A | B+ | B | A- | C+ |
-| 19 | 204620.KQ | Global Tax Free Co. Ltd | Industrials | small | 346 | Strong Buy | B- | B+ | A+ | A | C+ |
+| 17 | 011560.KQ | Sebo Manufacturing Engineeri | Industrials | micro | 172 | Strong Buy | A | B+ | B | A- | C+ |
+| 18 | 053610.KQ | Protec Co. Ltd | Technology | small | 480 | Strong Buy | B | B+ | A | B+ | C+ |
+| 19 | 204620.KQ | Global Tax Free Co. Ltd | Industrials | small | 344 | Strong Buy | B- | B+ | A+ | A | C+ |
 | 20 | 048910.KQ | Daewon Media Co. Ltd | Communication Services | micro | 78 | Strong Buy | A- | A+ | C | A+ | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 013120.KQ | DongWon Development Co.Ltd | cyclical | 133 | 9.00 | 1.00 | 10.00 |  |  |
-| 2 | 092130.KQ | e-Credible Co. Ltd | general | 125 | 9.00 | 1.00 | 10.00 |  |  |
-| 3 | 236200.KQ | Suprema Inc | general | 334 | 8.94 | 1.00 | 9.94 |  |  |
-| 4 | 136540.KQ | WINS Co. Ltd | general | 139 | 8.78 | 1.00 | 9.78 |  |  |
-| 5 | 145020.KQ | Hugel Inc | general | 1,758 | 8.95 | 0.77 | 9.72 |  | 是 |
-| 6 | 071200.KQ | INFINITT Healthcare Co. Ltd | general | 182 | 8.58 | 1.00 | 9.58 |  |  |
-| 7 | 034950.KQ | Korea Ratings Co. Ltd | general | 335 | 8.50 | 1.00 | 9.50 |  |  |
-| 8 | 036890.KQ | JINSUNG T.E.C. Inc | cyclical | 128 | 8.63 | 0.83 | 9.46 |  |  |
-| 9 | 084370.KQ | Eugene Technology Co.Ltd | general | 1,237 | 8.83 | 0.59 | 9.42 |  | 是 |
-| 10 | 067160.KQ | AfreecaTV Co. Ltd | general | 284 | 8.41 | 1.00 | 9.41 |  |  |
-| 11 | 054950.KQ | JVM Co. Ltd | general | 240 | 8.34 | 1.00 | 9.34 | 是 |  |
-| 12 | 098460.KQ | Koh Young Technology Inc | cyclical | 1,197 | 9.00 | 0.30 | 9.30 |  |  |
-| 13 | 144960.KQ | New Power Plasma Co.Ltd | cyclical | 290 | 9.00 | 0.30 | 9.30 |  |  |
-| 14 | 023910.KQ | Daihan Pharmaceutical Co.Ltd | general | 115 | 8.22 | 1.00 | 9.22 | 是 |  |
-| 15 | 035890.KQ | Seohee Construction Co. Ltd | general | 255 | 8.16 | 1.00 | 9.16 |  |  |
-| 16 | 053610.KQ | Protec Co. Ltd | cyclical | 483 | 8.82 | 0.31 | 9.13 |  |  |
-| 17 | 033160.KQ | MK Electron Co. Ltd | cyclical | 178 | 8.82 | 0.30 | 9.12 |  |  |
-| 18 | 215200.KQ | MegaStudyEdu Co. Ltd | general | 342 | 8.11 | 1.00 | 9.11 | 是 |  |
-| 19 | 035900.KQ | JYP Entertainment Corporatio | general | 1,173 | 8.05 | 1.00 | 9.05 |  | 是 |
-| 20 | 041830.KQ | InBody Co.Ltd | general | 434 | 8.87 | 0.16 | 9.03 |  |  |
+| 1 | 013120.KQ | DongWon Development Co.Ltd | cyclical | 132 | 9.00 | 1.00 | 10.00 |  |  |
+| 2 | 092130.KQ | e-Credible Co. Ltd | general | 124 | 9.00 | 1.00 | 10.00 |  |  |
+| 3 | 236200.KQ | Suprema Inc | general | 332 | 8.94 | 1.00 | 9.94 |  |  |
+| 4 | 136540.KQ | WINS Co. Ltd | general | 138 | 8.78 | 1.00 | 9.78 |  |  |
+| 5 | 145020.KQ | Hugel Inc | general | 1,749 | 8.95 | 0.77 | 9.72 |  | 是 |
+| 6 | 071200.KQ | INFINITT Healthcare Co. Ltd | general | 181 | 8.58 | 1.00 | 9.58 |  |  |
+| 7 | 034950.KQ | Korea Ratings Co. Ltd | general | 333 | 8.50 | 1.00 | 9.50 |  |  |
+| 8 | 036890.KQ | JINSUNG T.E.C. Inc | cyclical | 127 | 8.63 | 0.83 | 9.46 |  |  |
+| 9 | 084370.KQ | Eugene Technology Co.Ltd | general | 1,230 | 8.83 | 0.59 | 9.42 |  | 是 |
+| 10 | 067160.KQ | AfreecaTV Co. Ltd | general | 282 | 8.41 | 1.00 | 9.41 |  |  |
+| 11 | 054950.KQ | JVM Co. Ltd | general | 239 | 8.34 | 1.00 | 9.34 | 是 |  |
+| 12 | 098460.KQ | Koh Young Technology Inc | cyclical | 1,190 | 9.00 | 0.30 | 9.30 |  |  |
+| 13 | 144960.KQ | New Power Plasma Co.Ltd | cyclical | 288 | 9.00 | 0.30 | 9.30 |  |  |
+| 14 | 023910.KQ | Daihan Pharmaceutical Co.Ltd | general | 114 | 8.22 | 1.00 | 9.22 | 是 |  |
+| 15 | 035890.KQ | Seohee Construction Co. Ltd | general | 254 | 8.16 | 1.00 | 9.16 |  |  |
+| 16 | 053610.KQ | Protec Co. Ltd | cyclical | 480 | 8.82 | 0.31 | 9.13 |  |  |
+| 17 | 033160.KQ | MK Electron Co. Ltd | cyclical | 177 | 8.82 | 0.30 | 9.12 |  |  |
+| 18 | 215200.KQ | MegaStudyEdu Co. Ltd | general | 340 | 8.11 | 1.00 | 9.11 | 是 |  |
+| 19 | 035900.KQ | JYP Entertainment Corporatio | general | 1,167 | 8.05 | 1.00 | 9.05 |  | 是 |
+| 20 | 041830.KQ | InBody Co.Ltd | general | 432 | 8.87 | 0.16 | 9.03 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

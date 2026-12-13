@@ -1,8 +1,8 @@
 {
  "exchange": "KQ",
  "market": "Korea (KOSDAQ)",
- "run_date": "2026-12-12",
- "git_sha": "c0ed69e",
+ "run_date": "2026-12-13",
+ "git_sha": "c8aeb19",
  "script": "scripts/market_models.py",
  "data_fingerprint": "81565c60bcf9620a",
  "storage_parts": {
@@ -21,12 +21,12 @@
  ],
  "panel_rows": 232533,
  "clean_panel_rows": 147783,
- "rated_rows": 107566,
+ "rated_rows": 107562,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
  "live_rating_date": "2026-12-11",
- "live_rated": 806,
+ "live_rated": 802,
  "rated_per_month_2012": 607.6,
  "buffett_rows": 6778,
  "buffett_scored_ok_live": 987,
@@ -34,6 +34,7 @@
  "buffett_large_n": 150,
  "benchmark": "069500.KO",
  "benchmark_name": "KODEX KOSDAQ 150 (229200.KQ)",
+ "benchmark_spliced": null,
  "ten_year": "KR10Y.GBOND",
  "ten_year_first": "2000-10-26",
  "fx_currencies": [
@@ -49,10 +50,10 @@
   "interim": 45,
   "annual": 90
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
-   "stock_months": 64958,
+   "stock_months": 64955,
    "avg_names": 391.3,
    "valuation": 0.998,
    "growth": 0.931,
@@ -100,7 +101,7 @@
    "r_ear": 0.975
   },
   "all": {
-   "stock_months": 84645,
+   "stock_months": 84642,
    "avg_names": 483.7,
    "valuation": 0.998,
    "growth": 0.931,
@@ -113,5 +114,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 107
+ "runtime_s": 98
 }
