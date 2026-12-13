@@ -1,0 +1,888 @@
+{
+ "run_date": "2026-12-13",
+ "git_sha": "7f7232f",
+ "script": "scripts/long_short_backtest.py",
+ "markets": {
+  "US": {
+   "validation": {
+    "all_SB_2012_net_cagr_rerun": 0.11046683680582925,
+    "all_SB_2012_net_cagr_published": 0.1104668368058292
+   },
+   "benchmark": "SPY",
+   "currency": "USD",
+   "rate_series": [
+    "US3M.GBOND"
+   ],
+   "rate_first": [
+    "1990-01-09"
+   ],
+   "live_rating_date": "2026-12-07",
+   "last_return_month": "2026-11",
+   "factors": true,
+   "short_paths_ended": 266,
+   "short_paths": 63526
+  },
+  "LSE": {
+   "validation": {
+    "all_SB_2012_net_cagr_rerun": 0.12637983269970032,
+    "all_SB_2012_net_cagr_published": 0.12638
+   },
+   "benchmark": "ISF.LSE",
+   "currency": "GBP",
+   "rate_series": [
+    "UK3M.GBOND",
+    "UK1Y.GBOND"
+   ],
+   "rate_first": [
+    "2009-12-31",
+    "1991-01-03"
+   ],
+   "live_rating_date": "2026-12-08",
+   "last_return_month": "2026-11",
+   "factors": true,
+   "short_paths_ended": 129,
+   "short_paths": 13955
+  },
+  "TO": {
+   "validation": {
+    "all_SB_2012_net_cagr_rerun": 0.12165301466214573,
+    "all_SB_2012_net_cagr_published": 0.121653
+   },
+   "benchmark": "XIC.TO",
+   "currency": "CAD",
+   "rate_series": [
+    "CA3M.GBOND"
+   ],
+   "rate_first": [
+    "1987-01-06"
+   ],
+   "live_rating_date": "2026-12-09",
+   "last_return_month": "2026-11",
+   "factors": true,
+   "short_paths_ended": 37,
+   "short_paths": 10430
+  },
+  "XETRA": {
+   "validation": {
+    "all_SB_2012_net_cagr_rerun": 0.06957524846036112,
+    "all_SB_2012_net_cagr_published": 0.0695752
+   },
+   "benchmark": "EXS1.XETRA",
+   "currency": "EUR",
+   "rate_series": [
+    "DE3M.GBOND"
+   ],
+   "rate_first": [
+    "1994-02-10"
+   ],
+   "live_rating_date": "2026-12-09",
+   "last_return_month": "2026-11",
+   "factors": true,
+   "short_paths_ended": 32,
+   "short_paths": 6080
+  },
+  "PA": {
+   "validation": {
+    "all_SB_2012_net_cagr_rerun": 0.10245604731865421,
+    "all_SB_2012_net_cagr_published": 0.102456
+   },
+   "benchmark": "CAC.PA",
+   "currency": "EUR",
+   "rate_series": [
+    "FR3M.GBOND"
+   ],
+   "rate_first": [
+    "1989-01-03"
+   ],
+   "live_rating_date": "2026-12-09",
+   "last_return_month": "2026-11",
+   "factors": true,
+   "short_paths_ended": 65,
+   "short_paths": 6939
+  },
+  "HK": {
+   "validation": {
+    "all_SB_2012_net_cagr_rerun": 0.09031894604271185,
+    "all_SB_2012_net_cagr_published": 0.0903189
+   },
+   "benchmark": "2800.HK",
+   "currency": "HKD",
+   "rate_series": [
+    "HK3M.GBOND"
+   ],
+   "rate_first": [
+    "2002-01-24"
+   ],
+   "live_rating_date": "2026-12-10",
+   "last_return_month": "2026-11",
+   "factors": true,
+   "short_paths_ended": 210,
+   "short_paths": 22932
+  },
+  "AU": {
+   "validation": {
+    "all_SB_2012_net_cagr_rerun": 0.13042735275165374,
+    "all_SB_2012_net_cagr_published": 0.130427
+   },
+   "benchmark": "STW.AU",
+   "currency": "AUD",
+   "rate_series": [
+    "AU1Y.GBOND"
+   ],
+   "rate_first": [
+    "2000-01-05"
+   ],
+   "live_rating_date": "2026-12-11",
+   "last_return_month": "2026-11",
+   "factors": true,
+   "short_paths_ended": 73,
+   "short_paths": 11365
+  },
+  "KO": {
+   "validation": {
+    "all_SB_2012_net_cagr_rerun": 0.0008228481808689736,
+    "all_SB_2012_net_cagr_published": 0.000822848
+   },
+   "benchmark": "069500.KO",
+   "currency": "KRW",
+   "rate_series": [
+    "KR1Y.GBOND"
+   ],
+   "rate_first": [
+    "2010-06-28"
+   ],
+   "live_rating_date": "2026-12-11",
+   "last_return_month": "2026-11",
+   "factors": true,
+   "short_paths_ended": 28,
+   "short_paths": 6540
+  },
+  "SHG": {
+   "validation": {
+    "all_SB_2012_net_cagr_rerun": 0.12636840332778942,
+    "all_SB_2012_net_cagr_published": 0.126368
+   },
+   "benchmark": "510300.SHG",
+   "currency": "CNY",
+   "rate_series": [
+    "CN1Y.GBOND"
+   ],
+   "rate_first": [
+    "2002-12-02"
+   ],
+   "live_rating_date": "2026-12-10",
+   "last_return_month": "2026-11",
+   "factors": false,
+   "short_paths_ended": 65,
+   "short_paths": 28368
+  },
+  "SHE": {
+   "validation": {
+    "all_SB_2012_net_cagr_rerun": 0.12684962844799608,
+    "all_SB_2012_net_cagr_published": 0.12685
+   },
+   "benchmark": "159919.SHE",
+   "currency": "CNY",
+   "rate_series": [
+    "CN1Y.GBOND"
+   ],
+   "rate_first": [
+    "2002-12-02"
+   ],
+   "live_rating_date": "2026-12-10",
+   "last_return_month": "2026-11",
+   "factors": false,
+   "short_paths_ended": 103,
+   "short_paths": 36053
+  }
+ },
+ "variants_per_market": 53,
+ "tests_2012": 530,
+ "bonferroni_t_5pct_two_sided": 3.9047069754544856,
+ "headline": "H_BN36: long Strong Buy (>= $300m, ADV >= $1m), short Strong Sell (>= $1bn, ADV >= $5m, locate rule), beta-neutral (36m), $10m AUM, 5% ADV per trade, 5% max per name, full costs",
+ "variants": [
+  {
+   "name": "H_DN",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "core"
+  },
+  {
+   "name": "H_BN36",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "core"
+  },
+  {
+   "name": "H_IDX",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "hedge": "IDX",
+   "group": "core"
+  },
+  {
+   "name": "H_IDXB",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "hedge": "IDXB",
+   "group": "core"
+  },
+  {
+   "name": "U300_DN",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S300",
+   "hedge": "DN",
+   "group": "core"
+  },
+  {
+   "name": "U300_BN36",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S300",
+   "hedge": "BN36",
+   "group": "core"
+  },
+  {
+   "name": "U300_IDX",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "hedge": "IDX",
+   "group": "core"
+  },
+  {
+   "name": "U300_IDXB",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "hedge": "IDXB",
+   "group": "core"
+  },
+  {
+   "name": "U300_LONG",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "hedge": "NONE",
+   "group": "core"
+  },
+  {
+   "name": "U300_EXSS",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "EXSS",
+   "hedge": "NONE",
+   "group": "core"
+  },
+  {
+   "name": "U300_EW",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "EW",
+   "hedge": "NONE",
+   "group": "core"
+  },
+  {
+   "name": "U1bn_DN",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L1bn",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "core"
+  },
+  {
+   "name": "U1bn_BN36",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L1bn",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "core"
+  },
+  {
+   "name": "U1bn_IDX",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L1bn",
+   "long_kind": "SB",
+   "hedge": "IDX",
+   "group": "core"
+  },
+  {
+   "name": "U1bn_IDXB",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L1bn",
+   "long_kind": "SB",
+   "hedge": "IDXB",
+   "group": "core"
+  },
+  {
+   "name": "U1bn_LONG",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L1bn",
+   "long_kind": "SB",
+   "hedge": "NONE",
+   "group": "core"
+  },
+  {
+   "name": "U1bn_EXSS",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L1bn",
+   "long_kind": "EXSS",
+   "hedge": "NONE",
+   "group": "core"
+  },
+  {
+   "name": "U1bn_EW",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L1bn",
+   "long_kind": "EW",
+   "hedge": "NONE",
+   "group": "core"
+  },
+  {
+   "name": "H_BN12",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN12",
+   "group": "core"
+  },
+  {
+   "name": "H_SHORTONLY",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": null,
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "core"
+  },
+  {
+   "name": "H_DN_borrow0x",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 0.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens"
+  },
+  {
+   "name": "H_DN_borrow2x",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 2.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens"
+  },
+  {
+   "name": "H_DN_rebate0",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": false,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens"
+  },
+  {
+   "name": "H_DN_aum1m",
+   "aum": 1000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens"
+  },
+  {
+   "name": "H_DN_aum100m",
+   "aum": 100000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens"
+  },
+  {
+   "name": "H_DN_part10",
+   "aum": 10000000.0,
+   "part": 0.1,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens"
+  },
+  {
+   "name": "H_DN_sector25",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens",
+   "sector_cap": 0.25
+  },
+  {
+   "name": "H_DN_stop50",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens",
+   "stop": 0.5
+  },
+  {
+   "name": "H_DN_stop100",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens",
+   "stop": 1.0
+  },
+  {
+   "name": "H_DN_delist_credit",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens",
+   "delist_credit": true
+  },
+  {
+   "name": "H_DN_nocap",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": null,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "DN",
+   "group": "sens"
+  },
+  {
+   "name": "H_BN36_borrow0x",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 0.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens"
+  },
+  {
+   "name": "H_BN36_borrow2x",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 2.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens"
+  },
+  {
+   "name": "H_BN36_rebate0",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": false,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens"
+  },
+  {
+   "name": "H_BN36_aum1m",
+   "aum": 1000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens"
+  },
+  {
+   "name": "H_BN36_aum100m",
+   "aum": 100000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens"
+  },
+  {
+   "name": "H_BN36_part10",
+   "aum": 10000000.0,
+   "part": 0.1,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens"
+  },
+  {
+   "name": "H_BN36_sector25",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens",
+   "sector_cap": 0.25
+  },
+  {
+   "name": "H_BN36_stop50",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens",
+   "stop": 0.5
+  },
+  {
+   "name": "H_BN36_stop100",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens",
+   "stop": 1.0
+  },
+  {
+   "name": "H_BN36_delist_credit",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens",
+   "delist_credit": true
+  },
+  {
+   "name": "H_BN36_nocap",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": null,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S1bn",
+   "hedge": "BN36",
+   "group": "sens"
+  },
+  {
+   "name": "H_IDXB_nocap",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": null,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "hedge": "IDXB",
+   "group": "sens"
+  },
+  {
+   "name": "U300_LONG_aum1m",
+   "aum": 1000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "hedge": "NONE",
+   "group": "sens"
+  },
+  {
+   "name": "U300_LONG_aum100m",
+   "aum": 100000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "hedge": "NONE",
+   "group": "sens"
+  },
+  {
+   "name": "U300_LONG_nocap",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": null,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "hedge": "NONE",
+   "group": "sens"
+  },
+  {
+   "name": "U300_DN_stop100",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "L300",
+   "long_kind": "SB",
+   "short_u": "S300",
+   "hedge": "DN",
+   "group": "sens",
+   "stop": 1.0
+  },
+  {
+   "name": "B_micro_DN",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "micro",
+   "long_kind": "SB",
+   "short_u": "S_micro",
+   "hedge": "DN",
+   "group": "bucket"
+  },
+  {
+   "name": "B_small_DN",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "small",
+   "long_kind": "SB",
+   "short_u": "S_small",
+   "hedge": "DN",
+   "group": "bucket"
+  },
+  {
+   "name": "B_mid_DN",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "mid",
+   "long_kind": "SB",
+   "short_u": "S_mid",
+   "hedge": "DN",
+   "group": "bucket"
+  },
+  {
+   "name": "B_large_DN",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": 0.05,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "large",
+   "long_kind": "SB",
+   "short_u": "S_large",
+   "hedge": "DN",
+   "group": "bucket"
+  },
+  {
+   "name": "PAPER_all_DN",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": null,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "all",
+   "long_kind": "SB",
+   "short_u": "S_all",
+   "hedge": "DN",
+   "group": "paper",
+   "paper": true
+  },
+  {
+   "name": "PAPER_all_LONG",
+   "aum": 10000000.0,
+   "part": 0.05,
+   "maxw": null,
+   "borrow": 1.0,
+   "rebate": true,
+   "long_u": "all",
+   "long_kind": "SB",
+   "hedge": "NONE",
+   "group": "paper",
+   "paper": true
+  }
+ ]
+}
