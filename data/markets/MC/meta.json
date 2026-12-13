@@ -1,0 +1,116 @@
+{
+ "exchange": "MC",
+ "market": "Madrid",
+ "run_date": "2026-12-13",
+ "git_sha": "6c6a114",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "17ca8cd86cb574e1",
+ "storage_parts": {
+  "eod": 2,
+  "fund": 4
+ },
+ "symbols_in_storage": 359,
+ "symbols_in_universe": 302,
+ "symbols_priced_in_universe": 302,
+ "symbols_with_prices_ending_early": 95,
+ "price_date_first": "1990-01-02",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-13",
+  "2026-12-13"
+ ],
+ "panel_rows": 36118,
+ "clean_panel_rows": 29356,
+ "rated_rows": 24812,
+ "rating_months": 262,
+ "first_rating_month": "2005-01",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 142,
+ "rated_per_month_2012": 109.0,
+ "buffett_rows": 1521,
+ "buffett_scored_ok_live": 109,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 60,
+ "benchmark": "BBVAI.MC",
+ "benchmark_name": "BBVA Accion IBEX 35 (BBVAI.MC)",
+ "benchmark_spliced": "IBEX.INDX (price index) before 2007-12-28",
+ "ten_year": "ES10Y.GBOND",
+ "ten_year_first": "2000-12-04",
+ "fx_currencies": [
+  "EUR",
+  "GBP",
+  "TWD"
+ ],
+ "fx_missing": [],
+ "factors": "Ken French Europe 5 factors + momentum (daily, USD)",
+ "lags_days": {
+  "interim": 60,
+  "annual": 120
+ },
+ "eodhd_credits_this_run": 0,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 827,
+   "avg_names": 4.7,
+   "valuation": 0.796,
+   "growth": 0.97,
+   "profitability": 0.926,
+   "momentum": 0.977,
+   "revisions": 0.14,
+   "r_sue": 0.132,
+   "r_beats": 0.135,
+   "r_ear": 0.472
+  },
+  "small": {
+   "stock_months": 2104,
+   "avg_names": 11.7,
+   "valuation": 0.93,
+   "growth": 0.974,
+   "profitability": 0.977,
+   "momentum": 0.985,
+   "revisions": 0.361,
+   "r_sue": 0.327,
+   "r_beats": 0.344,
+   "r_ear": 0.725
+  },
+  "mid": {
+   "stock_months": 3857,
+   "avg_names": 21.4,
+   "valuation": 0.95,
+   "growth": 0.979,
+   "profitability": 0.981,
+   "momentum": 0.983,
+   "revisions": 0.677,
+   "r_sue": 0.629,
+   "r_beats": 0.656,
+   "r_ear": 0.824
+  },
+  "large": {
+   "stock_months": 3062,
+   "avg_names": 17.0,
+   "valuation": 0.938,
+   "growth": 0.994,
+   "profitability": 0.971,
+   "momentum": 0.994,
+   "revisions": 0.9,
+   "r_sue": 0.815,
+   "r_beats": 0.884,
+   "r_ear": 0.95
+  },
+  "all": {
+   "stock_months": 9850,
+   "avg_names": 54.7,
+   "valuation": 0.929,
+   "growth": 0.982,
+   "profitability": 0.972,
+   "momentum": 0.986,
+   "revisions": 0.634,
+   "r_sue": 0.581,
+   "r_beats": 0.617,
+   "r_ear": 0.813
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 39
+}

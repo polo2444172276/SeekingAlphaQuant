@@ -1,0 +1,120 @@
+{
+ "exchange": "CO",
+ "market": "Copenhagen",
+ "run_date": "2026-12-13",
+ "git_sha": "6c6a114",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "31f212149ba81680",
+ "storage_parts": {
+  "eod": 3,
+  "fund": 6
+ },
+ "symbols_in_storage": 727,
+ "symbols_in_universe": 231,
+ "symbols_priced_in_universe": 231,
+ "symbols_with_prices_ending_early": 95,
+ "price_date_first": "1985-01-02",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-13",
+  "2026-12-13"
+ ],
+ "panel_rows": 37808,
+ "clean_panel_rows": 28814,
+ "rated_rows": 19245,
+ "rating_months": 262,
+ "first_rating_month": "2005-01",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 84,
+ "rated_per_month_2012": 79.4,
+ "buffett_rows": 1809,
+ "buffett_scored_ok_live": 103,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 50,
+ "benchmark": "SPIC25KL.CO",
+ "benchmark_name": "Sparindex OMX C25 KL (SPIC25KL.CO)",
+ "benchmark_spliced": "OMXC20.INDX (price index) before 2012-08-31",
+ "ten_year": "DK10Y.GBOND",
+ "ten_year_first": "1994-02-15",
+ "fx_currencies": [
+  "CAD",
+  "DKK",
+  "EUR",
+  "HKD",
+  "ISK",
+  "JPY",
+  "SEK"
+ ],
+ "fx_missing": [],
+ "factors": "Ken French Europe 5 factors + momentum (daily, USD)",
+ "lags_days": {
+  "interim": 60,
+  "annual": 120
+ },
+ "eodhd_credits_this_run": 0,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 572,
+   "avg_names": 3.2,
+   "valuation": 0.85,
+   "growth": 0.981,
+   "profitability": 0.991,
+   "momentum": 0.967,
+   "revisions": 0.554,
+   "r_sue": 0.362,
+   "r_beats": 0.53,
+   "r_ear": 0.83
+  },
+  "small": {
+   "stock_months": 1729,
+   "avg_names": 9.6,
+   "valuation": 0.928,
+   "growth": 0.983,
+   "profitability": 0.993,
+   "momentum": 0.976,
+   "revisions": 0.891,
+   "r_sue": 0.792,
+   "r_beats": 0.87,
+   "r_ear": 0.943
+  },
+  "mid": {
+   "stock_months": 2848,
+   "avg_names": 15.8,
+   "valuation": 0.949,
+   "growth": 0.998,
+   "profitability": 0.999,
+   "momentum": 0.995,
+   "revisions": 0.917,
+   "r_sue": 0.837,
+   "r_beats": 0.91,
+   "r_ear": 0.982
+  },
+  "large": {
+   "stock_months": 1665,
+   "avg_names": 9.2,
+   "valuation": 0.983,
+   "growth": 0.998,
+   "profitability": 0.987,
+   "momentum": 1.0,
+   "revisions": 0.988,
+   "r_sue": 0.974,
+   "r_beats": 0.986,
+   "r_ear": 0.988
+  },
+  "all": {
+   "stock_months": 6814,
+   "avg_names": 37.9,
+   "valuation": 0.944,
+   "growth": 0.993,
+   "profitability": 0.994,
+   "momentum": 0.989,
+   "revisions": 0.898,
+   "r_sue": 0.819,
+   "r_beats": 0.887,
+   "r_ear": 0.961
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 33
+}

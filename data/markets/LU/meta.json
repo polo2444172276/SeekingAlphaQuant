@@ -1,0 +1,12 @@
+{
+ "exchange": "LU",
+ "market": "LU",
+ "status": "skipped",
+ "reason": "only 0 common stocks with statements after the universe rules (minimum 50)",
+ "run_date": "2026-12-13",
+ "git_sha": "6c6a114",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "aa391f2be777bb5d",
+ "symbols_in_storage": 6,
+ "symbols_in_universe": 0
+}

@@ -1,0 +1,12 @@
+{
+ "exchange": "NEO",
+ "market": "NEO",
+ "status": "skipped",
+ "reason": "only 33 common stocks with statements after the universe rules (minimum 50)",
+ "run_date": "2026-12-13",
+ "git_sha": "6c6a114",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "eaea40c562c4345d",
+ "symbols_in_storage": 261,
+ "symbols_in_universe": 33
+}

@@ -1,0 +1,10 @@
+{
+ "exchange": "VFEX",
+ "market": "VFEX",
+ "status": "skipped",
+ "reason": "no price or fundamentals parts in Storage",
+ "run_date": "2026-12-13",
+ "git_sha": "6c6a114",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "d64792b90133d7c6"
+}

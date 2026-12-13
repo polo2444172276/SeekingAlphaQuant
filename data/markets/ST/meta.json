@@ -1,0 +1,121 @@
+{
+ "exchange": "ST",
+ "market": "Stockholm",
+ "run_date": "2026-12-13",
+ "git_sha": "6c6a114",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "fa80900f814da06a",
+ "storage_parts": {
+  "eod": 5,
+  "fund": 12
+ },
+ "symbols_in_storage": 1627,
+ "symbols_in_universe": 1144,
+ "symbols_priced_in_universe": 1144,
+ "symbols_with_prices_ending_early": 355,
+ "price_date_first": "1987-01-02",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-13",
+  "2026-12-13"
+ ],
+ "panel_rows": 138259,
+ "clean_panel_rows": 105342,
+ "rated_rows": 66128,
+ "rating_months": 262,
+ "first_rating_month": "2005-01",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 372,
+ "rated_per_month_2012": 308.0,
+ "buffett_rows": 5369,
+ "buffett_scored_ok_live": 414,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 100,
+ "benchmark": "XACT-SVERIGE.ST",
+ "benchmark_name": "XACT Sverige (XACT-SVERIGE.ST)",
+ "benchmark_spliced": null,
+ "ten_year": "SE10Y.GBOND",
+ "ten_year_first": "2006-03-01",
+ "fx_currencies": [
+  "DKK",
+  "EUR",
+  "GBP",
+  "ISK",
+  "JPY",
+  "NOK",
+  "SEK",
+  "TRY"
+ ],
+ "fx_missing": [],
+ "factors": "Ken French Europe 5 factors + momentum (daily, USD)",
+ "lags_days": {
+  "interim": 60,
+  "annual": 120
+ },
+ "eodhd_credits_this_run": 0,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 5926,
+   "avg_names": 32.9,
+   "valuation": 0.956,
+   "growth": 0.956,
+   "profitability": 0.996,
+   "momentum": 0.956,
+   "revisions": 0.581,
+   "r_sue": 0.524,
+   "r_beats": 0.549,
+   "r_ear": 0.955
+  },
+  "small": {
+   "stock_months": 7556,
+   "avg_names": 42.0,
+   "valuation": 0.962,
+   "growth": 0.969,
+   "profitability": 0.999,
+   "momentum": 0.971,
+   "revisions": 0.854,
+   "r_sue": 0.8,
+   "r_beats": 0.838,
+   "r_ear": 0.978
+  },
+  "mid": {
+   "stock_months": 8332,
+   "avg_names": 46.3,
+   "valuation": 0.991,
+   "growth": 0.996,
+   "profitability": 1.0,
+   "momentum": 0.991,
+   "revisions": 0.896,
+   "r_sue": 0.873,
+   "r_beats": 0.887,
+   "r_ear": 0.972
+  },
+  "large": {
+   "stock_months": 3447,
+   "avg_names": 19.1,
+   "valuation": 0.989,
+   "growth": 0.992,
+   "profitability": 0.993,
+   "momentum": 0.993,
+   "revisions": 0.886,
+   "r_sue": 0.871,
+   "r_beats": 0.879,
+   "r_ear": 0.984
+  },
+  "all": {
+   "stock_months": 25261,
+   "avg_names": 140.3,
+   "valuation": 0.974,
+   "growth": 0.978,
+   "profitability": 0.998,
+   "momentum": 0.977,
+   "revisions": 0.808,
+   "r_sue": 0.769,
+   "r_beats": 0.792,
+   "r_ear": 0.971
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 60
+}

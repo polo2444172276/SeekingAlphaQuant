@@ -1,0 +1,19 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,no yearly income statement,482,,,
+universe,kept,231,,,
+universe,not a primary listing (foreign issuer / secondary line),12,,,
+universe,preferred / warrant / right / depositary receipt / note,1,,,
+universe,fund / investment trust / VCT / ETF / SPAC,1,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",223,33381.0,19405.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",28,2894.0,2029.0,GMAB.CO WDH.CO HLUN-B.CO MAERSK-A.CO SYDB.CO TKDV.CO FOBANK.CO HLUN-A.CO CARL-A.CO ROCK-A.CO
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",1,268.0,234.0,NEWCAP.CO
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,8,522.0,259.0,ORSTED.CO ROV.CO SPNO.CO WMA.CO SKJE.CO PEG.CO SPENN.CO CPHCAP-ST.CO
+panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),15,743.0,743.0,ORPHA.CO SPENN.CO SPNO.CO VJBA.CO SIM.CO KBHL.CO TIV.CO OSSR.CO JDAN.CO ALMB.CO
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),60,3455.0,0.0,
+panel,close < $0.05,19,516.0,5.0,BIF.CO
+panel,market cap not within 1%-100x total assets or > $10tn,10,76.0,11.0,DANSKE.CO SPENN.CO WATURU.CO VJBA.CO
+panel,R6 market cap inconsistent with price history and volume,29,520.0,144.0,OSSR.CO NTG.CO SALB.CO PARKST-A.CO NORDIC.CO STRINV.CO DANT.CO STRAP.CO BIF.CO ASTK.CO
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

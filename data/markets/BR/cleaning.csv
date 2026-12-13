@@ -1,0 +1,18 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,168,,,
+universe,no yearly income statement,67,,,
+universe,fund / investment trust / VCT / ETF / SPAC,6,,,
+universe,not a primary listing (foreign issuer / secondary line),3,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",167,27242.0,19959.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",5,300.0,295.0,BEKB_old.BR BEKB.BR NEXTA.BR LEAS.BR FLSP.BR
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",1,153.0,0.0,ROCK.BR
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,3,109.0,3.0,ATEB.BR IEP.BR OXUR.BR
+panel,market cap > $1.5tn (no listing here is that large),3,119.0,119.0,CENER.BR EXM.BR OXUR.BR
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),29,1473.0,1473.0,CENER.BR OXUR.BR NYR.BR OPTI.BR GREEN.BR BAR.BR INGA.BR CPINV.BR HOMI.BR FLOB.BR
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),52,3814.0,0.0,
+panel,close < $0.05,8,315.0,21.0,OPTI.BR ALEMS.BR
+panel,market cap not within 1%-100x total assets or > $10tn,15,317.0,234.0,AGS.BR KBC.BR BNB.BR NYR.BR BAR.BR ABO.BR COBH.BR MONT.BR VASTB.BR
+panel,R6 market cap inconsistent with price history and volume,20,330.0,99.0,HOMI.BR NYR.BR COFB.BR FLOB.BR MDXH.BR DECB.BR ATEB.BR ALEMS.BR XIOR.BR OPTI.BR
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

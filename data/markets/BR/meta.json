@@ -1,0 +1,120 @@
+{
+ "exchange": "BR",
+ "market": "Brussels",
+ "run_date": "2026-12-13",
+ "git_sha": "6c6a114",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "c7cf115dd2e0f14c",
+ "storage_parts": {
+  "eod": 2,
+  "fund": 3
+ },
+ "symbols_in_storage": 244,
+ "symbols_in_universe": 168,
+ "symbols_priced_in_universe": 168,
+ "symbols_with_prices_ending_early": 63,
+ "price_date_first": "1987-01-02",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-13",
+  "2026-12-13"
+ ],
+ "panel_rows": 29396,
+ "clean_panel_rows": 22466,
+ "rated_rows": 19605,
+ "rating_months": 262,
+ "first_rating_month": "2005-01",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 74,
+ "rated_per_month_2012": 79.6,
+ "buffett_rows": 1379,
+ "buffett_scored_ok_live": 76,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 60,
+ "benchmark": "BEL.BR",
+ "benchmark_name": "Lyxor BEL 20 TR (BEL.BR)",
+ "benchmark_spliced": null,
+ "ten_year": "BE10Y.GBOND",
+ "ten_year_first": "2006-03-01",
+ "fx_currencies": [
+  "AUD",
+  "CLP",
+  "CNY",
+  "EUR",
+  "GBP",
+  "HKD",
+  "INR"
+ ],
+ "fx_missing": [],
+ "factors": "Ken French Europe 5 factors + momentum (daily, USD)",
+ "lags_days": {
+  "interim": 60,
+  "annual": 120
+ },
+ "eodhd_credits_this_run": 0,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 327,
+   "avg_names": 2.1,
+   "valuation": 0.988,
+   "growth": 0.969,
+   "profitability": 0.89,
+   "momentum": 0.979,
+   "revisions": 0.431,
+   "r_sue": 0.361,
+   "r_beats": 0.391,
+   "r_ear": 0.63
+  },
+  "small": {
+   "stock_months": 1472,
+   "avg_names": 8.2,
+   "valuation": 0.982,
+   "growth": 0.996,
+   "profitability": 0.958,
+   "momentum": 0.994,
+   "revisions": 0.461,
+   "r_sue": 0.406,
+   "r_beats": 0.433,
+   "r_ear": 0.815
+  },
+  "mid": {
+   "stock_months": 2734,
+   "avg_names": 15.2,
+   "valuation": 0.968,
+   "growth": 0.991,
+   "profitability": 0.925,
+   "momentum": 0.993,
+   "revisions": 0.673,
+   "r_sue": 0.592,
+   "r_beats": 0.638,
+   "r_ear": 0.813
+  },
+  "large": {
+   "stock_months": 825,
+   "avg_names": 4.6,
+   "valuation": 0.966,
+   "growth": 0.99,
+   "profitability": 0.932,
+   "momentum": 0.998,
+   "revisions": 0.778,
+   "r_sue": 0.68,
+   "r_beats": 0.771,
+   "r_ear": 0.827
+  },
+  "all": {
+   "stock_months": 5358,
+   "avg_names": 29.8,
+   "valuation": 0.973,
+   "growth": 0.991,
+   "profitability": 0.933,
+   "momentum": 0.993,
+   "revisions": 0.616,
+   "r_sue": 0.54,
+   "r_beats": 0.587,
+   "r_ear": 0.804
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 32
+}
