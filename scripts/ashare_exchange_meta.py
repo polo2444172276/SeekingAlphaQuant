@@ -33,7 +33,7 @@ rebuilt from announcements, per stock:
   all of these it ends at the next implement / revoke event or after 365 days (flagged
   end_inferred). SZSE dates are exact (official name history).
 
-Usage
+Usage (SA_SCRATCH = the scratch directory holding markets/{SHG,SHE}/eod; raw responses go to SA_SCRATCH/exch/)
   python scripts/ashare_exchange_meta.py fetch [--only szse|sse]   # network, cached
   python scripts/ashare_exchange_meta.py build                      # offline: CSVs + validation
 Outputs data/ashare_meta/: listings.csv, name_changes.csv, st_periods.csv, validation.json, README_zh.md
@@ -53,7 +53,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "ashare_meta"
-SCRATCH = Path(os.environ.get("SCRATCH", "/tmp/claude-0/s/969588396201/scratchpad"))
+SCRATCH = Path(os.environ.get("SA_SCRATCH", "scratch"))   # same convention as ashare_combo_backtest --scratch
 CACHE = SCRATCH / "exch"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")
