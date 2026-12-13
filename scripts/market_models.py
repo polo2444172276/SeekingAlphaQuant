@@ -776,7 +776,7 @@ def prepare(P0, meta, bench, ex):
     mm0 = meta.set_index("symbol")
     isin = P0["symbol"].map(mm0["isin"]).fillna("")
     nn = P0["symbol"].map(mm0["name"]).fillna("").map(norm_name)
-    P0 = P0.assign(_isin=isin, _nn=nn).sort_values("adv", ascending=False)
+    P0 = P0.assign(_isin=isin, _nn=nn).sort_values(["adv", "symbol"], ascending=[False, True], kind="mergesort")
     dup = ((P0["_isin"] != "") & P0.duplicated(["me", "_isin"])) | ((P0["_nn"] != "") & P0.duplicated(["me", "_nn"]))
     pre = [{"rule": "same ISIN or company name under two symbols (renamed ticker, old line), less traded", "rows": int(dup.sum()),
             "rows_ge_50m": int((dup & (P0["mcap"] >= saq.MIN_MCAP)).sum()), "symbols": int(P0.loc[dup, "symbol"].nunique()),
@@ -1055,8 +1055,12 @@ def run_market(a):
     if not res:
         raise MarketSkipped(ex, fp, "empty panel (no universe stock has enough prices and statements)",
                             symbols_in_storage=int(len(meta)), symbols_in_universe=int(len(univ)))
-    P0 = pd.concat(res, ignore_index=True)
+    # imap_unordered returns the parts in a random order: sort, so that ties in the "most traded line"
+    # rules below resolve the same way every run (CO 2026-12: SYDB / ALSYDB flipped between runs)
+    P0 = pd.concat(res, ignore_index=True).sort_values(["symbol", "me"], kind="mergesort").reset_index(drop=True)
     B0 = pd.DataFrame(brows)
+    if len(B0):
+        B0 = B0.sort_values(["symbol", "me"], kind="mergesort").reset_index(drop=True)
     print(f"panel: {len(P0)} rows, {P0['symbol'].nunique()} symbols; Buffett rows {len(B0)}, {time.time() - t0:.0f}s",
           flush=True)
     # issuer share classes priced on each date (Buffett S0 "one share class")
