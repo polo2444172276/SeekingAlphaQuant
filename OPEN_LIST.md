@@ -20,6 +20,8 @@
 ## 模型：景气度 / Seeking Alpha 量化评级
 
 - ✅ **复刻 Seeking Alpha 量化评级（第一版）**：`scripts/sa_quant_replica.py`，结果见 `data/sa_quant_replica/summary_zh.md`。方向复刻得出来，但 2012 年以来扣成本后，各市值档的做多策略都没有显著超额；微盘的纸面收益被成本和容量吃光。稳定有用的是避开 Strong Sell（每年落后同档 10–15%）。
+- ✅ **多空回测（做多 Strong Buy / 做空 Strong Sell，含真实约束）**：`scripts/long_short_backtest.py` → `data/long_short/summary_zh.md`。结论：不可行。美国按 beta 对冲后每年 −7%（成本约 17%/年，可借券的大盘 Strong Sell 只比同档落后 0.8%/年）；海外可做空的股票太少；做多 Strong Buy + 做空指数也不赚钱。A 股为上限估计（个股融券基本做不到）。
+- ☐ **修正 A 股 2005–2011 空窗口**：`market_models.py` 在沪深 300 ETF 上市前（2005-01 至 2012-03）给出零长度收益窗口，SHG/SHE 的 2005–2011 数字按 0 收益算了，需要修复后重跑。
 - ☐ **修订（Revisions）维度缺真实数据**：现在用 SUE、FMP 评级变动等时点代理，单独测试在各档都是负的，是和 SA 方法差得最远的一块。需要历史一致预期修订数据（如 Zacks、LSEG I/B/E/S、FactSet），或者从现在起每月存一份 EODHD Earnings.Trend 快照。
 - ☐ **股票池补 ADR 和外国注册公司**：CLS、FN、CRDO 等 22 只真实 Alpha Picks 不在复刻股票池里（目前约 3,300 只，SA 约 5,600 只）。
 - ☐ **实时榜单里剔除基金**：小盘前 30 里混入了封闭式基金（如 ECF），资产管理行业已用 `check_fund` 列标出，需要人工看。
