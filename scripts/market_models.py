@@ -27,7 +27,10 @@ Usage
                 fundamentals jobs are all done (one per line); with --pending only those whose results
                 in data/markets/<EX>/meta.json were built from different (or no) data
   --force       rerun even if data/markets/<EX>/meta.json was built from the same Storage parts
-Exit codes: 0 ok (or nothing to do), 2 data incomplete / missing, 3 another error.
+Exit codes: 0 ok (or nothing to do), 2 data incomplete / missing, 3 another error, 4 skipped: the backfill
+is complete but fewer than MIN_UNIVERSE (50) common stocks pass the universe rules, or there are no parts
+(2026-12: LS, NEO, LU, VFEX); data/markets/<EX>/meta.json then has status "skipped" and the Storage
+fingerprint, so --pending leaves the market out until its Storage parts change.
 Reads Storage only (bucket market-data); writes nothing to Supabase. EODHD use: about 1 credit per
 currency, 1 for the benchmark, 1 for the 10-year yield, all cached (well under 100 credits a market).
 
@@ -44,7 +47,8 @@ Market adaptations (no US-only data abroad)
   * Point in time: EODHD's non-US filing_date is mostly the period end itself (2026-12 check: 80-95%
     of rows), so a statement counts from max(filing_date, period end + lag) with lags of 60 days
     (interim) and 120 days (annual) in Europe (EU Transparency Directive deadlines: 3 and 4 months),
-    45 / 90 days in Canada and the US-style 45 / 90 elsewhere unless set in MARKETS.
+    45 / 90 days in Toronto, 60 / 120 on the TSX Venture (NI 51-102 venture-issuer deadlines) and the
+    US-style 45 / 90 elsewhere unless set in MARKETS.
   * Currency: statements may be in another currency than the listing (CurrencyCode vs statement
     currency_symbol); prices are converted to the statement currency for valuation ratios and to USD
     for market cap, size buckets, dollar volume and the price floor, with EODHD daily FX
@@ -73,11 +77,18 @@ Market adaptations (no US-only data abroad)
   * Costs: the size-bucket one-way costs (0.15% large ... 1.00% micro, by USD market cap) plus market
     frictions: UK stamp duty 0.5% on buys of UK-incorporated (GB ISIN) shares, not on AIM from
     2014-04-28; French FTT on buys of FR-ISIN shares with market cap > ~EUR 1bn (0.2% from 2012-08,
-    0.3% from 2017, 0.4% from 2025-04); HK stamp duty both sides; A-share and Korean sell-side taxes.
+    0.3% from 2017, 0.4% from 2025-04); Spanish FTT 0.2% on buys of ES-ISIN shares > ~EUR 1bn from
+    2021-01-16; Swiss transfer stamp 0.075% each way on CH / LI shares (0.15% on foreign ones); Belgian
+    TOB both sides (0.17% ... 0.35% from 2018, as for a Belgian-resident investor); HK stamp duty both
+    sides; A-share and Korean sell-side taxes. None in AS, CO, ST, VI, V.
   * Benchmark: a local index ETF (dividend-adjusted EODHD close): ISF.LSE (FTSE 100), XIC.TO (S&P/TSX
-    Composite), EXS1.XETRA (DAX), CAC.PA (CAC 40), ...; also the size bucket's equal weight. Factor
-    regressions use Ken French's regional daily 5 factors + momentum (Europe for LSE / XETRA / PA,
-    North America for TO, Asia Pacific ex Japan for HK / KO / KQ / AU; none for China), with the
+    Composite), EXS1.XETRA (DAX), CAC.PA (CAC 40), IAEX.AS (AEX), BEL.BR (BEL 20 TR), SPIC25KL.CO
+    (OMX C25), BBVAI.MC (IBEX 35), XACT-SVERIGE.ST (broad Sweden), CSSMI.SW (SMI), EXXX.XETRA (ATX, for
+    VI), XIC.TO for the TSX Venture (no Venture ETF: a large-cap yardstick only), ...; where the ETF
+    starts after 2004-09 a price index (bench_pre, no dividends) fills the earlier history (2005-2011,
+    and 2012-01..08 in CO); also the size bucket's equal weight. Factor regressions use Ken French's
+    regional daily 5 factors + momentum (Europe for LSE / XETRA / PA / AS / BR / CO / MC / ST / SW / VI,
+    North America for TO / V, Asia Pacific ex Japan for HK / KO / KQ / AU; none for China), with the
     portfolio's monthly local return converted to USD (the factors are in USD).
   * Survivorship: EODHD's non-US delisted coverage is thin before ~2017 (price series that end before
     2016 are rare), so 2012-2017 results flatter the long side; the report shows 2018-latest too.
@@ -137,7 +148,7 @@ MARKETS = {
                 lag_q=60, lag_y=120),
     "TO": dict(name="Toronto", home={"CA"}, cur="CAD", bench=["XIC.TO", "XIU.TO"],
                bench_name="iShares Core S&P/TSX Capped Composite (XIC.TO)", bond="CA10Y.GBOND",
-               ff="North_America", large_n=250, lag_q=45, lag_y=90),
+               ff="North_America", large_n=250, lag_q=45, lag_y=90, stmt_any_cur=True),
     "XETRA": dict(name="Germany (XETRA)", home={"DE"}, cur="EUR", bench=["EXS1.XETRA"],
                   bench_name="iShares Core DAX (EXS1.XETRA)", bond="DE10Y.GBOND", ff="Europe", large_n=160,
                   lag_q=60, lag_y=120),
@@ -162,14 +173,49 @@ MARKETS = {
     "AU": dict(name="Australia", home={"AU"}, cur="AUD", bench=["STW.AU", "IOZ.AU"],
                bench_name="SPDR S&P/ASX 200 (STW.AU)", bond="AU10Y.GBOND", ff="Asia_Pacific_ex_Japan",
                large_n=200, lag_q=60, lag_y=90),
+    # 2026-12 additions. Benchmarks checked on EODHD (start date, no gaps > 10 days in 2012+); where the
+    # ETF starts after the first panel month, bench_pre (a price index, no dividends) fills the earlier
+    # history (2005-2011; in CO also 2012-01..08). large_n ~ the main local index family.
+    "AS": dict(name="Amsterdam", home={"NL"}, cur="EUR", bench=["IAEX.AS", "TDT.AS"], bench_pre="AEX.INDX",
+               bench_name="iShares AEX (IAEX.AS)", bond="NL10Y.GBOND", ff="Europe", large_n=75,
+               lag_q=60, lag_y=120),
+    "BR": dict(name="Brussels", home={"BE"}, cur="EUR", bench=["BEL.BR"], bench_pre="BFX.INDX",
+               bench_name="Lyxor BEL 20 TR (BEL.BR)", bond="BE10Y.GBOND", ff="Europe", large_n=60,
+               lag_q=60, lag_y=120),
+    "CO": dict(name="Copenhagen", home={"DK", "FO", "GL"}, cur="DKK", bench=["SPIC25KL.CO"],
+               bench_pre="OMXC20.INDX", bench_name="Sparindex OMX C25 KL (SPIC25KL.CO)",
+               bond="DK10Y.GBOND", ff="Europe", large_n=50, lag_q=60, lag_y=120),
+    "MC": dict(name="Madrid", home={"ES"}, cur="EUR", bench=["BBVAI.MC", "LYXIB.MC"], bench_pre="IBEX.INDX",
+               bench_name="BBVA Accion IBEX 35 (BBVAI.MC)", bond="ES10Y.GBOND",
+               ff="Europe", large_n=60, lag_q=60, lag_y=120),
+    "ST": dict(name="Stockholm", home={"SE"}, cur="SEK", bench=["XACT-SVERIGE.ST", "XACT-OMXS30.ST"],
+               bench_pre="OMXS30.INDX", bench_name="XACT Sverige (XACT-SVERIGE.ST)", bond="SE10Y.GBOND",
+               ff="Europe", large_n=100, lag_q=60, lag_y=120),
+    "SW": dict(name="Switzerland (SIX)", home={"CH", "LI"}, cur="CHF", bench=["CSSMI.SW", "CHSPI.SW"],
+               bench_pre="SSMI.INDX", bench_name="iShares SMI (CSSMI.SW)", bond="CH10Y.GBOND", ff="Europe",
+               large_n=100, lag_q=60, lag_y=120, stmt_any_cur=True),
+    "VI": dict(name="Vienna", home={"AT"}, cur="EUR", bench=["EXXX.XETRA", "EX01.VI"], bench_pre="ATX.INDX",
+               bench_name="iShares ATX (EXXX.XETRA)", bond="AT10Y.GBOND",
+               ff="Europe", large_n=40, lag_q=60, lag_y=120),
+    # TSX Venture: no Venture index ETF on EODHD with a usable history; the S&P/TSX Composite ETF is a
+    # large-cap yardstick only (compare with the bucket equal weight). Venture issuers file interims
+    # within 60 days and annuals within 120 (NI 51-102), longer than TSX issuers.
+    "V": dict(name="TSX Venture", home={"CA"}, cur="CAD", bench=["XIC.TO", "XIU.TO"],
+              bench_name="iShares Core S&P/TSX Capped Composite (XIC.TO; no Venture ETF)", bond="CA10Y.GBOND",
+              ff="North_America", large_n=100, lag_q=60, lag_y=120, stmt_any_cur=True),
 }
-DEFAULT_MARKET = dict(home=set(), cur=None, bench=[], bench_name="", bond=None, ff=None, large_n=200,
-                      lag_q=60, lag_y=120)
+DEFAULT_MARKET = dict(home=set(), cur=None, bench=[], bench_pre=None, bench_name="", bond=None, ff=None, large_n=200,
+                      lag_q=60, lag_y=120, stmt_any_cur=False)
+MIN_UNIVERSE = 50          # fewer common stocks after the universe rules: the market is skipped (exit 4)
 COUNTRY_NAMES = {"GB": {"United Kingdom", "UK", "England", "Scotland", "Wales", "Northern Ireland"},
                  "JE": {"Jersey"}, "GG": {"Guernsey"}, "IM": {"Isle of Man"}, "CA": {"Canada"},
                  "DE": {"Germany", "Deutschland"}, "FR": {"France"}, "HK": {"Hong Kong"}, "CN": {"China"},
                  "KY": {"Cayman Islands"}, "BM": {"Bermuda"}, "KR": {"South Korea", "Korea", "Korea, Republic of"},
-                 "AU": {"Australia"}}
+                 "AU": {"Australia"}, "NL": {"Netherlands", "The Netherlands", "Nederland"},
+                 "BE": {"Belgium", "Belgique", "België"}, "DK": {"Denmark", "Danmark"}, "FO": {"Faroe Islands"},
+                 "GL": {"Greenland"}, "ES": {"Spain", "España"}, "SE": {"Sweden", "Sverige"},
+                 "CH": {"Switzerland", "Schweiz", "Suisse"}, "LI": {"Liechtenstein"},
+                 "AT": {"Austria", "Österreich"}}
 LEGAL_FORMS = {"XETRA": re.compile(r"\b(?:AG|SE|KGaA|GmbH|Aktiengesellschaft)\b")}
 SUB_UNITS = {"GBX": ("GBP", 100), "GBp": ("GBP", 100), "ZAC": ("ZAR", 100), "ZAc": ("ZAR", 100),
              "ILA": ("ILS", 100)}
@@ -460,12 +506,13 @@ def universe_flags(m, ex):
     us_dr = (m["isin"].str[:2] == "US") & ~m["home_isin"]       # depositary receipts carry US ISINs (RIGD)
     # lines without an ISIN (mostly delisted; EODHD's PrimaryTicker is unreliable for them: Novo Nordisk
     # NOVA.XETRA): domestic if the address is in the home country, or with no address if the latest
-    # statements are in the home currency (or unlabelled; any currency in Toronto, where miners report
-    # in USD) and, on XETRA, the name has a German legal form (XETRA's old Vodafone / Capita / Michelin /
+    # statements are in the home currency (or unlabelled; any currency where stmt_any_cur is set:
+    # Toronto / Venture miners and Swiss multinationals report in USD) and, on XETRA, the name has a German legal form (XETRA's old Vodafone / Capita / Michelin /
     # Acciona lines quote in EUR but are foreign)
     names = set().union(*[COUNTRY_NAMES.get(c, set()) for c in CTX["home"]])
     addr_home = m["addr_country"].isin(names)
-    stmt_home = m["stmt_cur_latest"].map(lambda c: ex == "TO" or not c or stmt_currency(c, CTX["cur"]) == CTX["cur"])
+    stmt_home = m["stmt_cur_latest"].map(lambda c: CTX["stmt_any_cur"] or not c
+                                         or stmt_currency(c, CTX["cur"]) == CTX["cur"])
     form = m["name"].str.contains(LEGAL_FORMS[ex]) if ex in LEGAL_FORMS else pd.Series(True, index=m.index)
     no_isin_home = (m["isin"] == "") & home_cur & (addr_home | ((m["addr_country"] == "") & stmt_home & form))
     primary = (m["home_isin"] | (m["primary_here"] & ~us_dr & (m["isin"] != "")) | no_isin_home) & ~iob
@@ -622,6 +669,20 @@ def frictions(P, ex, meta):
         fr = isin.str.startswith("FR").values & (P["mcap"].values >= 1.1e9)
         rate = np.select([d >= "2025-04-01", d >= "2017-01-01", d >= "2012-08-01"], [0.004, 0.003, 0.002], 0.0)
         cb = np.where(fr, rate, 0.0)
+    elif ex == "MC":
+        # Spanish FTT (Ley 5/2020) from 2021-01-16: 0.2% on buys of Spanish companies with market cap > EUR 1bn
+        es = isin.str.startswith("ES").values & (P["mcap"].values >= 1.1e9)
+        cb = np.where(es & (d >= "2021-01-16").values, 0.002, 0.0)
+    elif ex == "SW":
+        # Swiss securities transfer stamp (Umsatzabgabe), charged by a Swiss dealer per party: 0.075% each way
+        # on Swiss (CH / LI ISIN) shares, 0.15% on foreign ones
+        dom = isin.str[:2].isin(["CH", "LI"]).values
+        cb = cs = np.where(dom, 0.00075, 0.0015)
+    elif ex == "BR":
+        # Belgian tax on stock-exchange transactions (TOB), both sides, for a Belgian-resident investor:
+        # 0.17% to 2011, 0.22% 2012, 0.25% from 2012-08, 0.27% from 2016, 0.35% from 2018 (per-trade cap ignored)
+        cb = cs = np.select([d >= "2018-01-01", d >= "2016-01-01", d >= "2012-08-01", d >= "2012-01-01"],
+                            [0.0035, 0.0027, 0.0025, 0.0022], 0.0017)
     elif ex == "HK":
         rate = np.select([d >= "2023-11-17", d >= "2021-08-01"], [0.001, 0.0013], 0.001)
         cb = cs = rate
@@ -636,6 +697,12 @@ def frictions(P, ex, meta):
 FRICTION_ZH = {
     "LSE": "英国印花税:买入英国注册(GB ISIN)股票 0.5%,AIM 股票 2014-04-28 起免征",
     "PA": "法国金融交易税:买入市值约 10 亿欧元以上的法国公司 0.2%(2012-08 起)/0.3%(2017 起)/0.4%(2025-04 起)",
+    "MC": "西班牙金融交易税:2021-01-16 起买入市值 10 亿欧元以上的西班牙公司(ES ISIN)0.2%",
+    "SW": "瑞士证券转让印花税(Umsatzabgabe):瑞士券商代收,每边 0.075%(瑞士/列支敦士登 ISIN),外国股票每边 0.15%",
+    "BR": "比利时交易所交易税(TOB,按比利时居民投资者计):买卖双边,2011 年前 0.17%、2012 年 0.22%、2012-08 起 0.25%、"
+          "2016 起 0.27%、2018 起 0.35%(未计单笔上限)",
+    "AS": "荷兰无交易印花税", "CO": "丹麦无交易印花税", "ST": "瑞典无交易印花税", "VI": "奥地利无交易印花税(2000 年已取消)",
+    "V": "加拿大无交易印花税",
     "HK": "香港印花税:买卖双边各 0.1%(2021-08 至 2023-11 为 0.13%)",
     "SHG": "A 股印花税:卖出 0.1%(2023-08-28 起 0.05%)", "SHE": "A 股印花税:卖出 0.1%(2023-08-28 起 0.05%)",
     "KO": "韩国证券交易税:卖出约 0.15%-0.25%(按年份)", "KQ": "韩国证券交易税:卖出约 0.15%-0.25%(按年份)",
@@ -893,9 +960,9 @@ def run_market(a):
     if not st or not is_complete(st):
         raise DataIncomplete(f"{ex}: backfill not complete ({st or 'no symbols in state.json'})")
     parts = list_parts(ex)
-    if not parts["eod"][1] or not parts["fund"][1]:
-        raise DataIncomplete(f"{ex}: no price or fundamentals parts in Storage")
     fp = fingerprint(parts)
+    if not parts["eod"][1] or not parts["fund"][1]:
+        raise MarketSkipped(ex, fp, "no price or fundamentals parts in Storage")
     if not a.force and stored_fingerprint(ex) == fp and (out_dir / "summary_zh.md").exists():
         print(f"{ex}: results in {out_dir} are already built from these Storage parts (use --force to rerun)")
         return
@@ -905,8 +972,10 @@ def run_market(a):
     meta = stage_meta(a, parts_dir)
     univ = meta[meta["rule"] == ""]
     print(f"meta: {len(meta)} symbols, {len(univ)} in the universe, {time.time() - t0:.0f}s", flush=True)
-    if len(univ) < 50:
-        raise DataIncomplete(f"{ex}: only {len(univ)} common stocks with statements after the universe rules")
+    if len(univ) < MIN_UNIVERSE:
+        raise MarketSkipped(ex, fp, f"only {len(univ)} common stocks with statements after the universe rules "
+                                    f"(minimum {MIN_UNIVERSE})", symbols_in_storage=int(len(meta)),
+                            symbols_in_universe=int(len(univ)))
     # ---- EODHD extras
     api = Eodhd(scr / "markets" / "_eodhd")
     bench, bench_sym = None, None
@@ -917,6 +986,16 @@ def run_market(a):
             break
     if bench is None:
         raise DataIncomplete(f"{ex}: no benchmark series from EODHD (tried {cfg['bench']})")
+    bench_spliced = None
+    if cfg["bench_pre"] and bench[0][0] > saq.day("2004-09-30"):
+        x = api.eod(cfg["bench_pre"])
+        if x:
+            pd_, pv = series(x, "close")
+            k = pd_ < bench[0][0]
+            if k.any():
+                scale = bench[1][0] / float(saq.series_at((pd_, pv), bench[0][0]))
+                bench = (np.r_[pd_[k], bench[0]], np.r_[pv[k] * scale, bench[1]])
+                bench_spliced = f"{cfg['bench_pre']} (price index) before {saq.dstr(bench[0][k.sum()])}"
     ten = None
     if cfg["bond"]:
         x = api.eod(cfg["bond"])
@@ -974,7 +1053,8 @@ def run_market(a):
                 print(f"  panel {n_}/{len(files)} parts, {sum(len(r) for r in res)} rows, {time.time() - t0:.0f}s",
                       flush=True)
     if not res:
-        raise DataIncomplete(f"{ex}: empty panel")
+        raise MarketSkipped(ex, fp, "empty panel (no universe stock has enough prices and statements)",
+                            symbols_in_storage=int(len(meta)), symbols_in_universe=int(len(univ)))
     P0 = pd.concat(res, ignore_index=True)
     B0 = pd.DataFrame(brows)
     print(f"panel: {len(P0)} rows, {P0['symbol'].nunique()} symbols; Buffett rows {len(B0)}, {time.time() - t0:.0f}s",
@@ -1119,7 +1199,7 @@ def run_market(a):
         "rated_per_month_2012": round(len(R12) / max(R12["me"].nunique(), 1), 1),
         "buffett_rows": int(brow_n), "buffett_scored_ok_live": int((bl["status"] == "ok").sum()) if len(bl) else 0,
         "buffett_rebalance_month": rb_month, "buffett_large_n": cfg["large_n"],
-        "benchmark": bench_sym, "benchmark_name": cfg["bench_name"], "ten_year": cfg["bond"] if ten is not None else None,
+        "benchmark": bench_sym, "benchmark_name": cfg["bench_name"], "benchmark_spliced": bench_spliced, "ten_year": cfg["bond"] if ten is not None else None,
         "ten_year_first": saq.dstr(ten[0][0]) if ten is not None else None,
         "fx_currencies": sorted(FX), "fx_missing": fx_missing, "factors": ff_note,
         "lags_days": {"interim": cfg["lag_q"], "annual": cfg["lag_y"]}, "eodhd_credits_this_run": api.credits,
@@ -1414,7 +1494,9 @@ def write_summary(out_dir, M, RES, live, bl, cl, cfg):
                                                                          if M['fx_missing'] else "") + "。",
         "- **股票池**:只保留在本交易所主上市的普通股(ISIN 国家或 EODHD PrimaryTicker),剔除基金、投资信托、VCT、ETF、SPAC、优先股、"
         "权证和存托凭证(按名称和行业规则,可能有漏网或误删);行业是 EODHD 当前分类,不是点时。",
-        f"- **基准**:{M['benchmark_name'] or M['benchmark']} 是大盘指数 ETF,和小盘、微盘组比较时请同时看同组等权。",
+        f"- **基准**:{M['benchmark_name'] or M['benchmark']} 是大盘指数 ETF,和小盘、微盘组比较时请同时看同组等权。"
+        + (f"ETF 上市前用 {M['benchmark_spliced']} 接上(价格指数不含股息,只影响该日期之前的月份)。"
+           if M.get("benchmark_spliced") else ""),
         f"- **因子**:{M['factors']};因子是美元收益,组合收益已换算成美元后回归。",
         "- **市值数据修补**:EODHD 的股本有单位/拆股基准错误。这里按第 1 节表中的规则处理:标成英镑但实际以便士报价的伦敦退市股"
         "按便士处理;最新市值与 EODHD 自己的 Highlights 市值相差 5 倍以上的整只剔除;拆股前后股本基准跳变 3 倍以上的只保留"
@@ -1433,10 +1515,13 @@ def _bonf_t(n):
 
 
 def write_readme():
-    rows = []
+    rows, skipped = [], []
     for p in sorted(OUT_ROOT.glob("*/meta.json")):
         M = json.loads(p.read_text())
         ex = M["exchange"]
+        if M.get("status") == "skipped":
+            skipped.append(f"{ex}({M.get('market', ex)}:{M.get('reason', '')},{M.get('run_date', '')})")
+            continue
         try:
             RES = pd.read_csv(p.parent / "backtest.csv")
         except (FileNotFoundError, pd.errors.EmptyDataError):
@@ -1466,12 +1551,34 @@ def write_readme():
                    "AP 仿制 vs 基准", "SS vs 等权", "巴菲特 S0 vs 基准", "巴菲特大盘版 vs 基准", "修正覆盖", "运行日期", "版本"], rows)
     L += ["", "注意:每个市场约 40 个变体、多个市场一起看,单个 |t| 在 2-3 之间的结果很可能是运气;非美国数据只有 EODHD 一个来源,"
           "没有经过 SEC/FMP 核对,2017 年前退市股覆盖不全(幸存者偏差)。"]
+    if skipped:
+        L += ["", "跳过的市场(回填已完成,但通过股票池规则的普通股少于 50 只或没有数据;退出码 4,meta.json 记为 skipped,"
+              "`--list-complete --pending` 在 Storage 数据变化前不再列出):" + ";".join(skipped) + "。"]
     OUT_ROOT.mkdir(parents=True, exist_ok=True)
     (OUT_ROOT / "README_zh.md").write_text("\n".join(L) + "\n")
 
 
 class DataIncomplete(Exception):
     pass
+
+
+class MarketSkipped(Exception):
+    """The backfill is complete but the market is too thin to model (or has no data). Recorded in
+    data/markets/<EX>/meta.json with status "skipped" and the Storage fingerprint, so --pending does not
+    list the market again until its Storage parts change. Exit code 4."""
+
+    def __init__(self, ex, fp, reason, **extra):
+        super().__init__(f"{ex}: {reason}")
+        self.ex, self.fp, self.reason, self.extra = ex, fp, reason, extra
+
+    def record(self):
+        d = OUT_ROOT / self.ex
+        d.mkdir(parents=True, exist_ok=True)
+        M = {"exchange": self.ex, "market": mcfg(self.ex).get("name", self.ex), "status": "skipped",
+             "reason": self.reason, "run_date": dt.date.today().isoformat(), "git_sha": git_sha(),
+             "script": "scripts/market_models.py", "data_fingerprint": self.fp, **self.extra}
+        (d / "meta.json").write_text(json.dumps(M, indent=1, ensure_ascii=False) + "\n")
+        write_readme()
 
 
 def main():
@@ -1504,6 +1611,10 @@ def main():
     except DataIncomplete as e:
         print(f"ERROR (data incomplete): {e}", file=sys.stderr)
         return 2
+    except MarketSkipped as e:
+        e.record()
+        print(f"SKIPPED (too thin / no data, recorded in data/markets/{e.ex}/meta.json): {e}", file=sys.stderr)
+        return 4
     except SystemExit:
         raise
     except Exception as e:  # noqa: BLE001
