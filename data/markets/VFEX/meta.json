@@ -2,9 +2,11 @@
  "exchange": "VFEX",
  "market": "VFEX",
  "status": "skipped",
- "reason": "no price or fundamentals parts in Storage",
- "run_date": "2026-12-13",
- "git_sha": "6c6a114",
+ "reason": "only 0 common stocks with statements after the universe rules (minimum 50)",
+ "run_date": "2026-12-14",
+ "git_sha": "167701a",
  "script": "scripts/market_models.py",
- "data_fingerprint": "d64792b90133d7c6"
+ "data_fingerprint": "47c92688833087b0",
+ "symbols_in_storage": 1,
+ "symbols_in_universe": 0
 }

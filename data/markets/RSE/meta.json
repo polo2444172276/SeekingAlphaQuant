@@ -1,0 +1,12 @@
+{
+ "exchange": "RSE",
+ "market": "RSE",
+ "status": "skipped",
+ "reason": "only 0 common stocks with statements after the universe rules (minimum 50)",
+ "run_date": "2026-12-14",
+ "git_sha": "167701a",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "0c5fa0aa1cf2b9e8",
+ "symbols_in_storage": 13,
+ "symbols_in_universe": 0
+}

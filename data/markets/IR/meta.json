@@ -1,0 +1,12 @@
+{
+ "exchange": "IR",
+ "market": "IR",
+ "status": "skipped",
+ "reason": "only 37 common stocks with statements after the universe rules (minimum 50)",
+ "run_date": "2026-12-14",
+ "git_sha": "167701a",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "3536149b35e720da",
+ "symbols_in_storage": 60,
+ "symbols_in_universe": 37
+}

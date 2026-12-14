@@ -1,0 +1,12 @@
+{
+ "exchange": "PR",
+ "market": "PR",
+ "status": "skipped",
+ "reason": "only 20 common stocks with statements after the universe rules (minimum 50)",
+ "run_date": "2026-12-14",
+ "git_sha": "167701a",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "1cd4bb316062a9c3",
+ "symbols_in_storage": 52,
+ "symbols_in_universe": 20
+}
