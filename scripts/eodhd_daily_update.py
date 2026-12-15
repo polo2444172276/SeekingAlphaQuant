@@ -45,8 +45,9 @@ credits are left, the job exits with code 5 so the scheduler can retry later. Ot
 Report: one JSON line at the end (credits spent, dates added per exchange, corporate-action refetches,
 fundamentals refreshed by earnings / rotation, new listings, bytes uploaded, Storage growth).
 
-Storage growth (measured 2026-12): a full eod history is ~35 KB a symbol, a fundamentals record ~12 KB,
-a day of bulk prices a few KB to ~150 KB (US). Superseded parts stay in Storage (nothing is deleted);
+Storage growth (first real run 2026-12-15: 34.2 MB for 31 exchange-days and 387 refetches): bulk days
+~60 KB per exchange and day, a refetched full eod history ~84 KB, a fundamentals record ~13 KB; with the
+defaults about 45 MB a day (~16 GB a year), most of it the rotation (2000 x 13 KB). Superseded parts stay in Storage (nothing is deleted);
 compacting them (rewrite + delete old parts) needs the user's consent and is not implemented.
 
 Usage: python scripts/eodhd_daily_update.py [--dry-run] [--reserve 3000] [--max-credits N]
