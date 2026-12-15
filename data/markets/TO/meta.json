@@ -1,15 +1,15 @@
 {
  "exchange": "TO",
  "market": "Toronto",
- "run_date": "2026-12-13",
- "git_sha": "c8aeb19",
+ "run_date": "2026-12-15",
+ "git_sha": "76ee4fd",
  "script": "scripts/market_models.py",
- "data_fingerprint": "2bccc775bf797c67",
+ "data_fingerprint": "f8e228833021dceb",
  "storage_parts": {
-  "eod": 5,
-  "fund": 13
+  "eod": 6,
+  "fund": 14
  },
- "symbols_in_storage": 1801,
+ "symbols_in_storage": 1802,
  "symbols_in_universe": 1181,
  "symbols_priced_in_universe": 1181,
  "symbols_with_prices_ending_early": 582,
@@ -17,7 +17,7 @@
  "price_date_last": "2026-12-09",
  "fundamentals_fetched": [
   "2026-12-10",
-  "2026-12-10"
+  "2026-12-15"
  ],
  "panel_rows": 185764,
  "clean_panel_rows": 149069,
@@ -59,7 +59,7 @@
   "interim": 45,
   "annual": 90
  },
- "eodhd_credits_this_run": 3,
+ "eodhd_credits_this_run": 5,
  "coverage_2012": {
   "micro": {
    "stock_months": 6823,
@@ -123,5 +123,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 119
+ "runtime_s": 105
 }

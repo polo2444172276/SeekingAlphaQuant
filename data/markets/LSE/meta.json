@@ -1,15 +1,15 @@
 {
  "exchange": "LSE",
  "market": "London",
- "run_date": "2026-12-14",
- "git_sha": "167701a",
+ "run_date": "2026-12-15",
+ "git_sha": "76ee4fd",
  "script": "scripts/market_models.py",
- "data_fingerprint": "0cd04e24938958bc",
+ "data_fingerprint": "540ac53fc1f15fb9",
  "storage_parts": {
-  "eod": 19,
-  "fund": 47
+  "eod": 20,
+  "fund": 48
  },
- "symbols_in_storage": 6672,
+ "symbols_in_storage": 6673,
  "symbols_in_universe": 1779,
  "symbols_priced_in_universe": 1778,
  "symbols_with_prices_ending_early": 761,
@@ -17,7 +17,7 @@
  "price_date_last": "2026-12-11",
  "fundamentals_fetched": [
   "2026-12-09",
-  "2026-12-14"
+  "2026-12-15"
  ],
  "panel_rows": 292238,
  "clean_panel_rows": 218396,
@@ -67,7 +67,7 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 24,
+ "eodhd_credits_this_run": 0,
  "coverage_2012": {
   "micro": {
    "stock_months": 8936,
@@ -131,5 +131,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 88
+ "runtime_s": 117
 }

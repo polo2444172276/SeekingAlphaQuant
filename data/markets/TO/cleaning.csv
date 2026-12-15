@@ -1,6 +1,6 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
 universe,kept,1181,,,
-universe,no yearly income statement,342,,,
+universe,no yearly income statement,343,,,
 universe,not a primary listing (foreign issuer / secondary line),144,,,
 universe,fund / investment trust / VCT / ETF / SPAC,106,,,
 universe,preferred / warrant / right / depositary receipt / note,28,,,

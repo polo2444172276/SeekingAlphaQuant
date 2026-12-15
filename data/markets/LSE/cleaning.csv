@@ -1,5 +1,5 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
-universe,not a primary listing (foreign issuer / secondary line),3002,,,
+universe,not a primary listing (foreign issuer / secondary line),3003,,,
 universe,kept,1779,,,
 universe,no yearly income statement,1379,,,
 universe,fund / investment trust / VCT / ETF / SPAC,492,,,

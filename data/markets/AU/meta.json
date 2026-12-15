@@ -1,15 +1,15 @@
 {
  "exchange": "AU",
  "market": "Australia",
- "run_date": "2026-12-13",
- "git_sha": "c8aeb19",
+ "run_date": "2026-12-15",
+ "git_sha": "76ee4fd",
  "script": "scripts/market_models.py",
- "data_fingerprint": "dfb8082316a0cf19",
+ "data_fingerprint": "f57bcc43c561e55b",
  "storage_parts": {
-  "eod": 10,
-  "fund": 26
+  "eod": 11,
+  "fund": 27
  },
- "symbols_in_storage": 3818,
+ "symbols_in_storage": 3819,
  "symbols_in_universe": 3105,
  "symbols_priced_in_universe": 3105,
  "symbols_with_prices_ending_early": 1422,
@@ -17,7 +17,7 @@
  "price_date_last": "2026-12-11",
  "fundamentals_fetched": [
   "2026-12-12",
-  "2026-12-12"
+  "2026-12-15"
  ],
  "panel_rows": 445825,
  "clean_panel_rows": 219497,
@@ -65,7 +65,7 @@
   "interim": 60,
   "annual": 90
  },
- "eodhd_credits_this_run": 3,
+ "eodhd_credits_this_run": 6,
  "coverage_2012": {
   "micro": {
    "stock_months": 11426,
@@ -129,5 +129,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 142
+ "runtime_s": 161
 }

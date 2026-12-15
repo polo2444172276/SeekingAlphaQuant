@@ -1,6 +1,6 @@
 # London(LSE):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange LSE`,运行日期 2026-12-14,代码版本 `167701a`。价格 1976-02-27 至 2026-12-11;实时评级日 2026-12-11。基准 iShares Core FTSE 100 (ISF.LSE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange LSE`,运行日期 2026-12-15,代码版本 `76ee4fd`。价格 1976-02-27 至 2026-12-11;实时评级日 2026-12-11。基准 iShares Core FTSE 100 (ISF.LSE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,11 +18,11 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 6672 个代码(EODHD 普通股,含退市),通过股票池规则 1779 个,其中有价格 1778 个;价格序列在最新日前结束(退市/停牌)的 761 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 678.6 只,最新一期 587 只。
+Storage 中 6673 个代码(EODHD 普通股,含退市),通过股票池规则 1779 个,其中有价格 1778 个;价格序列在最新日前结束(退市/停牌)的 761 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 678.6 只,最新一期 587 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
-| universe | not a primary listing (foreign issuer / secondary line) | 3002 |  |
+| universe | not a primary listing (foreign issuer / secondary line) | 3003 |  |
 | universe | kept | 1779 |  |
 | universe | no yearly income statement | 1379 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 492 |  |
