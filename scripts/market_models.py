@@ -16,7 +16,7 @@ Models
 
 Usage
   python scripts/market_models.py --exchange LSE [--scratch DIR] [--workers 4] [--force]
-  python scripts/market_models.py --list-complete [--pending]
+  python scripts/market_models.py --list-complete [--pending | --due]
   --exchange    an EODHD backfill exchange code (LSE, TO, XETRA, PA, HK, SHG, SHE, KO, KQ, AU, ...).
                 US is not run here: the US flow is scripts/sa_quant_replica.py (meta, fmp, panel,
                 backtest, live) and scripts/buffett_screen_backtest.py + screen_variants_backtest.py.
@@ -31,6 +31,9 @@ Exit codes: 0 ok (or nothing to do), 2 data incomplete / missing, 3 another erro
 is complete but fewer than MIN_UNIVERSE (50) common stocks pass the universe rules, or there are no parts
 (2026-12: LS, NEO, LU, VFEX); data/markets/<EX>/meta.json then has status "skipped" and the Storage
 fingerprint, so --pending leaves the market out until its Storage parts change.
+  --due         (daily job, after scripts/eodhd_daily_update.py has added parts) like --pending, but a market
+                whose parts changed is listed only if it was never modelled (no meta.json), on the first run
+                of a new month (month-end rebalance), or on Mondays (weekly live ranking); see is_due().
 Reads Storage only (bucket market-data); writes nothing to Supabase. EODHD use: about 1 credit per
 currency, 1 for the benchmark, 1 for the 10-year yield, all cached (well under 100 credits a market).
 
@@ -312,7 +315,30 @@ def stored_fingerprint(ex):
     return None
 
 
+def stored_run_date(ex):
+    p = OUT_ROOT / ex / "meta.json"
+    try:
+        return dt.date.fromisoformat(json.loads(p.read_text())["run_date"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
+def is_due(ex, today=None):
+    """Daily-job cadence (--due): rerun a market whose Storage parts changed only if it was never modelled
+    (no meta.json), or this is the first run in a new month (portfolios rebalance at month end), or it is
+    Monday and it has not run today (weekly live ranking)."""
+    today = today or dt.date.today()
+    last = stored_run_date(ex)
+    if last is None:
+        return True
+    if (last.year, last.month) != (today.year, today.month):
+        return True
+    return today.weekday() == 0 and last < today
+
+
 def cmd_list_complete(a):
+    if a.due:
+        a.pending = True
     st = exchange_status(load_state())
     done = [ex for ex, x in st.items() if is_complete(x)]
     order = ["US"] + list(MARKETS)
@@ -320,6 +346,8 @@ def cmd_list_complete(a):
     for ex in done:
         if a.pending:
             if ex == "US":
+                continue
+            if a.due and not is_due(ex):        # cheap check first: no Storage listing needed
                 continue
             if stored_fingerprint(ex) == fingerprint(list_parts(ex)):
                 continue
@@ -1593,6 +1621,8 @@ def main():
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--list-complete", action="store_true")
     ap.add_argument("--pending", action="store_true")
+    ap.add_argument("--due", action="store_true", help="with --list-complete: --pending, and only markets due "
+                    "under the daily cadence (never modelled, first run of a month, or Monday)")
     ap.add_argument("--readme-only", action="store_true", help="only regenerate data/markets/README_zh.md")
     a = ap.parse_args()
     try:

@@ -132,7 +132,6 @@ cleaning_events.csv, cleaning_r6_rows.csv, summary_zh.md (the hand-written readi
 """
 import argparse
 import datetime as dt
-import glob
 import math
 import re
 import statistics
@@ -143,12 +142,12 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import pyarrow.dataset as ds
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 import buffett_screen_backtest as bt  # noqa: E402
+from seekingalpha_quant.data.eodhd_parts import read_eod  # noqa: E402
 from picks_postmortem import SECTOR_MAP  # noqa: E402
 
 warnings.filterwarnings("ignore", category=RuntimeWarning)
@@ -256,11 +255,9 @@ def bh_q(p):
 
 # ---------------------------------------------------------------- data
 def load_prices(eod_dir, symbols):
-    t = ds.dataset(sorted(glob.glob(str(Path(eod_dir) / "*.parquet")))).to_table(
-        columns=["symbol", "date", "adjusted_close", "volume"], filter=ds.field("symbol").isin(list(symbols)))
-    df = t.to_pandas(strings_to_categorical=True)
+    df = read_eod(eod_dir, ["adjusted_close", "volume"], symbols)      # newest part wins (eodhd_parts)
+    df["symbol"] = df["symbol"].astype("category")
     df["d"] = df["date"].values.astype("datetime64[D]").astype(np.int64)
-    df = df.sort_values(["symbol", "d"]).drop_duplicates(["symbol", "d"], keep="last")
     df = df[df["adjusted_close"] > 0]
     codes, cats = df["symbol"].cat.codes.values, df["symbol"].cat.categories
     cut = np.flatnonzero(np.diff(codes)) + 1

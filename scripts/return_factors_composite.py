@@ -21,14 +21,12 @@ Usage: python scripts/return_factors_composite.py EODDIR   (EODDIR = local copy 
        eodhd/eod/exchange=US/*.parquet, SPY.json in SCRATCH/letter/eod)
 Writes data/return_factors/{backtest.csv, ic_by_half.csv, current_scores.csv, summary.md}
 """
-import glob
 import json
 import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import pyarrow.dataset as ds
 
 EOD = Path(sys.argv[1])
 SPYF = Path(sys.argv[2]) if len(sys.argv) > 2 else EOD.parent / 'letter' / 'eod' / 'SPY.json'
@@ -64,7 +62,9 @@ p['composite'] = p[R].mean(axis=1).where(p.n_f >= 3)
 p['allpass'] = (p.n_f >= 4) & (p[R] > 0.5).where(p[R].notna(), True).all(axis=1)
 
 # ---- tradable forward returns ----------------------------------------------------------
-t = ds.dataset(sorted(glob.glob(str(EOD / '*.parquet')))).to_table(columns=['symbol', 'date', 'adjusted_close']).to_pandas()
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from seekingalpha_quant.data.eodhd_parts import read_eod  # noqa: E402  newest part wins per (symbol, date)
+t = read_eod(EOD, ['adjusted_close']); t['symbol'] = t.symbol.astype(str)
 t['symbol'] = t.symbol.str[:-3]; t['date'] = pd.to_datetime(t.date)
 t = t[t.symbol.isin(set(p.symbol))].drop_duplicates(['symbol', 'date']).sort_values(['symbol', 'date'])
 spy = pd.DataFrame(json.loads(SPYF.read_text())); spy['date'] = pd.to_datetime(spy.date)

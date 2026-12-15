@@ -1,7 +1,9 @@
 """Resumable EODHD backfill: full daily price history and fundamentals for every stock,
 within the daily API-credit budget, stored as Parquet in Supabase Storage.
 
-Run it once a day (a scheduled task does); each run continues where the last one stopped.
+Each run continues where the last one stopped. The full backfill finished 2026-12-15; the daily scheduled
+task now runs scripts/eodhd_daily_update.py (incremental prices, corporate-action refetches, new listings,
+fundamentals refresh). Run this script only to fill gaps (e.g. --only FILE).
 
 Queue, in priority order (each symbol needs `eod` = 1 credit and `fund` = 10 credits):
   0  every stock Berkshire / Buffett ever held (us/buffett/holdings_quarterly.parquet)

@@ -113,13 +113,13 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import pyarrow.dataset as ds
 import pyarrow.parquet as pq
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 from seekingalpha_quant.scoring import buffett as bf  # noqa: E402
+from seekingalpha_quant.data.eodhd_parts import read_eod  # noqa: E402
 import buffett_screen_backtest as bt  # noqa: E402
 
 warnings.filterwarnings("ignore")
@@ -159,11 +159,9 @@ def real_usd(x, y):
 
 # ---------------------------------------------------------------- prices and returns
 def load_prices(eod_dir, symbols):
-    t = ds.dataset(sorted(glob.glob(str(Path(eod_dir) / "*.parquet")))).to_table(
-        columns=["symbol", "date", "close", "adjusted_close"], filter=ds.field("symbol").isin(list(symbols)))
-    df = t.to_pandas()
+    df = read_eod(eod_dir, ["close", "adjusted_close"], symbols)      # newest part wins (eodhd_parts)
+    df["symbol"] = df["symbol"].astype(str)
     df["d"] = df["date"].values.astype("datetime64[D]").astype(np.int64)
-    df = df.sort_values(["symbol", "d"]).drop_duplicates(["symbol", "d"], keep="last")
     df = df[(df["close"] > 0) & (df["adjusted_close"] > 0)]
     out = {}
     for sym, g in df.groupby("symbol", sort=False):
@@ -283,7 +281,7 @@ def build_fund(a, panel, symbols_all, rescore_rows):
     for f in files:
         t = pq.read_table(f, columns=["symbol", "fetched_at"])
         for s, w in zip(t.column("symbol").to_pylist(), t.column("fetched_at").to_pylist()):
-            if s in symbols_all and (s not in when or (w or "") > when[s]):
+            if s in symbols_all and (s not in when or (w or "") >= when[s]):   # same day: later part wins
                 keep[s], when[s] = f, w or ""
     for s, f in keep.items():
         NEED[s] = {"part": f, "years": []}

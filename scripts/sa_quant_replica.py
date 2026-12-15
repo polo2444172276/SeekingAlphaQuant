@@ -188,7 +188,6 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import pyarrow.dataset as ds
 import pyarrow.parquet as pq
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -197,6 +196,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import buffett_screen_backtest as sb  # noqa: E402
 from picks_postmortem import SECTOR_MAP  # noqa: E402
 from screen_variants_backtest import AM_RE, FUND_RE, TRUST_RE  # noqa: E402
+from seekingalpha_quant.data.eodhd_parts import newest_fund, read_eod  # noqa: E402
 
 warnings.filterwarnings("ignore")
 OUT = ROOT / "data" / "sa_quant_replica"
@@ -266,9 +266,20 @@ def fund_parts(scr):
     return sorted(glob.glob(str(scr / "fundus" / "*.parquet")))
 
 
+def newest_parts(scr):
+    """{symbol: part path} of the newest fundamentals per symbol (the daily update adds refetched
+    symbols in new parts); cached in CFG for the worker processes."""
+    if "newest" not in CFG:
+        CFG["newest"] = newest_fund(fund_parts(scr))
+    return CFG["newest"]
+
+
 def iter_part(path):
     t = pq.read_table(path, columns=["symbol", "json"]).to_pandas()
+    newest = CFG.get("newest")
     for s, js in zip(t["symbol"], t["json"]):
+        if newest is not None and newest.get(s) != path:      # an older copy of a refetched symbol
+            continue
         try:
             yield s, json.loads(js)
         except (TypeError, ValueError):
@@ -293,13 +304,14 @@ def meta_part(path):
 
 
 def stage_meta(a):
+    newest_parts(a.scratch)
     with Pool(a.workers) as p:
         rows = [r for part in p.imap_unordered(meta_part, fund_parts(a.scratch)) for r in part]
     m = pd.DataFrame(rows).drop_duplicates("symbol")
     # rough max market cap since 2011 (raw close x vendor share count, month-ends): only used to
     # decide which symbols to fetch from FMP (threshold $40m, below the $50m floor)
-    t = ds.dataset(sorted(glob.glob(str(a.scratch / "eodus" / "*.parquet")))).to_table(
-        columns=["symbol", "date", "close"], filter=ds.field("date") >= dt.date(2011, 1, 1)).to_pandas()
+    t = read_eod(a.scratch / "eodus", ["close"], min_date=dt.date(2011, 1, 1))
+    t["symbol"] = t["symbol"].astype(str)
     t["ym"] = t["date"].astype(str).str[:7]
     last = t.sort_values("date").groupby(["symbol", "ym"]).tail(1)
     px = {s: g.set_index("ym")["close"] for s, g in last.groupby("symbol")}
@@ -867,7 +879,7 @@ def stage_panel(a):
     CFG["first_row"] = day("2004-09-30")
     CFG["scratch"] = a.scratch
     print(f"{len(CFG['keep'])} symbols, prices for {len(PRICES)}, {time.time() - t0:.0f}s", flush=True)
-    parts = fund_parts(a.scratch)
+    parts = sorted(set(newest_parts(a.scratch).values()))
     res = []
     with Pool(a.workers) as p:
         for n_, x in enumerate(p.imap_unordered(panel_part, parts), 1):
@@ -1550,6 +1562,7 @@ def stage_live(a):
     prev = sorted(R["me"].unique())[-3:-1]
     sb_prev = [set(R.loc[(R["me"] == m) & (R["rating"] == 4), "symbol"]) for m in prev]
     want = set(L["symbol"])
+    newest_parts(a.scratch)
     with Pool(a.workers) as p:
         T = pd.DataFrame([r for part in p.imap_unordered(trend_part, [(x, want) for x in fund_parts(a.scratch)]) for r in part])
     L = L.merge(T, on="symbol", how="left")

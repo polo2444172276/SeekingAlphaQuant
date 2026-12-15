@@ -89,13 +89,13 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import pyarrow.dataset as ds
 import pyarrow.parquet as pq
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 from seekingalpha_quant.scoring import buffett as bf  # noqa: E402
+from seekingalpha_quant.data.eodhd_parts import read_eod  # noqa: E402
 
 warnings.filterwarnings("ignore", category=RuntimeWarning)
 OUT = ROOT / "data" / "screen_backtest"
@@ -140,12 +140,10 @@ def day(d):
 
 
 def load_prices(eod_dir, symbols):
-    t = ds.dataset(sorted(glob.glob(str(Path(eod_dir) / "*.parquet")))).to_table(
-        columns=["symbol", "date", "close", "adjusted_close", "volume"],
-        filter=ds.field("symbol").isin(list(symbols)))
-    df = t.to_pandas(strings_to_categorical=True)
+    # newest part wins per (symbol, date); a refetched full history replaces older parts (eodhd_parts)
+    df = read_eod(eod_dir, ["close", "adjusted_close", "volume"], symbols)
+    df["symbol"] = df["symbol"].astype("category")
     df["d"] = df["date"].values.astype("datetime64[D]").astype(np.int64)
-    df = df.sort_values(["symbol", "d"]).drop_duplicates(["symbol", "d"], keep="last")
     df = df[(df["close"] > 0) & (df["adjusted_close"] > 0)]
     codes = df["symbol"].cat.codes.values
     cats = df["symbol"].cat.categories
@@ -477,7 +475,7 @@ def build_panel(a):
     for f in files:
         t = pq.read_table(f, columns=["symbol", "fetched_at"])
         for s, w in zip(t.column("symbol").to_pylist(), t.column("fetched_at").to_pylist()):
-            if s not in when or (w or "") > when[s]:
+            if s not in when or (w or "") >= when[s]:      # same day: the later part wins
                 keep[s], when[s] = f, w or ""
     print(f"{len(files)} fundamentals parts, {len(keep)} symbols", flush=True)
     t0 = time.time()

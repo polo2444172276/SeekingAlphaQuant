@@ -106,8 +106,6 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import pyarrow as pa
-import pyarrow.dataset as ds
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -140,7 +138,7 @@ class Prices:
     """Adjusted / raw closes per symbol (no .US suffix)."""
 
     def __init__(self, eod_dir, etf_dir):
-        self.ds = ds.dataset(str(eod_dir), format="parquet")
+        self.eod_dir = eod_dir
         self.etf_dir = Path(etf_dir)
         self.s = {}
         self.start = {}     # earliest date requested per symbol (reload if an earlier one is asked for)
@@ -153,12 +151,12 @@ class Prices:
             self.start[s] = st
         if not need:
             return
-        t = self.ds.to_table(columns=["symbol", "date", "close", "adjusted_close"],
-                             filter=ds.field("symbol").isin([s + ".US" for s in need])
-                             & (ds.field("date") >= pa.scalar(date.fromisoformat(start))))
-        df = t.to_pandas()
+        from seekingalpha_quant.data.eodhd_parts import read_eod   # newest part wins per (symbol, date)
+        df = read_eod(self.eod_dir, ["close", "adjusted_close"], [s + ".US" for s in need],
+                      min_date=date.fromisoformat(start))
+        df["symbol"] = df["symbol"].astype(str)
         df["date"] = pd.to_datetime(df["date"])
-        df = df[df["adjusted_close"] > 0].drop_duplicates(["symbol", "date"], keep="last")
+        df = df[df["adjusted_close"] > 0]
         for sym, g in df.groupby("symbol"):
             g = g.sort_values("date").set_index("date")
             self.s[sym[:-3]] = g[["close", "adjusted_close"]].rename(columns={"adjusted_close": "adj"})
