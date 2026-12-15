@@ -1,8 +1,8 @@
 {
  "exchange": "KO",
  "market": "Korea (KOSPI)",
- "run_date": "2026-12-13",
- "git_sha": "c8aeb19",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
  "script": "scripts/market_models.py",
  "data_fingerprint": "fdcd9bccdd25e8aa",
  "storage_parts": {
@@ -20,8 +20,8 @@
   "2026-12-12"
  ],
  "panel_rows": 181254,
- "clean_panel_rows": 92624,
- "rated_rows": 81352,
+ "clean_panel_rows": 92560,
+ "rated_rows": 81347,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
@@ -56,74 +56,75 @@
   "TWD"
  ],
  "fx_missing": [],
+ "fx_note": null,
  "factors": "Ken French Asia_Pacific_ex_Japan 5 factors + momentum (daily, USD)",
  "lags_days": {
   "interim": 45,
   "annual": 90
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 8,
  "coverage_2012": {
   "micro": {
-   "stock_months": 24998,
-   "avg_names": 138.9,
+   "stock_months": 24991,
+   "avg_names": 138.8,
    "valuation": 0.995,
    "growth": 0.969,
    "profitability": 0.995,
    "momentum": 0.993,
-   "revisions": 0.103,
+   "revisions": 0.102,
    "r_sue": 0.077,
    "r_beats": 0.095,
-   "r_ear": 0.966
+   "r_ear": 0.965
   },
   "small": {
-   "stock_months": 17715,
-   "avg_names": 102.4,
-   "valuation": 0.995,
+   "stock_months": 17725,
+   "avg_names": 101.9,
+   "valuation": 0.994,
    "growth": 0.954,
    "profitability": 0.989,
-   "momentum": 0.988,
+   "momentum": 0.989,
    "revisions": 0.571,
-   "r_sue": 0.513,
+   "r_sue": 0.514,
    "r_beats": 0.555,
    "r_ear": 0.974
   },
   "mid": {
-   "stock_months": 9195,
+   "stock_months": 9196,
    "avg_names": 51.1,
    "valuation": 0.997,
    "growth": 0.976,
    "profitability": 0.986,
    "momentum": 0.993,
-   "revisions": 0.877,
-   "r_sue": 0.852,
-   "r_beats": 0.868,
+   "revisions": 0.876,
+   "r_sue": 0.851,
+   "r_beats": 0.867,
    "r_ear": 0.988
   },
   "large": {
-   "stock_months": 3485,
+   "stock_months": 3491,
    "avg_names": 19.4,
    "valuation": 0.998,
-   "growth": 0.98,
+   "growth": 0.981,
    "profitability": 0.985,
    "momentum": 0.987,
    "revisions": 0.961,
-   "r_sue": 0.949,
+   "r_sue": 0.948,
    "r_beats": 0.951,
    "r_ear": 0.991
   },
   "all": {
-   "stock_months": 55393,
-   "avg_names": 307.7,
-   "valuation": 0.996,
+   "stock_months": 55403,
+   "avg_names": 307.8,
+   "valuation": 0.995,
    "growth": 0.966,
    "profitability": 0.991,
    "momentum": 0.991,
    "revisions": 0.435,
    "r_sue": 0.4,
-   "r_beats": 0.425,
+   "r_beats": 0.424,
    "r_ear": 0.974
   }
  },
  "n_variants": 35,
- "runtime_s": 76
+ "runtime_s": 101
 }

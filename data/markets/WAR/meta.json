@@ -1,0 +1,118 @@
+{
+ "exchange": "WAR",
+ "market": "Warsaw",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "e6ae9896b033a6ff",
+ "storage_parts": {
+  "eod": 5,
+  "fund": 7
+ },
+ "symbols_in_storage": 1009,
+ "symbols_in_universe": 720,
+ "symbols_priced_in_universe": 720,
+ "symbols_with_prices_ending_early": 166,
+ "price_date_first": "1995-01-03",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-14",
+  "2026-12-14"
+ ],
+ "panel_rows": 94896,
+ "clean_panel_rows": 79319,
+ "rated_rows": 33229,
+ "rating_months": 262,
+ "first_rating_month": "2005-01",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 176,
+ "rated_per_month_2012": 154.3,
+ "buffett_rows": 3074,
+ "buffett_scored_ok_live": 346,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 60,
+ "benchmark": "ETFBW20TR.WAR",
+ "benchmark_name": "Beta ETF WIG20TR (ETFBW20TR.WAR; WIG before 2019-01)",
+ "benchmark_spliced": "WIG.INDX (price index) before 2019-01-08",
+ "ten_year": "PL10Y.GBOND",
+ "ten_year_first": "2010-10-21",
+ "fx_currencies": [
+  "BGN",
+  "EUR",
+  "PLN",
+  "UAH"
+ ],
+ "fx_missing": [],
+ "fx_note": null,
+ "factors": "Ken French Emerging 5 factors + momentum (monthly, USD; no daily set for Emerging)",
+ "lags_days": {
+  "interim": 60,
+  "annual": 120
+ },
+ "eodhd_credits_this_run": 2,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 1329,
+   "avg_names": 7.4,
+   "valuation": 0.956,
+   "growth": 0.969,
+   "profitability": 1.0,
+   "momentum": 0.983,
+   "revisions": 0.023,
+   "r_sue": 0.02,
+   "r_beats": 0.017,
+   "r_ear": 0.925
+  },
+  "small": {
+   "stock_months": 1494,
+   "avg_names": 8.3,
+   "valuation": 0.995,
+   "growth": 0.982,
+   "profitability": 1.0,
+   "momentum": 0.981,
+   "revisions": 0.318,
+   "r_sue": 0.261,
+   "r_beats": 0.289,
+   "r_ear": 0.948
+  },
+  "mid": {
+   "stock_months": 2461,
+   "avg_names": 13.7,
+   "valuation": 0.998,
+   "growth": 0.989,
+   "profitability": 1.0,
+   "momentum": 0.992,
+   "revisions": 0.609,
+   "r_sue": 0.541,
+   "r_beats": 0.576,
+   "r_ear": 0.954
+  },
+  "large": {
+   "stock_months": 624,
+   "avg_names": 4.1,
+   "valuation": 0.992,
+   "growth": 0.987,
+   "profitability": 1.0,
+   "momentum": 0.99,
+   "revisions": 0.873,
+   "r_sue": 0.798,
+   "r_beats": 0.851,
+   "r_ear": 0.989
+  },
+  "all": {
+   "stock_months": 5908,
+   "avg_names": 32.8,
+   "valuation": 0.987,
+   "growth": 0.982,
+   "profitability": 1.0,
+   "momentum": 0.987,
+   "revisions": 0.432,
+   "r_sue": 0.38,
+   "r_beats": 0.407,
+   "r_ear": 0.95
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 59
+}

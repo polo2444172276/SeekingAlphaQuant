@@ -1,6 +1,6 @@
 # TSX Venture(V):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange V`,运行日期 2026-12-13,代码版本 `6c6a114`。价格 1981-05-22 至 2026-12-11;实时评级日 2026-12-11。基准 iShares Core S&P/TSX Capped Composite (XIC.TO; no Venture ETF)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange V`,运行日期 2026-12-15,代码版本 `388131c`。价格 1981-05-22 至 2026-12-11;实时评级日 2026-12-11。基准 iShares Core S&P/TSX Capped Composite (XIC.TO; no Venture ETF)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -12,7 +12,7 @@
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 1.5%,相对基准 -8.8%,平均 0 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 -1.8%,相对基准 -12.0%,平均 1 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 -0.4%,相对基准 -10.6%,平均 1 只。
-- 因子回归(Ken French North_America 5 factors + momentum (daily, USD)):35 个策略中 |t| > 2 的有 8 个,|t| > 3 的 0 个。
+- 因子回归(Ken French North_America 5 factors + momentum (daily, USD)):35 个策略中 |t| > 2 的有 9 个,|t| > 3 的 0 个。
 
 以上为自动汇总的数字,不是投资建议;读结论前请看第 7 节的数据局限。
 
@@ -26,10 +26,10 @@ Storage 中 3586 个代码(EODHD 普通股,含退市),通过股票池规则 2828
 | universe | fund / investment trust / VCT / ETF / SPAC | 368 |  |
 | universe | no yearly income statement | 310 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 80 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 2725 | 279404 |
-| panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 374 | 9175 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 2725 | 279401 |
+| panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 375 | 9175 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 18 | 2127 |
-| panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 256 | 16861 |
+| panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 256 | 16864 |
 | panel | market cap > $1.5tn (no listing here is that large) | 0 | 0 |
 | panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 34 | 452 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
@@ -156,9 +156,9 @@ Storage 中 3586 个代码(EODHD 普通股,含退市),通过股票池规则 2828
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 0 | 12.4% | 12.4% | +0.0% | +15.5% | -0.4% | -0.17 | 1.00 | -25% | 0.00 |
-| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 0 | 8.1% | 12.4% | -4.4% | +10.4% | -1.4% | -0.35 | 0.91 | -35% | 0.17 |
-| 放宽大盘版,单只上限 5% | 0 | 8.1% | 12.4% | -4.4% | +10.4% | -1.4% | -0.35 | 0.91 | -35% | 0.17 |
-| 放宽大盘版,等权 | 0 | 8.1% | 12.4% | -4.4% | +10.4% | -1.4% | -0.35 | 0.91 | -35% | 0.17 |
+| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 0 | 8.1% | 12.4% | -4.4% | +10.4% | -1.5% | -0.35 | 0.91 | -35% | 0.17 |
+| 放宽大盘版,单只上限 5% | 0 | 8.1% | 12.4% | -4.4% | +10.4% | -1.5% | -0.35 | 0.91 | -35% | 0.17 |
+| 放宽大盘版,等权 | 0 | 8.1% | 12.4% | -4.4% | +10.4% | -1.5% | -0.35 | 0.91 | -35% | 0.17 |
 | 最大 N 家中质量≥7,市值加权 | 0 | 1.7% | 12.4% | -10.7% | +4.1% | -6.3% | -1.36 | 1.07 | -63% | 0.29 |
 | 基准:最大 N 家市值加权 | 100 | -6.8% | 12.4% | -19.2% | -4.4% | -14.6% | -2.44 | 1.22 | -61% | 0.40 |
 | 基准:最大 N 家等权 | 100 | -2.3% | 12.4% | -14.7% | +0.0% | -9.7% | -1.30 | 1.29 | -57% | 0.50 |

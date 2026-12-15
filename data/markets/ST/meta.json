@@ -1,8 +1,8 @@
 {
  "exchange": "ST",
  "market": "Stockholm",
- "run_date": "2026-12-13",
- "git_sha": "6c6a114",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
  "script": "scripts/market_models.py",
  "data_fingerprint": "fa80900f814da06a",
  "storage_parts": {
@@ -20,8 +20,8 @@
   "2026-12-13"
  ],
  "panel_rows": 138259,
- "clean_panel_rows": 105342,
- "rated_rows": 66128,
+ "clean_panel_rows": 105340,
+ "rated_rows": 66126,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
@@ -48,15 +48,16 @@
   "TRY"
  ],
  "fx_missing": [],
+ "fx_note": null,
  "factors": "Ken French Europe 5 factors + momentum (daily, USD)",
  "lags_days": {
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 1,
  "coverage_2012": {
   "micro": {
-   "stock_months": 5926,
+   "stock_months": 5927,
    "avg_names": 32.9,
    "valuation": 0.956,
    "growth": 0.956,
@@ -68,7 +69,7 @@
    "r_ear": 0.955
   },
   "small": {
-   "stock_months": 7556,
+   "stock_months": 7557,
    "avg_names": 42.0,
    "valuation": 0.962,
    "growth": 0.969,
@@ -80,7 +81,7 @@
    "r_ear": 0.978
   },
   "mid": {
-   "stock_months": 8332,
+   "stock_months": 8330,
    "avg_names": 46.3,
    "valuation": 0.991,
    "growth": 0.996,
@@ -117,5 +118,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 60
+ "runtime_s": 81
 }

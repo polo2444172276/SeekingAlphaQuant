@@ -1,0 +1,118 @@
+{
+ "exchange": "TWO",
+ "market": "Taiwan (TPEx)",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "57c25c921600361c",
+ "storage_parts": {
+  "eod": 4,
+  "fund": 9
+ },
+ "symbols_in_storage": 1191,
+ "symbols_in_universe": 1135,
+ "symbols_priced_in_universe": 1135,
+ "symbols_with_prices_ending_early": 74,
+ "price_date_first": "1999-08-02",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-15",
+  "2026-12-15"
+ ],
+ "panel_rows": 116718,
+ "clean_panel_rows": 106153,
+ "rated_rows": 69215,
+ "rating_months": 247,
+ "first_rating_month": "2006-04",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 597,
+ "rated_per_month_2012": 370.7,
+ "buffett_rows": 2212,
+ "buffett_scored_ok_live": 296,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 50,
+ "benchmark": "006201.TWO",
+ "benchmark_name": "Yuanta GreTai 50 (006201.TWO)",
+ "benchmark_spliced": "TWII.INDX (price index) before 2011-01-12",
+ "ten_year": "TW10Y.GBOND",
+ "ten_year_first": "2010-06-28",
+ "fx_currencies": [
+  "CAD",
+  "EUR",
+  "JPY",
+  "TWD"
+ ],
+ "fx_missing": [],
+ "fx_note": null,
+ "factors": "Ken French Emerging 5 factors + momentum (monthly, USD; no daily set for Emerging)",
+ "lags_days": {
+  "interim": 45,
+  "annual": 90
+ },
+ "eodhd_credits_this_run": 0,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 26473,
+   "avg_names": 147.1,
+   "valuation": 0.816,
+   "growth": 0.924,
+   "profitability": 0.991,
+   "momentum": 0.99,
+   "revisions": 0.274,
+   "r_sue": 0.164,
+   "r_beats": 0.252,
+   "r_ear": 0.552
+  },
+  "small": {
+   "stock_months": 9532,
+   "avg_names": 53.0,
+   "valuation": 0.76,
+   "growth": 0.956,
+   "profitability": 0.985,
+   "momentum": 0.991,
+   "revisions": 0.651,
+   "r_sue": 0.459,
+   "r_beats": 0.628,
+   "r_ear": 0.747
+  },
+  "mid": {
+   "stock_months": 1118,
+   "avg_names": 7.2,
+   "valuation": 0.876,
+   "growth": 0.954,
+   "profitability": 0.954,
+   "momentum": 0.995,
+   "revisions": 0.874,
+   "r_sue": 0.818,
+   "r_beats": 0.868,
+   "r_ear": 0.905
+  },
+  "large": {
+   "stock_months": 54,
+   "avg_names": 1.8,
+   "valuation": 0.981,
+   "growth": 1.0,
+   "profitability": 0.981,
+   "momentum": 1.0,
+   "revisions": 0.981,
+   "r_sue": 0.981,
+   "r_beats": 0.981,
+   "r_ear": 0.981
+  },
+  "all": {
+   "stock_months": 37177,
+   "avg_names": 206.5,
+   "valuation": 0.803,
+   "growth": 0.933,
+   "profitability": 0.989,
+   "momentum": 0.99,
+   "revisions": 0.39,
+   "r_sue": 0.26,
+   "r_beats": 0.368,
+   "r_ear": 0.613
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 69
+}

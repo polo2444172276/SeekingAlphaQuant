@@ -1,0 +1,19 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,187,,,
+universe,no yearly income statement,21,,,
+universe,not a primary listing (foreign issuer / secondary line),10,,,
+universe,fund / investment trust / VCT / ETF / SPAC,6,,,
+universe,preferred / warrant / right / depositary receipt / note,2,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",184,24156.0,10289.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",7,279.0,0.0,YKNOT.AT TITP.AT LEBEP.AT XYLEP.AT XYLEK.AT LEBEK.AT AAAK.AT
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",1,179.0,22.0,YKNOT.AT
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,6,535.0,444.0,TATT.AT ALPHA.AT ETE.AT EUROB.AT CREDIA.AT LAVI.AT
+panel,market cap > $1.5tn (no listing here is that large),2,59.0,59.0,TATT.AT TPEIR.AT
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),8,202.0,202.0,TATT.AT TPEIR.AT FRIGO.AT TENERGY.AT PRODEA.AT KARE.AT LAMPS.AT MIG.AT
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),102,5740.0,0.0,
+panel,close < $0.05,6,94.0,0.0,
+panel,market cap not within 1%-100x total assets or > $10tn,9,101.0,75.0,EUROB.AT ALPHA.AT TELL.AT TPEIR.AT
+panel,R6 market cap inconsistent with price history and volume,13,103.0,40.0,MIG.AT FRIGO.AT EUROB.AT ETE.AT CENTR.AT QUEST.AT
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

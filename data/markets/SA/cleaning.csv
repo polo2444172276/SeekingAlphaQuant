@@ -1,0 +1,18 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,no yearly income statement,794,,,
+universe,not a primary listing (foreign issuer / secondary line),719,,,
+universe,kept,507,,,
+universe,fund / investment trust / VCT / ETF / SPAC,7,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",470,56146.0,40977.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",54,4317.0,3555.0,TIMP3.SA B3SA3.SA BVMF3.SA EMBR3.SA MRFG3.SA NATU3.SA EMBJ3.SA TIMS3.SA MBRF3.SA TIMS3_old1.SA
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",16,2055.0,1666.0,AAPL34.SA AMZO34.SA A1MD34.SA M1TA34.SA WALM34.SA LILY34.SA VERZ34.SA DISB34.SA ROXO34.SA SAPR11.SA
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,33,2891.0,1773.0,TIMS3_old1.SA PDGR3.SA PRIO3.SA FESA3.SA CEDO3.SA IFCM3.SA SEQL3.SA BGIP3.SA AMER3.SA TRPL3.SA
+panel,market cap > $1.5tn (no listing here is that large),6,152.0,152.0,BALM3.SA CGAS3.SA EQPA3.SA TRPL3.SA UGPA3.SA VULC3.SA
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),102,6518.0,6518.0,CGAS3.SA PLAS3.SA EQPA3.SA BBDC3.SA BRSR3.SA BGIP3.SA ABEV3.SA ITUB3.SA SANB11.SA ITSA3.SA
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,4,158.0,42.0,JBSS3.SA BSEV3.SA
+panel,no market cap (no share count),158,7445.0,0.0,
+panel,close < $0.05,34,477.0,295.0,TELB3.SA TIMS3_old1.SA VIVT3.SA ISAE3.SA LIGT3.SA BNBR3.SA CPLE3.SA GEPA3.SA PCAR3.SA CEEB3.SA
+panel,market cap not within 1%-100x total assets or > $10tn,38,357.0,56.0,PLAS3.SA MCRE11.SA RENT3.SA NGRD3.SA NTCO3.SA AESB3.SA TPIS3.SA TRAD3.SA ATOM3.SA BHIA3.SA
+panel,R6 market cap inconsistent with price history and volume,95,1269.0,1113.0,BBDC3.SA HAPV3.SA VALE3.SA B3SA3.SA ABEV3.SA BHIA3.SA COGN3.SA BBAS3.SA IRBR3.SA BPAC11.SA
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

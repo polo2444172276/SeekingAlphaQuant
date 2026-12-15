@@ -2,7 +2,7 @@
  "exchange": "AU",
  "market": "Australia",
  "run_date": "2026-12-15",
- "git_sha": "76ee4fd",
+ "git_sha": "388131c",
  "script": "scripts/market_models.py",
  "data_fingerprint": "f57bcc43c561e55b",
  "storage_parts": {
@@ -20,8 +20,8 @@
   "2026-12-15"
  ],
  "panel_rows": 445825,
- "clean_panel_rows": 219497,
- "rated_rows": 127530,
+ "clean_panel_rows": 219486,
+ "rated_rows": 127535,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
@@ -29,7 +29,7 @@
  "live_rated": 577,
  "rated_per_month_2012": 554.7,
  "buffett_rows": 22864,
- "buffett_scored_ok_live": 671,
+ "buffett_scored_ok_live": 670,
  "buffett_rebalance_month": 10,
  "buffett_large_n": 200,
  "benchmark": "STW.AU",
@@ -53,29 +53,29 @@
   "MYR",
   "NOK",
   "NZD",
+  "PGK",
   "SGD",
   "TWD",
   "ZAR"
  ],
- "fx_missing": [
-  "PGK"
- ],
+ "fx_missing": [],
+ "fx_note": null,
  "factors": "Ken French Asia_Pacific_ex_Japan 5 factors + momentum (daily, USD)",
  "lags_days": {
   "interim": 60,
   "annual": 90
  },
- "eodhd_credits_this_run": 6,
+ "eodhd_credits_this_run": 1,
  "coverage_2012": {
   "micro": {
-   "stock_months": 11426,
+   "stock_months": 11423,
    "avg_names": 63.5,
    "valuation": 0.922,
    "growth": 0.947,
    "profitability": 0.888,
    "momentum": 0.967,
-   "revisions": 0.179,
-   "r_sue": 0.148,
+   "revisions": 0.18,
+   "r_sue": 0.149,
    "r_beats": 0.139,
    "r_ear": 0.501
   },
@@ -104,7 +104,7 @@
    "r_ear": 0.581
   },
   "large": {
-   "stock_months": 5544,
+   "stock_months": 5541,
    "avg_names": 30.8,
    "valuation": 0.929,
    "growth": 0.949,
@@ -116,8 +116,8 @@
    "r_ear": 0.685
   },
   "all": {
-   "stock_months": 48432,
-   "avg_names": 269.1,
+   "stock_months": 48426,
+   "avg_names": 269.0,
    "valuation": 0.936,
    "growth": 0.964,
    "profitability": 0.908,
@@ -129,5 +129,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 161
+ "runtime_s": 199
 }

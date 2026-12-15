@@ -4,7 +4,7 @@ universe,kept,231,,,
 universe,not a primary listing (foreign issuer / secondary line),12,,,
 universe,preferred / warrant / right / depositary receipt / note,1,,,
 universe,fund / investment trust / VCT / ETF / SPAC,1,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",223,33381.0,19405.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",223,33381.0,19406.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",28,2894.0,2029.0,GMAB.CO WDH.CO HLUN-B.CO MAERSK-A.CO SYDB.CO TKDV.CO FOBANK.CO HLUN-A.CO CARL-A.CO ROCK-A.CO
 panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",1,268.0,234.0,NEWCAP.CO
 panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,8,522.0,259.0,ORSTED.CO ROV.CO SPNO.CO WMA.CO SKJE.CO PEG.CO SPENN.CO CPHCAP-ST.CO

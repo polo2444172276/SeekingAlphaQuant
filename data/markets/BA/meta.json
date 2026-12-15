@@ -1,0 +1,121 @@
+{
+ "exchange": "BA",
+ "market": "Buenos Aires",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "6ae98215cbd77aa1",
+ "storage_parts": {
+  "eod": 2,
+  "fund": 2
+ },
+ "symbols_in_storage": 223,
+ "symbols_in_universe": 111,
+ "symbols_priced_in_universe": 111,
+ "symbols_with_prices_ending_early": 29,
+ "price_date_first": "1994-08-01",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-15",
+  "2026-12-15"
+ ],
+ "panel_rows": 13651,
+ "clean_panel_rows": 6257,
+ "rated_rows": 4623,
+ "rating_months": 262,
+ "first_rating_month": "2005-01",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 44,
+ "rated_per_month_2012": 35.6,
+ "buffett_rows": 273,
+ "buffett_scored_ok_live": 41,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 30,
+ "benchmark": "MERV.INDX",
+ "benchmark_name": "S&P Merval (MERV.INDX, price index) then ARGT.US at the CCL rate",
+ "benchmark_spliced": "ARGT.US (USD, converted to ARS) after 2023-12-11",
+ "ten_year": null,
+ "ten_year_first": null,
+ "fx_currencies": [
+  "ARS",
+  "BRL",
+  "CLP",
+  "CNY",
+  "EUR",
+  "MXN",
+  "ZAR"
+ ],
+ "fx_missing": [],
+ "fx_note": "ARS: implied CCL rate GGAL.BA x 10 / GGAL.US instead of the official rate",
+ "factors": "no Ken French factor set for this market",
+ "lags_days": {
+  "interim": 45,
+  "annual": 90
+ },
+ "eodhd_credits_this_run": 1,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 51,
+   "avg_names": 1.3,
+   "valuation": 1.0,
+   "growth": 0.961,
+   "profitability": 1.0,
+   "momentum": 1.0,
+   "revisions": 0.294,
+   "r_sue": 0.294,
+   "r_beats": 0.275,
+   "r_ear": 0.51
+  },
+  "small": {
+   "stock_months": 140,
+   "avg_names": 1.8,
+   "valuation": 1.0,
+   "growth": 0.943,
+   "profitability": 0.943,
+   "momentum": 1.0,
+   "revisions": 0.614,
+   "r_sue": 0.614,
+   "r_beats": 0.593,
+   "r_ear": 0.629
+  },
+  "mid": {
+   "stock_months": 236,
+   "avg_names": 3.6,
+   "valuation": 0.987,
+   "growth": 0.987,
+   "profitability": 0.907,
+   "momentum": 0.992,
+   "revisions": 0.767,
+   "r_sue": 0.763,
+   "r_beats": 0.725,
+   "r_ear": 0.754
+  },
+  "large": {
+   "stock_months": 6,
+   "avg_names": 1.0,
+   "valuation": 1.0,
+   "growth": 1.0,
+   "profitability": 1.0,
+   "momentum": 1.0,
+   "revisions": 1.0,
+   "r_sue": 1.0,
+   "r_beats": 0.667,
+   "r_ear": 1.0
+  },
+  "all": {
+   "stock_months": 433,
+   "avg_names": 4.1,
+   "valuation": 0.993,
+   "growth": 0.97,
+   "profitability": 0.931,
+   "momentum": 0.995,
+   "revisions": 0.665,
+   "r_sue": 0.663,
+   "r_beats": 0.628,
+   "r_ear": 0.688
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 21
+}

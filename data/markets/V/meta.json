@@ -1,8 +1,8 @@
 {
  "exchange": "V",
  "market": "TSX Venture",
- "run_date": "2026-12-13",
- "git_sha": "6c6a114",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
  "script": "scripts/market_models.py",
  "data_fingerprint": "0e1f278dd3e35c70",
  "storage_parts": {
@@ -20,8 +20,8 @@
   "2026-12-13"
  ],
  "panel_rows": 308019,
- "clean_panel_rows": 159150,
- "rated_rows": 27618,
+ "clean_panel_rows": 159147,
+ "rated_rows": 27617,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
@@ -49,6 +49,7 @@
   "ZAR"
  ],
  "fx_missing": [],
+ "fx_note": null,
  "factors": "Ken French North_America 5 factors + momentum (daily, USD)",
  "lags_days": {
   "interim": 60,
@@ -118,5 +119,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 87
+ "runtime_s": 127
 }

@@ -1,8 +1,8 @@
 {
  "exchange": "VI",
  "market": "Vienna",
- "run_date": "2026-12-13",
- "git_sha": "6c6a114",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
  "script": "scripts/market_models.py",
  "data_fingerprint": "709db09c0e8bd5c0",
  "storage_parts": {
@@ -20,7 +20,7 @@
   "2026-12-13"
  ],
  "panel_rows": 13514,
- "clean_panel_rows": 11035,
+ "clean_panel_rows": 11034,
  "rated_rows": 9835,
  "rating_months": 262,
  "first_rating_month": "2005-01",
@@ -46,6 +46,7 @@
   "TWD"
  ],
  "fx_missing": [],
+ "fx_note": null,
  "factors": "Ken French Europe 5 factors + momentum (daily, USD)",
  "lags_days": {
   "interim": 60,
@@ -54,16 +55,16 @@
  "eodhd_credits_this_run": 0,
  "coverage_2012": {
   "micro": {
-   "stock_months": 87,
+   "stock_months": 88,
    "avg_names": 1.3,
-   "valuation": 0.678,
+   "valuation": 0.682,
    "growth": 1.0,
    "profitability": 1.0,
    "momentum": 1.0,
-   "revisions": 0.448,
-   "r_sue": 0.299,
-   "r_beats": 0.437,
-   "r_ear": 0.839
+   "revisions": 0.455,
+   "r_sue": 0.307,
+   "r_beats": 0.432,
+   "r_ear": 0.841
   },
   "small": {
    "stock_months": 750,
@@ -78,31 +79,31 @@
    "r_ear": 0.868
   },
   "mid": {
-   "stock_months": 1798,
+   "stock_months": 1799,
    "avg_names": 10.0,
    "valuation": 0.641,
    "growth": 1.0,
    "profitability": 1.0,
    "momentum": 0.994,
-   "revisions": 0.776,
+   "revisions": 0.777,
    "r_sue": 0.471,
    "r_beats": 0.769,
    "r_ear": 0.848
   },
   "large": {
-   "stock_months": 510,
+   "stock_months": 509,
    "avg_names": 2.9,
-   "valuation": 0.82,
+   "valuation": 0.819,
    "growth": 1.0,
    "profitability": 1.0,
    "momentum": 1.0,
-   "revisions": 0.867,
-   "r_sue": 0.657,
+   "revisions": 0.866,
+   "r_sue": 0.656,
    "r_beats": 0.855,
    "r_ear": 0.884
   },
   "all": {
-   "stock_months": 3145,
+   "stock_months": 3146,
    "avg_names": 17.5,
    "valuation": 0.645,
    "growth": 0.999,
@@ -115,5 +116,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 24
+ "runtime_s": 29
 }

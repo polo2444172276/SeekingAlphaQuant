@@ -1,0 +1,18 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,1135,,,
+universe,no yearly income statement,46,,,
+universe,not a primary listing (foreign issuer / secondary line),8,,,
+universe,fund / investment trust / VCT / ETF / SPAC,2,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",1130,116182.0,69293.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",0,0.0,0.0,
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",0,0.0,0.0,
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,4,178.0,62.0,4192.TWO 5278.TWO 2719.TWO 5314.TWO
+panel,market cap > $1.5tn (no listing here is that large),6,44.0,44.0,3611.TWO 4123.TWO 4953.TWO 5213.TWO 5483.TWO 8942.TWO
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),20,314.0,314.0,4953.TWO 3680.TWO 8927.TWO 7583.TWO 3086.TWO 9957.TWO 5903.TWO 8937.TWO 5820.TWO 4174.TWO
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),175,9875.0,0.0,
+panel,close < $0.05,5,16.0,0.0,
+panel,market cap not within 1%-100x total assets or > $10tn,11,47.0,20.0,3163.TWO 7583.TWO 3595.TWO 3086.TWO 6932.TWO 3465.TWO 8064.TWO 6219.TWO
+panel,R6 market cap inconsistent with price history and volume,18,91.0,58.0,5904.TWO 6696.TWO 8932.TWO 2726.TWO 8937.TWO 5314.TWO 4419.TWO 6548.TWO 6539.TWO 6198.TWO
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

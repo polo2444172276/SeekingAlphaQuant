@@ -1,0 +1,103 @@
+{
+ "exchange": "KAR",
+ "market": "Pakistan (PSX)",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "bd4b52fc85c1af26",
+ "storage_parts": {
+  "eod": 7,
+  "fund": 15
+ },
+ "symbols_in_storage": 1980,
+ "symbols_in_universe": 111,
+ "symbols_priced_in_universe": 111,
+ "symbols_with_prices_ending_early": 10,
+ "price_date_first": "1995-04-03",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-14",
+  "2026-12-15"
+ ],
+ "panel_rows": 12806,
+ "clean_panel_rows": 10422,
+ "rated_rows": 8427,
+ "rating_months": 121,
+ "first_rating_month": "2016-10",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 78,
+ "rated_per_month_2012": 73.9,
+ "buffett_rows": 235,
+ "buffett_scored_ok_live": 88,
+ "buffett_rebalance_month": 10,
+ "buffett_large_n": 100,
+ "benchmark": "KSE100.INDX",
+ "benchmark_name": "KSE-100 (KSE100.INDX; PSX ETFs start 2022)",
+ "benchmark_spliced": null,
+ "ten_year": "PK10Y.GBOND",
+ "ten_year_first": "2009-10-13",
+ "fx_currencies": [
+  "PKR"
+ ],
+ "fx_missing": [],
+ "fx_note": null,
+ "factors": "no Ken French factor set for this market",
+ "lags_days": {
+  "interim": 45,
+  "annual": 120
+ },
+ "eodhd_credits_this_run": 0,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 1858,
+   "avg_names": 16.6,
+   "valuation": 0.979,
+   "growth": 0.929,
+   "profitability": 0.971,
+   "momentum": 0.998,
+   "revisions": 0.497,
+   "r_sue": 0.436,
+   "r_beats": 0.477,
+   "r_ear": 0.945
+  },
+  "small": {
+   "stock_months": 436,
+   "avg_names": 4.7,
+   "valuation": 0.947,
+   "growth": 0.883,
+   "profitability": 0.922,
+   "momentum": 1.0,
+   "revisions": 0.445,
+   "r_sue": 0.351,
+   "r_beats": 0.443,
+   "r_ear": 0.952
+  },
+  "mid": {
+   "stock_months": 156,
+   "avg_names": 2.7,
+   "valuation": 0.731,
+   "growth": 0.756,
+   "profitability": 0.673,
+   "momentum": 1.0,
+   "revisions": 0.192,
+   "r_sue": 0.186,
+   "r_beats": 0.192,
+   "r_ear": 0.942
+  },
+  "all": {
+   "stock_months": 2450,
+   "avg_names": 21.9,
+   "valuation": 0.958,
+   "growth": 0.91,
+   "profitability": 0.943,
+   "momentum": 0.999,
+   "revisions": 0.468,
+   "r_sue": 0.405,
+   "r_beats": 0.453,
+   "r_ear": 0.946
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 16
+}

@@ -28,7 +28,8 @@ Usage
                 in data/markets/<EX>/meta.json were built from different (or no) data
   --force       rerun even if data/markets/<EX>/meta.json was built from the same Storage parts
 Exit codes: 0 ok (or nothing to do), 2 data incomplete / missing, 3 another error, 4 skipped: the backfill
-is complete but fewer than MIN_UNIVERSE (50) common stocks pass the universe rules, or there are no parts
+is complete but fewer than MIN_UNIVERSE (50) common stocks pass the universe rules, fewer than MIN_RATED (30)
+are rated a month on average in 2012+, or there are no parts
 (2026-12: LS, NEO, LU, VFEX); data/markets/<EX>/meta.json then has status "skipped" and the Storage
 fingerprint, so --pending leaves the market out until its Storage parts change.
   --due         (daily job, after scripts/eodhd_daily_update.py has added parts) like --pending, but a market
@@ -50,13 +51,20 @@ Market adaptations (no US-only data abroad)
   * Point in time: EODHD's non-US filing_date is mostly the period end itself (2026-12 check: 80-95%
     of rows), so a statement counts from max(filing_date, period end + lag) with lags of 60 days
     (interim) and 120 days (annual) in Europe (EU Transparency Directive deadlines: 3 and 4 months),
-    45 / 90 days in Toronto, 60 / 120 on the TSX Venture (NI 51-102 venture-issuer deadlines) and the
-    US-style 45 / 90 elsewhere unless set in MARKETS.
+    45 / 90 days in Toronto, 60 / 120 on the TSX Venture (NI 51-102 venture-issuer deadlines); emerging
+    markets by their filing deadlines (Taiwan, Thailand, Brazil, Vietnam 45 / 90; Mexico 45 / 120;
+    Philippines 45 / 105; Indonesia 60 / 90; Chile 60 / 90; Malaysia 60 / 120; Pakistan 45 / 120;
+    Johannesburg 90 / 120, half-yearly reporters) and the US-style 45 / 90 elsewhere unless set in MARKETS.
   * Currency: statements may be in another currency than the listing (CurrencyCode vs statement
     currency_symbol); prices are converted to the statement currency for valuation ratios and to USD
     for market cap, size buckets, dollar volume and the price floor, with EODHD daily FX
-    (XXXUSD.FOREX). GBX / GBp (pence) = GBP / 100, ZAc = ZAR / 100, ILA = ILS / 100. A statement
-    currency of GBX is treated as GBP (EODHD labels some UK statements GBX).
+    (1 / USDXXX.FOREX; XXXUSD.FOREX only as a fallback: it is rounded to 4 decimals, which made KRW
+    jump +-12% and IDR flat at 0.0001, and VNDUSD is per 10,000 VND). GBX / GBp (pence) = GBP / 100, ZAc = ZAR / 100, ILA = ILS / 100. A statement
+    currency of GBX is treated as GBP (EODHD labels some UK statements GBX). Argentina (fx_ccl): under
+    capital controls the official ARS rate overstated the peso by up to ~3x (2012-15, 2019-24), so the
+    USD conversion uses the CCL rate implied by GGAL.BA x 10 / GGAL.US. Returns are in local currency:
+    Buenos Aires numbers are ARS returns with 25-200% inflation a year; compare them with the benchmark
+    and the bucket equal weight, not in absolute terms.
   * Universe: common stocks with a primary listing here: ISIN country in the market's home set, or
     EODHD PrimaryTicker on this exchange with a non-US ISIN (US ISINs are depositary receipts), or,
     for lines without an ISIN (mostly delisted), a home-country address or no address with home-currency
@@ -83,15 +91,29 @@ Market adaptations (no US-only data abroad)
     0.3% from 2017, 0.4% from 2025-04); Spanish FTT 0.2% on buys of ES-ISIN shares > ~EUR 1bn from
     2021-01-16; Swiss transfer stamp 0.075% each way on CH / LI shares (0.15% on foreign ones); Belgian
     TOB both sides (0.17% ... 0.35% from 2018, as for a Belgian-resident investor); HK stamp duty both
-    sides; A-share and Korean sell-side taxes. None in AS, CO, ST, VI, V.
+    sides; A-share and Korean sell-side taxes; Greek sales tax on sells (0.15% / 0.2% from 2011 / 0.1%
+    from 2024); Taiwan securities transaction tax 0.3% on sells; Indonesian 0.1% and Vietnamese 0.1% sales
+    taxes; South African STT 0.25% on buys; Malaysian stamp duty both sides (0.1%, 0.15% 2022-01..
+    2023-07-12, caps ignored); Philippine stock transaction tax on sells (0.5%, 0.6% from 2018, 0.1% from
+    2025-07); Pakistani CVT 0.01% on buys to 2020-04-19. None in AS, CO, ST, VI, V, HE, OL, WAR, RO, MX,
+    SA, SN, BA, BK (the Thai share-sale tax of 2022 was put on hold).
   * Benchmark: a local index ETF (dividend-adjusted EODHD close): ISF.LSE (FTSE 100), XIC.TO (S&P/TSX
     Composite), EXS1.XETRA (DAX), CAC.PA (CAC 40), IAEX.AS (AEX), BEL.BR (BEL 20 TR), SPIC25KL.CO
     (OMX C25), BBVAI.MC (IBEX 35), XACT-SVERIGE.ST (broad Sweden), CSSMI.SW (SMI), EXXX.XETRA (ATX, for
     VI), XIC.TO for the TSX Venture (no Venture ETF: a large-cap yardstick only), ...; where the ETF
     starts after 2004-09 a price index (bench_pre, no dividends) fills the earlier history (2005-2011,
-    and 2012-01..08 in CO); also the size bucket's equal weight. Factor regressions use Ken French's
+    and 2012-01..08 in CO) and, where the ETF series stops early (FMETF.PSE), the months after it; emerging
+    markets: STX40.JSE, 0050.TW, 006201.TWO, BOVA11.SA, NAFTRACISHRS.MX, TDEX.BK, 0820EA.KLSE,
+    FMETF.PSE, CFMITNIPSA.SN, ETFBW20TR.WAR, TVBETETF.RO, E1VFVN30.VN, OBXD.OL, SLGOMXH25.HE, or a
+    price index where no ETF has a usable history (ATG.INDX, JKSE.INDX, KSE100.INDX; MERV.INDX, capped
+    by the vendor from 2023-12, then ARGT.US at the CCL rate). Months before the benchmark's first quote
+    have no entry date and are left out (BK before 2007-09, RO before 2014-09, KLSE before 2005-07);
+    also the size bucket's equal weight. Factor regressions use Ken French's
     regional daily 5 factors + momentum (Europe for LSE / XETRA / PA / AS / BR / CO / MC / ST / SW / VI,
-    North America for TO / V, Asia Pacific ex Japan for HK / KO / KQ / AU; none for China), with the
+    HE / OL, North America for TO / V, Asia Pacific ex Japan for HK / KO / KQ / AU, the monthly
+    Emerging-markets set for AT / BK / JK / JSE / KLSE / MX / PSE / SA / SN / TW / TWO / WAR (no daily
+    file exists; windows matched to calendar months); none for China and the frontier markets BA / KAR /
+    RO / VN), with the
     portfolio's monthly local return converted to USD (the factors are in USD).
   * Survivorship: EODHD's non-US delisted coverage is thin before ~2017 (price series that end before
     2016 are rare), so 2012-2017 results flatter the long side; the report shows 2018-latest too.
@@ -206,10 +228,76 @@ MARKETS = {
     "V": dict(name="TSX Venture", home={"CA"}, cur="CAD", bench=["XIC.TO", "XIU.TO"],
               bench_name="iShares Core S&P/TSX Capped Composite (XIC.TO; no Venture ETF)", bond="CA10Y.GBOND",
               ff="North_America", large_n=100, lag_q=60, lag_y=120, stmt_any_cur=True),
+    # 2026-12 additions, emerging / frontier / Nordic markets. Benchmarks checked on EODHD the same way.
+    # ff "Emerging" = Ken French's monthly Emerging-markets factors (no daily set; its 24 countries include
+    # Greece, Brazil, Chile, Indonesia, Malaysia, Mexico, Philippines, Poland, South Africa, Taiwan,
+    # Thailand); frontier markets outside that list (Argentina, Pakistan, Romania, Vietnam) get none.
+    "AT": dict(name="Athens", home={"GR"}, cur="EUR", bench=["ATG.INDX"],
+               bench_name="Athens General Composite (ATG.INDX, price index; AETF.AT has no quotes 2019-07..2023-04)",
+               bond="GR10Y.GBOND", ff="Emerging", large_n=60, lag_q=60, lag_y=120, stmt_any_cur=True),
+    # Argentina: no local index ETF; MERV.INDX is capped at 999999.9999 from 2023-12-12 (Merval passed 1m),
+    # so it is cut there and continued with ARGT.US (Global X MSCI Argentina, USD) at the CCL rate. FX: CCL
+    # from GGAL (10 shares per ADS), not the official rate. No ARS 10-year yield on EODHD: fixed 4.5%.
+    "BA": dict(name="Buenos Aires", home={"AR"}, cur="ARS", bench=["MERV.INDX"], bench_cap=999999.0,
+               bench_post_usd="ARGT.US", fx_ccl=("GGAL.BA", "GGAL.US", 10),
+               bench_name="S&P Merval (MERV.INDX, price index) then ARGT.US at the CCL rate", bond=None, ff=None,
+               large_n=30, lag_q=45, lag_y=90, stmt_any_cur=True),
+    "BK": dict(name="Thailand (SET)", home={"TH"}, cur="THB", bench=["TDEX.BK"],
+               bench_name="ThaiDEX SET50 ETF (TDEX.BK, from 2007-09)", bond="TH10Y.GBOND", ff="Emerging",
+               large_n=100, lag_q=45, lag_y=90),
+    "HE": dict(name="Helsinki", home={"FI"}, cur="EUR", bench=["SLGOMXH25.HE"], bench_pre="OMXH25.INDX",
+               bench_name="Seligson OMX Helsinki 25 (SLGOMXH25.HE)", bond="FI10Y.GBOND", ff="Europe", large_n=50,
+               lag_q=60, lag_y=120),
+    "JK": dict(name="Indonesia (IDX)", home={"ID"}, cur="IDR", bench=["JKSE.INDX"],
+               bench_name="Jakarta Composite (JKSE.INDX, price index; no IDX ETF with history on EODHD)",
+               bond="ID10Y.GBOND", ff="Emerging", large_n=100, lag_q=60, lag_y=90),
+    "JSE": dict(name="Johannesburg", home={"ZA"}, cur="ZAR", bench=["STX40.JSE", "ETFT40.JSE"],
+                bench_name="Satrix 40 (STX40.JSE)", bond="ZA10Y.GBOND", ff="Emerging", large_n=100,
+                lag_q=90, lag_y=120, stmt_any_cur=True),
+    "KAR": dict(name="Pakistan (PSX)", home={"PK"}, cur="PKR", bench=["KSE100.INDX"],
+                bench_name="KSE-100 (KSE100.INDX; PSX ETFs start 2022)", bond="PK10Y.GBOND", ff=None,
+                large_n=100, lag_q=45, lag_y=120),
+    "KLSE": dict(name="Malaysia (Bursa)", home={"MY"}, cur="MYR", bench=["0820EA.KLSE"], bench_pre="0800EA.KLSE",
+                 bench_name="FTSE4Good Bursa Malaysia ETF (0820EA.KLSE; no KLCI ETF or index after 2020 on EODHD)",
+                 bond="MY10Y.GBOND", ff="Emerging", large_n=100, lag_q=60, lag_y=120),
+    "MX": dict(name="Mexico (BMV)", home={"MX"}, cur="MXN", bench=["NAFTRACISHRS.MX", "VMEX19.MX"],
+               bench_name="iShares NAFTRAC (S&P/BMV IPC, NAFTRACISHRS.MX)", bond="MX10Y.GBOND", ff="Emerging",
+               large_n=50, lag_q=45, lag_y=120, stmt_any_cur=True),
+    "OL": dict(name="Oslo", home={"NO"}, cur="NOK", bench=["OBXD.OL"], bench_pre="OBX.INDX",
+               bench_name="DNB OBX (OBXD.OL)", bond="NO10Y.GBOND", ff="Europe", large_n=60, lag_q=60, lag_y=120,
+               stmt_any_cur=True),
+    "PSE": dict(name="Philippines (PSE)", home={"PH"}, cur="PHP", bench=["FMETF.PSE"], bench_pre="PSEI.INDX",
+                bench_name="First Metro Philippine Equity ETF (FMETF.PSE)", bond="PH10Y.GBOND", ff="Emerging",
+                large_n=40, lag_q=45, lag_y=105),
+    "RO": dict(name="Bucharest", home={"RO"}, cur="RON", bench=["TVBETETF.RO"], bench_pre="BETTR.INDX",
+               bench_name="Tradeville BET ETF (TVBETETF.RO; BET-TR before 2015-06, nothing before 2014-09)",
+               bond="RO10Y.GBOND", ff=None, large_n=25, lag_q=60, lag_y=120),
+    "SA": dict(name="Brazil (B3)", home={"BR"}, cur="BRL", bench=["BOVA11.SA", "BRAX11.SA"], bench_pre="BVSP.INDX",
+               bench_name="iShares Ibovespa (BOVA11.SA)", bond="BR10Y.GBOND", ff="Emerging", large_n=100,
+               lag_q=45, lag_y=90),
+    "SN": dict(name="Santiago", home={"CL"}, cur="CLP", bench=["CFMITNIPSA.SN"], bench_pre="SPIPSA.INDX",
+               bench_name="It Now IPSA ETF (CFMITNIPSA.SN)", bond=None, ff="Emerging", large_n=40,
+               lag_q=60, lag_y=90, stmt_any_cur=True),
+    "TW": dict(name="Taiwan (TWSE)", home={"TW"}, cur="TWD", bench=["0050.TW", "006204.TW"],
+               bench_name="Yuanta Taiwan Top 50 (0050.TW)", bond="TW10Y.GBOND", ff="Emerging", large_n=150,
+               lag_q=45, lag_y=90),
+    # no TPEx (OTC) index on EODHD: the TAIEX price index fills 2005-2010 before the GreTai 50 ETF
+    "TWO": dict(name="Taiwan (TPEx)", home={"TW"}, cur="TWD", bench=["006201.TWO"], bench_pre="TWII.INDX",
+                bench_name="Yuanta GreTai 50 (006201.TWO)", bond="TW10Y.GBOND", ff="Emerging", large_n=50,
+                lag_q=45, lag_y=90),
+    # Vietnam ETFs on EODHD only from 2025-04: the VN-Index price index before that
+    "VN": dict(name="Vietnam (HOSE/HNX)", home={"VN"}, cur="VND", bench=["E1VFVN30.VN"], bench_pre="VNINDEX.INDX",
+               bench_name="DCVFMVN30 ETF (E1VFVN30.VN; VN-Index price index before 2025-04)", bond="VN10Y.GBOND",
+               ff=None, large_n=100, lag_q=45, lag_y=90),
+    # WIG is a total-return index (dividends reinvested): it fills the history before the WIG20TR ETF
+    "WAR": dict(name="Warsaw", home={"PL"}, cur="PLN", bench=["ETFBW20TR.WAR"], bench_pre="WIG.INDX",
+                bench_name="Beta ETF WIG20TR (ETFBW20TR.WAR; WIG before 2019-01)", bond="PL10Y.GBOND",
+                ff="Emerging", large_n=60, lag_q=60, lag_y=120),
 }
 DEFAULT_MARKET = dict(home=set(), cur=None, bench=[], bench_pre=None, bench_name="", bond=None, ff=None, large_n=200,
-                      lag_q=60, lag_y=120, stmt_any_cur=False)
+                      lag_q=60, lag_y=120, stmt_any_cur=False, bench_cap=None, bench_post_usd=None, fx_ccl=None)
 MIN_UNIVERSE = 50          # fewer common stocks after the universe rules: the market is skipped (exit 4)
+MIN_RATED = 30             # fewer rated stocks a month (2012+, >= $50m after cleaning): skipped too (RO: 24)
 COUNTRY_NAMES = {"GB": {"United Kingdom", "UK", "England", "Scotland", "Wales", "Northern Ireland"},
                  "JE": {"Jersey"}, "GG": {"Guernsey"}, "IM": {"Isle of Man"}, "CA": {"Canada"},
                  "DE": {"Germany", "Deutschland"}, "FR": {"France"}, "HK": {"Hong Kong"}, "CN": {"China"},
@@ -218,7 +306,12 @@ COUNTRY_NAMES = {"GB": {"United Kingdom", "UK", "England", "Scotland", "Wales", 
                  "BE": {"Belgium", "Belgique", "België"}, "DK": {"Denmark", "Danmark"}, "FO": {"Faroe Islands"},
                  "GL": {"Greenland"}, "ES": {"Spain", "España"}, "SE": {"Sweden", "Sverige"},
                  "CH": {"Switzerland", "Schweiz", "Suisse"}, "LI": {"Liechtenstein"},
-                 "AT": {"Austria", "Österreich"}}
+                 "AT": {"Austria", "Österreich"}, "GR": {"Greece", "Hellas"}, "AR": {"Argentina"},
+                 "TH": {"Thailand"}, "FI": {"Finland", "Suomi"}, "ID": {"Indonesia"}, "ZA": {"South Africa"},
+                 "PK": {"Pakistan"}, "MY": {"Malaysia"}, "MX": {"Mexico", "México"}, "NO": {"Norway", "Norge"},
+                 "PH": {"Philippines"}, "RO": {"Romania", "România"}, "BR": {"Brazil", "Brasil"},
+                 "CL": {"Chile"}, "TW": {"Taiwan", "Taiwan, Province of China", "Republic of China"},
+                 "VN": {"Vietnam", "Viet Nam"}, "PL": {"Poland", "Polska"}}
 LEGAL_FORMS = {"XETRA": re.compile(r"\b(?:AG|SE|KGaA|GmbH|Aktiengesellschaft)\b")}
 SUB_UNITS = {"GBX": ("GBP", 100), "GBp": ("GBP", 100), "ZAC": ("ZAR", 100), "ZAc": ("ZAR", 100),
              "ILA": ("ILS", 100)}
@@ -711,6 +804,29 @@ def frictions(P, ex, meta):
         # 0.17% to 2011, 0.22% 2012, 0.25% from 2012-08, 0.27% from 2016, 0.35% from 2018 (per-trade cap ignored)
         cb = cs = np.select([d >= "2018-01-01", d >= "2016-01-01", d >= "2012-08-01", d >= "2012-01-01"],
                             [0.0035, 0.0027, 0.0025, 0.0022], 0.0017)
+    elif ex == "AT":
+        # Greek sales tax on listed shares, seller: 0.15%, 0.2% (Law 3943/2011, from 2011-04 - month not
+        # verified), 0.1% for sales settled from 2024-01-02 (Law 5073/2023)
+        cs = np.select([d >= "2024-01-02", d >= "2011-04-01"], [0.001, 0.002], 0.0015)
+    elif ex == "JK":
+        cs = np.full(len(P), 0.001)            # Indonesian final tax on share sales 0.1% of proceeds
+    elif ex == "JSE":
+        cb = np.full(len(P), 0.0025)           # securities transfer tax 0.25% on buys (UST at the same rate to 2008-06)
+    elif ex == "KAR":
+        # capital value tax 0.01% on purchases of listed shares until 2020-04-19 (rate as in the PSX 2019 notice;
+        # earlier rates not verified). The 0.01-0.02% advance tax to 2019-03 was creditable income tax: ignored.
+        cb = np.where((d < "2020-04-19").values, 0.0001, 0.0)
+    elif ex == "KLSE":
+        # stamp duty on contract notes, each side: 0.1% (cap RM200), 0.15% 2022-01-01..2023-07-12, 0.1% from
+        # 2023-07-13 (cap RM1000); caps ignored, so large trades are charged too much
+        cb = cs = np.where(((d >= "2022-01-01") & (d < "2023-07-13")).values, 0.0015, 0.001)
+    elif ex == "PSE":
+        # stock transaction tax on sales: 0.5%, 0.6% from 2018-01-01 (TRAIN), 0.1% from 2025-07-01 (CMEPA)
+        cs = np.select([d >= "2025-07-01", d >= "2018-01-01"], [0.001, 0.006], 0.005)
+    elif ex in ("TW", "TWO"):
+        cs = np.full(len(P), 0.003)            # securities transaction tax 0.3% on sells
+    elif ex == "VN":
+        cs = np.full(len(P), 0.001)            # 0.1% tax on the sale value (PIT for individuals, CIT for foreign funds)
     elif ex == "HK":
         rate = np.select([d >= "2023-11-17", d >= "2021-08-01"], [0.001, 0.0013], 0.001)
         cb = cs = rate
@@ -731,6 +847,18 @@ FRICTION_ZH = {
           "2016 起 0.27%、2018 起 0.35%(未计单笔上限)",
     "AS": "荷兰无交易印花税", "CO": "丹麦无交易印花税", "ST": "瑞典无交易印花税", "VI": "奥地利无交易印花税(2000 年已取消)",
     "V": "加拿大无交易印花税",
+    "AT": "希腊上市股票出售税(卖方):0.15%,2011 年起 0.2%(Law 3943/2011,起始月份未核实,按 2011-04),2024-01-02 起 0.1%",
+    "JK": "印尼股票出售终局税:卖出金额 0.1%",
+    "JSE": "南非证券转让税 STT:买入 0.25%(2008-07 前为同税率的 UST)",
+    "KAR": "巴基斯坦资本价值税 CVT:买入 0.01%(至 2020-04-19 取消;更早税率未核实);可抵扣所得税的预缴税未计",
+    "KLSE": "马来西亚合约印花税:买卖双边 0.1%,2022-01-01 至 2023-07-12 为 0.15%(未计每张合约 RM200/RM1000 上限,大额交易多扣)",
+    "PSE": "菲律宾股票交易税:卖出 0.5%,2018 起 0.6%(TRAIN),2025-07-01 起 0.1%(CMEPA)",
+    "TW": "台湾证券交易税:卖出 0.3%", "TWO": "台湾证券交易税:卖出 0.3%",
+    "VN": "越南股票转让税:卖出金额 0.1%",
+    "BA": "阿根廷交易所股票交易无印花税/交易税(银行账户借贷税未计)", "BK": "泰国股票出售税 2022 年立法但无限期搁置,未计",
+    "HE": "芬兰上市股票交易免转让税", "MX": "墨西哥无交易印花税", "OL": "挪威无交易印花税",
+    "RO": "罗马尼亚无交易印花税(2023 起本国居民经券商预扣的资本利得税是所得税,未计)", "SA": "巴西股票交易无 IOF/印花税",
+    "SN": "智利无交易印花税", "WAR": "波兰交易所交易免 PCC 民事交易税",
     "HK": "香港印花税:买卖双边各 0.1%(2021-08 至 2023-11 为 0.13%)",
     "SHG": "A 股印花税:卖出 0.1%(2023-08-28 起 0.05%)", "SHE": "A 股印花税:卖出 0.1%(2023-08-28 起 0.05%)",
     "KO": "韩国证券交易税:卖出约 0.15%-0.25%(按年份)", "KQ": "韩国证券交易税:卖出约 0.15%-0.25%(按年份)",
@@ -738,11 +866,59 @@ FRICTION_ZH = {
 
 
 # ---------------------------------------------------------------- factors
+MONTHLY_FF = {"Emerging"}   # Ken French publishes these regional factors monthly only (no _Daily files)
+
+
+def load_monthly_factors(ff, cache, E):
+    """Ken French monthly 5 factors + momentum (Emerging markets: no daily files). The window E[m] =
+    (e0, e1] runs from the first trading day after month end m to the first one after the next month end,
+    so it is matched to the calendar month after m (off by about a day at each end)."""
+    frames = {}
+    for kind in ("5_Factors", "MOM_Factor"):
+        name = f"{ff}_{kind}"
+        csv = cache / f"{name}.csv"
+        if not csv.exists() or time.time() - csv.stat().st_mtime > 30 * 86400:
+            try:
+                r = requests.get(FF_URL + f"{name}_CSV.zip", timeout=120)
+                if r.status_code == 200:
+                    with zipfile.ZipFile(io.BytesIO(r.content)) as zf:
+                        for n in zf.namelist():
+                            (cache / Path(n).name).write_bytes(zf.read(n))
+            except requests.RequestException:
+                pass
+        if not csv.exists():
+            return None, f"could not download Ken French {name}"
+        lines = csv.read_text(errors="ignore").splitlines()
+        hdr = next(i for i, l_ in enumerate(lines) if l_.startswith(","))
+        cols = [c.strip() for c in lines[hdr].split(",")]
+        rows = []
+        for l_ in lines[hdr + 1:]:
+            if not re.match(r"^\s*\d{6}\s*,", l_):
+                break                       # the annual block follows the monthly one
+            rows.append([x.strip() for x in l_.split(",")])
+        df = pd.DataFrame(rows, columns=["ym"] + cols[1:])
+        for c in cols[1:]:
+            df[c] = df[c].astype(float).where(lambda x: x > -99, np.nan) / 100
+        frames[kind] = df
+    f = frames["5_Factors"].merge(frames["MOM_Factor"], on="ym")
+    mom = [c for c in frames["MOM_Factor"].columns if c != "ym"][0]
+    f = f.rename(columns={mom: "MOM"}).set_index("ym")
+    out = {}
+    for m in E:
+        d1 = dt.date(1970, 1, 1) + dt.timedelta(days=int(m) + 1)
+        ym = f"{d1.year}{d1.month:02d}"
+        if ym in f.index and f.loc[ym].notna().all():
+            out[m] = {c: float(f.loc[ym, c]) for c in ["Mkt-RF", "SMB", "HML", "RMW", "CMA", "RF", "MOM"]}
+    return pd.DataFrame(out).T, f"Ken French {ff} 5 factors + momentum (monthly, USD; no daily set for {ff})"
+
+
 def load_factors(ff, cache, E):
     """Ken French regional daily 5 factors + momentum compounded over the windows E[m] = (e0, e1]."""
     if not ff:
         return None, "no Ken French factor set for this market"
     cache.mkdir(parents=True, exist_ok=True)
+    if ff in MONTHLY_FF:
+        return load_monthly_factors(ff, cache, E)
     frames = {}
     for kind in ("5_Factors", "Mom_Factor"):
         name = f"{ff}_{kind}_Daily"
@@ -794,7 +970,7 @@ def prepare(P0, meta, bench, ex):
     entry = {}
     for m in true_me:
         j = np.searchsorted(bench[0], m, side="right")
-        entry[m] = bench[0][j] if j < len(bench[0]) else None
+        entry[m] = bench[0][j] if 0 < j < len(bench[0]) else None     # none before the benchmark starts
     E = {m: (entry[m], entry[n]) for m, n in zip(true_me[:-1], true_me[1:])
          if entry[n] is not None and entry[m] is not None}
     # a renamed ticker can carry the same history under two symbols (Erytech ERYP / PHAXIAM PHXM), and
@@ -1009,21 +1185,36 @@ def run_market(a):
     bench, bench_sym = None, None
     for b in cfg["bench"]:
         x = api.eod(b)
-        if x and len(x) > 500:
+        if x and len(x) > (100 if cfg["bench_pre"] else 500):      # a short ETF series is fine with a splice
             bench, bench_sym = series(x), b
+            if cfg["bench_cap"]:
+                # the vendor caps the value (MERV.INDX sits at 999999.9999 from 2023-12-12): cut it there
+                k = np.flatnonzero(bench[1] >= cfg["bench_cap"])
+                if len(k):
+                    bench = (bench[0][:k[0]], bench[1][:k[0]])
             break
     if bench is None:
         raise DataIncomplete(f"{ex}: no benchmark series from EODHD (tried {cfg['bench']})")
     bench_spliced = None
-    if cfg["bench_pre"] and bench[0][0] > saq.day("2004-09-30"):
+    if cfg["bench_pre"]:
+        # a price index fills the history before a late-starting ETF and, if the ETF series stops (FMETF.PSE
+        # ends 2026-10-09 on EODHD), the months after it
         x = api.eod(cfg["bench_pre"])
         if x:
             pd_, pv = series(x, "close")
+            notes = []
             k = pd_ < bench[0][0]
-            if k.any():
+            if bench[0][0] > saq.day("2004-09-30") and k.any():
                 scale = bench[1][0] / float(saq.series_at((pd_, pv), bench[0][0]))
                 bench = (np.r_[pd_[k], bench[0]], np.r_[pv[k] * scale, bench[1]])
-                bench_spliced = f"{cfg['bench_pre']} (price index) before {saq.dstr(bench[0][k.sum()])}"
+                notes.append(f"before {saq.dstr(bench[0][k.sum()])}")
+            k = pd_ > bench[0][-1]
+            if pd_[-1] > bench[0][-1] + 10 and k.any():
+                scale = bench[1][-1] / float(saq.series_at((pd_, pv), bench[0][-1]))
+                notes.append(f"after {saq.dstr(bench[0][-1])}")
+                bench = (np.r_[bench[0], pd_[k]], np.r_[bench[1], pv[k] * scale])
+            if notes:
+                bench_spliced = f"{cfg['bench_pre']} (price index) " + " and ".join(notes)
     ten = None
     if cfg["bond"]:
         x = api.eod(cfg["bond"])
@@ -1035,11 +1226,52 @@ def run_market(a):
     curs = {("EUR" if c in LEGACY else c) for c in curs}
     fx_missing = []
     for c in sorted(curs):
+        # 1 / USDXXX first: EODHD's XXXUSD quotes are rounded to 4 decimals (IDRUSD 0.0001 flat to 2013,
+        # KRWUSD jumping between 0.0008 and 0.0009) or scaled (VNDUSD is per 10,000 VND, THBUSD starts 2016)
+        x = api.eod(f"USD{c}.FOREX", max_age_days=7)
+        if x:
+            d_, v_ = series(x, "close")
+            FX[c] = (d_, 1.0 / v_)
+            continue
         x = api.eod(f"{c}USD.FOREX", max_age_days=7)
         if x:
             FX[c] = series(x, "close")
         else:
             fx_missing.append(c)
+    fx_note = None
+    if cfg["fx_ccl"] and cfg["cur"] in FX:
+        # capital controls (Argentina 2011-15, 2019-25): the official rate overstates what a peso is worth to a
+        # foreign investor by up to ~3x; the implied "contado con liqui" rate from a local share and its ADR
+        # (GGAL.BA x 10 / GGAL.US) is what the local share prices embed. 5-day median against stale quotes;
+        # the official rate where the pair has no quote.
+        loc, adr, ratio = cfg["fx_ccl"]
+        xa, xb = api.eod(loc), api.eod(adr)
+        if xa and xb:
+            da, va = series(xa, "close")
+            db, vb = series(xb, "close")
+            d_ = np.intersect1d(da, db)
+            ccl = pd.Series(va[np.searchsorted(da, d_)] * ratio / vb[np.searchsorted(db, d_)]).rolling(
+                5, min_periods=1).median().values
+            od, ov = FX[cfg["cur"]]
+            k = (od < d_[0]) | (od > d_[-1])
+            dd = np.r_[od[k], d_]
+            vv = np.r_[ov[k], 1.0 / ccl]
+            o = np.argsort(dd, kind="mergesort")
+            FX[cfg["cur"]] = (dd[o], vv[o])
+            fx_note = f"{cfg['cur']}: implied CCL rate {loc} x {ratio} / {adr} instead of the official rate"
+    if cfg["bench_post_usd"] and bench[0][-1] < max(v[0][-1] for v in FX.values()) - 10:
+        # the local index stops (MERV.INDX capped): continue with a USD-listed country ETF converted at the
+        # (CCL) rate, scaled to the last local value
+        x = api.eod(cfg["bench_post_usd"])
+        if x:
+            ud, uv = series(x)
+            k = ud > bench[0][-1]
+            if k.any():
+                loc_v = uv / usd_per(cfg["cur"], ud)
+                scale = bench[1][-1] / float(saq.series_at((ud, loc_v), bench[0][-1]))
+                post = f"{cfg['bench_post_usd']} (USD, converted to {cfg['cur']}) after {saq.dstr(bench[0][-1])}"
+                bench = (np.r_[bench[0], ud[k]], np.r_[bench[1], loc_v[k] * scale])
+                bench_spliced = f"{bench_spliced}; {post}" if bench_spliced else post
     print(f"EODHD: benchmark {bench_sym}, 10y {cfg['bond'] if ten is not None else 'missing'}, FX {len(FX)} "
           f"currencies (missing {fx_missing}), {api.credits} credits", flush=True)
     # ---- panel
@@ -1054,7 +1286,7 @@ def run_market(a):
     if me[-1] < last_px:
         me = np.r_[me, last_px]
     j = np.searchsorted(bench[0], me, side="right")
-    saq.CFG.update(me=me, entry=np.where(j < len(bench[0]), bench[0][np.minimum(j, len(bench[0]) - 1)], 10 ** 7),
+    saq.CFG.update(me=me, entry=np.where((j > 0) & (j < len(bench[0])), bench[0][np.minimum(j, len(bench[0]) - 1)], 10 ** 7),
                    first_row=saq.day("2004-09-30"), scratch=scr / "markets" / "_nofmp", fx=fx_fn,
                    lag_q=cfg["lag_q"], lag_y=cfg["lag_y"])
     saq.AVAIL = avail_conservative
@@ -1096,6 +1328,13 @@ def run_market(a):
     P0["n_classes"] = ncls
     meta_c = meta.rename(columns={"is_delisted": "is_delisted"})
     P, R, cl, E, bm = prepare(P0, meta_c, bench, ex)
+    r12 = R[R["ym"] >= "2012-01"]
+    rated12 = len(r12) / max(r12["me"].nunique(), 1)
+    if rated12 < MIN_RATED:
+        raise MarketSkipped(ex, fp, f"only {rated12:.1f} rated stocks a month in 2012+ (>= $50m after cleaning; "
+                                    f"minimum {MIN_RATED}: Strong Buy / Strong Sell would hold 1-2 names)",
+                            symbols_in_storage=int(len(meta)), symbols_in_universe=int(len(univ)),
+                            rated_per_month_2012=round(rated12, 1))
     cl = [{"stage": "panel", **c} for c in cl]
     rule_counts = meta["rule"].replace("", "kept").value_counts()
     cl = [{"stage": "universe", "rule": k, "symbols": int(v)} for k, v in rule_counts.items()] + cl
@@ -1233,7 +1472,7 @@ def run_market(a):
         "buffett_rebalance_month": rb_month, "buffett_large_n": cfg["large_n"],
         "benchmark": bench_sym, "benchmark_name": cfg["bench_name"], "benchmark_spliced": bench_spliced, "ten_year": cfg["bond"] if ten is not None else None,
         "ten_year_first": saq.dstr(ten[0][0]) if ten is not None else None,
-        "fx_currencies": sorted(FX), "fx_missing": fx_missing, "factors": ff_note,
+        "fx_currencies": sorted(FX), "fx_missing": fx_missing, "fx_note": fx_note, "factors": ff_note,
         "lags_days": {"interim": cfg["lag_q"], "annual": cfg["lag_y"]}, "eodhd_credits_this_run": api.credits,
         "coverage_2012": cov, "n_variants": int(len([r for r in rows if r["period"] == PERIODS[0][0]
                                                     and r["variant"] == "base" and r["strategy"] not in ("EW", "CW")])
@@ -1523,7 +1762,9 @@ def write_summary(out_dir, M, RES, live, bl, cl, cfg):
         "所以单独列出 2018 年至今。",
         "- **汇率**:财报货币和报价货币不同时用 EODHD 日汇率换算;规模分组、成交额和价格下限(0.05 美元;美国版用 1 美元,但英国股价以便士计,很多大盘股低于 1 美元)按美元。"
         f"英镑便士(GBX)报价已除以 100。使用的汇率:{', '.join(M['fx_currencies'])}" + (f";缺失:{', '.join(M['fx_missing'])}"
-                                                                         if M['fx_missing'] else "") + "。",
+                                                                         if M['fx_missing'] else "") + "。"
+        + (f"资本管制期间官方汇率高估本币(阿根廷 2011-15、2019-25 年最多约 3 倍),美元换算改用 ADR 隐含的 CCL 汇率({M['fx_note']})。"
+           if M.get("fx_note") else ""),
         "- **股票池**:只保留在本交易所主上市的普通股(ISIN 国家或 EODHD PrimaryTicker),剔除基金、投资信托、VCT、ETF、SPAC、优先股、"
         "权证和存托凭证(按名称和行业规则,可能有漏网或误删);行业是 EODHD 当前分类,不是点时。",
         f"- **基准**:{M['benchmark_name'] or M['benchmark']} 是大盘指数 ETF,和小盘、微盘组比较时请同时看同组等权。"
@@ -1584,7 +1825,7 @@ def write_readme():
     L += ["", "注意:每个市场约 40 个变体、多个市场一起看,单个 |t| 在 2-3 之间的结果很可能是运气;非美国数据只有 EODHD 一个来源,"
           "没有经过 SEC/FMP 核对,2017 年前退市股覆盖不全(幸存者偏差)。"]
     if skipped:
-        L += ["", "跳过的市场(回填已完成,但通过股票池规则的普通股少于 50 只或没有数据;退出码 4,meta.json 记为 skipped,"
+        L += ["", "跳过的市场(回填已完成,但通过股票池规则的普通股少于 50 只、2012 年后每月评级股票平均少于 30 只或没有数据;退出码 4,meta.json 记为 skipped,"
               "`--list-complete --pending` 在 Storage 数据变化前不再列出):" + ";".join(skipped) + "。"]
     OUT_ROOT.mkdir(parents=True, exist_ok=True)
     (OUT_ROOT / "README_zh.md").write_text("\n".join(L) + "\n")
@@ -1606,6 +1847,8 @@ class MarketSkipped(Exception):
     def record(self):
         d = OUT_ROOT / self.ex
         d.mkdir(parents=True, exist_ok=True)
+        for f in ("summary_zh.md", "backtest.csv", "buffett_live.csv", "cleaning.csv", "live_ranking.csv"):
+            (d / f).unlink(missing_ok=True)        # results of an earlier run under looser rules
         M = {"exchange": self.ex, "market": mcfg(self.ex).get("name", self.ex), "status": "skipped",
              "reason": self.reason, "run_date": dt.date.today().isoformat(), "git_sha": git_sha(),
              "script": "scripts/market_models.py", "data_fingerprint": self.fp, **self.extra}

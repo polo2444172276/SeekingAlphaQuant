@@ -1,8 +1,8 @@
 {
  "exchange": "SW",
  "market": "Switzerland (SIX)",
- "run_date": "2026-12-13",
- "git_sha": "6c6a114",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
  "script": "scripts/market_models.py",
  "data_fingerprint": "07cc909452959840",
  "storage_parts": {
@@ -48,12 +48,13 @@
   "TWD"
  ],
  "fx_missing": [],
+ "fx_note": null,
  "factors": "Ken French Europe 5 factors + momentum (daily, USD)",
  "lags_days": {
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 1,
  "coverage_2012": {
   "micro": {
    "stock_months": 1000,
@@ -80,7 +81,7 @@
    "r_ear": 0.711
   },
   "mid": {
-   "stock_months": 6716,
+   "stock_months": 6714,
    "avg_names": 37.3,
    "valuation": 0.75,
    "growth": 0.94,
@@ -92,7 +93,7 @@
    "r_ear": 0.692
   },
   "large": {
-   "stock_months": 4690,
+   "stock_months": 4692,
    "avg_names": 26.1,
    "valuation": 0.809,
    "growth": 0.95,
@@ -101,7 +102,7 @@
    "revisions": 0.767,
    "r_sue": 0.594,
    "r_beats": 0.755,
-   "r_ear": 0.855
+   "r_ear": 0.854
   },
   "all": {
    "stock_months": 16349,
@@ -117,5 +118,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 42
+ "runtime_s": 60
 }

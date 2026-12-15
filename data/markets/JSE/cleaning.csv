@@ -1,0 +1,19 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,308,,,
+universe,not a primary listing (foreign issuer / secondary line),108,,,
+universe,fund / investment trust / VCT / ETF / SPAC,36,,,
+universe,no yearly income statement,27,,,
+universe,preferred / warrant / right / depositary receipt / note,1,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",295,48547.0,33994.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",22,1298.0,812.0,VAL.JSE AMS.JSE SGL.JSE MTM.JSE INL.JSE INP.JSE N91.JSE NY1.JSE NPH.JSE MLI.JSE
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",7,664.0,663.0,PMR.JSE SSU.JSE LSK.JSE RBO.JSE IOC.JSE CPR.JSE ORN.JSE
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,9,908.0,504.0,NPN.JSE RNG.JSE AEG.JSE EMN.JSE YRK.JSE ENX.JSE EMH.JSE KBO.JSE PBG.JSE
+panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),29,592.0,592.0,FGL.JSE CFR.JSE GLN.JSE ABSP.JSE SOLBE1.JSE AEG.JSE RNG.JSE ATI.JSE MCG.JSE TSG.JSE
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),84,3341.0,0.0,
+panel,close < $0.05,82,4360.0,310.0,ATI.JSE AEG.JSE OAO.JSE NUT.JSE SNH.JSE PBG.JSE PPE.JSE MRF.JSE EUZ.JSE CHP.JSE
+panel,market cap not within 1%-100x total assets or > $10tn,24,530.0,57.0,ILE.JSE BKI.JSE ADR.JSE AEG.JSE EUZ.JSE
+panel,R6 market cap inconsistent with price history and volume,37,331.0,165.0,PPC.JSE VAL.JSE TFG.JSE TRU.JSE PIK.JSE HCI.JSE RLO.JSE TCP.JSE MRP.JSE CLS.JSE
+panel,"second share class (same CIK and month, less traded)",8,1085.0,702.0,SDO.JSE SSS.JSE SSK.JSE SPG.JSE SFN.JSE MDI.JSE SOH.JSE SNV.JSE

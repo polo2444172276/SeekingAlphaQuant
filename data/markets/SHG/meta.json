@@ -1,12 +1,12 @@
 {
  "exchange": "SHG",
  "market": "Shanghai",
- "run_date": "2026-12-13",
- "git_sha": "c8aeb19",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
  "script": "scripts/market_models.py",
- "data_fingerprint": "f38c29c4e61d1c02",
+ "data_fingerprint": "554df9024b6189c0",
  "storage_parts": {
-  "eod": 7,
+  "eod": 9,
   "fund": 17
  },
  "symbols_in_storage": 2499,
@@ -14,18 +14,18 @@
  "symbols_priced_in_universe": 2455,
  "symbols_with_prices_ending_early": 105,
  "price_date_first": "1990-04-02",
- "price_date_last": "2026-12-10",
+ "price_date_last": "2026-12-11",
  "fundamentals_fetched": [
   "2026-12-11",
   "2026-12-11"
  ],
  "panel_rows": 367466,
- "clean_panel_rows": 344307,
- "rated_rows": 341495,
- "rating_months": 262,
- "first_rating_month": "2005-01",
+ "clean_panel_rows": 344302,
+ "rated_rows": 341486,
+ "rating_months": 174,
+ "first_rating_month": "2012-05",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-10",
+ "live_rating_date": "2026-12-11",
  "live_rated": 2316,
  "rated_per_month_2012": 1550.6,
  "buffett_rows": 21559,
@@ -50,6 +50,7 @@
   "INR",
   "JPY",
   "KRW",
+  "MOP",
   "MYR",
   "SEK",
   "SGD",
@@ -57,18 +58,17 @@
   "TWD",
   "ZAR"
  ],
- "fx_missing": [
-  "MOP"
- ],
+ "fx_missing": [],
+ "fx_note": null,
  "factors": "no Ken French factor set for this market",
  "lags_days": {
   "interim": 30,
   "annual": 120
  },
- "eodhd_credits_this_run": 2,
+ "eodhd_credits_this_run": 0,
  "coverage_2012": {
   "micro": {
-   "stock_months": 21066,
+   "stock_months": 21064,
    "avg_names": 123.9,
    "valuation": 0.965,
    "growth": 0.986,
@@ -80,7 +80,7 @@
    "r_ear": 0.506
   },
   "small": {
-   "stock_months": 173855,
+   "stock_months": 173860,
    "avg_names": 965.9,
    "valuation": 0.947,
    "growth": 0.984,
@@ -92,8 +92,8 @@
    "r_ear": 0.572
   },
   "mid": {
-   "stock_months": 62020,
-   "avg_names": 344.6,
+   "stock_months": 62013,
+   "avg_names": 344.5,
    "valuation": 0.935,
    "growth": 0.988,
    "profitability": 0.992,
@@ -104,19 +104,19 @@
    "r_ear": 0.675
   },
   "large": {
-   "stock_months": 15988,
+   "stock_months": 15990,
    "avg_names": 88.8,
    "valuation": 0.916,
    "growth": 0.99,
    "profitability": 0.988,
    "momentum": 0.984,
-   "revisions": 0.724,
+   "revisions": 0.723,
    "r_sue": 0.651,
    "r_beats": 0.709,
-   "r_ear": 0.812
+   "r_ear": 0.813
   },
   "all": {
-   "stock_months": 272929,
+   "stock_months": 272927,
    "avg_names": 1516.3,
    "valuation": 0.944,
    "growth": 0.986,
@@ -129,5 +129,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 205
+ "runtime_s": 195
 }

@@ -1,0 +1,121 @@
+{
+ "exchange": "KLSE",
+ "market": "Malaysia (Bursa)",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "1e8a7410633b019d",
+ "storage_parts": {
+  "eod": 4,
+  "fund": 10
+ },
+ "symbols_in_storage": 1289,
+ "symbols_in_universe": 1139,
+ "symbols_priced_in_universe": 1139,
+ "symbols_with_prices_ending_early": 91,
+ "price_date_first": "1984-01-04",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-15",
+  "2026-12-15"
+ ],
+ "panel_rows": 157565,
+ "clean_panel_rows": 107651,
+ "rated_rows": 66643,
+ "rating_months": 256,
+ "first_rating_month": "2005-07",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 430,
+ "rated_per_month_2012": 336.0,
+ "buffett_rows": 5107,
+ "buffett_scored_ok_live": 520,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 100,
+ "benchmark": "0820EA.KLSE",
+ "benchmark_name": "FTSE4Good Bursa Malaysia ETF (0820EA.KLSE; no KLCI ETF or index after 2020 on EODHD)",
+ "benchmark_spliced": "0800EA.KLSE (price index) before 2008-01-02",
+ "ten_year": "MY10Y.GBOND",
+ "ten_year_first": "2010-06-28",
+ "fx_currencies": [
+  "AUD",
+  "CNY",
+  "EUR",
+  "KRW",
+  "MYR",
+  "SGD",
+  "THB"
+ ],
+ "fx_missing": [],
+ "fx_note": null,
+ "factors": "Ken French Emerging 5 factors + momentum (monthly, USD; no daily set for Emerging)",
+ "lags_days": {
+  "interim": 60,
+  "annual": 120
+ },
+ "eodhd_credits_this_run": 0,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 9221,
+   "avg_names": 51.2,
+   "valuation": 0.942,
+   "growth": 0.937,
+   "profitability": 0.993,
+   "momentum": 0.944,
+   "revisions": 0.011,
+   "r_sue": 0.008,
+   "r_beats": 0.008,
+   "r_ear": 0.957
+  },
+  "small": {
+   "stock_months": 4161,
+   "avg_names": 23.1,
+   "valuation": 0.946,
+   "growth": 0.966,
+   "profitability": 0.996,
+   "momentum": 0.982,
+   "revisions": 0.184,
+   "r_sue": 0.155,
+   "r_beats": 0.17,
+   "r_ear": 0.985
+  },
+  "mid": {
+   "stock_months": 4966,
+   "avg_names": 27.6,
+   "valuation": 0.933,
+   "growth": 0.966,
+   "profitability": 0.993,
+   "momentum": 0.987,
+   "revisions": 0.462,
+   "r_sue": 0.404,
+   "r_beats": 0.445,
+   "r_ear": 0.984
+  },
+  "large": {
+   "stock_months": 1421,
+   "avg_names": 7.9,
+   "valuation": 0.83,
+   "growth": 0.962,
+   "profitability": 0.992,
+   "momentum": 0.999,
+   "revisions": 0.878,
+   "r_sue": 0.722,
+   "r_beats": 0.875,
+   "r_ear": 0.994
+  },
+  "all": {
+   "stock_months": 19769,
+   "avg_names": 109.8,
+   "valuation": 0.933,
+   "growth": 0.953,
+   "profitability": 0.994,
+   "momentum": 0.967,
+   "revisions": 0.223,
+   "r_sue": 0.19,
+   "r_beats": 0.215,
+   "r_ear": 0.972
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 86
+}

@@ -1,8 +1,8 @@
 {
  "exchange": "CO",
  "market": "Copenhagen",
- "run_date": "2026-12-13",
- "git_sha": "6c6a114",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
  "script": "scripts/market_models.py",
  "data_fingerprint": "31f212149ba81680",
  "storage_parts": {
@@ -21,7 +21,7 @@
  ],
  "panel_rows": 37808,
  "clean_panel_rows": 28814,
- "rated_rows": 19245,
+ "rated_rows": 19246,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
@@ -47,12 +47,13 @@
   "SEK"
  ],
  "fx_missing": [],
+ "fx_note": null,
  "factors": "Ken French Europe 5 factors + momentum (daily, USD)",
  "lags_days": {
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 1,
  "coverage_2012": {
   "micro": {
    "stock_months": 572,
@@ -67,7 +68,7 @@
    "r_ear": 0.83
   },
   "small": {
-   "stock_months": 1729,
+   "stock_months": 1728,
    "avg_names": 9.6,
    "valuation": 0.928,
    "growth": 0.983,
@@ -79,13 +80,13 @@
    "r_ear": 0.943
   },
   "mid": {
-   "stock_months": 2848,
+   "stock_months": 2849,
    "avg_names": 15.8,
    "valuation": 0.949,
    "growth": 0.998,
    "profitability": 0.999,
    "momentum": 0.995,
-   "revisions": 0.917,
+   "revisions": 0.918,
    "r_sue": 0.837,
    "r_beats": 0.91,
    "r_ear": 0.982
@@ -116,5 +117,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 33
+ "runtime_s": 46
 }

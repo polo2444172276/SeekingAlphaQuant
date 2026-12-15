@@ -1,0 +1,116 @@
+{
+ "exchange": "VN",
+ "market": "Vietnam (HOSE/HNX)",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "895b0077efe787a9",
+ "storage_parts": {
+  "eod": 6,
+  "fund": 10
+ },
+ "symbols_in_storage": 1381,
+ "symbols_in_universe": 342,
+ "symbols_priced_in_universe": 342,
+ "symbols_with_prices_ending_early": 26,
+ "price_date_first": "2000-07-31",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-15",
+  "2026-12-15"
+ ],
+ "panel_rows": 32889,
+ "clean_panel_rows": 13219,
+ "rated_rows": 12083,
+ "rating_months": 199,
+ "first_rating_month": "2010-04",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 165,
+ "rated_per_month_2012": 142.2,
+ "buffett_rows": 13,
+ "buffett_scored_ok_live": 0,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 100,
+ "benchmark": "E1VFVN30.VN",
+ "benchmark_name": "DCVFMVN30 ETF (E1VFVN30.VN; VN-Index price index before 2025-04)",
+ "benchmark_spliced": "VNINDEX.INDX (price index) before 2025-04-10",
+ "ten_year": "VN10Y.GBOND",
+ "ten_year_first": "2007-07-11",
+ "fx_currencies": [
+  "SGD",
+  "VND"
+ ],
+ "fx_missing": [],
+ "fx_note": null,
+ "factors": "no Ken French factor set for this market",
+ "lags_days": {
+  "interim": 45,
+  "annual": 90
+ },
+ "eodhd_credits_this_run": 1,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 3505,
+   "avg_names": 41.2,
+   "valuation": 0.983,
+   "growth": 0.759,
+   "profitability": 0.933,
+   "momentum": 0.994,
+   "revisions": 0.001,
+   "r_sue": 0.0,
+   "r_beats": 0.001,
+   "r_ear": 0.964
+  },
+  "small": {
+   "stock_months": 3166,
+   "avg_names": 38.6,
+   "valuation": 0.965,
+   "growth": 0.834,
+   "profitability": 0.885,
+   "momentum": 0.985,
+   "revisions": 0.056,
+   "r_sue": 0.053,
+   "r_beats": 0.045,
+   "r_ear": 0.947
+  },
+  "mid": {
+   "stock_months": 1665,
+   "avg_names": 20.3,
+   "valuation": 0.954,
+   "growth": 0.792,
+   "profitability": 0.889,
+   "momentum": 0.99,
+   "revisions": 0.446,
+   "r_sue": 0.411,
+   "r_beats": 0.427,
+   "r_ear": 0.93
+  },
+  "large": {
+   "stock_months": 159,
+   "avg_names": 2.1,
+   "valuation": 0.969,
+   "growth": 0.912,
+   "profitability": 0.855,
+   "momentum": 1.0,
+   "revisions": 0.616,
+   "r_sue": 0.56,
+   "r_beats": 0.541,
+   "r_ear": 0.962
+  },
+  "all": {
+   "stock_months": 8495,
+   "avg_names": 99.9,
+   "valuation": 0.971,
+   "growth": 0.796,
+   "profitability": 0.905,
+   "momentum": 0.99,
+   "revisions": 0.12,
+   "r_sue": 0.111,
+   "r_beats": 0.111,
+   "r_ear": 0.951
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 22
+}

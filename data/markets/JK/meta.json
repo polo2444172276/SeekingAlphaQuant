@@ -1,0 +1,115 @@
+{
+ "exchange": "JK",
+ "market": "Indonesia (IDX)",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "9c63fdb6d56bd408",
+ "storage_parts": {
+  "eod": 4,
+  "fund": 8
+ },
+ "symbols_in_storage": 1018,
+ "symbols_in_universe": 982,
+ "symbols_priced_in_universe": 982,
+ "symbols_with_prices_ending_early": 67,
+ "price_date_first": "1989-09-19",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-14",
+  "2026-12-14"
+ ],
+ "panel_rows": 145941,
+ "clean_panel_rows": 38688,
+ "rated_rows": 35335,
+ "rating_months": 262,
+ "first_rating_month": "2005-01",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 165,
+ "rated_per_month_2012": 167.7,
+ "buffett_rows": 7075,
+ "buffett_scored_ok_live": 144,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 100,
+ "benchmark": "JKSE.INDX",
+ "benchmark_name": "Jakarta Composite (JKSE.INDX, price index; no IDX ETF with history on EODHD)",
+ "benchmark_spliced": null,
+ "ten_year": "ID10Y.GBOND",
+ "ten_year_first": "2003-05-14",
+ "fx_currencies": [
+  "IDR"
+ ],
+ "fx_missing": [],
+ "fx_note": null,
+ "factors": "Ken French Emerging 5 factors + momentum (monthly, USD; no daily set for Emerging)",
+ "lags_days": {
+  "interim": 60,
+  "annual": 90
+ },
+ "eodhd_credits_this_run": 0,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 1391,
+   "avg_names": 7.7,
+   "valuation": 0.962,
+   "growth": 0.922,
+   "profitability": 0.955,
+   "momentum": 0.894,
+   "revisions": 0.017,
+   "r_sue": 0.014,
+   "r_beats": 0.014,
+   "r_ear": 0.673
+  },
+  "small": {
+   "stock_months": 3563,
+   "avg_names": 19.8,
+   "valuation": 0.989,
+   "growth": 0.979,
+   "profitability": 0.994,
+   "momentum": 0.973,
+   "revisions": 0.382,
+   "r_sue": 0.334,
+   "r_beats": 0.359,
+   "r_ear": 0.817
+  },
+  "mid": {
+   "stock_months": 4076,
+   "avg_names": 22.6,
+   "valuation": 0.988,
+   "growth": 0.987,
+   "profitability": 0.997,
+   "momentum": 0.988,
+   "revisions": 0.717,
+   "r_sue": 0.643,
+   "r_beats": 0.698,
+   "r_ear": 0.851
+  },
+  "large": {
+   "stock_months": 1345,
+   "avg_names": 7.5,
+   "valuation": 0.988,
+   "growth": 0.997,
+   "profitability": 0.996,
+   "momentum": 0.996,
+   "revisions": 0.853,
+   "r_sue": 0.798,
+   "r_beats": 0.846,
+   "r_ear": 0.883
+  },
+  "all": {
+   "stock_months": 10375,
+   "avg_names": 57.6,
+   "valuation": 0.985,
+   "growth": 0.977,
+   "profitability": 0.99,
+   "momentum": 0.971,
+   "revisions": 0.526,
+   "r_sue": 0.472,
+   "r_beats": 0.509,
+   "r_ear": 0.82
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 87
+}

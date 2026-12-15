@@ -1,0 +1,17 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,111,,,
+universe,not a primary listing (foreign issuer / secondary line),64,,,
+universe,no yearly income statement,48,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",100,11473.0,5391.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",3,292.0,154.0,BRIO6.BA CADO5.BA MOLI5.BA
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",7,760.0,675.0,TV.BA BABA.BA WFC.BA BSBR.BA PG.BA DISN.BA AXP.BA
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,3,490.0,322.0,YPFD.BA IRCP.BA OEST.BA
+panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),20,636.0,636.0,BHP.BA BBD.BA JNJ.BA TXR.BA GFI.BA VALE.BA REP.BA ESME.BA HAL.BA HMY.BA
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),79,3611.0,0.0,
+panel,close < $0.05,25,957.0,264.0,FERR.BA COME.BA ESME.BA BRIO.BA BOLT.BA CELU.BA SEMI.BA BHIP.BA MORI.BA MORI5.BA
+panel,market cap not within 1%-100x total assets or > $10tn,12,201.0,155.0,JNJ.BA VALE.BA TXR.BA HMY.BA BMA.BA PAMP.BA REGE.BA REP.BA SAMI.BA GALI.BA
+panel,R6 market cap inconsistent with price history and volume,49,447.0,349.0,BBD.BA VALE.BA GGAL.BA HMY.BA BMA.BA TECO2.BA SUPV.BA MIRG.BA PAMP.BA BPAT.BA
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

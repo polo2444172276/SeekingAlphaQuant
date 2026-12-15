@@ -1,0 +1,18 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,492,,,
+universe,no yearly income statement,81,,,
+universe,not a primary listing (foreign issuer / secondary line),34,,,
+universe,fund / investment trust / VCT / ETF / SPAC,3,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",460,46715.0,31474.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",79,3849.0,2164.0,RECSI.OL REC.OL YAR.OL INFRO.OL AKERBP.OL YARO.OL VENDB.OL QFUEL-ME.OL ADEA.OL VEND.OL
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",2,144.0,82.0,2020.OL SCOIN.OL
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,49,3750.0,2059.0,PRS.OL NRC.OL IDEX.OL ENSU.OL FRO.OL HAVI.OL HPUR.OL ONCIN.OL NOR.OL BOR.OL
+panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),52,1190.0,1190.0,NOR.OL PRS.OL ENDUR.OL AWDR.OL XXL.OL BGBIO.OL DDRIL.OL DOF.OL MSEIS.OL AKER.OL
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),108,4958.0,0.0,
+panel,close < $0.05,74,725.0,31.0,DDRIL.OL MGN.OL NUMND.OL ZENA.OL NORSE.OL ENSU.OL PSE.OL
+panel,market cap not within 1%-100x total assets or > $10tn,57,569.0,256.0,GOGL.OL NUMND.OL DDRIL.OL ULTI.OL KAHOT.OL ABTEC.OL SCHA.OL AYFIE.OL NEXT.OL LIFE.OL
+panel,R6 market cap inconsistent with price history and volume,85,777.0,453.0,BDRILL.OL SDRL.OL SB1NO.OL GOGL.OL TOM.OL OCY.OL DNB.OL PRS.OL MGN.OL LSG.OL
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

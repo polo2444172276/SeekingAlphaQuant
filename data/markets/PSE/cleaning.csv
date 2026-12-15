@@ -1,0 +1,18 @@
+stage,rule,symbols,rows,rows_ge_50m,examples
+universe,kept,267,,,
+universe,no yearly income statement,97,,,
+universe,preferred / warrant / right / depositary receipt / note,32,,,
+universe,not a primary listing (foreign issuer / secondary line),3,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",258,29884.0,16252.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",8,267.0,67.0,ACEPH.PSE LODE.PSE PNX.PSE PNX4.PSE CAB.PSE MAHB.PSE CA.PSE MAH.PSE
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",9,1036.0,525.0,ICT.PSE APX.PSE MGENR.PSE PMPC.PSE APL.PSE MEDIC.PSE TECH.PSE NOW.PSE GREEN.PSE
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,2,61.0,61.0,FB.PSE KEEPR.PSE
+panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),27,584.0,584.0,HVN.PSE PCOR.PSE FB.PSE SMC.PSE STR.PSE GMA7.PSE UBP.PSE PTC.PSE LBC.PSE PHR.PSE
+panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
+panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
+panel,no market cap (no share count),223,5451.0,0.0,
+panel,close < $0.05,151,11076.0,4451.0,ACEN.PSE MEG.PSE MPI.PSE CHP.PSE MRC.PSE PHR.PSE PLC.PSE ALLHC.PSE PRMX.PSE FLI.PSE
+panel,market cap not within 1%-100x total assets or > $10tn,10,139.0,75.0,RCR.PSE SGP.PSE TFHI.PSE ACEX.PSE DAVIN.PSE VUL.PSE
+panel,R6 market cap inconsistent with price history and volume,12,62.0,57.0,AC.PSE GTCAP.PSE MWIDE.PSE ALLHC.PSE ACEN.PSE DITO.PSE LR.PSE MBC.PSE FILRT.PSE FJP.PSE
+panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

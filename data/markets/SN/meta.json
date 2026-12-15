@@ -1,0 +1,116 @@
+{
+ "exchange": "SN",
+ "market": "Santiago",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "fb7982dcd7026c5e",
+ "storage_parts": {
+  "eod": 3,
+  "fund": 3
+ },
+ "symbols_in_storage": 258,
+ "symbols_in_universe": 163,
+ "symbols_priced_in_universe": 163,
+ "symbols_with_prices_ending_early": 69,
+ "price_date_first": "1993-09-27",
+ "price_date_last": "2026-12-14",
+ "fundamentals_fetched": [
+  "2026-12-14",
+  "2026-12-14"
+ ],
+ "panel_rows": 14778,
+ "clean_panel_rows": 7544,
+ "rated_rows": 7079,
+ "rating_months": 235,
+ "first_rating_month": "2007-04",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-14",
+ "live_rated": 58,
+ "rated_per_month_2012": 38.9,
+ "buffett_rows": 297,
+ "buffett_scored_ok_live": 47,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 40,
+ "benchmark": "CFMITNIPSA.SN",
+ "benchmark_name": "It Now IPSA ETF (CFMITNIPSA.SN)",
+ "benchmark_spliced": "SPIPSA.INDX (price index) before 2013-10-22",
+ "ten_year": null,
+ "ten_year_first": null,
+ "fx_currencies": [
+  "CLP",
+  "EUR"
+ ],
+ "fx_missing": [],
+ "fx_note": null,
+ "factors": "Ken French Emerging 5 factors + momentum (monthly, USD; no daily set for Emerging)",
+ "lags_days": {
+  "interim": 60,
+  "annual": 90
+ },
+ "eodhd_credits_this_run": 0,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 35,
+   "avg_names": 1.0,
+   "valuation": 1.0,
+   "growth": 0.971,
+   "profitability": 1.0,
+   "momentum": 0.971,
+   "revisions": 0.171,
+   "r_sue": 0.171,
+   "r_beats": 0.114,
+   "r_ear": 0.971
+  },
+  "small": {
+   "stock_months": 411,
+   "avg_names": 3.6,
+   "valuation": 0.959,
+   "growth": 0.954,
+   "profitability": 0.988,
+   "momentum": 0.983,
+   "revisions": 0.793,
+   "r_sue": 0.701,
+   "r_beats": 0.774,
+   "r_ear": 0.981
+  },
+  "mid": {
+   "stock_months": 1198,
+   "avg_names": 7.6,
+   "valuation": 0.936,
+   "growth": 0.941,
+   "profitability": 0.957,
+   "momentum": 0.991,
+   "revisions": 0.88,
+   "r_sue": 0.783,
+   "r_beats": 0.871,
+   "r_ear": 0.993
+  },
+  "large": {
+   "stock_months": 468,
+   "avg_names": 2.7,
+   "valuation": 0.936,
+   "growth": 0.962,
+   "profitability": 0.983,
+   "momentum": 1.0,
+   "revisions": 0.876,
+   "r_sue": 0.788,
+   "r_beats": 0.857,
+   "r_ear": 0.998
+  },
+  "all": {
+   "stock_months": 2112,
+   "avg_names": 11.7,
+   "valuation": 0.941,
+   "growth": 0.948,
+   "profitability": 0.969,
+   "momentum": 0.991,
+   "revisions": 0.85,
+   "r_sue": 0.758,
+   "r_beats": 0.836,
+   "r_ear": 0.991
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 29
+}

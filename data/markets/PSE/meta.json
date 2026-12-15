@@ -1,0 +1,115 @@
+{
+ "exchange": "PSE",
+ "market": "Philippines (PSE)",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "645da9f91c062d0c",
+ "storage_parts": {
+  "eod": 2,
+  "fund": 4
+ },
+ "symbols_in_storage": 399,
+ "symbols_in_universe": 267,
+ "symbols_priced_in_universe": 267,
+ "symbols_with_prices_ending_early": 76,
+ "price_date_first": "1994-06-27",
+ "price_date_last": "2026-12-11",
+ "fundamentals_fetched": [
+  "2026-12-14",
+  "2026-12-14"
+ ],
+ "panel_rows": 31832,
+ "clean_panel_rows": 13156,
+ "rated_rows": 11669,
+ "rating_months": 151,
+ "first_rating_month": "2014-04",
+ "last_return_month": "2026-10",
+ "live_rating_date": "2026-12-11",
+ "live_rated": 78,
+ "rated_per_month_2012": 89.8,
+ "buffett_rows": 633,
+ "buffett_scored_ok_live": 66,
+ "buffett_rebalance_month": 4,
+ "buffett_large_n": 40,
+ "benchmark": "FMETF.PSE",
+ "benchmark_name": "First Metro Philippine Equity ETF (FMETF.PSE)",
+ "benchmark_spliced": "PSEI.INDX (price index) before 2013-12-02 and after 2026-10-09",
+ "ten_year": "PH10Y.GBOND",
+ "ten_year_first": "2011-08-18",
+ "fx_currencies": [
+  "PHP"
+ ],
+ "fx_missing": [],
+ "fx_note": null,
+ "factors": "Ken French Emerging 5 factors + momentum (monthly, USD; no daily set for Emerging)",
+ "lags_days": {
+  "interim": 45,
+  "annual": 105
+ },
+ "eodhd_credits_this_run": 0,
+ "coverage_2012": {
+  "micro": {
+   "stock_months": 181,
+   "avg_names": 2.1,
+   "valuation": 0.878,
+   "growth": 0.923,
+   "profitability": 0.994,
+   "momentum": 0.939,
+   "revisions": 0.0,
+   "r_sue": 0.0,
+   "r_beats": 0.0,
+   "r_ear": 0.95
+  },
+  "small": {
+   "stock_months": 213,
+   "avg_names": 2.2,
+   "valuation": 0.817,
+   "growth": 0.765,
+   "profitability": 0.995,
+   "momentum": 0.906,
+   "revisions": 0.0,
+   "r_sue": 0.0,
+   "r_beats": 0.0,
+   "r_ear": 0.944
+  },
+  "mid": {
+   "stock_months": 1675,
+   "avg_names": 14.3,
+   "valuation": 0.899,
+   "growth": 0.848,
+   "profitability": 1.0,
+   "momentum": 0.993,
+   "revisions": 0.0,
+   "r_sue": 0.0,
+   "r_beats": 0.0,
+   "r_ear": 0.963
+  },
+  "large": {
+   "stock_months": 444,
+   "avg_names": 3.8,
+   "valuation": 0.892,
+   "growth": 0.881,
+   "profitability": 1.0,
+   "momentum": 1.0,
+   "revisions": 0.0,
+   "r_sue": 0.0,
+   "r_beats": 0.0,
+   "r_ear": 0.986
+  },
+  "all": {
+   "stock_months": 2513,
+   "avg_names": 21.5,
+   "valuation": 0.889,
+   "growth": 0.852,
+   "profitability": 0.999,
+   "momentum": 0.983,
+   "revisions": 0.0,
+   "r_sue": 0.0,
+   "r_beats": 0.0,
+   "r_ear": 0.965
+  }
+ },
+ "n_variants": 35,
+ "runtime_s": 26
+}

@@ -4,16 +4,16 @@ universe,no yearly income statement,22,,,
 universe,not a primary listing (foreign issuer / secondary line),2,,,
 universe,fund / investment trust / VCT / ETF / SPAC,1,,,
 universe,preferred / warrant / right / depositary receipt / note,1,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",3056,458420.0,437279.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",3056,458418.0,437270.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",39,5720.0,5218.0,001914.SHE 200012.SHE 200625.SHE 200726.SHE 000043.SHE 200017.SHE 200058.SHE 200869.SHE 200429.SHE 200055.SHE
 panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",0,0.0,0.0,
 panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,8,574.0,574.0,002027.SHE 002568.SHE 002670.SHE 002354.SHE 000987.SHE 300450.SHE 301153.SHE 002352.SHE
 panel,market cap > $1.5tn (no listing here is that large),160,274.0,274.0,000001.SHE 000027.SHE 000039.SHE 000538.SHE 000625.SHE 000975.SHE 000990.SHE 002001.SHE 002003.SHE 002014.SHE
-panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),908,5636.0,5636.0,300593.SHE 300451.SHE 300227.SHE 300480.SHE 002020.SHE 300421.SHE 002888.SHE 002836.SHE 300500.SHE 002401.SHE
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),910,5638.0,5638.0,300593.SHE 300451.SHE 300227.SHE 300480.SHE 002020.SHE 300421.SHE 002888.SHE 002836.SHE 300500.SHE 002401.SHE
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
 panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
 panel,no market cap (no share count),242,19359.0,0.0,
 panel,close < $0.05,49,69.0,12.0,002505.SHE 300104.SHE 000982.SHE 300116.SHE 300090.SHE 300038.SHE 300367.SHE
 panel,market cap not within 1%-100x total assets or > $10tn,57,404.0,338.0,301666.SHE 002352.SHE 300598.SHE 002558.SHE 002437.SHE 000408.SHE 000838.SHE 000555.SHE 000536.SHE 000758.SHE
-panel,R6 market cap inconsistent with price history and volume,308,1704.0,1502.0,002379.SHE 000617.SHE 302132.SHE 000708.SHE 000877.SHE 000958.SHE 000938.SHE 300459.SHE 002010.SHE 000564.SHE
+panel,R6 market cap inconsistent with price history and volume,309,1705.0,1503.0,002379.SHE 302132.SHE 000617.SHE 000708.SHE 000877.SHE 000958.SHE 000938.SHE 300459.SHE 002010.SHE 000564.SHE
 panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

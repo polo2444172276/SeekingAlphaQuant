@@ -1,0 +1,13 @@
+{
+ "exchange": "RO",
+ "market": "Bucharest",
+ "status": "skipped",
+ "reason": "only 23.9 rated stocks a month in 2012+ (>= $50m after cleaning; minimum 30: Strong Buy / Strong Sell would hold 1-2 names)",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
+ "script": "scripts/market_models.py",
+ "data_fingerprint": "34da20c4e87872e4",
+ "symbols_in_storage": 248,
+ "symbols_in_universe": 64,
+ "rated_per_month_2012": 23.9
+}

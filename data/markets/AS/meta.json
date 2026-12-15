@@ -1,8 +1,8 @@
 {
  "exchange": "AS",
  "market": "Amsterdam",
- "run_date": "2026-12-13",
- "git_sha": "6c6a114",
+ "run_date": "2026-12-15",
+ "git_sha": "388131c",
  "script": "scripts/market_models.py",
  "data_fingerprint": "30e65af80efb2040",
  "storage_parts": {
@@ -20,8 +20,8 @@
   "2026-12-13"
  ],
  "panel_rows": 23285,
- "clean_panel_rows": 17932,
- "rated_rows": 15211,
+ "clean_panel_rows": 17933,
+ "rated_rows": 15214,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
@@ -44,6 +44,7 @@
   "NOK"
  ],
  "fx_missing": [],
+ "fx_note": null,
  "factors": "Ken French Europe 5 factors + momentum (daily, USD)",
  "lags_days": {
   "interim": 60,
@@ -52,21 +53,21 @@
  "eodhd_credits_this_run": 0,
  "coverage_2012": {
   "micro": {
-   "stock_months": 553,
+   "stock_months": 555,
    "avg_names": 3.1,
    "valuation": 0.901,
-   "growth": 0.949,
-   "profitability": 0.702,
+   "growth": 0.948,
+   "profitability": 0.701,
    "momentum": 0.986,
-   "revisions": 0.412,
-   "r_sue": 0.335,
-   "r_beats": 0.376,
-   "r_ear": 0.716
+   "revisions": 0.416,
+   "r_sue": 0.339,
+   "r_beats": 0.38,
+   "r_ear": 0.717
   },
   "small": {
-   "stock_months": 2421,
+   "stock_months": 2418,
    "avg_names": 13.4,
-   "valuation": 0.841,
+   "valuation": 0.84,
    "growth": 0.961,
    "profitability": 0.892,
    "momentum": 0.993,
@@ -76,19 +77,19 @@
    "r_ear": 0.845
   },
   "mid": {
-   "stock_months": 2334,
+   "stock_months": 2336,
    "avg_names": 13.0,
-   "valuation": 0.844,
+   "valuation": 0.845,
    "growth": 0.948,
    "profitability": 0.87,
    "momentum": 0.986,
    "revisions": 0.762,
    "r_sue": 0.664,
    "r_beats": 0.737,
-   "r_ear": 0.853
+   "r_ear": 0.854
   },
   "large": {
-   "stock_months": 2761,
+   "stock_months": 2759,
    "avg_names": 15.3,
    "valuation": 0.878,
    "growth": 0.973,
@@ -100,18 +101,18 @@
    "r_ear": 0.906
   },
   "all": {
-   "stock_months": 8069,
+   "stock_months": 8068,
    "avg_names": 44.8,
    "valuation": 0.859,
    "growth": 0.96,
    "profitability": 0.888,
    "momentum": 0.987,
    "revisions": 0.744,
-   "r_sue": 0.642,
+   "r_sue": 0.643,
    "r_beats": 0.721,
-   "r_ear": 0.859
+   "r_ear": 0.86
   }
  },
  "n_variants": 35,
- "runtime_s": 32
+ "runtime_s": 45
 }

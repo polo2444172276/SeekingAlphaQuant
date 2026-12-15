@@ -3,10 +3,10 @@ universe,kept,2828,,,
 universe,fund / investment trust / VCT / ETF / SPAC,368,,,
 universe,no yearly income statement,310,,,
 universe,not a primary listing (foreign issuer / secondary line),80,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",2725,279404.0,30581.0,
-panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",374,9175.0,843.0,ALD.V N.V ABCN.V HVT.V NPR.V FOBI.V SLL.V WMD.V LFST.V NDA.V
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",2725,279401.0,30580.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",375,9175.0,843.0,ALD.V N.V ABCN.V HVT.V NPR.V FOBI.V SLL.V WMD.V LFST.V NDA.V
 panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",18,2127.0,370.0,GUG.V TTGI.V BRO.V REE.V SKP.V ANVL.V XPLR.V ATOM.V PPM.V QTX.V
-panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,256,16861.0,2280.0,AKR.V PIPE.V THRM.V ELXR.V NEXM.V CMC.V KWE.V NUG.V PTFY.V SOIL.V
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,256,16864.0,2280.0,AKR.V PIPE.V THRM.V ELXR.V NEXM.V CMC.V KWE.V NUG.V PTFY.V SOIL.V
 panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
 panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),34,452.0,452.0,RTN.V FO.V KWE.V CGNT.V MRS.V SJR-A.V XRTX.V KUB.V RHC.V LEXI.V
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
