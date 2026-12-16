@@ -1,5 +1,5 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
-universe,no yearly income statement,1869,,,
+universe,no yearly income statement,1871,,,
 universe,kept,111,,,
 panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",111,12509.0,8877.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",2,58.0,55.0,PIAB.KAR PIAA.KAR

@@ -1,6 +1,6 @@
 # TSX Venture(V):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange V`,运行日期 2026-12-15,代码版本 `388131c`。价格 1981-05-22 至 2026-12-11;实时评级日 2026-12-11。基准 iShares Core S&P/TSX Capped Composite (XIC.TO; no Venture ETF)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange V`,运行日期 2026-12-16,代码版本 `066b5e7`。价格 1981-05-22 至 2026-12-11;实时评级日 2026-12-11。基准 iShares Core S&P/TSX Capped Composite (XIC.TO; no Venture ETF)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,13 +18,13 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 3586 个代码(EODHD 普通股,含退市),通过股票池规则 2828 个,其中有价格 2828 个;价格序列在最新日前结束(退市/停牌)的 1524 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 138.7 只,最新一期 194 只。
+Storage 中 3587 个代码(EODHD 普通股,含退市),通过股票池规则 2828 个,其中有价格 2828 个;价格序列在最新日前结束(退市/停牌)的 1524 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 138.7 只,最新一期 194 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
 | universe | kept | 2828 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 368 |  |
-| universe | no yearly income statement | 310 |  |
+| universe | no yearly income statement | 311 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 80 |  |
 | panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 2725 | 279401 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 375 | 9175 |

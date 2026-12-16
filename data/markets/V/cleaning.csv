@@ -1,7 +1,7 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
 universe,kept,2828,,,
 universe,fund / investment trust / VCT / ETF / SPAC,368,,,
-universe,no yearly income statement,310,,,
+universe,no yearly income statement,311,,,
 universe,not a primary listing (foreign issuer / secondary line),80,,,
 panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",2725,279401.0,30580.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",375,9175.0,843.0,ALD.V N.V ABCN.V HVT.V NPR.V FOBI.V SLL.V WMD.V LFST.V NDA.V

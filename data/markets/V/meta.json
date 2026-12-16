@@ -1,15 +1,15 @@
 {
  "exchange": "V",
  "market": "TSX Venture",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-16",
+ "git_sha": "066b5e7",
  "script": "scripts/market_models.py",
- "data_fingerprint": "0e1f278dd3e35c70",
+ "data_fingerprint": "b95eb878ff23e6da",
  "storage_parts": {
-  "eod": 10,
-  "fund": 25
+  "eod": 11,
+  "fund": 26
  },
- "symbols_in_storage": 3586,
+ "symbols_in_storage": 3587,
  "symbols_in_universe": 2828,
  "symbols_priced_in_universe": 2828,
  "symbols_with_prices_ending_early": 1524,
@@ -17,7 +17,7 @@
  "price_date_last": "2026-12-11",
  "fundamentals_fetched": [
   "2026-12-13",
-  "2026-12-13"
+  "2026-12-16"
  ],
  "panel_rows": 308019,
  "clean_panel_rows": 159147,
@@ -119,5 +119,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 127
+ "runtime_s": 70
 }
