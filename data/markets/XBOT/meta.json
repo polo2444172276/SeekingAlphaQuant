@@ -3,10 +3,10 @@
  "market": "XBOT",
  "status": "skipped",
  "reason": "only 0 common stocks with statements after the universe rules (minimum 50)",
- "run_date": "2026-12-14",
- "git_sha": "167701a",
+ "run_date": "2026-12-16",
+ "git_sha": "066b5e7",
  "script": "scripts/market_models.py",
- "data_fingerprint": "e0d3706f4810989c",
- "symbols_in_storage": 88,
+ "data_fingerprint": "241cdfb2f5fbcc4f",
+ "symbols_in_storage": 89,
  "symbols_in_universe": 0
 }
