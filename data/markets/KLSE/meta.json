@@ -1,15 +1,15 @@
 {
  "exchange": "KLSE",
  "market": "Malaysia (Bursa)",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-17",
+ "git_sha": "cb000f4",
  "script": "scripts/market_models.py",
- "data_fingerprint": "1e8a7410633b019d",
+ "data_fingerprint": "fb3a1cd82f6e2739",
  "storage_parts": {
-  "eod": 4,
-  "fund": 10
+  "eod": 5,
+  "fund": 11
  },
- "symbols_in_storage": 1289,
+ "symbols_in_storage": 1290,
  "symbols_in_universe": 1139,
  "symbols_priced_in_universe": 1139,
  "symbols_with_prices_ending_early": 91,
@@ -17,7 +17,7 @@
  "price_date_last": "2026-12-11",
  "fundamentals_fetched": [
   "2026-12-15",
-  "2026-12-15"
+  "2026-12-17"
  ],
  "panel_rows": 157565,
  "clean_panel_rows": 107651,
@@ -53,7 +53,7 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
    "stock_months": 9221,
@@ -117,5 +117,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 86
+ "runtime_s": 65
 }

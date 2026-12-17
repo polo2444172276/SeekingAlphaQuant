@@ -1,25 +1,25 @@
 {
  "exchange": "SW",
  "market": "Switzerland (SIX)",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-17",
+ "git_sha": "cb000f4",
  "script": "scripts/market_models.py",
- "data_fingerprint": "07cc909452959840",
+ "data_fingerprint": "2167a368822f1164",
  "storage_parts": {
-  "eod": 2,
-  "fund": 3
+  "eod": 3,
+  "fund": 4
  },
- "symbols_in_storage": 397,
- "symbols_in_universe": 291,
- "symbols_priced_in_universe": 291,
- "symbols_with_prices_ending_early": 89,
+ "symbols_in_storage": 398,
+ "symbols_in_universe": 292,
+ "symbols_priced_in_universe": 292,
+ "symbols_with_prices_ending_early": 90,
  "price_date_first": "1987-01-05",
  "price_date_last": "2026-12-11",
  "fundamentals_fetched": [
   "2026-12-13",
-  "2026-12-13"
+  "2026-12-17"
  ],
- "panel_rows": 54598,
+ "panel_rows": 54819,
  "clean_panel_rows": 45362,
  "rated_rows": 42641,
  "rating_months": 262,
@@ -28,7 +28,7 @@
  "live_rating_date": "2026-12-11",
  "live_rated": 175,
  "rated_per_month_2012": 172.3,
- "buffett_rows": 2744,
+ "buffett_rows": 2755,
  "buffett_scored_ok_live": 163,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 100,
@@ -54,7 +54,7 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 1,
+ "eodhd_credits_this_run": 4,
  "coverage_2012": {
   "micro": {
    "stock_months": 1000,
@@ -118,5 +118,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 60
+ "runtime_s": 45
 }

@@ -1,6 +1,6 @@
 # Toronto(TO):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange TO`,运行日期 2026-12-15,代码版本 `388131c`。价格 1980-03-17 至 2026-12-11;实时评级日 2026-12-11。基准 iShares Core S&P/TSX Capped Composite (XIC.TO)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange TO`,运行日期 2026-12-17,代码版本 `cb000f4`。价格 1980-03-17 至 2026-12-14;实时评级日 2026-12-14。基准 iShares Core S&P/TSX Capped Composite (XIC.TO)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,16 +18,16 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 1802 个代码(EODHD 普通股,含退市),通过股票池规则 1181 个,其中有价格 1181 个;价格序列在最新日前结束(退市/停牌)的 582 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 499.8 只,最新一期 471 只。
+Storage 中 1803 个代码(EODHD 普通股,含退市),通过股票池规则 1181 个,其中有价格 1181 个;价格序列在最新日前结束(退市/停牌)的 582 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 499.8 只,最新一期 465 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
 | universe | kept | 1181 |  |
-| universe | no yearly income statement | 343 |  |
+| universe | no yearly income statement | 344 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 144 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 106 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 28 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 1111 | 168279 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 1111 | 168278 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 135 | 9117 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 0 | 0 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 75 | 5056 |
@@ -38,7 +38,7 @@ Storage 中 1802 个代码(EODHD 普通股,含退市),通过股票池规则 1181
 | panel | no market cap (no share count) | 243 | 10670 |
 | panel | close < $0.05 | 200 | 4636 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 53 | 392 |
-| panel | R6 market cap inconsistent with price history and volume | 265 | 3508 |
+| panel | R6 market cap inconsistent with price history and volume | 266 | 3510 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
@@ -46,7 +46,7 @@ Storage 中 1802 个代码(EODHD 普通股,含退市),通过股票池规则 1181
 | 组 | 月均股票数 | 估值 | 成长 | 盈利 | 动量 | 修正 | SUE | 超预期次数 | 财报日反应 |
 |---|---|---|---|---|---|---|---|---|---|
 | 微盘 $50m-$300m | 37.9 | 71% | 96% | 98% | 98% | 78% | 56% | 76% | 91% |
-| 小盘 $300m-$2bn | 96.5 | 77% | 98% | 99% | 99% | 93% | 72% | 92% | 98% |
+| 小盘 $300m-$2bn | 96.5 | 76% | 98% | 99% | 99% | 93% | 72% | 92% | 98% |
 | 中盘 $2bn-$10bn | 83.1 | 77% | 99% | 100% | 100% | 96% | 74% | 96% | 98% |
 | 大盘 >$10bn | 47.8 | 84% | 100% | 100% | 100% | 99% | 83% | 99% | 99% |
 | 全部 (>= $50m) | 265.3 | 77% | 98% | 99% | 99% | 93% | 72% | 92% | 97% |
@@ -167,55 +167,55 @@ Storage 中 1802 个代码(EODHD 普通股,含退市),通过股票池规则 1181
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-14,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | TXR.TO | Torex Resources Inc. | Basic Materials | mid | 4,571 | Strong Buy | A | B+ | A- | A | A+ |
-| 2 | IMG.TO | IAMGold Corporation | Basic Materials | large | 10,176 | Strong Buy | A- | A- | A | B+ | A |
-| 3 | ARG.TO | Amerigo Resources Ltd. | Basic Materials | small | 804 | Strong Buy | B+ | B+ | B+ | A+ | A+ |
-| 4 | BTO.TO | B2Gold Corp | Basic Materials | mid | 7,263 | Strong Buy | A | B | A- | A- | A |
-| 5 | OGC.TO | OceanaGold Corporation | Basic Materials | mid | 5,535 | Strong Buy | A+ | B+ | A+ | B- | A- |
-| 6 | CNQ.TO | Canadian Natural Resources L | Energy | large | 91,678 | Strong Buy | B | A- | A+ | B | A |
-| 7 | NPI.TO | Northland Power Inc. | Utilities | mid | 4,573 | Strong Buy | B+ | B- | A+ | A- | A- |
-| 8 | WPM.TO | Wheaton Precious Metals Corp | Basic Materials | large | 60,757 | Strong Buy | C+ | A- | A+ | B+ | A |
-| 9 | SU.TO | Suncor Energy Inc | Energy | large | 74,853 | Strong Buy | B+ | A- | A- | B+ | B |
-| 10 | ERO.TO | Ero Copper Corp | Basic Materials | mid | 2,171 | Strong Buy | A+ | A- | B+ | C | A+ |
-| 11 | KXS.TO | Kinaxis Inc | Technology | mid | 4,535 | Strong Buy | C | A- | A | A- | A+ |
-| 12 | WDO.TO | Wesdome Gold Mines Ltd. | Basic Materials | mid | 2,568 | Strong Buy | B+ | B- | A+ | B | A |
-| 13 | TOT.TO | Total Energy Services Inc. | Energy | small | 921 | Strong Buy | B+ | B+ | B- | A+ | A- |
-| 14 | LUG.TO | Lundin Gold Inc | Basic Materials | large | 17,017 | Strong Buy | C+ | B | A+ | A | A- |
-| 15 | CF.TO | Canaccord Genuity Group Inc | Financial Services | small | 1,028 | Strong Buy | A | B+ | C+ | B+ | A |
-| 16 | TECK-B.TO | Teck Resources Limited | Basic Materials | large | 26,559 | Strong Buy | A- | B | B | B+ | A- |
-| 17 | KEL.TO | Kelt Exploration Ltd. | Energy | small | 1,854 | Strong Buy | C | A | B | A+ | A- |
-| 18 | FTG.TO | Firan Technology Group Corpo | Industrials | small | 620 | Strong Buy | F | A+ | A | A+ | A+ |
-| 19 | BHC.TO | Bausch Health Companies Inc | Healthcare | mid | 3,261 | Strong Buy | B- | B- | B+ | B+ | A+ |
-| 20 | TWM.TO | Tidewater Midstream and Infr | Energy | small | 336 | Buy | B+ | A | C- | A+ | A+ |
+| 1 | IMG.TO | IAMGold Corporation | Basic Materials | mid | 9,744 | Strong Buy | A | A- | A | B+ | A |
+| 2 | TXR.TO | Torex Resources Inc. | Basic Materials | mid | 4,373 | Strong Buy | A | B+ | A- | A- | A+ |
+| 3 | ARG.TO | Amerigo Resources Ltd. | Basic Materials | small | 756 | Strong Buy | B+ | B+ | B+ | A | A+ |
+| 4 | BTO.TO | B2Gold Corp | Basic Materials | mid | 7,016 | Strong Buy | A | B | A- | A- | A |
+| 5 | OGC.TO | OceanaGold Corporation | Basic Materials | mid | 5,379 | Strong Buy | A+ | B+ | A+ | B- | A- |
+| 6 | CNQ.TO | Canadian Natural Resources L | Energy | large | 91,534 | Strong Buy | B | A- | A+ | B | A |
+| 7 | NPI.TO | Northland Power Inc. | Utilities | mid | 4,682 | Strong Buy | B+ | B- | A+ | A- | A- |
+| 8 | SU.TO | Suncor Energy Inc | Energy | large | 75,066 | Strong Buy | B+ | A- | A- | B+ | B |
+| 9 | TOT.TO | Total Energy Services Inc. | Energy | small | 891 | Strong Buy | B+ | B+ | B- | A+ | A- |
+| 10 | WPM.TO | Wheaton Precious Metals Corp | Basic Materials | large | 58,977 | Strong Buy | C+ | A- | A+ | B+ | A |
+| 11 | KXS.TO | Kinaxis Inc | Technology | mid | 4,521 | Strong Buy | C | A- | A | A- | A+ |
+| 12 | ERO.TO | Ero Copper Corp | Basic Materials | mid | 2,075 | Strong Buy | A+ | A- | B+ | C | A+ |
+| 13 | CF.TO | Canaccord Genuity Group Inc | Financial Services | small | 1,028 | Strong Buy | A | B+ | C+ | A- | A |
+| 14 | WDO.TO | Wesdome Gold Mines Ltd. | Basic Materials | mid | 2,462 | Strong Buy | B+ | B- | A+ | B | A |
+| 15 | FTG.TO | Firan Technology Group Corpo | Industrials | small | 620 | Strong Buy | F | A+ | A | A+ | A+ |
+| 16 | LUG.TO | Lundin Gold Inc | Basic Materials | large | 16,399 | Strong Buy | C+ | B | A+ | A | B+ |
+| 17 | WCP.TO | Whitecap Resources Inc. | Energy | large | 13,517 | Strong Buy | A- | A+ | A+ | B | C |
+| 18 | BHC.TO | Bausch Health Companies Inc | Healthcare | mid | 3,331 | Strong Buy | B- | B- | B+ | A- | A+ |
+| 19 | MX.TO | Methanex Corporation | Basic Materials | mid | 4,451 | Buy | A- | B- | B- | A+ | B+ |
+| 20 | KEL.TO | Kelt Exploration Ltd. | Energy | small | 1,911 | Buy | C | A | B | A+ | A- |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | LIF.TO | Labrador Iron Ore Royalty Co | cyclical | 931 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 2 | ENGH.TO | Enghouse Systems Ltd | general | 635 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 3 | DR.TO | Medical Facilities Corporati | general | 222 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 4 | PSI.TO | Pason Systems Inc. | cyclical | 709 | 9.00 | 0.96 | 9.96 | 是 |  |
-| 5 | CMG.TO | Computer Modelling Group Ltd | general | 238 | 8.68 | 1.00 | 9.68 |  |  |
-| 6 | TOY.TO | Spin Master Corp | general | 1,600 | 8.61 | 1.00 | 9.61 | 是 | 是 |
-| 7 | IMO.TO | Imperial Oil Ltd | cyclical | 54,753 | 9.00 | 0.53 | 9.53 |  | 是 |
-| 8 | XTC.TO | Exco Technologies Limited | cyclical | 236 | 8.51 | 1.00 | 9.51 |  |  |
-| 9 | GIB-A.TO | CGI Inc | general | 17,758 | 8.50 | 1.00 | 9.50 |  | 是 |
-| 10 | TCL-A.TO | Transcontinental Inc | general | 351 | 8.50 | 1.00 | 9.50 |  |  |
-| 11 | LNR.TO | Linamar Corporation | cyclical | 3,799 | 8.47 | 1.00 | 9.47 | 是 | 是 |
+| 1 | LIF.TO | Labrador Iron Ore Royalty Co | cyclical | 912 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 2 | PSI.TO | Pason Systems Inc. | cyclical | 682 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 3 | ENGH.TO | Enghouse Systems Ltd | general | 615 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 4 | DR.TO | Medical Facilities Corporati | general | 223 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 5 | CMG.TO | Computer Modelling Group Ltd | general | 235 | 8.68 | 1.00 | 9.68 |  |  |
+| 6 | TOY.TO | Spin Master Corp | general | 1,606 | 8.61 | 1.00 | 9.61 | 是 | 是 |
+| 7 | IMO.TO | Imperial Oil Ltd | cyclical | 54,663 | 9.00 | 0.53 | 9.53 |  | 是 |
+| 8 | XTC.TO | Exco Technologies Limited | cyclical | 244 | 8.51 | 1.00 | 9.51 |  |  |
+| 9 | GIB-A.TO | CGI Inc | general | 17,631 | 8.50 | 1.00 | 9.50 |  | 是 |
+| 10 | TCL-A.TO | Transcontinental Inc | general | 340 | 8.50 | 1.00 | 9.50 |  |  |
+| 11 | LNR.TO | Linamar Corporation | cyclical | 3,713 | 8.47 | 1.00 | 9.47 | 是 | 是 |
 | 12 | OLY.TO | Olympia Financial Group Inc | general | 173 | 8.38 | 1.00 | 9.38 |  |  |
-| 13 | CSW-A.TO | Corby Spirit and Wine Limite | general | 317 | 8.85 | 0.45 | 9.30 | 是 |  |
-| 14 | RUS.TO | Russel Metals Inc. | cyclical | 2,658 | 8.50 | 0.76 | 9.26 |  | 是 |
-| 15 | CCL-B.TO | CCL Industries Inc | general | 12,626 | 8.63 | 0.50 | 9.13 |  | 是 |
-| 16 | WPK.TO | Winpak Ltd. | general | 1,904 | 8.30 | 0.81 | 9.11 | 是 | 是 |
-| 17 | RCH.TO | Richelieu Hardware Ltd. | general | 1,490 | 8.15 | 0.91 | 9.06 | 是 | 是 |
-| 18 | TRI.TO | Thomson Reuters Corp | general | 45,624 | 8.37 | 0.66 | 9.03 |  | 是 |
-| 19 | DOL.TO | Dollarama Inc | general | 42,086 | 8.53 | 0.49 | 9.02 |  |  |
-| 20 | K.TO | Kinross Gold Corp | cyclical | 22,727 | 9.00 | 0.00 | 9.00 |  |  |
+| 13 | CSW-A.TO | Corby Spirit and Wine Limite | general | 313 | 8.85 | 0.46 | 9.31 | 是 |  |
+| 14 | RUS.TO | Russel Metals Inc. | cyclical | 2,650 | 8.50 | 0.76 | 9.26 |  | 是 |
+| 15 | CCL-B.TO | CCL Industries Inc | general | 12,606 | 8.63 | 0.51 | 9.14 |  | 是 |
+| 16 | WPK.TO | Winpak Ltd. | general | 1,884 | 8.30 | 0.82 | 9.12 | 是 | 是 |
+| 17 | RCH.TO | Richelieu Hardware Ltd. | general | 1,460 | 8.15 | 0.93 | 9.08 | 是 | 是 |
+| 18 | TRI.TO | Thomson Reuters Corp | general | 45,275 | 8.37 | 0.67 | 9.04 |  | 是 |
+| 19 | DOL.TO | Dollarama Inc | general | 42,753 | 8.53 | 0.49 | 9.02 |  |  |
+| 20 | CSU.TO | Constellation Software Inc. | general | 42,896 | 8.20 | 0.80 | 9.00 |  | 是 |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

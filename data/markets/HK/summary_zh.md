@@ -1,6 +1,6 @@
 # Hong Kong(HK):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange HK`,运行日期 2026-12-15,代码版本 `388131c`。价格 1980-01-02 至 2026-12-11;实时评级日 2026-12-11。基准 Tracker Fund of Hong Kong (2800.HK)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange HK`,运行日期 2026-12-17,代码版本 `cb000f4`。价格 1980-01-02 至 2026-12-15;实时评级日 2026-12-15。基准 Tracker Fund of Hong Kong (2800.HK)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,13 +18,13 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 4198 个代码(EODHD 普通股,含退市),通过股票池规则 3170 个,其中有价格 3170 个;价格序列在最新日前结束(退市/停牌)的 424 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 1166.5 只,最新一期 1310 只。
+Storage 中 4202 个代码(EODHD 普通股,含退市),通过股票池规则 3170 个,其中有价格 3170 个;价格序列在最新日前结束(退市/停牌)的 425 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 1166.5 只,最新一期 1310 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
 | universe | kept | 3170 |  |
-| universe | no yearly income statement | 961 |  |
-| universe | not a primary listing (foreign issuer / secondary line) | 43 |  |
+| universe | no yearly income statement | 964 |  |
+| universe | not a primary listing (foreign issuer / secondary line) | 44 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 20 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 4 |  |
 | panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 3054 | 447724 |
@@ -32,13 +32,13 @@ Storage 中 4198 个代码(EODHD 普通股,含退市),通过股票池规则 3170
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 27 | 5396 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 181 | 17390 |
 | panel | market cap > $1.5tn (no listing here is that large) | 7 | 174 |
-| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 408 | 10530 |
+| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 409 | 10529 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
-| panel | no market cap (no share count) | 333 | 18801 |
-| panel | close < $0.05 | 1641 | 124938 |
-| panel | market cap not within 1%-100x total assets or > $10tn | 152 | 1136 |
-| panel | R6 market cap inconsistent with price history and volume | 386 | 4545 |
+| panel | no market cap (no share count) | 333 | 18802 |
+| panel | close < $0.05 | 1641 | 124939 |
+| panel | market cap not within 1%-100x total assets or > $10tn | 152 | 1137 |
+| panel | R6 market cap inconsistent with price history and volume | 387 | 4547 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
@@ -46,7 +46,7 @@ Storage 中 4198 个代码(EODHD 普通股,含退市),通过股票池规则 3170
 | 组 | 月均股票数 | 估值 | 成长 | 盈利 | 动量 | 修正 | SUE | 超预期次数 | 财报日反应 |
 |---|---|---|---|---|---|---|---|---|---|
 | 微盘 $50m-$300m | 80.5 | 78% | 93% | 90% | 90% | 3% | 2% | 2% | 33% |
-| 小盘 $300m-$2bn | 144.9 | 86% | 95% | 89% | 95% | 16% | 12% | 13% | 40% |
+| 小盘 $300m-$2bn | 144.8 | 86% | 95% | 89% | 95% | 16% | 12% | 13% | 40% |
 | 中盘 $2bn-$10bn | 184.1 | 87% | 97% | 90% | 97% | 40% | 31% | 36% | 59% |
 | 大盘 >$10bn | 99.6 | 91% | 97% | 92% | 97% | 66% | 56% | 63% | 74% |
 | 全部 (>= $50m) | 509.1 | 86% | 96% | 90% | 95% | 32% | 26% | 29% | 52% |
@@ -104,9 +104,9 @@ Storage 中 4198 个代码(EODHD 普通股,含退市),通过股票池规则 3170
 
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | Strong Buy 等权 | 8 | -3.6% | -16.9% | -16.3% | -1.2% | -18.6% | -1.06 | 0.37 | -84% | 6.9 |
+| 微盘 $50m-$300m | Strong Buy 等权 | 8 | -3.6% | -16.9% | -16.3% | -1.1% | -18.6% | -1.06 | 0.37 | -84% | 6.9 |
 | 微盘 $50m-$300m | 前 20 名 | 20 | 10.9% | -0.5% | +0.2% | +15.3% | +12.6% | 1.17 | 0.84 | -47% | 5.2 |
-| 微盘 $50m-$300m | AP 仿制 (12 个月) | 5 | 9.9% | 5.7% | +6.4% | +21.4% | +16.5% | 0.90 | 0.52 | -70% | 1.9 |
+| 微盘 $50m-$300m | AP 仿制 (12 个月) | 5 | 9.9% | 5.7% | +6.4% | +21.5% | +16.5% | 0.90 | 0.52 | -70% | 1.9 |
 | 微盘 $50m-$300m | Strong Sell | 6 | -32.5% | -41.4% | -40.8% | -25.7% | -25.6% | -1.70 | 1.03 | -99% | 6.6 |
 | 微盘 $50m-$300m | 同组等权 | 70 | -8.4% | -15.7% | -15.1% | +0.0% | -1.1% | -0.13 | 0.89 | -78% | 4.0 |
 | 小盘 $300m-$2bn | Strong Buy 等权 | 8 | 5.4% | -1.9% | -1.3% | +5.9% | +4.8% | 0.38 | 0.62 | -61% | 6.0 |
@@ -130,7 +130,7 @@ Storage 中 4198 个代码(EODHD 普通股,含退市),通过股票池规则 3170
 | AP 池 (>= $500m) | Strong Sell | 14 | -17.8% | -21.7% | -21.0% | -18.9% | +8.0% | 0.50 | 1.36 | -88% | 5.3 |
 | AP 池 (>= $500m) | 同组等权 | 456 | -1.9% | -2.8% | -2.2% | +0.0% | +7.2% | 0.93 | 1.01 | -50% | 0.9 |
 | 全部 (>= $50m) | Strong Buy 等权 | 33 | 9.2% | 4.6% | +5.2% | +9.0% | +8.3% | 1.08 | 0.76 | -39% | 4.6 |
-| 全部 (>= $50m) | 前 20 名 | 20 | 12.5% | 7.6% | +8.3% | +12.0% | +10.8% | 1.33 | 0.79 | -49% | 4.8 |
+| 全部 (>= $50m) | 前 20 名 | 20 | 12.5% | 7.6% | +8.3% | +12.1% | +10.8% | 1.33 | 0.79 | -49% | 4.8 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 23 | 6.9% | 5.5% | +6.1% | +9.9% | +10.5% | 1.44 | 0.84 | -41% | 1.4 |
 | 全部 (>= $50m) | Strong Sell | 21 | -22.2% | -27.5% | -26.9% | -23.1% | -5.6% | -0.42 | 1.29 | -95% | 5.4 |
 | 全部 (>= $50m) | 同组等权 | 547 | -2.7% | -4.4% | -3.8% | +0.0% | +6.5% | 0.82 | 1.00 | -50% | 1.3 |
@@ -167,55 +167,55 @@ Storage 中 4198 个代码(EODHD 普通股,含退市),通过股票池规则 3170
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-15,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 6160.HK | BeOne Medicines AG | Healthcare | large | 51,649 | Strong Buy | C | A | A | A+ | A |
-| 2 | 2423.HK | Ke Holdings Inc | Real Estate | large | 21,356 | Strong Buy | C+ | A- | B+ | A | A+ |
-| 3 | 6699.HK | Angelalign Technology Inc | Healthcare | small | 1,775 | Strong Buy | A+ | A- | B+ | A- | C+ |
-| 4 | 1712.HK | Dragon Mining Ltd | Basic Materials | micro | 176 | Strong Buy | B+ | A+ | A+ | B- | C+ |
-| 5 | 2057.HK | Zto Express Cayman Inc | Industrials | large | 16,959 | Strong Buy | C+ | B+ | A+ | B- | A |
-| 6 | 6127.HK | Joinn Laboratories China Co  | Healthcare | small | 1,903 | Strong Buy | B | B+ | B+ | B+ | B+ |
-| 7 | 2600.HK | Aluminum Corp of China Ltd | Basic Materials | large | 12,739 | Strong Buy | A+ | A- | A | D | A- |
-| 8 | 6609.HK | Shanghai HeartCare Med Tech | Healthcare | micro | 265 | Strong Buy | B | A | B+ | A+ | C+ |
-| 9 | 6030.HK | CITIC Securities Co Ltd | Financial Services | large | 43,364 | Strong Buy | A- | A- | B+ | C- | A |
-| 10 | 2359.HK | WuXi AppTec Co Ltd H | Healthcare | large | 70,077 | Strong Buy | C+ | B+ | A+ | A+ | B- |
-| 11 | 0293.HK | Cathay Pacific Airways Limit | Industrials | large | 11,779 | Strong Buy | B | B+ | A | A | C+ |
-| 12 | 1530.HK | 3SBio Inc | Healthcare | mid | 4,799 | Strong Buy | A | A+ | A+ | C | C+ |
-| 13 | 1104.HK | APAC Resources Ltd | Financial Services | micro | 238 | Strong Buy | A | A+ | A | C | C+ |
-| 14 | 1179.HK | Huazhu Group Ltd | Consumer Cyclical | large | 17,327 | Strong Buy | D+ | B+ | A | A- | A+ |
-| 15 | 9911.HK | Newborn Town Inc | Technology | small | 1,409 | Strong Buy | B | B+ | A+ | B | C+ |
-| 16 | 1415.HK | Cowell e Holdings Inc | Technology | mid | 2,277 | Strong Buy | B+ | A+ | A- | B- | C+ |
-| 17 | 6655.HK | Huaxin Cement Co. Ltd. | Basic Materials | mid | 4,809 | Strong Buy | B- | B- | B+ | A | B+ |
-| 18 | 1681.HK | Consun Pharmaceutical Group | Healthcare | small | 1,723 | Strong Buy | B | B- | A+ | A | C+ |
-| 19 | 9696.HK | Tianqi Lithium Corporation | Basic Materials | mid | 4,424 | Strong Buy | A- | A- | A | F | A+ |
-| 20 | 1171.HK | Yankuang Energy Group Co Ltd | Energy | large | 14,652 | Strong Buy | A- | A+ | B+ | B- | C+ |
+| 1 | 6160.HK | BeOne Medicines AG | Healthcare | large | 51,969 | Strong Buy | C | A | A | A+ | A |
+| 2 | 2423.HK | Ke Holdings Inc | Real Estate | large | 21,109 | Strong Buy | C+ | A- | B+ | A | A+ |
+| 3 | 6699.HK | Angelalign Technology Inc | Healthcare | small | 1,818 | Strong Buy | A+ | A- | B+ | A | C+ |
+| 4 | 2057.HK | Zto Express Cayman Inc | Industrials | large | 16,887 | Strong Buy | B- | B+ | A+ | B- | A+ |
+| 5 | 1712.HK | Dragon Mining Ltd | Basic Materials | micro | 173 | Strong Buy | B+ | A+ | A+ | B- | C+ |
+| 6 | 1104.HK | APAC Resources Ltd | Financial Services | micro | 246 | Strong Buy | A+ | A+ | A | C+ | C+ |
+| 7 | 6030.HK | CITIC Securities Co Ltd | Financial Services | large | 43,636 | Strong Buy | A- | A- | B+ | C | A |
+| 8 | 2600.HK | Aluminum Corp of China Ltd | Basic Materials | large | 12,633 | Strong Buy | A+ | A- | A | D | A- |
+| 9 | 6127.HK | Joinn Laboratories China Co  | Healthcare | small | 1,868 | Strong Buy | B- | B+ | B+ | B+ | B+ |
+| 10 | 2359.HK | WuXi AppTec Co Ltd H | Healthcare | large | 69,466 | Strong Buy | C+ | B+ | A+ | A+ | B- |
+| 11 | 0293.HK | Cathay Pacific Airways Limit | Industrials | large | 11,900 | Strong Buy | B | B+ | A | A+ | C+ |
+| 12 | 6609.HK | Shanghai HeartCare Med Tech | Healthcare | micro | 258 | Strong Buy | B | A | B+ | A | C+ |
+| 13 | 1179.HK | Huazhu Group Ltd | Consumer Cyclical | large | 17,398 | Strong Buy | D+ | B+ | A | A- | A+ |
+| 14 | 9911.HK | Newborn Town Inc | Technology | small | 1,458 | Strong Buy | B | B+ | A+ | B+ | C+ |
+| 15 | 1171.HK | Yankuang Energy Group Co Ltd | Energy | large | 14,922 | Strong Buy | A- | A+ | B+ | B | C+ |
+| 16 | 1681.HK | Consun Pharmaceutical Group | Healthcare | small | 1,753 | Strong Buy | B | B- | A+ | A+ | C+ |
+| 17 | 6655.HK | Huaxin Cement Co. Ltd. | Basic Materials | mid | 4,917 | Strong Buy | B- | B- | B+ | A | B+ |
+| 18 | 1530.HK | 3SBio Inc | Healthcare | mid | 4,615 | Strong Buy | A+ | A+ | A+ | C- | C+ |
+| 19 | 1415.HK | Cowell e Holdings Inc | Technology | mid | 2,293 | Strong Buy | B+ | A+ | A- | B- | C+ |
+| 20 | 6869.HK | Yangtze Optical Fibre & Cabl | Technology | mid | 8,513 | Strong Buy | C+ | A+ | A+ | C- | A |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1088.HK | China Shenhua Energy Co Ltd  | cyclical | 108,862 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 2 | 9999.HK | NetEase Inc | general | 69,631 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 3 | 0388.HK | Hong Kong Exchange and Clear | general | 57,843 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 4 | 1177.HK | Sino Biopharmaceutical Ltd | general | 13,900 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 5 | 1530.HK | 3SBio Inc | general | 4,799 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 6 | 0867.HK | China Medical System Holding | general | 2,848 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 7 | 1513.HK | Livzon Pharmaceutical Group  | general | 2,619 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 8 | 0639.HK | Shougang Fushan Resources Gr | cyclical | 1,769 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 9 | 3600.HK | Modern Dental Group Ltd | general | 825 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 10 | 6868.HK | Tenfu Cayman Holdings Co Ltd | general | 353 | 9.00 | 1.00 | 10.00 |  |  |
-| 11 | 3709.HK | Koradior Holdings Ltd | general | 290 | 9.00 | 1.00 | 10.00 |  |  |
+| 1 | 1088.HK | China Shenhua Energy Co Ltd  | cyclical | 111,843 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 2 | 9999.HK | NetEase Inc | general | 70,948 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 3 | 0388.HK | Hong Kong Exchange and Clear | general | 57,258 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 4 | 1177.HK | Sino Biopharmaceutical Ltd | general | 13,662 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 5 | 1530.HK | 3SBio Inc | general | 4,615 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 6 | 0867.HK | China Medical System Holding | general | 2,937 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 7 | 1513.HK | Livzon Pharmaceutical Group  | general | 2,627 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 8 | 0639.HK | Shougang Fushan Resources Gr | cyclical | 1,800 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 9 | 3600.HK | Modern Dental Group Ltd | general | 808 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 10 | 6868.HK | Tenfu Cayman Holdings Co Ltd | general | 339 | 9.00 | 1.00 | 10.00 |  |  |
+| 11 | 3709.HK | Koradior Holdings Ltd | general | 280 | 9.00 | 1.00 | 10.00 |  |  |
 | 12 | 8049.HK | Jilin Province Huinan Changl | general | 193 | 9.00 | 1.00 | 10.00 |  |  |
-| 13 | 0085.HK | China Electronics Corporatio | cyclical | 184 | 9.00 | 1.00 | 10.00 |  |  |
-| 14 | 0837.HK | Carpenter Tan Holdings Ltd | general | 159 | 9.00 | 1.00 | 10.00 |  |  |
-| 15 | 3339.HK | Lonking Holdings Ltd | cyclical | 1,369 | 9.00 | 0.99 | 9.99 | 是 |  |
-| 16 | 0536.HK | Tradelink Electronic Commerc | general | 116 | 8.99 | 1.00 | 9.99 |  |  |
-| 17 | 1234.HK | China Lilang Ltd | general | 398 | 8.98 | 1.00 | 9.98 |  |  |
-| 18 | 1571.HK | Xin Point Holdings Ltd | cyclical | 395 | 8.96 | 1.00 | 9.96 | 是 |  |
-| 19 | 0151.HK | Want Want China | general | 3,744 | 8.95 | 1.00 | 9.95 | 是 | 是 |
-| 20 | 6110.HK | Topsports International Hold | general | 713 | 8.86 | 1.00 | 9.86 |  |  |
+| 13 | 0085.HK | China Electronics Corporatio | cyclical | 189 | 9.00 | 1.00 | 10.00 |  |  |
+| 14 | 0837.HK | Carpenter Tan Holdings Ltd | general | 157 | 9.00 | 1.00 | 10.00 |  |  |
+| 15 | 3339.HK | Lonking Holdings Ltd | cyclical | 1,385 | 9.00 | 0.99 | 9.99 | 是 |  |
+| 16 | 0536.HK | Tradelink Electronic Commerc | general | 115 | 8.99 | 1.00 | 9.99 |  |  |
+| 17 | 1234.HK | China Lilang Ltd | general | 391 | 8.98 | 1.00 | 9.98 |  |  |
+| 18 | 1571.HK | Xin Point Holdings Ltd | cyclical | 398 | 8.96 | 1.00 | 9.96 | 是 |  |
+| 19 | 0151.HK | Want Want China | general | 3,622 | 8.95 | 1.00 | 9.95 | 是 | 是 |
+| 20 | 6110.HK | Topsports International Hold | general | 708 | 8.86 | 1.00 | 9.86 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

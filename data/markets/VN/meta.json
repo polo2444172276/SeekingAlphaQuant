@@ -1,33 +1,33 @@
 {
  "exchange": "VN",
  "market": "Vietnam (HOSE/HNX)",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-17",
+ "git_sha": "cb000f4",
  "script": "scripts/market_models.py",
- "data_fingerprint": "895b0077efe787a9",
+ "data_fingerprint": "5d1269d8bce099d3",
  "storage_parts": {
-  "eod": 6,
-  "fund": 10
+  "eod": 7,
+  "fund": 11
  },
- "symbols_in_storage": 1381,
- "symbols_in_universe": 342,
- "symbols_priced_in_universe": 342,
+ "symbols_in_storage": 1404,
+ "symbols_in_universe": 348,
+ "symbols_priced_in_universe": 348,
  "symbols_with_prices_ending_early": 26,
  "price_date_first": "2000-07-31",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-16",
  "fundamentals_fetched": [
   "2026-12-15",
-  "2026-12-15"
+  "2026-12-17"
  ],
- "panel_rows": 32889,
- "clean_panel_rows": 13219,
- "rated_rows": 12083,
+ "panel_rows": 33068,
+ "clean_panel_rows": 13387,
+ "rated_rows": 12251,
  "rating_months": 199,
  "first_rating_month": "2010-04",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
- "live_rated": 165,
- "rated_per_month_2012": 142.2,
+ "live_rating_date": "2026-12-16",
+ "live_rated": 171,
+ "rated_per_month_2012": 144.1,
  "buffett_rows": 13,
  "buffett_scored_ok_live": 0,
  "buffett_rebalance_month": 4,
@@ -48,31 +48,31 @@
   "interim": 45,
   "annual": 90
  },
- "eodhd_credits_this_run": 1,
+ "eodhd_credits_this_run": 4,
  "coverage_2012": {
   "micro": {
-   "stock_months": 3505,
-   "avg_names": 41.2,
-   "valuation": 0.983,
-   "growth": 0.759,
-   "profitability": 0.933,
+   "stock_months": 3521,
+   "avg_names": 41.4,
+   "valuation": 0.984,
+   "growth": 0.758,
+   "profitability": 0.934,
    "momentum": 0.994,
    "revisions": 0.001,
    "r_sue": 0.0,
    "r_beats": 0.001,
-   "r_ear": 0.964
+   "r_ear": 0.959
   },
   "small": {
-   "stock_months": 3166,
-   "avg_names": 38.6,
+   "stock_months": 3179,
+   "avg_names": 38.8,
    "valuation": 0.965,
-   "growth": 0.834,
+   "growth": 0.833,
    "profitability": 0.885,
-   "momentum": 0.985,
+   "momentum": 0.984,
    "revisions": 0.056,
    "r_sue": 0.053,
    "r_beats": 0.045,
-   "r_ear": 0.947
+   "r_ear": 0.943
   },
   "mid": {
    "stock_months": 1665,
@@ -99,18 +99,18 @@
    "r_ear": 0.962
   },
   "all": {
-   "stock_months": 8495,
-   "avg_names": 99.9,
+   "stock_months": 8524,
+   "avg_names": 100.3,
    "valuation": 0.971,
-   "growth": 0.796,
-   "profitability": 0.905,
-   "momentum": 0.99,
+   "growth": 0.795,
+   "profitability": 0.906,
+   "momentum": 0.989,
    "revisions": 0.12,
    "r_sue": 0.111,
    "r_beats": 0.111,
-   "r_ear": 0.951
+   "r_ear": 0.948
   }
  },
  "n_variants": 35,
- "runtime_s": 22
+ "runtime_s": 19
 }

@@ -1,10 +1,10 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
-universe,kept,291,,,
+universe,kept,292,,,
 universe,no yearly income statement,63,,,
 universe,not a primary listing (foreign issuer / secondary line),33,,,
 universe,fund / investment trust / VCT / ETF / SPAC,10,,,
 panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",275,48433.0,43613.0,
-panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",30,2056.0,1666.0,ROP.SW ROG.SW HOLN.SW AVOL.SW DUFN.SW RO.SW HELN.SW UHRNE.SW UHRE.SW VETN.SW
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",31,2277.0,1887.0,ROP.SW ROG.SW HOLN.SW AVOL.SW DUFN.SW RO.SW HELN.SW UHRNE.SW UHRE.SW VETN.SW
 panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",5,1310.0,1085.0,LEHN.SW BSKP.SW UHRN.SW LISP.SW INFO.SW
 panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,9,866.0,724.0,STLN.SW SGSN.SW CURN.SW ARYN.SW LLBN.SW CADN.SW SQN.SW ARBN.SW AEVS.SW
 panel,market cap > $1.5tn (no listing here is that large),1,7.0,7.0,RLF.SW
