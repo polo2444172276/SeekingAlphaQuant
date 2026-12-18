@@ -1,0 +1,7 @@
+index,period,avg_matched_members,cw_matched_cagr,etf_cagr,corr_monthly,tracking_error_ann
+spx,MAIN 2012-latest,450.89,0.14626,0.14233,0.99936,0.0052967
+spx,FULL 2005-latest,418.86,0.11405,0.10718,0.99852,0.0091164
+spx,AP era 2022-06-latest,472.26,0.17992,0.1765,0.99939,0.0049599
+ndx,MAIN 2012-latest,84.135,0.20199,0.18539,0.9931,0.022687
+ndx,FULL 2005-latest,77.279,0.15713,0.14958,0.99087,0.027079
+ndx,AP era 2022-06-latest,88.189,0.23821,0.22335,0.98335,0.038131

@@ -1,0 +1,361 @@
+universe,strategy,rank,symbol,name,contrib_sum,share_of_total_excess_sum,months_held,share_months_in_spx,sleeve_when_first_held,in_ndx_when_first_held,first_held
+micro,SB,1,NHTC,Natural Health Trend,0.10657,,10,0,rest,False,2014-07
+micro,SB,2,ADUS,Addus HomeCare Corporation,0.10329,,10,0,rest,False,2013-01
+micro,SB,3,RVP,Retractable Technologies Inc,0.10191,,5,0,rest,False,2020-05
+micro,SB,4,QTTB,Q32 Bio Inc,0.092538,,7,0,rest,False,2026-03
+micro,SB,5,IIN,IntriCon Corporation,0.090853,,16,0,rest,False,2017-11
+micro,SB,6,GTN,Gray Television Inc,0.089561,,5,0,rest,False,2012-11
+micro,SB,7,OPFI,OppFi Inc,0.080527,,6,0,rest,False,2024-08
+micro,SB,8,TSSI,"TSS, Inc. Common Stock",0.080178,,2,0,rest,False,2024-07
+micro,SB,9,LEU,Centrus Energy Corp.,0.074095,,11,0,rest,False,2020-05
+micro,SB,10,BGFV,Big 5 Sporting Goods Corporation,0.071969,,8,0,rest,False,2020-07
+micro,SB,11,BSQR,BSQUARE Corporation,0.066771,,3,0,rest,False,2015-07
+micro,SB,12,FNHC,Fednat Holding Co,0.065241,,10,0,rest,False,2013-11
+micro,SB,13,LBMH,Liberator Medical Holdings Inc,0.060546,,3,0,rest,False,2013-09
+micro,SB,14,ANIK,Anika Therapeutics Inc,0.053208,,15,0,rest,False,2012-01
+micro,SB,15,BFYT,Benefytt Technologies Inc,0.052586,,15,0,rest,False,2016-11
+micro,top20,1,ADUS,Addus HomeCare Corporation,0.083833,,11,0,rest,False,2013-01
+micro,top20,2,OPFI,OppFi Inc,0.080154,,10,0,rest,False,2024-07
+micro,top20,3,NHTC,Natural Health Trend,0.074308,,10,0,rest,False,2014-07
+micro,top20,4,RVP,Retractable Technologies Inc,0.073607,,5,0,rest,False,2020-05
+micro,top20,5,BKTI,BK Technologies Inc,0.072712,,15,0,rest,False,2024-09
+micro,top20,6,QTTB,Q32 Bio Inc,0.071747,,7,0,rest,False,2026-03
+micro,top20,7,LWAY,Lifeway Foods Inc,0.060958,,7,0,rest,False,2013-07
+micro,top20,8,IIN,IntriCon Corporation,0.056326,,19,0,rest,False,2017-11
+micro,top20,9,GTN,Gray Television Inc,0.054558,,6,0,rest,False,2012-02
+micro,top20,10,PATK,Patrick Industries Inc,0.048279,,23,0,rest,False,2012-03
+micro,top20,11,LEU,Centrus Energy Corp.,0.047509,,12,0,rest,False,2020-05
+micro,top20,12,TSSI,"TSS, Inc. Common Stock",0.046105,,3,0,rest,False,2024-07
+micro,top20,13,MHH,Mastech Holdings Inc,0.045269,,8,0,rest,False,2013-12
+micro,top20,14,ESP,Espey Mfg & Electronics Corp,0.044816,,14,0,rest,False,2025-02
+micro,top20,15,INFU,InfuSystems Holdings Inc,0.043769,,29,0,rest,False,2019-11
+micro,AP,1,FLGT,Fulgent Genetics Inc,0.10767,,12,0,rest,False,2019-10
+micro,AP,2,ACMR,Acm Research Inc,0.10547,,12,0,rest,False,2019-06
+micro,AP,3,NHTC,Natural Health Trend,0.10028,,12,0,rest,False,2014-07
+micro,AP,4,LEU,Centrus Energy Corp.,0.099045,,12,0,rest,False,2020-10
+micro,AP,5,HSKA,Heska Corporation,0.092726,,24,0,rest,False,2014-11
+micro,AP,6,BGFV,Big 5 Sporting Goods Corporation,0.07999,,12,0,rest,False,2020-09
+micro,AP,7,FEIM,Frequency Electronics Inc,0.069142,,12,0,rest,False,2025-02
+micro,AP,8,ADUS,Addus HomeCare Corporation,0.064405,,12,0,rest,False,2013-02
+micro,AP,9,BXC,BlueLinx Holdings Inc,0.063303,,12,0,rest,False,2020-12
+micro,AP,10,RVP,Retractable Technologies Inc,0.062656,,12,0,rest,False,2020-05
+micro,AP,11,ANIK,Anika Therapeutics Inc,0.061476,,26,0,rest,False,2012-01
+micro,AP,12,ETON,Eton Pharmaceuticals Inc,0.059421,,12,0,rest,False,2023-12
+micro,AP,13,LIVE,Live Ventures Inc,0.05608,,12,0,rest,False,2021-03
+micro,AP,14,BFYT,Benefytt Technologies Inc,0.055272,,24,0,rest,False,2017-02
+micro,AP,15,IESC,IES Holdings Inc,0.050925,,24,0,rest,False,2016-04
+micro,APb,1,ACMR,Acm Research Inc,0.056583,,89,0,rest,False,2019-06
+micro,APb,2,PATK,Patrick Industries Inc,0.047648,,174,0,rest,False,2012-05
+micro,APb,3,IESC,IES Holdings Inc,0.04226,,127,0,rest,False,2016-04
+micro,APb,4,UVE,Universal Insurance Holdings Inc,0.038292,,94,0,rest,False,2012-01
+micro,APb,5,ETON,Eton Pharmaceuticals Inc,0.036128,,35,0,rest,False,2023-12
+micro,APb,6,ENSG,The Ensign Group Inc,0.030832,,178,0,rest,False,2012-01
+micro,APb,7,HROW,Harrow Health Inc,0.030157,,90,0,rest,False,2019-05
+micro,APb,8,ADUS,Addus HomeCare Corporation,0.029978,,166,0,rest,False,2013-01
+micro,APb,9,LNTH,Lantheus Holdings Inc,0.029822,,121,0,rest,False,2016-10
+micro,APb,10,HSKA,Heska Corporation,0.029525,,94,0,rest,False,2014-11
+micro,APb,11,AX,Axos Financial Inc,0.028772,,88,0,rest,False,2012-01
+micro,APb,12,LEU,Centrus Energy Corp.,0.02508,,25,0,rest,False,2020-10
+micro,APb,13,FLGT,Fulgent Genetics Inc,0.024242,,78,0,rest,False,2019-10
+micro,APb,14,CCF,Chase Corporation,0.022857,,142,0,rest,False,2012-01
+micro,APb,15,RICK,RCI Hospitality Holdings Inc,0.021772,,128,0,rest,False,2013-10
+small,SB,1,ACMR,Acm Research Inc,0.063425,,24,0,rest,False,2019-04
+small,SB,2,DAVE,Dave Inc,0.05998,,11,0,rest,False,2024-05
+small,SB,3,PSIX,"Power Solutions International, Inc. Common Stock",0.04247,,17,0,rest,False,2024-08
+small,SB,4,UVE,Universal Insurance Holdings Inc,0.035897,,61,0,rest,False,2013-07
+small,SB,5,AMBA,Ambarella Inc,0.031757,,12,0,rest,False,2013-07
+small,SB,6,GCT,GigaCloud Technology Inc Class A Ordinary Shares,0.030858,,30,0,rest,False,2023-07
+small,SB,7,STOK,Stoke Therapeutics Inc,0.029522,,9,0,rest,False,2025-05
+small,SB,8,GLUE,Monte Rosa Therapeutics Inc,0.023209,,9,0,rest,False,2025-05
+small,SB,9,INGN,Inogen Inc,0.022023,,24,0,rest,False,2014-08
+small,SB,10,ESIO,Electro Scientific Industries Inc,0.021583,,12,0,rest,False,2018-02
+small,SB,11,POWL,Powell Industries Inc,0.021182,,15,0,rest,False,2013-02
+small,SB,12,SD,SandRidge Energy Inc,0.020981,,12,0,rest,False,2021-11
+small,SB,13,DK,Delek US Energy Inc,0.020738,,11,0,rest,False,2012-03
+small,SB,14,HLF,Herbalife Nutrition Ltd,0.020248,,4,0,rest,False,2025-10
+small,SB,15,MOD,Modine Manufacturing Company,0.02012,,13,0,rest,False,2014-05
+small,top20,1,DAVE,Dave Inc,0.12793,,9,0,rest,False,2024-08
+small,top20,2,ACMR,Acm Research Inc,0.099971,,15,0,rest,False,2019-05
+small,top20,3,UVE,Universal Insurance Holdings Inc,0.080775,,41,0,rest,False,2013-07
+small,top20,4,AMEH,Astrana Health Inc.,0.056311,,4,0,rest,False,2018-11
+small,top20,5,STOK,Stoke Therapeutics Inc,0.055178,,6,0,rest,False,2025-05
+small,top20,6,GCT,GigaCloud Technology Inc Class A Ordinary Shares,0.054976,,21,0,rest,False,2023-07
+small,top20,7,IESC,IES Holdings Inc,0.054448,,15,0,rest,False,2020-09
+small,top20,8,GLUE,Monte Rosa Therapeutics Inc,0.054365,,5,0,rest,False,2025-09
+small,top20,9,PSIX,"Power Solutions International, Inc. Common Stock",0.052721,,10,0,rest,False,2024-11
+small,top20,10,POWL,Powell Industries Inc,0.051987,,7,0,rest,False,2023-09
+small,top20,11,GRBK,Green Brick Partners Inc,0.048205,,9,0,rest,False,2020-08
+small,top20,12,ARIS_old1,Aris Water Solutions Inc,0.048164,,12,0,rest,False,2024-02
+small,top20,13,DK,Delek US Energy Inc,0.04548,,9,0,rest,False,2012-03
+small,top20,14,TGLS,Tecnoglass Inc,0.04468,,8,0,rest,False,2021-05
+small,top20,15,ASA,ASA Gold and Precious Metals Ltd,0.040043,,20,0,rest,False,2020-06
+small,AP,1,ACMR,Acm Research Inc,0.10678,,36,0,rest,False,2019-05
+small,AP,2,DAVE,Dave Inc,0.057354,,12,0,rest,False,2024-11
+small,AP,3,MHO,M/I Homes Inc,0.049359,,24,0,rest,False,2019-12
+small,AP,4,BXC,BlueLinx Holdings Inc,0.046911,,24,0,rest,False,2021-01
+small,AP,5,PSIX,"Power Solutions International, Inc. Common Stock",0.045997,,12,0,rest,False,2024-11
+small,AP,6,RIGL,Rigel Pharmaceuticals Inc,0.045001,,22,0,rest,False,2025-01
+small,AP,7,STAA,STAAR Surgical Company,0.044138,,24,0,rest,False,2018-10
+small,AP,8,GCT,GigaCloud Technology Inc Class A Ordinary Shares,0.040602,,12,0,rest,False,2023-10
+small,AP,9,ATKR,Atkore International Group Inc,0.039579,,12,0,rest,False,2020-02
+small,AP,10,ARIS_old1,Aris Water Solutions Inc,0.039181,,12,0,rest,False,2024-03
+small,AP,11,GLUE,Monte Rosa Therapeutics Inc,0.038965,,10,0,rest,False,2025-09
+small,AP,12,CHRD,Chord Energy Corp,0.038066,,12,0,rest,False,2021-08
+small,AP,13,AMEH,Astrana Health Inc.,0.036879,,12,0,rest,False,2021-03
+small,AP,14,RGEN,Repligen Corporation,0.036056,,12,0,rest,False,2013-10
+small,AP,15,STOK,Stoke Therapeutics Inc,0.03458,,10,0,rest,False,2025-07
+small,APb,1,ACMR,Acm Research Inc,0.029028,,90,0,rest,False,2019-05
+small,APb,2,UVE,Universal Insurance Holdings Inc,0.023847,,100,0,rest,False,2012-01
+small,APb,3,RGEN,Repligen Corporation,0.018982,,157,0,rest,False,2013-10
+small,APb,4,MANH,Manhattan Associates Inc,0.018778,,173,0,rest,False,2012-06
+small,APb,5,IESC,IES Holdings Inc,0.017603,,74,0,rest,False,2020-09
+small,APb,6,ENSG,The Ensign Group Inc,0.016973,,178,0,rest,False,2012-01
+small,APb,7,CMD,Cantel Medical Corp,0.016938,,100,0,rest,False,2013-02
+small,APb,8,STRL,"Sterling Infrastructure, Inc.",0.016817,,44,0,rest,False,2023-03
+small,APb,9,CORT,Corcept Therapeutics Incorporated,0.015957,,114,0,rest,False,2017-05
+small,APb,10,COOP,Mr. Cooper Group Inc,0.014591,,63,0,rest,False,2020-07
+small,APb,11,MDP,Meredith Corporation,0.014326,,119,0,rest,False,2012-01
+small,APb,12,GCT,GigaCloud Technology Inc Class A Ordinary Shares,0.014138,,39,0,rest,False,2023-08
+small,APb,13,ENTG,Entegris Inc,0.013864,,178,0,rest,False,2012-01
+small,APb,14,MEDP,Medpace Holdings Inc,0.013768,,95,0,rest,False,2018-12
+small,APb,15,LNTH,Lantheus Holdings Inc,0.013733,,117,0,rest,False,2017-02
+mid,SB,1,CMD,Cantel Medical Corp,0.038837,,12,0,rest,False,2015-09
+mid,SB,2,SMCI,Super Micro Computer Inc,0.027163,,10,0,rest,False,2022-05
+mid,SB,3,LVGO,Livongo Health Inc,0.025898,,2,0,r1000_ex_spx,False,2020-05
+mid,SB,4,QDEL,QuidelOrtho Corp,0.025466,,35,0,rest,False,2018-05
+mid,SB,5,DDS,"Dillard's, Inc.",0.025158,,30,0,r1000_ex_spx,False,2012-02
+mid,SB,6,APO,Apollo Global Management LLC Class A,0.024626,,33,0,r1000_ex_spx,False,2012-11
+mid,SB,7,FLT,Fleetcor Technologies Inc,0.024286,,15,0,r1000_ex_spx,False,2012-03
+mid,SB,8,ABMD,ABIOMED Inc,0.023579,,25,0,rest,False,2015-01
+mid,SB,9,CDNA,CareDx Inc,0.022956,,8,0,rest,False,2020-10
+mid,SB,10,WES,Western Midstream Partners LP,0.022699,,9,0,r1000_ex_spx,False,2017-07
+mid,SB,11,CROX,Crocs Inc,0.021755,,36,0,rest,False,2019-11
+mid,SB,12,ATKR,Atkore International Group Inc,0.021675,,28,0,rest,False,2021-01
+mid,SB,13,IBP,Installed Building Products Inc,0.02011,,18,0,rest,False,2019-12
+mid,SB,14,BLD,Topbuild Corp,0.01882,,19,0,r1000_ex_spx,False,2019-09
+mid,SB,15,VICR,Vicor Corporation,0.018254,,4,0,rest,False,2025-10
+mid,top20,1,SMCI,Super Micro Computer Inc,0.067332,,5,0,r1000_ex_spx,False,2022-12
+mid,top20,2,DDS,"Dillard's, Inc.",0.063892,,27,0,r1000_ex_spx,False,2012-02
+mid,top20,3,ATKR,Atkore International Group Inc,0.04481,,26,0,rest,False,2021-01
+mid,top20,4,QDEL,QuidelOrtho Corp,0.043853,,19,0,rest,False,2018-05
+mid,top20,5,DOCN,DigitalOcean Holdings Inc,0.04179,,3,0,rest,False,2025-11
+mid,top20,6,IESC,IES Holdings Inc,0.041688,,10,0,rest,False,2024-02
+mid,top20,7,APO,Apollo Global Management LLC Class A,0.040291,,24,0,r1000_ex_spx,False,2012-11
+mid,top20,8,NXH,"Neighborhood Intelligence, Inc. Common Stock",0.040125,,4,0,r1000_ex_spx,False,2012-11
+mid,top20,9,LVGO,Livongo Health Inc,0.038602,,1,0,r1000_ex_spx,False,2020-06
+mid,top20,10,ADMA,ADMA Biologics Inc,0.036502,,12,0,rest,False,2024-05
+mid,top20,11,ABMD,ABIOMED Inc,0.036468,,21,0,rest,False,2015-01
+mid,top20,12,INSW,International Seaways Inc,0.033405,,18,0,rest,False,2023-07
+mid,top20,13,CDE,Coeur Mining Inc,0.032861,,6,0,r1000_ex_spx,False,2012-09
+mid,top20,14,VICR,Vicor Corporation,0.032555,,3,0,rest,False,2025-10
+mid,top20,15,CMC,Commercial Metals Company,0.031955,,16,0,rest,False,2020-01
+mid,AP,1,SMCI,Super Micro Computer Inc,0.12301,,12,0,r1000_ex_spx,False,2023-02
+mid,AP,2,MEDP,Medpace Holdings Inc,0.044343,,60,0,rest,False,2018-07
+mid,AP,3,ATKR,Atkore International Group Inc,0.04313,,36,0,rest,False,2021-02
+mid,AP,4,MASI,Masimo Corporation,0.040638,,36,0,rest,False,2015-06
+mid,AP,5,DDS,"Dillard's, Inc.",0.039295,,24,0,rest,False,2021-09
+mid,AP,6,IDCC,InterDigital Inc,0.038672,,36,0,rest,False,2014-12
+mid,AP,7,URI,United Rentals Inc,0.038251,,36,0.47222,r1000_ex_spx,False,2012-03
+mid,AP,8,NXT,Nextpower Inc.,0.037234,,12,0,r1000_ex_spx,False,2025-01
+mid,AP,9,SWKS,Skyworks Solutions Inc,0.033466,,12,0.25,r1000_ex_spx,False,2014-06
+mid,AP,10,ADMA,ADMA Biologics Inc,0.032565,,12,0,rest,False,2024-05
+mid,AP,11,ALGN,Align Technology Inc,0.029874,,24,0.083333,r1000_ex_spx,False,2014-11
+mid,AP,12,BBBY,"Bed Bath & Beyond, Inc.",0.029794,,12,1,in_spx,True,2012-12
+mid,AP,13,YOU,Clear Secure Inc,0.029322,,10,0,rest,False,2026-01
+mid,AP,14,BLDR,Builders FirstSource Inc,0.029157,,12,0,rest,False,2019-08
+mid,AP,15,CROX,Crocs Inc,0.028275,,25,0,r1000_ex_spx,False,2020-10
+mid,APb,1,URI,United Rentals Inc,0.019458,,176,0.82955,r1000_ex_spx,False,2012-03
+mid,APb,2,SMCI,Super Micro Computer Inc,0.016849,,46,0.69565,rest,False,2023-01
+mid,APb,3,MTDR,Matador Resources Company,0.015338,,106,0,r1000_ex_spx,False,2018-01
+mid,APb,4,THC,Tenet Healthcare Corporation,0.013922,,88,0.22727,in_spx,False,2012-01
+mid,APb,5,TDG,Transdigm Group Incorporated,0.013081,,109,0.51376,r1000_ex_spx,False,2012-01
+mid,APb,6,NXH,"Neighborhood Intelligence, Inc. Common Stock",0.012289,,39,0,r1000_ex_spx,False,2012-01
+mid,APb,7,BBBY,"Bed Bath & Beyond, Inc.",0.012289,,39,1,in_spx,True,2012-01
+mid,APb,8,MEDP,Medpace Holdings Inc,0.012284,,100,0,rest,False,2018-07
+mid,APb,9,CDNS,Cadence Design Systems Inc,0.012277,,167,0.65868,r1000_ex_spx,False,2012-12
+mid,APb,10,ABMD,ABIOMED Inc,0.012134,,94,0.58511,r1000_ex_spx,False,2015-03
+mid,APb,11,ODFL,Old Dominion Freight Line Inc,0.011086,,164,0.42073,r1000_ex_spx,False,2012-01
+mid,APb,12,COOP,Mr. Cooper Group Inc,0.010921,,61,0,rest,False,2020-09
+mid,APb,13,BLDR,Builders FirstSource Inc,0.010804,,78,0.33333,rest,False,2019-08
+mid,APb,14,CORT,Corcept Therapeutics Incorporated,0.010776,,111,0,rest,False,2017-08
+mid,APb,15,IDXX,IDEXX Laboratories Inc,0.010755,,178,0.66292,r1000_ex_spx,False,2012-01
+large,SB,1,NVDA,NVIDIA Corporation,0.064609,,48,1,in_spx,True,2014-11
+large,SB,2,MU,Micron Technology Inc,0.056189,,52,1,in_spx,True,2014-01
+large,SB,3,WDC,Western Digital Corporation,0.045256,,18,1,in_spx,True,2013-04
+large,SB,4,DELL,Dell Technologies Inc,0.041559,,8,0.75,r1000_ex_spx,False,2020-07
+large,SB,5,ILMN,Illumina Inc,0.035339,,37,0.43243,r1000_ex_spx,True,2013-12
+large,SB,6,LRCX,Lam Research Corp,0.033159,,55,1,in_spx,False,2014-05
+large,SB,7,RCL,Royal Caribbean Cruises Ltd,0.029471,,30,1,in_spx,False,2017-01
+large,SB,8,GILD,Gilead Sciences Inc,0.029249,,53,1,in_spx,True,2012-07
+large,SB,9,AMD,Advanced Micro Devices Inc,0.027798,,17,1,in_spx,False,2018-06
+large,SB,10,LUV,Southwest Airlines Company,0.026716,,33,1,in_spx,False,2013-12
+large,SB,11,REGN,Regeneron Pharmaceuticals Inc,0.026499,,63,0.93651,r1000_ex_spx,False,2012-10
+large,SB,12,VST,Vistra Corp.,0.026235,,15,0.26667,r1000_ex_spx,False,2019-09
+large,SB,13,MRVL,Marvell Technology Group Ltd,0.024919,,3,0,r1000_ex_spx,True,2026-03
+large,SB,14,APP,Applovin Corp,0.02413,,23,0.26087,r1000_ex_spx,False,2024-02
+large,SB,15,ON,ON Semiconductor Corporation,0.023538,,23,0.47826,r1000_ex_spx,False,2018-02
+large,top20,1,MU,Micron Technology Inc,0.11692,,50,1,in_spx,True,2014-01
+large,top20,2,WDC,Western Digital Corporation,0.090747,,13,1,in_spx,True,2013-04
+large,top20,3,NVDA,NVIDIA Corporation,0.05917,,31,1,in_spx,True,2014-11
+large,top20,4,NEM,Newmont Goldcorp Corp,0.044484,,27,1,in_spx,False,2015-04
+large,top20,5,VST,Vistra Corp.,0.043866,,12,0.25,r1000_ex_spx,False,2023-08
+large,top20,6,APA,APA Corporation,0.041279,,5,1,in_spx,False,2021-12
+large,top20,7,LUV,Southwest Airlines Company,0.034844,,30,1,in_spx,False,2013-04
+large,top20,8,AMD,Advanced Micro Devices Inc,0.032256,,5,1,in_spx,False,2018-06
+large,top20,9,ANET,Arista Networks,0.03193,,19,0.68421,r1000_ex_spx,False,2017-08
+large,top20,10,DOCN,DigitalOcean Holdings Inc,0.031517,,1,0,r1000_ex_spx,False,2026-04
+large,top20,11,RCL,Royal Caribbean Cruises Ltd,0.03091,,19,1,in_spx,False,2017-02
+large,top20,12,AMAT,Applied Materials Inc,0.030674,,26,1,in_spx,True,2014-10
+large,top20,13,DHI,DR Horton Inc,0.027395,,17,1,in_spx,False,2020-01
+large,top20,14,ILMN,Illumina Inc,0.027105,,24,0.375,r1000_ex_spx,False,2013-10
+large,top20,15,GILD,Gilead Sciences Inc,0.025626,,47,1,in_spx,True,2012-07
+large,AP,1,WDC,Western Digital Corporation,0.093918,0.33039,24,1,in_spx,True,2013-04
+large,AP,2,MU,Micron Technology Inc,0.091794,0.32292,51,1,in_spx,True,2014-03
+large,AP,3,SMCI,Super Micro Computer Inc,0.063705,0.22411,12,0.16667,r1000_ex_spx,False,2023-05
+large,AP,4,VST,Vistra Corp.,0.060367,0.21236,12,0.5,r1000_ex_spx,False,2023-11
+large,AP,5,NEM,Newmont Goldcorp Corp,0.052707,0.18542,31,1,in_spx,False,2015-06
+large,AP,6,LUV,Southwest Airlines Company,0.038463,0.13531,36,1,in_spx,False,2014-02
+large,AP,7,RCL,Royal Caribbean Cruises Ltd,0.036035,0.12677,24,1,in_spx,False,2017-03
+large,AP,8,MPC,Marathon Petroleum Corp,0.032199,0.11327,24,1,in_spx,False,2012-02
+large,AP,9,BLDR,Builders FirstSource Inc,0.029058,0.10222,24,0.083333,r1000_ex_spx,False,2021-12
+large,AP,10,ALGN,Align Technology Inc,0.02881,0.10135,48,1,in_spx,False,2017-06
+large,AP,11,DHI,DR Horton Inc,0.026025,0.091552,24,1,in_spx,False,2020-03
+large,AP,12,NRG,NRG Energy Inc.,0.025901,0.091117,12,1,in_spx,False,2024-10
+large,AP,13,WST,West Pharmaceutical Services Inc,0.02496,0.087806,24,0.58333,r1000_ex_spx,False,2019-07
+large,AP,14,LEN,Lennar Corporation,0.023583,0.082962,24,1,in_spx,False,2020-06
+large,AP,15,HCA,"HCA Healthcare, Inc.",0.022866,0.080439,48,0.66667,r1000_ex_spx,False,2012-05
+large,APb,1,MU,Micron Technology Inc,0.023108,,152,1,in_spx,True,2014-03
+large,APb,2,LRCX,Lam Research Corp,0.022045,,146,1,in_spx,False,2014-09
+large,APb,3,AVGO,Broadcom Inc,0.018871,,136,1,in_spx,True,2015-07
+large,APb,4,AMAT,Applied Materials Inc,0.017266,,145,1,in_spx,True,2014-10
+large,APb,5,KLAC,KLA Corporation,0.017075,,121,1,in_spx,False,2016-10
+large,APb,6,NVDA,NVIDIA Corporation,0.016248,,72,1,in_spx,True,2015-11
+large,APb,7,HCA,"HCA Healthcare, Inc.",0.01614,,175,0.81143,r1000_ex_spx,False,2012-04
+large,APb,8,APP,Applovin Corp,0.014817,,28,0.5,r1000_ex_spx,False,2024-07
+large,APb,9,ANET,Arista Networks,0.014428,,109,0.90826,r1000_ex_spx,False,2017-10
+large,APb,10,URI,United Rentals Inc,0.013676,,150,0.97333,r1000_ex_spx,False,2014-05
+large,APb,11,AAPL,Apple Inc.,0.013612,,178,1,in_spx,True,2012-01
+large,APb,12,MA,Mastercard Inc,0.01324,,109,1,in_spx,False,2012-01
+large,APb,13,MSFT,Microsoft Corporation,0.011532,,178,1,in_spx,True,2012-01
+large,APb,14,V,Visa Inc. Class A,0.010535,,108,1,in_spx,False,2012-01
+large,APb,15,DFS,Discover Financial Services,0.0096247,,160,1,in_spx,False,2012-01
+ap,SB,1,DAVE,Dave Inc,0.021851,,23,0,rest,False,2024-05
+ap,SB,2,MU,Micron Technology Inc,0.020312,,52,1,in_spx,True,2014-01
+ap,SB,3,WDC,Western Digital Corporation,0.016386,,25,1,in_spx,False,2012-07
+ap,SB,4,NVDA,NVIDIA Corporation,0.01628,,48,1,in_spx,True,2014-11
+ap,SB,5,DK,Delek US Energy Inc,0.015364,,21,0,rest,False,2012-03
+ap,SB,6,VEEV,Veeva Systems Inc Class A,0.013978,,68,0.044118,r1000_ex_spx,False,2014-09
+ap,SB,7,ACMR,Acm Research Inc,0.013143,,21,0,rest,False,2020-02
+ap,SB,8,DELL,Dell Technologies Inc,0.012815,,8,0.75,r1000_ex_spx,False,2020-07
+ap,SB,9,SMCI,Super Micro Computer Inc,0.012653,,24,0,rest,False,2014-02
+ap,SB,10,LRCX,Lam Research Corp,0.011492,,55,1,in_spx,False,2014-05
+ap,SB,11,INDV,"Indivior Pharmaceuticals, Inc.",0.011414,,16,0,rest,False,2025-04
+ap,SB,12,ABMD,ABIOMED Inc,0.011303,,38,0.23684,rest,False,2013-07
+ap,SB,13,CMD,Cantel Medical Corp,0.01074,,24,0,rest,False,2012-06
+ap,SB,14,LOPE,Grand Canyon Education Inc,0.010657,,59,0,rest,False,2012-02
+ap,SB,15,DDS,"Dillard's, Inc.",0.010545,,30,0,r1000_ex_spx,False,2012-02
+ap,top20,1,MU,Micron Technology Inc,0.11493,,37,1,in_spx,True,2014-01
+ap,top20,2,PSIX,"Power Solutions International, Inc. Common Stock",0.072484,,7,0,rest,False,2024-11
+ap,top20,3,WDC,Western Digital Corporation,0.070731,,17,1,in_spx,False,2012-07
+ap,top20,4,AMEH,Astrana Health Inc.,0.064995,,6,0,rest,False,2018-11
+ap,top20,5,IESC,IES Holdings Inc,0.063176,,13,0,rest,False,2020-12
+ap,top20,6,POWL,Powell Industries Inc,0.05944,,11,0,rest,False,2023-12
+ap,top20,7,STOK,Stoke Therapeutics Inc,0.04872,,5,0,rest,False,2025-06
+ap,top20,8,DAVE,Dave Inc,0.047264,,13,0,rest,False,2024-09
+ap,top20,9,VST,Vistra Corp.,0.04502,,6,0,r1000_ex_spx,False,2023-11
+ap,top20,10,ESIO,Electro Scientific Industries Inc,0.042608,,10,0,rest,False,2018-02
+ap,top20,11,DDS,"Dillard's, Inc.",0.041967,,14,0,rest,False,2021-09
+ap,top20,12,NXH,"Neighborhood Intelligence, Inc. Common Stock",0.040542,,3,0,r1000_ex_spx,False,2013-02
+ap,top20,13,NEM,Newmont Goldcorp Corp,0.036976,,19,1,in_spx,False,2016-01
+ap,top20,14,ATKR,Atkore International Group Inc,0.034106,,25,0,rest,False,2021-01
+ap,top20,15,MASI,Masimo Corporation,0.032067,,13,0,rest,False,2015-08
+ap,AP,1,SMCI,Super Micro Computer Inc,0.12402,,12,0,r1000_ex_spx,False,2023-02
+ap,AP,2,WDC,Western Digital Corporation,0.098783,,24,1,in_spx,False,2012-09
+ap,AP,3,PSIX,"Power Solutions International, Inc. Common Stock",0.054765,,12,0,rest,False,2025-03
+ap,AP,4,DAVE,Dave Inc,0.053773,,12,0,rest,False,2024-12
+ap,AP,5,MU,Micron Technology Inc,0.051158,,35,1,in_spx,True,2014-05
+ap,AP,6,ACLS,Axcelis Technologies Inc,0.04839,,12,0,rest,False,2022-08
+ap,AP,7,IESC,IES Holdings Inc,0.040621,,12,0,rest,False,2023-12
+ap,AP,8,VEEV,Veeva Systems Inc Class A,0.038508,,24,0,r1000_ex_spx,False,2016-06
+ap,AP,9,DDS,"Dillard's, Inc.",0.037543,,24,0,rest,False,2021-09
+ap,AP,10,NXT,Nextpower Inc.,0.036497,,12,0,r1000_ex_spx,False,2025-05
+ap,AP,11,ATKR,Atkore International Group Inc,0.035966,,24,0,rest,False,2021-02
+ap,AP,12,AMEH,Astrana Health Inc.,0.035304,,12,0,rest,False,2021-03
+ap,AP,13,MEI,Methode Electronics Inc,0.034682,,24,0,rest,False,2013-04
+ap,AP,14,STOK,Stoke Therapeutics Inc,0.034057,,10,0,rest,False,2025-07
+ap,AP,15,ALGN,Align Technology Inc,0.033486,,12,1,in_spx,False,2017-06
+ap,APb,1,MU,Micron Technology Inc,0.020835,,150,1,in_spx,True,2014-05
+ap,APb,2,AVGO,Broadcom Inc,0.016173,,127,1,in_spx,True,2016-04
+ap,APb,3,CMD,Cantel Medical Corp,0.015439,,100,0,rest,False,2013-02
+ap,APb,4,LRCX,Lam Research Corp,0.014863,,114,1,in_spx,True,2017-05
+ap,APb,5,SMCI,Super Micro Computer Inc,0.01416,,45,0.71111,r1000_ex_spx,False,2023-02
+ap,APb,6,URI,United Rentals Inc,0.012993,,153,0.95425,r1000_ex_spx,False,2014-02
+ap,APb,7,NXH,"Neighborhood Intelligence, Inc. Common Stock",0.012778,,39,0,r1000_ex_spx,False,2012-01
+ap,APb,8,HCA,"HCA Healthcare, Inc.",0.012526,,173,0.82081,r1000_ex_spx,False,2012-06
+ap,APb,9,COOP,Mr. Cooper Group Inc,0.012254,,63,0,rest,False,2020-07
+ap,APb,10,MTDR,Matador Resources Company,0.012106,,117,0,rest,False,2015-04
+ap,APb,11,ENTG,Entegris Inc,0.012029,,178,0,rest,False,2012-01
+ap,APb,12,MEDP,Medpace Holdings Inc,0.011627,,100,0,rest,False,2018-07
+ap,APb,13,ABMD,ABIOMED Inc,0.011307,,94,0.58511,r1000_ex_spx,False,2015-03
+ap,APb,14,CORT,Corcept Therapeutics Incorporated,0.010394,,111,0,rest,False,2017-08
+ap,APb,15,IESC,IES Holdings Inc,0.010363,,35,0,rest,False,2023-12
+all,SB,1,DAVE,Dave Inc,0.016442,,24,0,rest,False,2024-05
+all,SB,2,UVE,Universal Insurance Holdings Inc,0.016105,,71,0,rest,False,2012-11
+all,SB,3,NHTC,Natural Health Trend,0.015065,,20,0,rest,False,2014-07
+all,SB,4,MU,Micron Technology Inc,0.014812,,52,1,in_spx,True,2014-01
+all,SB,5,ACMR,Acm Research Inc,0.013555,,33,0,rest,False,2018-11
+all,SB,6,NVDA,NVIDIA Corporation,0.012318,,48,1,in_spx,True,2014-11
+all,SB,7,WDC,Western Digital Corporation,0.012284,,25,1,in_spx,False,2012-07
+all,SB,8,GCT,GigaCloud Technology Inc Class A Ordinary Shares,0.012051,,33,0,rest,False,2023-05
+all,SB,9,AMBA,Ambarella Inc,0.011909,,20,0,rest,False,2013-04
+all,SB,10,TSSI,"TSS, Inc. Common Stock",0.011727,,5,0,rest,False,2024-07
+all,SB,11,IESC,IES Holdings Inc,0.011151,,66,0,rest,False,2016-02
+all,SB,12,INGN,Inogen Inc,0.011145,,41,0,rest,False,2014-08
+all,SB,13,PSIX,"Power Solutions International, Inc. Common Stock",0.011002,,19,0,rest,False,2024-08
+all,SB,14,NXST,Nexstar Broadcasting Group Inc,0.010868,,51,0,rest,False,2012-11
+all,SB,15,DK,Delek US Energy Inc,0.010512,,21,0,rest,False,2012-03
+all,top20,1,MU,Micron Technology Inc,0.079192,,34,1,in_spx,True,2014-01
+all,top20,2,PSIX,"Power Solutions International, Inc. Common Stock",0.078058,,5,0,rest,False,2024-12
+all,top20,3,UVE,Universal Insurance Holdings Inc,0.058399,,32,0,rest,False,2013-03
+all,top20,4,AMEH,Astrana Health Inc.,0.056293,,4,0,rest,False,2018-11
+all,top20,5,IESC,IES Holdings Inc,0.056268,,20,0,rest,False,2016-08
+all,top20,6,STOK,Stoke Therapeutics Inc,0.055181,,6,0,rest,False,2025-05
+all,top20,7,GLUE,Monte Rosa Therapeutics Inc,0.05438,,5,0,rest,False,2025-09
+all,top20,8,NHTC,Natural Health Trend,0.052425,,10,0,rest,False,2014-07
+all,top20,9,QTTB,Q32 Bio Inc,0.050692,,8,0,rest,False,2026-03
+all,top20,10,GCT,GigaCloud Technology Inc Class A Ordinary Shares,0.050345,,8,0,rest,False,2023-07
+all,top20,11,WDC,Western Digital Corporation,0.050235,,13,1,in_spx,False,2012-08
+all,top20,12,DAVE,Dave Inc,0.048322,,12,0,rest,False,2024-09
+all,top20,13,ASA,ASA Gold and Precious Metals Ltd,0.047531,,13,0,rest,False,2020-06
+all,top20,14,MHH,Mastech Holdings Inc,0.04369,,7,0,rest,False,2019-12
+all,top20,15,LNTH,Lantheus Holdings Inc,0.042276,,15,0,rest,False,2016-08
+all,AP,1,WDC,Western Digital Corporation,0.098924,,24,1,in_spx,False,2012-09
+all,AP,2,UVE,Universal Insurance Holdings Inc,0.058927,,24,0,rest,False,2013-04
+all,AP,3,PSIX,"Power Solutions International, Inc. Common Stock",0.054805,,12,0,rest,False,2025-03
+all,AP,4,DAVE,Dave Inc,0.053959,,12,0,rest,False,2024-12
+all,AP,5,NHTC,Natural Health Trend,0.050891,,12,0,rest,False,2015-01
+all,AP,6,MU,Micron Technology Inc,0.050459,,35,1,in_spx,True,2014-05
+all,AP,7,ACLS,Axcelis Technologies Inc,0.048596,,12,0,rest,False,2022-08
+all,AP,8,ARIS_old1,Aris Water Solutions Inc,0.041942,,12,0,rest,False,2024-03
+all,AP,9,GLUE,Monte Rosa Therapeutics Inc,0.03926,,10,0,rest,False,2025-09
+all,AP,10,HCI,HCI Group Inc,0.038731,,24,0,rest,False,2012-03
+all,AP,11,DDS,"Dillard's, Inc.",0.038644,,24,0,rest,False,2021-09
+all,AP,12,ATKR,Atkore International Group Inc,0.036417,,24,0,rest,False,2021-02
+all,AP,13,HCC,Warrior Met Coal Inc,0.034568,,24,0,rest,False,2017-11
+all,AP,14,PATK,Patrick Industries Inc,0.034156,,24,0,rest,False,2013-06
+all,AP,15,MEDP,Medpace Holdings Inc,0.033897,,24,0,rest,False,2018-08
+all,APb,1,MU,Micron Technology Inc,0.024354,,150,1,in_spx,True,2014-05
+all,APb,2,UVE,Universal Insurance Holdings Inc,0.020949,,94,0,rest,False,2012-01
+all,APb,3,IESC,IES Holdings Inc,0.02019,,123,0,rest,False,2016-08
+all,APb,4,PATK,Patrick Industries Inc,0.019846,,161,0,rest,False,2013-06
+all,APb,5,RGEN,Repligen Corporation,0.018721,,157,0,rest,False,2013-10
+all,APb,6,LNTH,Lantheus Holdings Inc,0.017048,,121,0,rest,False,2016-10
+all,APb,7,SMCI,Super Micro Computer Inc,0.016704,,45,0.71111,r1000_ex_spx,False,2023-02
+all,APb,8,LRCX,Lam Research Corp,0.016548,,107,1,in_spx,True,2017-12
+all,APb,9,ENSG,The Ensign Group Inc,0.016478,,178,0,rest,False,2012-01
+all,APb,10,COOP,Mr. Cooper Group Inc,0.014571,,63,0,rest,False,2020-07
+all,APb,11,NXH,"Neighborhood Intelligence, Inc. Common Stock",0.014105,,39,0,r1000_ex_spx,False,2012-01
+all,APb,12,ENTG,Entegris Inc,0.014063,,178,0,rest,False,2012-01
+all,APb,13,MEDP,Medpace Holdings Inc,0.013885,,99,0,rest,False,2018-08
+all,APb,14,HROW,Harrow Health Inc,0.013709,,89,0,rest,False,2019-06
+all,APb,15,ABMD,ABIOMED Inc,0.012662,,94,0.58511,r1000_ex_spx,False,2015-03

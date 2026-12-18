@@ -1,0 +1,31 @@
+source,rank,symbol,picked,ret,ret_spy,excess_vs_spy,share_of_total_excess,in_spx_at_pick,in_ndx_at_pick
+Alpha Picks,1,APP,2023-11-15,12.493,0.60189,11.891,0.28515,False,False
+Alpha Picks,2,CLS,2023-10-16,9.2457,0.66801,8.5777,0.2057,False,False
+Alpha Picks,3,POWL,2023-05-15,7.5491,0.82763,6.7215,0.16118,False,False
+Alpha Picks,4,SMCI,2022-11-15,6.1451,0.4112,5.7339,0.1375,False,False
+Alpha Picks,5,STRL,2023-08-01,3.7877,0.65969,3.128,0.075011,False,False
+Alpha Picks,6,MOD,2022-12-15,3.5655,0.61637,2.9491,0.070722,False,False
+Alpha Picks,7,EAT,2024-04-01,3.3605,0.43553,2.925,0.070142,False,False
+Alpha Picks,8,MU,2025-10-15,2.7924,0.10639,2.686,0.064411,True,True
+Alpha Picks,9,AGX,2024-10-15,2.507,0.25984,2.2472,0.053889,False,False
+Alpha Picks,10,MHO,2022-10-03,2.1474,0.69555,1.4518,0.034816,False,False
+Alpha Picks,11,CLS,2024-11-15,1.4957,0.27167,1.2241,0.029354,False,False
+Alpha Picks,12,TWLO,2024-02-01,1.6793,0.53701,1.1423,0.027393,False,False
+Alpha Picks,13,OKTA,2024-02-15,1.5538,0.49779,1.056,0.025323,False,False
+Alpha Picks,14,MFC,2023-11-01,1.7211,0.78619,0.93492,0.02242,False,False
+Alpha Picks,15,POWL,2024-10-01,1.1111,0.30033,0.81073,0.019442,False,False
+Steven Cress Top 10 (all lists),1,APP,2024-01-02,7.3504,0.25589,7.0945,0.35768,False,False
+Steven Cress Top 10 (all lists),2,SMCI,2023-01-05,2.5422,0.2719,2.2703,0.11446,False,False
+Steven Cress Top 10 (all lists),3,CLS,2024-01-02,2.2649,0.25589,2.009,0.10129,False,False
+Steven Cress Top 10 (all lists),4,CLS,2025-01-10,1.8523,0.18853,1.6638,0.083882,False,False
+Steven Cress Top 10 (all lists),5,MOD,2023-01-05,1.8633,0.2719,1.5914,0.080233,False,False
+Steven Cress Top 10 (all lists),6,AMD,2026-01-06,1.4915,0.098945,1.3926,0.070208,True,True
+Steven Cress Top 10 (all lists),7,MU,2026-01-06,1.2679,0.098945,1.169,0.058935,True,True
+Steven Cress Top 10 (all lists),8,AGX,2025-01-10,0.9824,0.18853,0.79387,0.040025,False,False
+Steven Cress Top 10 (all lists),9,CRDO,2025-01-10,0.9497,0.18853,0.76117,0.038376,False,False
+Steven Cress Top 10 (all lists),10,XOM,2022-01-19,0.5685,-0.13971,0.70821,0.035706,True,False
+Steven Cress Top 10 (all lists),11,MOD,2024-01-02,0.9277,0.25589,0.67181,0.033871,False,False
+Steven Cress Top 10 (all lists),12,RYCEY,2024-01-02,0.9216,0.25589,0.66571,0.033563,False,False
+Steven Cress Top 10 (all lists),13,CVX,2022-01-19,0.4425,-0.13971,0.58221,0.029353,True,False
+Steven Cress Top 10 (all lists),14,CI,2022-01-19,0.4105,-0.13971,0.55021,0.02774,True,False
+Steven Cress Top 10 (all lists),15,MNSO,2023-01-05,0.7605,0.2719,0.4886,0.024633,False,False
