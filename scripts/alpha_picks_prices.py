@@ -38,6 +38,7 @@ def _db_rows(sid):
 
 
 def load(tickers, start="2022-06-01"):
+    need = (pd.Timestamp(start) + pd.Timedelta(days=10)).date().isoformat()
     ids = db.security_ids("US")
     new = [t for t in tickers if t not in ids]
     if new:
@@ -49,7 +50,7 @@ def load(tickers, start="2022-06-01"):
     for t in tickers:
         rows = _db_rows(ids[t])
         have = {r["date"] for r in rows}
-        if not rows or date.fromisoformat(rows[-1]["date"]) < stale or rows[0]["date"] > "2022-07-05":
+        if not rows or date.fromisoformat(rows[-1]["date"]) < stale or rows[0]["date"] > need:
             fetched, src = live._yahoo(t), "yahoo"
             if not fetched:
                 fetched, src = live._fmp(t), "fmp"

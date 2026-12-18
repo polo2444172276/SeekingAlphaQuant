@@ -43,11 +43,15 @@ def lots():
     return out
 
 
-def nav(px, end):
+def nav(px, end, L=None, start="2022-07-01", name="AlphaPicks"):
+    """Daily return of an equal-dollar-per-lot buy-and-hold portfolio.
+
+    L: lots {ticker, picked (entry date, enter at that close), closed (exit
+    close, None=open), w (initial dollars)}; default: Alpha Picks lots."""
     px = px[px.index <= end]
     ret = px.pct_change(fill_method=None)
-    days = px.index[px.index >= "2022-07-01"]
-    L = lots()
+    days = px.index[px.index >= start]
+    L = lots() if L is None else L
     val = pd.DataFrame(0.0, index=days, columns=range(len(L)))
     for i, l in enumerate(L):
         s = px[l["ticker"]].ffill()
@@ -69,7 +73,7 @@ def nav(px, end):
     for i, l in enumerate(L):
         if l["closed"] is None:
             w[(l["ticker"], l["picked"])] += weights[i]
-    return r.rename("AlphaPicks"), w
+    return r.rename(name), w
 
 
 def _clean(o):
