@@ -1,15 +1,15 @@
 {
  "exchange": "KAR",
  "market": "Pakistan (PSX)",
- "run_date": "2026-12-17",
- "git_sha": "cb000f4",
+ "run_date": "2026-12-18",
+ "git_sha": "1ff2a56",
  "script": "scripts/market_models.py",
- "data_fingerprint": "2afe2a3c231eecab",
+ "data_fingerprint": "b5975169423d454d",
  "storage_parts": {
-  "eod": 8,
-  "fund": 17
+  "eod": 9,
+  "fund": 18
  },
- "symbols_in_storage": 1983,
+ "symbols_in_storage": 1984,
  "symbols_in_universe": 111,
  "symbols_priced_in_universe": 111,
  "symbols_with_prices_ending_early": 10,
@@ -17,7 +17,7 @@
  "price_date_last": "2026-12-11",
  "fundamentals_fetched": [
   "2026-12-14",
-  "2026-12-17"
+  "2026-12-18"
  ],
  "panel_rows": 12806,
  "clean_panel_rows": 10422,
@@ -99,5 +99,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 15
+ "runtime_s": 11
 }

@@ -1,6 +1,6 @@
 # Pakistan (PSX)(KAR):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange KAR`,运行日期 2026-12-17,代码版本 `cb000f4`。价格 1995-04-03 至 2026-12-11;实时评级日 2026-12-11。基准 KSE-100 (KSE100.INDX; PSX ETFs start 2022)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange KAR`,运行日期 2026-12-18,代码版本 `1ff2a56`。价格 1995-04-03 至 2026-12-11;实时评级日 2026-12-11。基准 KSE-100 (KSE100.INDX; PSX ETFs start 2022)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,11 +18,11 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 1983 个代码(EODHD 普通股,含退市),通过股票池规则 111 个,其中有价格 111 个;价格序列在最新日前结束(退市/停牌)的 10 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 73.9 只,最新一期 78 只。
+Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 个,其中有价格 111 个;价格序列在最新日前结束(退市/停牌)的 10 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 73.9 只,最新一期 78 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
-| universe | no yearly income statement | 1872 |  |
+| universe | no yearly income statement | 1873 |  |
 | universe | kept | 111 |  |
 | panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 111 | 12509 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 2 | 58 |
