@@ -54,6 +54,8 @@ def top10_lots(days):
 
 
 def factor_reg(y, X):
+    ok = y.notna() & X.SPY.notna() & X.SPMO.notna()
+    y, X = y[ok], X[ok]
     Z = np.column_stack([np.ones(len(X)), X.SPY, X.SPMO - X.SPY])
     coef, *_ = np.linalg.lstsq(Z, y, rcond=None)
     res = y - Z @ coef
