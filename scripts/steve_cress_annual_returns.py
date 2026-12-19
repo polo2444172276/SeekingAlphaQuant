@@ -7,7 +7,8 @@ For each list, per ticker and equal-weighted, vs SPY:
 Both price return (split-adjusted close) and total return (dividend-adjusted
 close) are reported, since published scorecards may use either.
 
-Writes data/steve_cress/annual_returns.csv. Stdlib only.
+Prices come from Supabase `prices_daily` (close / adj_close); Yahoo only for a ticker
+the database lacks. Writes data/steve_cress/annual_returns.csv.
 """
 import csv
 import json
@@ -21,9 +22,26 @@ from datetime import date, datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PICKS = os.path.join(ROOT, "data", "steve_cress", "top_stocks_picks.csv")
 OUT = os.path.join(ROOT, "data", "steve_cress", "annual_returns.csv")
+SIDS = {}
+
+
+sys.path.insert(0, ROOT)
 
 
 def fetch(ticker):
+    from seekingalpha_quant.data import supabase_db as db
+    sid = SIDS.get(ticker)
+    if sid:
+        rows = db.select("prices_daily", {"security_id": f"eq.{sid}", "date": "gte.2022-01-01",
+                                          "select": "date,close,adj_close", "order": "date"})
+        rows = [(date.fromisoformat(r["date"]), r["close"], r["adj_close"]) for r in rows
+                if r["close"] is not None and r["adj_close"] is not None]
+        if rows:
+            return rows
+    return fetch_yahoo(ticker)
+
+
+def fetch_yahoo(ticker):
     url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}"
            "?period1=1640995200&period2=9999999999&interval=1d&events=div,splits")
     req = urllib.request.Request(url, headers={"User-Agent": "research-script/1.0"})
@@ -61,6 +79,9 @@ def main():
     lists = {}
     for p in picks:
         lists.setdefault(p["list"], []).append(p)
+    global SIDS
+    from seekingalpha_quant.data import supabase_db as db
+    SIDS = db.security_ids("US")
     prices = {t: fetch(t) for t in sorted({p["ticker"] for p in picks} | {"SPY"})}
     today = date.today()
 
