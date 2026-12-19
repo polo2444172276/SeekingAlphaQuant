@@ -78,6 +78,9 @@ from SEC Form 13F data sets, `scripts/load_13f_holders.py`) and `us/13f/cusip_ma
 
 - Entry prices for performance studies use the first price a reader could
   actually trade at after publication (not the pre-publication close).
+- Price top-ups: use `alpha_picks_prices.resync()` (refetch every stored date, rewrite changed
+  same-source rows, no bar before the 16:30 New York close). Never insert-only: it leaves
+  adj_close on two dividend/split bases. Known source errors: `data/steve_cress/price_data_notes.md`.
 - Delisted names: FMP fallback; LTHM is spliced through the 2.406 Arcadium
   merger ratio (`scripts/steve_cress_prices.py`).
 - Steven Cress analysis lives in `data/steve_cress/` and `scripts/steve_cress_*.py`.
