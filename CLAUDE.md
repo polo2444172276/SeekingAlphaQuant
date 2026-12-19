@@ -54,7 +54,10 @@ Order of preference:
 | `analysis_results` | saved analysis outputs (JSON) |
 | `data_change_log` | audit trail: one row per write statement (session, script@git-ref, note, table, op, row count, key ranges) |
 
-Parquet layout: `us/sp500/prices_daily/year=YYYY.parquet` (more markets to come).
+Parquet layout: `us/sp500/prices_daily/year=YYYY.parquet` (more markets to come);
+`us/13f/holders_by_cusip/period=YYYYQn.parquet` (13F holder counts / new / exit per CUSIP,
+from SEC Form 13F data sets, `scripts/load_13f_holders.py`) and `us/13f/cusip_map.parquet`
+(ticker <-> CUSIP; match on the 6-char issuer prefix, CUSIPs change on splits).
 
 ## Audit trail (who changed what, when)
 
