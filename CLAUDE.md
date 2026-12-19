@@ -88,6 +88,6 @@ from SEC Form 13F data sets, `scripts/load_13f_holders.py`) and `us/13f/cusip_ma
   The GitHub repo is public: never commit verbatim SA articles, transcripts or
   screenshots. Store those in Supabase Storage under `docs/seekingalpha/...`, with a
   `data_files` row (`kind = 'sa_transcript'` / `'sa_article'`).
-  Article screenshots: upload each to `docs/seekingalpha/articles/<date>_<slug>/NN_IMG_nnnn.png`,
-  then run `scripts/sa_ocr_article.py <folder>/ "<title>"` to store the OCR text as `text.md` beside them
+  Article screenshots: `scripts/sa_upload_screenshots.py <date> <slug> IMG_nnnn=<file> ...` (stores
+  `docs/seekingalpha/articles/<date>_<slug>/NN_IMG_nnnn.png` in scroll order, skips duplicates), then run `scripts/sa_ocr_article.py <folder>/ "<title>"` to store the OCR text as `text.md` beside them
   (read the text, not the images, when studying an article).
