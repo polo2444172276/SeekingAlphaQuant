@@ -81,3 +81,7 @@ from SEC Form 13F data sets, `scripts/load_13f_holders.py`) and `us/13f/cusip_ma
 - Delisted names: FMP fallback; LTHM is spliced through the 2.406 Arcadium
   merger ratio (`scripts/steve_cress_prices.py`).
 - Steven Cress analysis lives in `data/steve_cress/` and `scripts/steve_cress_*.py`.
+- Pick rationale (why SA picked a stock): our own notes in `data/steve_cress/thesis/`.
+  The GitHub repo is public: never commit verbatim SA articles, transcripts or
+  screenshots. Store those in Supabase Storage under `docs/seekingalpha/...`, with a
+  `data_files` row (`kind = 'sa_transcript'` / `'sa_article'`).
