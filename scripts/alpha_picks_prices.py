@@ -70,11 +70,13 @@ def yahoo_since(t, start):
     return out
 
 
-def resync(t, sid, note, fetched=None, src=None):
+def resync(t, sid, note, fetched=None, src=None, replace_sources=()):
     """Rewrite t's prices_daily rows from a fresh fetch covering every stored date. Returns counts.
 
     The fetch starts at the ticker's first stored date, so a dividend or split
-    re-adjustment reaches all old rows and adj_close stays on one basis."""
+    re-adjustment reaches all old rows and adj_close stays on one basis.
+    Rows from another source are left alone unless that source is listed in
+    replace_sources (only with the data owner's OK; say so in the note)."""
     old = {r["date"]: r for r in db.select("prices_daily", {"security_id": f"eq.{sid}",
                                                              "select": "date,close,adj_close,source"})}
     if fetched is None:
@@ -89,7 +91,7 @@ def resync(t, sid, note, fetched=None, src=None):
         if r[0] > cut:
             continue
         o = old.get(d)
-        if o and o["source"] != src:
+        if o and o["source"] != src and o["source"] not in replace_sources:
             other += 1
             continue
         if o and abs(o["close"] - r[4]) <= 1e-6 * abs(r[4]) and abs(o["adj_close"] - r[5]) <= 1e-6 * abs(r[5]):

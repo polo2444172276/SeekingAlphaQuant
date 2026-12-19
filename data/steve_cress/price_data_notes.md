@@ -11,8 +11,11 @@ return (< 0.3 % apart) and the third is > 1 % off. Script: scratchpad `cmp3.py`
   insert-only top-up), e.g. MU 834.89 vs close 859.81.
 - Insert-only top-ups left older rows on an out-of-date dividend/split basis, so
   adj_close jumped ~1 % at the seam (2026-11-16 for ASC/FNF/PEP/MTUM; SNDK 8x before).
-- MTUM rows from before the change log over-adjusted every quarterly dividend ~4x
-  (total return 2022-01 → 2026-12: 62 % in DB vs 55 % on Yahoo).
+- MTUM 2021-12-01 → 2026-11-13 came from FMP's dividend-adjusted series, which over-adjusted
+  every quarterly dividend ~4x (total return 67 % vs 60 % on Yahoo). Replaced with Yahoo
+  (other-source overwrite, approved by the data owner).
+- IWM, RSP, SPHB also hold FMP rows for 2021-12 → 2026-11-13 and Yahoo after. RSP and SPHB
+  match Yahoo; IWM has a 0.4 % adj_close step at 2026-11-16 (left as is).
 - Fix: `alpha_picks_prices.resync()` refetches every stored date, rewrites changed rows
   of the same source only, and never writes a bar before 16:30 New York.
 
