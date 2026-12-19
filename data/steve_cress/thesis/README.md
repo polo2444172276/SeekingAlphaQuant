@@ -18,12 +18,12 @@ text = db.download("docs/seekingalpha/webinars/2026-11-03_alpha_picks_first_pick
 
 | ticker | pick | source (Supabase Storage) | notes |
 |---|---|---|---|
-| FNF, BAC, LYG (+6 more to come) | Steven Cress Top 10 for 2022 (2022-01-19) | `docs/seekingalpha/articles/2022-01-19_top_stocks_for_2022/` (screenshots) | [TOP10_2022.md](TOP10_2022.md) |
+| FNF, BAC, LYG, CI, BNTX, CVX, XOM, QCOM, AMD, F | Steven Cress Top 10 for 2022 (2022-01-19) | `docs/seekingalpha/articles/2022-01-19_top_stocks_for_2022/` (screenshots) | [TOP10_2022.md](TOP10_2022.md) |
 | MU | Alpha Picks 2026-11-02 (second pick; first pick 2025-10-15) | `docs/seekingalpha/webinars/2026-11-03_alpha_picks_first_pick_MU.txt` | [MU.md](MU.md) |
 
 ## What is missing
 
-Apart from the 2022 Top 10 (partial), we have no rationale text for any 2022–2025 pick (MOD, BXC, POWL, STRL, AGX, CLS,
+Apart from the 2022 Top 10, we have no rationale text for any 2022–2025 pick (MOD, BXC, POWL, STRL, AGX, CLS,
 APP, SMCI, ...). The 2026-11-16 screenshots held only the portfolio tables, and SA
 returns 403 to automated fetches. To add one: paste the SA pick article or webinar
 transcript into a session. The session saves the text to Storage and writes a note here.
