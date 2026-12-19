@@ -1,0 +1,142 @@
+{
+ "asof": "2026-12-18",
+ "listings": 29925,
+ "with_prices": 28255,
+ "unique_products": 22788,
+ "rankings": {
+  "unlev_10y": {
+   "n": 3641,
+   "median_ann_log_usd": 0.04510521611875147,
+   "share_beating_spy": 0.04861301840153804,
+   "share_beating_local": 0.25240318593792915
+  },
+  "lev_10y": {
+   "n": 425
+  },
+  "unlev_15y": {
+   "n": 1795,
+   "median_ann_log_usd": 0.04687161382361626,
+   "share_beating_spy": 0.06128133704735376,
+   "share_beating_local": 0.22506963788300835
+  },
+  "lev_15y": {
+   "n": 240
+  },
+  "unlev_20y": {
+   "n": 539,
+   "median_ann_log_usd": 0.06444305333397538,
+   "share_beating_spy": 0.1391465677179963,
+   "share_beating_local": 0.24304267161410018
+  },
+  "lev_20y": {
+   "n": 16
+  },
+  "window_2006": {
+   "n": 345,
+   "median_usd": 0.0664116422594436,
+   "spy_usd": 0.10241636720976507,
+   "share_beating_spy": 0.09855072463768116
+  },
+  "window_2011": {
+   "n": 1427,
+   "median_usd": 0.05573100452333101,
+   "spy_usd": 0.1274357919225391,
+   "share_beating_spy": 0.03854239663629993
+  },
+  "window_2016": {
+   "n": 2808,
+   "median_usd": 0.07722843844505582,
+   "spy_usd": 0.13212836913952986,
+   "share_beating_spy": 0.06481481481481481
+  }
+ },
+ "survivorship": {
+  "median_ann_log_usd_alive": 0.03599691576168935,
+  "median_ann_log_usd_dead": 0.013089578710925236,
+  "n_alive": 12588,
+  "n_dead": 3120,
+  "median_years_dead": 4.643394934976044,
+  "top50_10y_dead": 6,
+  "median_10y_all": 0.04510521611875147,
+  "median_10y_survivors_only": 0.04726097012851345,
+  "share_dead_10y": 0.12276847020049438,
+  "top50_15y_dead": 1,
+  "median_15y_all": 0.04687161382361626,
+  "median_15y_survivors_only": 0.048823025099477474,
+  "share_dead_15y": 0.055710306406685235,
+  "top50_20y_dead": 0,
+  "median_20y_all": 0.06444305333397538,
+  "median_20y_survivors_only": 0.06498866062068892,
+  "share_dead_20y": 0.03339517625231911
+ },
+ "category_mix": {
+  "u10_top50": {
+   "tech/Nasdaq/innovation": 22,
+   "broad equity/other": 11,
+   "factor/size/style": 8,
+   "single country/EM": 4,
+   "other sector/thematic": 3,
+   "crypto": 1,
+   "bond": 1
+  },
+  "u10_all": {
+   "broad equity/other": 1552,
+   "bond": 567,
+   "factor/size/style": 540,
+   "single country/EM": 307,
+   "other sector/thematic": 263,
+   "commodity/gold/miners": 226,
+   "tech/Nasdaq/innovation": 124,
+   "healthcare/biotech": 59,
+   "crypto": 3
+  },
+  "u15_top50": {
+   "broad equity/other": 21,
+   "tech/Nasdaq/innovation": 19,
+   "factor/size/style": 6,
+   "other sector/thematic": 3,
+   "healthcare/biotech": 1
+  },
+  "u15_all": {
+   "broad equity/other": 742,
+   "factor/size/style": 263,
+   "bond": 253,
+   "other sector/thematic": 163,
+   "single country/EM": 138,
+   "commodity/gold/miners": 134,
+   "tech/Nasdaq/innovation": 66,
+   "healthcare/biotech": 34,
+   "crypto": 2
+  },
+  "u20_top50": {
+   "tech/Nasdaq/innovation": 17,
+   "broad equity/other": 11,
+   "factor/size/style": 10,
+   "healthcare/biotech": 7,
+   "other sector/thematic": 5
+  },
+  "u20_all": {
+   "broad equity/other": 195,
+   "factor/size/style": 119,
+   "other sector/thematic": 75,
+   "bond": 39,
+   "commodity/gold/miners": 32,
+   "single country/EM": 31,
+   "tech/Nasdaq/innovation": 27,
+   "healthcare/biotech": 19,
+   "crypto": 2
+  }
+ },
+ "cleaning": {
+  "spike_revert": 38966,
+  "large_move_kept": 3931,
+  "truncated_after_gap": 2646,
+  "split_unadjusted": 734,
+  "truncated_at_break": 609,
+  "first_print_dropped": 138,
+  "truncated_before_inception": 71,
+  "unit_change_x100": 57
+ },
+ "stale_flagged": 3385,
+ "fundamentals_fetched": 645
+}
