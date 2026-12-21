@@ -1,17 +1,17 @@
 # Santiago(SN):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange SN`,运行日期 2026-12-15,代码版本 `388131c`。价格 1993-09-27 至 2026-12-14;实时评级日 2026-12-14。基准 It Now IPSA ETF (CFMITNIPSA.SN)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange SN`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1993-09-27 至 2026-12-18;实时评级日 2026-12-18。基准 It Now IPSA ETF (CFMITNIPSA.SN)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
 - 微盘 $50m-$300m:Strong Buy 7.8%、前 20 名 7.8%、AP 仿制 4.8%、Strong Sell 3.2%;同组等权 7.8%,基准 4.8%。Strong Buy 相对同组 +0.0%/年,Strong Sell 相对同组 -4.6%/年。
-- 小盘 $300m-$2bn:Strong Buy 1.9%、前 20 名 2.1%、AP 仿制 1.7%、Strong Sell 5.3%;同组等权 2.1%,基准 4.8%。Strong Buy 相对同组 -0.2%/年,Strong Sell 相对同组 +3.1%/年。
-- 中盘 $2bn-$10bn:Strong Buy 5.4%、前 20 名 2.2%、AP 仿制 7.0%、Strong Sell 0.9%;同组等权 2.2%,基准 4.8%。Strong Buy 相对同组 +3.2%/年,Strong Sell 相对同组 -1.3%/年。
-- 大盘 >$10bn:Strong Buy 4.3%、前 20 名 2.1%、AP 仿制 5.6%、Strong Sell 1.4%;同组等权 2.1%,基准 4.8%。Strong Buy 相对同组 +2.2%/年,Strong Sell 相对同组 -0.7%/年。
-- 全部 (>= $50m):Strong Buy 8.4%、前 20 名 6.0%、AP 仿制 2.9%、Strong Sell -2.3%;同组等权 5.7%,基准 4.8%。Strong Buy 相对同组 +2.7%/年,Strong Sell 相对同组 -8.0%/年。
+- 小盘 $300m-$2bn:Strong Buy 2.6%、前 20 名 2.1%、AP 仿制 0.6%、Strong Sell 5.3%;同组等权 2.1%,基准 4.8%。Strong Buy 相对同组 +0.4%/年,Strong Sell 相对同组 +3.1%/年。
+- 中盘 $2bn-$10bn:Strong Buy 5.6%、前 20 名 2.2%、AP 仿制 7.2%、Strong Sell 1.0%;同组等权 2.2%,基准 4.8%。Strong Buy 相对同组 +3.4%/年,Strong Sell 相对同组 -1.2%/年。
+- 大盘 >$10bn:Strong Buy 4.0%、前 20 名 2.1%、AP 仿制 6.5%、Strong Sell 1.4%;同组等权 2.1%,基准 4.8%。Strong Buy 相对同组 +1.9%/年,Strong Sell 相对同组 -0.7%/年。
+- 全部 (>= $50m):Strong Buy 8.9%、前 20 名 6.0%、AP 仿制 2.5%、Strong Sell -2.2%;同组等权 5.7%,基准 4.8%。Strong Buy 相对同组 +3.2%/年,Strong Sell 相对同组 -7.9%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 2.3%,相对基准 -2.5%,平均 1 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 5.3%,相对基准 +0.5%,平均 1 只。
-- 巴菲特 放宽大盘版,单只上限 5%:年化 3.6%,相对基准 -1.2%,平均 1 只。
+- 巴菲特 放宽大盘版,单只上限 5%:年化 3.8%,相对基准 -1.0%,平均 1 只。
 - 因子回归(Ken French Emerging 5 factors + momentum (monthly, USD; no daily set for Emerging)):35 个策略中 |t| > 2 的有 0 个,|t| > 3 的 0 个。
 
 以上为自动汇总的数字,不是投资建议;读结论前请看第 7 节的数据局限。
@@ -27,12 +27,12 @@ Storage 中 258 个代码(EODHD 普通股,含退市),通过股票池规则 163 �
 | universe | not a primary listing (foreign issuer / secondary line) | 25 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 3 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 1 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 154 | 13303 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 154 | 13306 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 7 | 451 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 0 | 0 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 1 | 65 |
 | panel | market cap > $1.5tn (no listing here is that large) | 0 | 0 |
-| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 34 | 959 |
+| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 34 | 956 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 109 | 3289 |
@@ -64,39 +64,39 @@ Storage 中 258 个代码(EODHD 普通股,含退市),通过股票池规则 163 �
 | 微盘 $50m-$300m | Strong Sell | 0 | 3.4% | 3.2% | -1.6% | -4.6% | -5.2% | -1.02 | 1.01 | -54% | 0.1 |
 | 微盘 $50m-$300m | 同组等权 | 0 | 9.3% | 7.8% | +3.0% | +0.0% | +3.3% | 0.40 | 1.25 | -66% | 0.8 |
 | 微盘 $50m-$300m | 同组市值加权 | 0 | 9.3% | 7.8% | +3.0% | +0.0% | +3.3% | 0.40 | 1.25 | -66% | 0.8 |
-| 小盘 $300m-$2bn | Strong Buy 等权 | 2 | 5.0% | 1.9% | -2.9% | -0.2% | -6.3% | -0.88 | 0.96 | -51% | 3.1 |
+| 小盘 $300m-$2bn | Strong Buy 等权 | 2 | 5.7% | 2.6% | -2.2% | +0.4% | -5.2% | -0.75 | 0.94 | -46% | 3.1 |
 | 小盘 $300m-$2bn | 前 20 名 | 2 | 4.5% | 2.1% | -2.6% | +0.0% | -5.4% | -0.82 | 0.98 | -40% | 2.3 |
-| 小盘 $300m-$2bn | AP 仿制 (12 个月) | 0 | 2.1% | 1.7% | -3.0% | -0.4% | -11.2% | -1.59 | 1.05 | -45% | 0.3 |
-| 小盘 $300m-$2bn | AP 仿制 (不限期) | 1 | 3.3% | 3.0% | -1.8% | +0.8% | -1.2% | -0.13 | 1.11 | -68% | 0.3 |
+| 小盘 $300m-$2bn | AP 仿制 (12 个月) | 0 | 0.9% | 0.6% | -4.2% | -1.5% | -12.1% | -1.73 | 1.07 | -54% | 0.3 |
+| 小盘 $300m-$2bn | AP 仿制 (不限期) | 1 | 2.7% | 2.4% | -2.4% | +0.3% | -2.0% | -0.21 | 1.11 | -71% | 0.2 |
 | 小盘 $300m-$2bn | Strong Sell | 0 | 5.7% | 5.3% | +0.5% | +3.1% | +2.6% | 0.34 | 0.99 | -44% | 0.4 |
 | 小盘 $300m-$2bn | 同组等权 | 2 | 4.5% | 2.1% | -2.6% | +0.0% | -5.4% | -0.82 | 0.98 | -40% | 2.3 |
 | 小盘 $300m-$2bn | 同组市值加权 | 2 | 5.4% | 3.1% | -1.7% | +0.9% | -5.1% | -0.78 | 0.98 | -38% | 2.4 |
-| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | 7.0% | 5.4% | +0.6% | +3.2% | -2.0% | -0.27 | 1.00 | -44% | 2.8 |
+| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | 7.2% | 5.6% | +0.8% | +3.4% | -2.2% | -0.30 | 1.00 | -44% | 3.0 |
 | 中盘 $2bn-$10bn | 前 20 名 | 7 | 2.8% | 2.2% | -2.6% | +0.0% | -6.0% | -1.03 | 0.94 | -52% | 1.2 |
-| 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 1 | 7.3% | 7.0% | +2.2% | +4.8% | -0.3% | -0.05 | 1.20 | -43% | 0.6 |
-| 中盘 $2bn-$10bn | AP 仿制 (不限期) | 1 | 2.3% | 1.9% | -2.8% | -0.2% | -0.3% | -0.04 | 1.04 | -55% | 0.6 |
-| 中盘 $2bn-$10bn | Strong Sell | 0 | 1.3% | 0.9% | -3.9% | -1.3% | -5.4% | -0.85 | 1.14 | -63% | 0.9 |
+| 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 0 | 7.5% | 7.2% | +2.4% | +5.0% | -0.3% | -0.05 | 1.19 | -41% | 0.5 |
+| 中盘 $2bn-$10bn | AP 仿制 (不限期) | 1 | 3.1% | 2.8% | -2.0% | +0.6% | +0.5% | 0.07 | 1.00 | -49% | 0.6 |
+| 中盘 $2bn-$10bn | Strong Sell | 0 | 1.4% | 1.0% | -3.8% | -1.2% | -5.4% | -0.85 | 1.14 | -63% | 0.9 |
 | 中盘 $2bn-$10bn | 同组等权 | 7 | 2.8% | 2.2% | -2.6% | +0.0% | -6.0% | -1.03 | 0.94 | -52% | 1.2 |
 | 中盘 $2bn-$10bn | 同组市值加权 | 7 | 3.4% | 2.8% | -2.0% | +0.6% | -4.8% | -0.84 | 0.96 | -49% | 1.2 |
-| 大盘 >$10bn | Strong Buy 等权 | 2 | 5.1% | 4.3% | -0.5% | +2.2% | +0.1% | 0.02 | 1.08 | -51% | 2.5 |
+| 大盘 >$10bn | Strong Buy 等权 | 2 | 4.8% | 4.0% | -0.8% | +1.9% | -0.1% | -0.02 | 1.08 | -53% | 2.6 |
 | 大盘 >$10bn | 前 20 名 | 3 | 2.7% | 2.1% | -2.7% | +0.0% | -2.2% | -0.38 | 1.10 | -58% | 1.6 |
-| 大盘 >$10bn | AP 仿制 (12 个月) | 0 | 5.8% | 5.6% | +0.8% | +3.5% | -1.4% | -0.25 | 1.00 | -55% | 0.5 |
-| 大盘 >$10bn | AP 仿制 (不限期) | 1 | 0.3% | 0.2% | -4.6% | -1.9% | -2.2% | -0.35 | 1.17 | -60% | 0.5 |
+| 大盘 >$10bn | AP 仿制 (12 个月) | 0 | 6.6% | 6.5% | +1.7% | +4.4% | -0.5% | -0.10 | 1.13 | -43% | 0.4 |
+| 大盘 >$10bn | AP 仿制 (不限期) | 1 | -1.3% | -1.5% | -6.2% | -3.5% | -3.4% | -0.55 | 1.16 | -66% | 0.5 |
 | 大盘 >$10bn | Strong Sell | 0 | 1.5% | 1.4% | -3.4% | -0.7% | -8.1% | -1.62 | 0.99 | -52% | 0.3 |
 | 大盘 >$10bn | 同组等权 | 3 | 2.7% | 2.1% | -2.7% | +0.0% | -2.2% | -0.38 | 1.10 | -58% | 1.6 |
 | 大盘 >$10bn | 同组市值加权 | 3 | 2.3% | 1.8% | -2.9% | -0.3% | -2.9% | -0.47 | 1.14 | -59% | 1.4 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 3 | 10.7% | 8.4% | +3.6% | +3.0% | +0.6% | 0.08 | 1.14 | -54% | 3.8 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 3 | 11.6% | 9.1% | +4.4% | +3.8% | +1.8% | 0.25 | 1.12 | -49% | 4.0 |
 | AP 池 (>= $500m) | 前 20 名 | 11 | 6.3% | 5.6% | +0.8% | +0.3% | -2.6% | -0.46 | 0.99 | -37% | 1.1 |
-| AP 池 (>= $500m) | AP 仿制 (12 个月) | 1 | 3.6% | 2.9% | -1.9% | -2.4% | -4.9% | -0.73 | 1.09 | -46% | 1.2 |
-| AP 池 (>= $500m) | AP 仿制 (不限期) | 2 | 2.1% | 1.7% | -3.1% | -3.7% | -1.8% | -0.27 | 1.10 | -51% | 0.8 |
-| AP 池 (>= $500m) | Strong Sell | 0 | -0.5% | -1.3% | -6.0% | -6.6% | -3.9% | -0.47 | 1.07 | -66% | 1.3 |
+| AP 池 (>= $500m) | AP 仿制 (12 个月) | 1 | 3.1% | 2.5% | -2.3% | -2.8% | -5.6% | -0.82 | 1.18 | -52% | 1.0 |
+| AP 池 (>= $500m) | AP 仿制 (不限期) | 2 | 1.6% | 1.1% | -3.7% | -4.2% | -2.2% | -0.32 | 1.09 | -55% | 0.8 |
+| AP 池 (>= $500m) | Strong Sell | 0 | -0.4% | -1.2% | -6.0% | -6.5% | -3.8% | -0.46 | 1.07 | -66% | 1.3 |
 | AP 池 (>= $500m) | 同组等权 | 11 | 6.0% | 5.3% | +0.5% | +0.0% | -2.5% | -0.45 | 0.99 | -37% | 1.1 |
 | AP 池 (>= $500m) | 同组市值加权 | 11 | 6.0% | 5.6% | +0.9% | +0.3% | -1.0% | -0.19 | 1.04 | -40% | 0.7 |
-| 全部 (>= $50m) | Strong Buy 等权 | 3 | 10.8% | 8.4% | +3.6% | +2.7% | +0.7% | 0.10 | 1.14 | -54% | 3.9 |
+| 全部 (>= $50m) | Strong Buy 等权 | 4 | 11.4% | 8.9% | +4.1% | +3.2% | +1.5% | 0.20 | 1.13 | -49% | 4.1 |
 | 全部 (>= $50m) | 前 20 名 | 11 | 6.8% | 6.0% | +1.2% | +0.3% | -2.1% | -0.38 | 1.01 | -38% | 1.2 |
-| 全部 (>= $50m) | AP 仿制 (12 个月) | 1 | 3.6% | 2.9% | -1.9% | -2.7% | -4.9% | -0.73 | 1.09 | -46% | 1.2 |
-| 全部 (>= $50m) | AP 仿制 (不限期) | 2 | 2.1% | 1.7% | -3.1% | -4.0% | -1.8% | -0.27 | 1.10 | -51% | 0.8 |
-| 全部 (>= $50m) | Strong Sell | 0 | -1.4% | -2.3% | -7.1% | -8.0% | -5.1% | -0.61 | 1.08 | -71% | 1.4 |
+| 全部 (>= $50m) | AP 仿制 (12 个月) | 1 | 3.1% | 2.5% | -2.3% | -3.2% | -5.6% | -0.82 | 1.18 | -52% | 1.0 |
+| 全部 (>= $50m) | AP 仿制 (不限期) | 2 | 1.6% | 1.1% | -3.7% | -4.6% | -2.2% | -0.32 | 1.09 | -55% | 0.8 |
+| 全部 (>= $50m) | Strong Sell | 0 | -1.3% | -2.2% | -7.0% | -7.9% | -5.0% | -0.61 | 1.08 | -71% | 1.4 |
 | 全部 (>= $50m) | 同组等权 | 12 | 6.5% | 5.7% | +0.9% | +0.0% | -2.1% | -0.37 | 1.01 | -39% | 1.1 |
 | 全部 (>= $50m) | 同组市值加权 | 12 | 5.8% | 5.4% | +0.7% | -0.2% | -1.3% | -0.25 | 1.04 | -42% | 0.8 |
 
@@ -109,30 +109,30 @@ Storage 中 258 个代码(EODHD 普通股,含退市),通过股票池规则 163 �
 | 微盘 $50m-$300m | AP 仿制 (12 个月) | 0 | 5.2% | 5.2% | +0.0% | -5.1% | -2.9% | -0.47 | 1.00 | -43% | 0.0 |
 | 微盘 $50m-$300m | Strong Sell | 0 | 2.8% | 2.6% | -2.6% | -7.7% | -5.3% | -0.80 | 1.01 | -54% | 0.1 |
 | 微盘 $50m-$300m | 同组等权 | 0 | 12.9% | 10.3% | +5.1% | +0.0% | +6.4% | 0.54 | 1.34 | -66% | 1.4 |
-| 小盘 $300m-$2bn | Strong Buy 等权 | 3 | 4.5% | -0.3% | -5.5% | -0.4% | -6.0% | -0.62 | 0.94 | -51% | 4.9 |
+| 小盘 $300m-$2bn | Strong Buy 等权 | 3 | 5.6% | 0.8% | -4.4% | +0.7% | -4.5% | -0.48 | 0.92 | -46% | 4.9 |
 | 小盘 $300m-$2bn | 前 20 名 | 4 | 3.6% | 0.0% | -5.2% | +0.0% | -5.0% | -0.59 | 0.96 | -40% | 3.7 |
-| 小盘 $300m-$2bn | AP 仿制 (12 个月) | 0 | 2.2% | 1.8% | -3.4% | +1.8% | -11.6% | -1.27 | 0.99 | -45% | 0.5 |
+| 小盘 $300m-$2bn | AP 仿制 (12 个月) | 0 | 0.2% | -0.1% | -5.3% | -0.1% | -13.3% | -1.45 | 1.02 | -54% | 0.3 |
 | 小盘 $300m-$2bn | Strong Sell | 0 | 6.7% | 6.0% | +0.8% | +6.0% | +5.5% | 0.52 | 0.99 | -44% | 0.7 |
 | 小盘 $300m-$2bn | 同组等权 | 4 | 3.6% | 0.0% | -5.2% | +0.0% | -5.0% | -0.59 | 0.96 | -40% | 3.7 |
-| 中盘 $2bn-$10bn | Strong Buy 等权 | 6 | 13.8% | 11.1% | +5.9% | +4.8% | +4.2% | 0.41 | 0.96 | -44% | 4.6 |
+| 中盘 $2bn-$10bn | Strong Buy 等权 | 6 | 14.2% | 11.4% | +6.1% | +5.0% | +4.2% | 0.40 | 0.96 | -44% | 4.9 |
 | 中盘 $2bn-$10bn | 前 20 名 | 11 | 7.4% | 6.3% | +1.1% | -0.0% | -3.0% | -0.42 | 0.86 | -34% | 1.8 |
-| 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 1 | 13.2% | 12.7% | +7.5% | +6.3% | +7.1% | 0.70 | 1.27 | -40% | 0.9 |
-| 中盘 $2bn-$10bn | Strong Sell | 0 | -0.5% | -1.3% | -6.5% | -7.6% | -6.1% | -0.68 | 1.20 | -63% | 1.5 |
+| 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 1 | 13.6% | 13.1% | +7.9% | +6.8% | +7.1% | 0.70 | 1.26 | -40% | 0.8 |
+| 中盘 $2bn-$10bn | Strong Sell | 0 | -0.4% | -1.1% | -6.3% | -7.5% | -5.9% | -0.67 | 1.20 | -63% | 1.5 |
 | 中盘 $2bn-$10bn | 同组等权 | 11 | 7.4% | 6.3% | +1.1% | +0.0% | -3.0% | -0.42 | 0.86 | -34% | 1.8 |
-| 大盘 >$10bn | Strong Buy 等权 | 3 | 2.6% | 1.5% | -3.7% | +1.9% | -2.6% | -0.39 | 1.08 | -51% | 3.3 |
+| 大盘 >$10bn | Strong Buy 等权 | 3 | 2.2% | 1.0% | -4.2% | +1.4% | -3.0% | -0.44 | 1.08 | -53% | 3.4 |
 | 大盘 >$10bn | 前 20 名 | 4 | 0.4% | -0.3% | -5.5% | +0.0% | -3.3% | -0.46 | 1.09 | -58% | 2.2 |
-| 大盘 >$10bn | AP 仿制 (12 个月) | 0 | 4.3% | 4.1% | -1.1% | +4.5% | -4.1% | -0.58 | 0.94 | -55% | 0.6 |
+| 大盘 >$10bn | AP 仿制 (12 个月) | 0 | 5.7% | 5.6% | +0.4% | +5.9% | -1.7% | -0.23 | 1.12 | -43% | 0.3 |
 | 大盘 >$10bn | Strong Sell | 0 | -0.2% | -0.4% | -5.6% | -0.1% | -9.9% | -1.49 | 0.99 | -52% | 0.6 |
 | 大盘 >$10bn | 同组等权 | 4 | 0.4% | -0.3% | -5.5% | +0.0% | -3.3% | -0.46 | 1.09 | -58% | 2.2 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 5 | 13.8% | 10.4% | +5.2% | +3.8% | +2.6% | 0.25 | 1.11 | -54% | 4.7 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 5 | 15.2% | 11.8% | +6.6% | +5.2% | +4.4% | 0.44 | 1.09 | -49% | 4.9 |
 | AP 池 (>= $500m) | 前 20 名 | 17 | 8.0% | 7.1% | +1.9% | +0.4% | -1.1% | -0.15 | 0.91 | -37% | 1.3 |
-| AP 池 (>= $500m) | AP 仿制 (12 个月) | 2 | 6.2% | 5.4% | +0.2% | -1.3% | -3.3% | -0.38 | 1.00 | -42% | 1.4 |
-| AP 池 (>= $500m) | Strong Sell | 1 | -3.5% | -4.8% | -10.0% | -11.4% | -5.2% | -0.44 | 1.10 | -66% | 2.2 |
+| AP 池 (>= $500m) | AP 仿制 (12 个月) | 1 | 5.3% | 4.6% | -0.6% | -2.0% | -3.9% | -0.42 | 1.13 | -52% | 1.1 |
+| AP 池 (>= $500m) | Strong Sell | 1 | -3.4% | -4.6% | -9.8% | -11.3% | -5.1% | -0.43 | 1.10 | -66% | 2.2 |
 | AP 池 (>= $500m) | 同组等权 | 17 | 7.5% | 6.6% | +1.4% | +0.0% | -1.1% | -0.16 | 0.92 | -37% | 1.2 |
-| 全部 (>= $50m) | Strong Buy 等权 | 5 | 13.9% | 10.5% | +5.3% | +3.3% | +2.4% | 0.24 | 1.12 | -54% | 4.8 |
+| 全部 (>= $50m) | Strong Buy 等权 | 5 | 14.9% | 11.3% | +6.1% | +4.2% | +3.6% | 0.36 | 1.10 | -49% | 5.1 |
 | 全部 (>= $50m) | 前 20 名 | 17 | 8.8% | 7.7% | +2.5% | +0.6% | -0.6% | -0.08 | 0.94 | -38% | 1.4 |
-| 全部 (>= $50m) | AP 仿制 (12 个月) | 2 | 6.2% | 5.4% | +0.2% | -1.8% | -3.3% | -0.38 | 1.00 | -42% | 1.4 |
-| 全部 (>= $50m) | Strong Sell | 1 | -5.1% | -6.5% | -11.7% | -13.6% | -7.0% | -0.59 | 1.11 | -71% | 2.3 |
+| 全部 (>= $50m) | AP 仿制 (12 个月) | 1 | 5.3% | 4.6% | -0.6% | -2.5% | -3.9% | -0.42 | 1.13 | -52% | 1.1 |
+| 全部 (>= $50m) | Strong Sell | 1 | -4.9% | -6.3% | -11.5% | -13.5% | -6.9% | -0.58 | 1.11 | -71% | 2.3 |
 | 全部 (>= $50m) | 同组等权 | 18 | 8.2% | 7.1% | +1.9% | +0.0% | -0.7% | -0.09 | 0.94 | -39% | 1.3 |
 
 ## 3. 巴菲特模型
@@ -143,79 +143,79 @@ Storage 中 258 个代码(EODHD 普通股,含退市),通过股票池规则 163 �
 
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 1 | 2.3% | 4.8% | -2.5% | -4.1% | -4.9% | -0.99 | 0.98 | -43% | 0.09 |
-| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 1 | 5.3% | 4.8% | +0.5% | -1.7% | -2.5% | -0.52 | 0.99 | -43% | 0.08 |
-| 放宽大盘版,单只上限 5% | 1 | 3.6% | 4.8% | -1.2% | -3.4% | -4.1% | -0.79 | 0.98 | -43% | 0.08 |
-| 放宽大盘版,等权 | 1 | 3.6% | 4.8% | -1.2% | -3.4% | -4.1% | -0.79 | 0.98 | -43% | 0.08 |
-| 最大 N 家中质量≥7,市值加权 | 2 | 4.9% | 4.8% | +0.1% | -2.1% | -2.9% | -0.61 | 0.99 | -43% | 0.07 |
-| 基准:最大 N 家市值加权 | 25 | 3.3% | 4.8% | -1.5% | -3.7% | -3.4% | -0.59 | 1.07 | -53% | 0.25 |
-| 基准:最大 N 家等权 | 25 | 7.0% | 4.8% | +2.2% | +0.0% | -0.3% | -0.05 | 0.99 | -42% | 0.31 |
-| 基准:全部(≥$1 亿)等权 | 38 | 6.4% | 4.8% | +1.6% | +0.0% | -0.4% | -0.07 | 0.98 | -42% | 0.29 |
+| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 1 | 2.3% | 4.8% | -2.5% | -4.2% | -4.9% | -0.99 | 0.98 | -43% | 0.09 |
+| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 1 | 5.3% | 4.8% | +0.5% | -1.9% | -2.6% | -0.54 | 0.99 | -43% | 0.08 |
+| 放宽大盘版,单只上限 5% | 1 | 3.8% | 4.8% | -1.0% | -3.4% | -4.2% | -0.81 | 0.98 | -43% | 0.07 |
+| 放宽大盘版,等权 | 1 | 3.8% | 4.8% | -1.0% | -3.4% | -4.2% | -0.81 | 0.98 | -43% | 0.07 |
+| 最大 N 家中质量≥7,市值加权 | 2 | 4.9% | 4.8% | +0.1% | -2.2% | -3.0% | -0.62 | 0.99 | -43% | 0.06 |
+| 基准:最大 N 家市值加权 | 25 | 3.3% | 4.8% | -1.4% | -3.8% | -3.4% | -0.59 | 1.07 | -53% | 0.25 |
+| 基准:最大 N 家等权 | 25 | 7.1% | 4.8% | +2.3% | +0.0% | -0.1% | -0.02 | 1.00 | -42% | 0.30 |
+| 基准:全部(≥$1 亿)等权 | 38 | 6.5% | 4.8% | +1.7% | +0.0% | -0.4% | -0.06 | 0.98 | -42% | 0.29 |
 
 **2018-latest**
 
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 2 | 1.1% | 5.2% | -4.1% | -7.7% | -5.8% | -0.90 | 0.97 | -43% | 0.15 |
-| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 2 | 6.0% | 5.2% | +0.8% | -3.9% | -1.7% | -0.28 | 0.98 | -43% | 0.13 |
-| 放宽大盘版,单只上限 5% | 2 | 3.3% | 5.2% | -1.9% | -6.7% | -3.9% | -0.57 | 0.97 | -43% | 0.14 |
-| 放宽大盘版,等权 | 2 | 3.3% | 5.2% | -1.9% | -6.7% | -3.9% | -0.57 | 0.97 | -43% | 0.14 |
-| 最大 N 家中质量≥7,市值加权 | 3 | 5.4% | 5.2% | +0.2% | -4.5% | -2.5% | -0.40 | 0.98 | -43% | 0.11 |
-| 基准:最大 N 家市值加权 | 40 | 6.7% | 5.2% | +1.5% | -3.2% | -0.5% | -0.07 | 0.97 | -42% | 0.21 |
-| 基准:最大 N 家等权 | 40 | 9.9% | 5.2% | +4.7% | +0.0% | +1.3% | 0.17 | 0.88 | -42% | 0.35 |
-| 基准:全部(≥$1 亿)等权 | 61 | 8.8% | 5.2% | +3.6% | +0.0% | +0.9% | 0.12 | 0.86 | -42% | 0.33 |
+| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 2 | 1.1% | 5.2% | -4.1% | -7.9% | -5.8% | -0.90 | 0.97 | -43% | 0.15 |
+| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 2 | 6.0% | 5.2% | +0.8% | -4.1% | -1.8% | -0.29 | 0.98 | -43% | 0.13 |
+| 放宽大盘版,单只上限 5% | 2 | 3.5% | 5.2% | -1.7% | -6.6% | -4.0% | -0.59 | 0.97 | -43% | 0.13 |
+| 放宽大盘版,等权 | 2 | 3.5% | 5.2% | -1.7% | -6.6% | -4.0% | -0.59 | 0.97 | -43% | 0.13 |
+| 最大 N 家中质量≥7,市值加权 | 3 | 5.4% | 5.2% | +0.2% | -4.7% | -2.5% | -0.40 | 0.98 | -43% | 0.11 |
+| 基准:最大 N 家市值加权 | 40 | 6.7% | 5.2% | +1.5% | -3.4% | -0.4% | -0.06 | 0.97 | -42% | 0.21 |
+| 基准:最大 N 家等权 | 40 | 10.1% | 5.2% | +4.9% | +0.0% | +1.6% | 0.21 | 0.89 | -42% | 0.34 |
+| 基准:全部(≥$1 亿)等权 | 61 | 9.0% | 5.2% | +3.8% | +0.0% | +1.1% | 0.14 | 0.86 | -42% | 0.32 |
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-14,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | FALABELLA.SN | Falabella | Consumer Cyclical | large | 16,333 | Strong Buy | B- | B+ | B+ | B | A |
-| 2 | ECL.SN | Engie Energia Chile SA | Utilities | mid | 2,316 | Strong Buy | B+ | C+ | B+ | A+ | B |
-| 3 | ENELAM.SN | Enel Américas S.A | Utilities | mid | 7,748 | Buy | A+ | B | B | C | A+ |
-| 4 | CENCOMALLS.SN | Cencosud Shopping SA | Real Estate | mid | 3,634 | Buy | C+ | B+ | A- | C- | A+ |
-| 5 | ENELCHILE.SN | Enel Chile S.A | Utilities | mid | 5,756 | Buy | A- | A- | B | B+ | D |
-| 6 | ANDINA-B.SN | Embotelladora Andina S.A | Consumer Defensive | mid | 4,585 | Buy | D | B+ | A | A- | B |
-| 7 | SQM-B.SN | Sociedad Química y Minera de | Basic Materials | large | 14,263 | Buy | B+ | A+ | A+ | D- | C+ |
-| 8 | ENTEL.SN | Empresa Nacional de Telecomu | Communication Services | small | 1,785 | Hold | B+ | B- | C+ | A+ | F |
-| 9 | COLBUN.SN | Colbun | Utilities | mid | 2,582 | Hold | B- | C- | B- | B | B+ |
-| 10 | COPEC.SN | Empresas Copec S.A. | Industrials | mid | 8,104 | Hold | A | C | C- | C+ | B+ |
-| 11 | QUINENCO.SN | Quinenco | Energy | mid | 7,623 | Hold | C | B | C+ | B+ | C+ |
-| 12 | BSANTANDER.SN | Banco Santander Chile | Financial Services | large | 14,551 | Hold | D | B | B- | B- | A- |
-| 13 | AGUAS-A.SN | Aguas Andinas S.A | Utilities | small | 1,938 | Hold | C+ | B- | B+ | C | B- |
-| 14 | ITAUCL.SN | Banco Itau Chile | Financial Services | mid | 4,909 | Hold | B | C+ | C | B+ | D+ |
-| 15 | PARAUCO.SN | Parq Arauco | Real Estate | mid | 3,661 | Hold | F | C+ | B+ | B- | B |
-| 16 | MALLPLAZA.SN | Plaza S.A | Real Estate | mid | 7,617 | Hold | C+ | C+ | A | C | D- |
-| 17 | BCI.SN | Banco de Credito e Inversion | Financial Services | large | 12,792 | Hold | C | D+ | B | C+ | C |
-| 18 | CCU.SN | Compania Cervecerias Unidas  | Consumer Defensive | small | 1,783 | Hold | C | C | C | C- | C |
-| 19 | CENCOSUD.SN | Cencosud | Consumer Cyclical | mid | 4,562 | Hold | B- | C+ | D+ | F | C+ |
-| 20 | CMPC.SN | Empresas CMPC | Basic Materials | mid | 2,314 | Sell | C | C+ | D- | D+ | C |
+| 1 | ENELAM.SN | Enel Américas S.A | Utilities | mid | 8,305 | Strong Buy | A+ | B | B | C+ | A+ |
+| 2 | FALABELLA.SN | Falabella | Consumer Cyclical | large | 15,807 | Strong Buy | B- | B+ | B+ | B | A |
+| 3 | ECL.SN | Engie Energia Chile SA | Utilities | mid | 2,188 | Buy | B+ | C+ | B+ | A | B |
+| 4 | CENCOMALLS.SN | Cencosud Shopping SA | Real Estate | mid | 3,493 | Buy | C+ | B+ | A- | D+ | A+ |
+| 5 | SQM-B.SN | Sociedad Química y Minera de | Basic Materials | large | 13,644 | Buy | A- | A+ | A+ | F | C+ |
+| 6 | ANDINA-B.SN | Embotelladora Andina S.A | Consumer Defensive | mid | 4,501 | Buy | D+ | B+ | A | B+ | B |
+| 7 | ENELCHILE.SN | Enel Chile S.A | Utilities | mid | 5,713 | Buy | A- | A- | B | B | D |
+| 8 | ENTEL.SN | Empresa Nacional de Telecomu | Communication Services | small | 1,735 | Hold | B+ | B- | C+ | A+ | F |
+| 9 | COPEC.SN | Empresas Copec S.A. | Industrials | mid | 8,062 | Hold | A | C | C- | B- | B+ |
+| 10 | COLBUN.SN | Colbun | Utilities | mid | 2,590 | Hold | C+ | C- | B- | B | B+ |
+| 11 | QUINENCO.SN | Quinenco | Energy | mid | 7,857 | Hold | C | B | C+ | B+ | C+ |
+| 12 | BSANTANDER.SN | Banco Santander Chile | Financial Services | large | 14,415 | Hold | D | B | B- | B- | A- |
+| 13 | AGUAS-A.SN | Aguas Andinas S.A | Utilities | small | 1,955 | Hold | C+ | B- | B+ | C | B- |
+| 14 | ITAUCL.SN | Banco Itau Chile | Financial Services | mid | 5,005 | Hold | B | C+ | C | A- | D+ |
+| 15 | PARAUCO.SN | Parq Arauco | Real Estate | mid | 3,360 | Hold | F | C+ | B+ | C | B |
+| 16 | MALLPLAZA.SN | Plaza S.A | Real Estate | mid | 6,955 | Hold | B- | C+ | A | D+ | D- |
+| 17 | BCI.SN | Banco de Credito e Inversion | Financial Services | large | 12,805 | Hold | C | D+ | B | C+ | C |
+| 18 | CCU.SN | Compania Cervecerias Unidas  | Consumer Defensive | small | 1,746 | Hold | C | C | C | C- | C |
+| 19 | CENCOSUD.SN | Cencosud | Consumer Cyclical | mid | 4,406 | Hold | B- | C+ | D+ | F | C+ |
+| 20 | CMPC.SN | Empresas CMPC | Basic Materials | mid | 2,252 | Sell | C | C+ | D- | D+ | C |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | HABITAT.SN | A.F.P. Habitat | general | 1,224 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 2 | EMBONOR-B.SN | Coca-Cola Embonor S.A | general | 901 | 8.67 | 0.72 | 9.39 |  | 是 |
-| 3 | FORUS.SN | Forus S.A | general | 370 | 8.37 | 1.00 | 9.37 |  | 是 |
-| 4 | FALABELLA.SN | Falabella | general | 16,333 | 8.05 | 0.88 | 8.93 | 是 | 是 |
-| 5 | ANDINA-B.SN | Embotelladora Andina S.A | general | 4,585 | 8.54 | 0.20 | 8.74 | 是 |  |
-| 6 | SOQUICOM.SN | Soquicom | cyclical | 105 | 7.70 | 1.00 | 8.70 |  |  |
-| 7 | SONDA.SN | Sonda S.A | general | 223 | 7.41 | 1.00 | 8.41 |  |  |
-| 8 | CAP.SN | CAP S.A | cyclical | 514 | 7.29 | 1.00 | 8.29 | 是 | 是 |
-| 9 | CENCOSUD.SN | Cencosud | general | 4,562 | 7.10 | 1.00 | 8.10 | 是 | 是 |
-| 10 | ZOFRI.SN | Zona Franca de Iquique S.A | general | 209 | 8.00 | 0.04 | 8.04 |  |  |
-| 11 | IAM.SN | Inversiones Aguas Metropolit | general | 964 | 7.49 | 0.47 | 7.96 | 是 |  |
-| 12 | AGUAS-A.SN | Aguas Andinas S.A | general | 1,938 | 7.52 | 0.16 | 7.68 | 是 |  |
-| 13 | INGEVEC.SN | Ingevec | general | 233 | 6.63 | 1.00 | 7.63 |  |  |
-| 14 | OXIQUIM.SN | Oxiquim S.A | cyclical | 389 | 7.20 | 0.42 | 7.62 |  |  |
-| 15 | PARAUCO.SN | Parq Arauco | general | 3,661 | 6.91 | 0.64 | 7.55 |  |  |
-| 16 | ENELCHILE.SN | Enel Chile S.A | general | 5,756 | 6.45 | 1.00 | 7.45 |  |  |
-| 17 | CCU.SN | Compania Cervecerias Unidas  | general | 1,783 | 7.40 | 0.00 | 7.40 | 是 |  |
-| 18 | BESALCO.SN | Besalco Sa | general | 682 | 6.60 | 0.25 | 6.85 |  |  |
-| 19 | CONCHATORO.SN | Vina Concha To | general | 640 | 6.71 | 0.00 | 6.71 |  |  |
-| 20 | VENTANAS.SN | Puerto Ventana | cyclical | 260 | 6.30 | 0.30 | 6.60 |  |  |
+| 1 | HABITAT.SN | A.F.P. Habitat | general | 1,264 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 2 | EMBONOR-B.SN | Coca-Cola Embonor S.A | general | 895 | 8.67 | 0.74 | 9.41 |  | 是 |
+| 3 | FORUS.SN | Forus S.A | general | 368 | 8.37 | 1.00 | 9.37 |  | 是 |
+| 4 | FALABELLA.SN | Falabella | general | 15,807 | 8.05 | 0.92 | 8.97 | 是 | 是 |
+| 5 | ANDINA-B.SN | Embotelladora Andina S.A | general | 4,501 | 8.54 | 0.22 | 8.76 | 是 |  |
+| 6 | SOQUICOM.SN | Soquicom | cyclical | 106 | 7.70 | 1.00 | 8.70 |  |  |
+| 7 | SONDA.SN | Sonda S.A | general | 213 | 7.41 | 1.00 | 8.41 |  |  |
+| 8 | CAP.SN | CAP S.A | cyclical | 486 | 7.29 | 1.00 | 8.29 | 是 | 是 |
+| 9 | CENCOSUD.SN | Cencosud | general | 4,406 | 7.10 | 1.00 | 8.10 | 是 | 是 |
+| 10 | IAM.SN | Inversiones Aguas Metropolit | general | 886 | 7.49 | 0.52 | 8.01 | 是 | 是 |
+| 11 | ZOFRI.SN | Zona Franca de Iquique S.A | general | 216 | 8.00 | 0.01 | 8.01 |  |  |
+| 12 | AGUAS-A.SN | Aguas Andinas S.A | general | 1,955 | 7.52 | 0.16 | 7.68 | 是 |  |
+| 13 | INGEVEC.SN | Ingevec | general | 237 | 6.63 | 1.00 | 7.63 |  |  |
+| 14 | OXIQUIM.SN | Oxiquim S.A | cyclical | 396 | 7.20 | 0.42 | 7.62 |  |  |
+| 15 | PARAUCO.SN | Parq Arauco | general | 3,360 | 6.91 | 0.69 | 7.60 |  |  |
+| 16 | ENELCHILE.SN | Enel Chile S.A | general | 5,713 | 6.45 | 1.00 | 7.45 |  |  |
+| 17 | CCU.SN | Compania Cervecerias Unidas  | general | 1,746 | 7.40 | 0.00 | 7.40 | 是 |  |
+| 18 | BESALCO.SN | Besalco Sa | general | 692 | 6.60 | 0.25 | 6.85 |  |  |
+| 19 | CONCHATORO.SN | Vina Concha To | general | 648 | 6.71 | 0.00 | 6.71 |  |  |
+| 20 | WATTS.SN | Watts SA | general | 184 | 5.89 | 0.72 | 6.61 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
@@ -224,24 +224,24 @@ Storage 中 258 个代码(EODHD 普通股,含退市),通过股票池规则 163 �
 | 景气度 微盘 $50m-$300m Strong Buy 等权 | SALFACORP.SN RIPLEY.SN SONDA.SN MANQUEHUE.SN ABC.SN | 100% | +3.0% | +0.0% | +0.0% | -3.0% |
 | 景气度 微盘 $50m-$300m 前 20 名 | SALFACORP.SN RIPLEY.SN SONDA.SN MANQUEHUE.SN ABC.SN | 100% | +3.0% | +0.0% | +0.0% | -3.0% |
 | 景气度 微盘 $50m-$300m AP 仿制 (12 个月) |  |  | +0.0% | +0.0% | -3.0% | -3.0% |
-| 景气度 小盘 $300m-$2bn Strong Buy 等权 | ILC.SN VAPORES.SN PARAUCO.SN COLBUN.SN ECL.SN | 274% | -2.9% | -7.5% | -0.2% | -4.9% |
+| 景气度 小盘 $300m-$2bn Strong Buy 等权 | ILC.SN VAPORES.SN PARAUCO.SN ECL.SN COLBUN.SN | 197% | -2.2% | -7.3% | +0.4% | -4.7% |
 | 景气度 小盘 $300m-$2bn 前 20 名 | VAPORES.SN ILC.SN COLBUN.SN ANDINA-B.SN PARAUCO.SN | 770% | -2.6% | -6.2% | +0.0% | -3.5% |
-| 景气度 小盘 $300m-$2bn AP 仿制 (12 个月) | ECL.SN AESANDES.SN ILC.SN CAP.SN ENTEL.SN |  | -3.0% | +0.0% | -0.4% | +2.6% |
-| 景气度 中盘 $2bn-$10bn Strong Buy 等权 | ENELCHILE.SN ENELAM.SN MALLPLAZA.SN BCI.SN CCU.SN | 218% | +0.6% | -5.5% | +3.2% | -2.9% |
+| 景气度 小盘 $300m-$2bn AP 仿制 (12 个月) | ECL.SN ILC.SN CAP.SN ENTEL.SN |  | -4.2% | +0.0% | -1.5% | +2.6% |
+| 景气度 中盘 $2bn-$10bn Strong Buy 等权 | ENELCHILE.SN ENELAM.SN MALLPLAZA.SN BCI.SN CCU.SN | 202% | +0.8% | -5.2% | +3.4% | -2.6% |
 | 景气度 中盘 $2bn-$10bn 前 20 名 | SQM-B.SN PARAUCO.SN ITAUCL.SN ENELAM.SN QUINENCO.SN |  | -2.6% | -4.5% | +0.0% | -1.9% |
-| 景气度 中盘 $2bn-$10bn AP 仿制 (12 个月) | ENELAM.SN MALLPLAZA.SN ENELCHILE.SN BCI.SN CAP.SN | 140% | +2.2% | -2.7% | +4.8% | -0.1% |
-| 景气度 大盘 >$10bn Strong Buy 等权 | COPEC.SN FALABELLA.SN CHILE.SN BCI.SN BSANTANDER.SN | 181% | -0.5% | -4.7% | +2.2% | -2.0% |
+| 景气度 中盘 $2bn-$10bn AP 仿制 (12 个月) | ENELAM.SN MALLPLAZA.SN ENELCHILE.SN BCI.SN CAP.SN | 133% | +2.4% | -2.5% | +5.0% | +0.1% |
+| 景气度 大盘 >$10bn Strong Buy 等权 | COPEC.SN FALABELLA.SN CHILE.SN BCI.SN BSANTANDER.SN | 251% | -0.8% | -5.3% | +1.9% | -2.6% |
 | 景气度 大盘 >$10bn 前 20 名 | COPEC.SN CHILE.SN BSANTANDER.SN BCI.SN MALLPLAZA.SN |  | -2.7% | -5.4% | +0.0% | -2.8% |
-| 景气度 大盘 >$10bn AP 仿制 (12 个月) | COPEC.SN FALABELLA.SN ENELAM.SN CENCOSUD.SN SQM-B.SN | 100% | +0.8% | +0.0% | +3.5% | +2.7% |
-| 景气度 AP 池 (>= $500m) Strong Buy 等权 | ENELAM.SN ENELCHILE.SN MALLPLAZA.SN COPEC.SN FALABELLA.SN | 104% | +3.6% | -6.5% | +3.0% | -7.0% |
+| 景气度 大盘 >$10bn AP 仿制 (12 个月) | COPEC.SN ENELAM.SN FALABELLA.SN CENCOSUD.SN SQM-B.SN | 100% | +1.7% | +0.0% | +4.4% | +2.7% |
+| 景气度 AP 池 (>= $500m) Strong Buy 等权 | ENELAM.SN ENELCHILE.SN COPEC.SN MALLPLAZA.SN CCU.SN | 93% | +4.4% | -3.9% | +3.8% | -4.4% |
 | 景气度 AP 池 (>= $500m) 前 20 名 | COPEC.SN ILC.SN VAPORES.SN ANDINA-B.SN SQM-B.SN | 132% | +0.8% | -4.1% | +0.3% | -4.6% |
-| 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | ENELAM.SN COPEC.SN MALLPLAZA.SN CAP.SN FALABELLA.SN | 1054% | -1.9% | -7.1% | -2.4% | -7.6% |
-| 景气度 全部 (>= $50m) Strong Buy 等权 | ENELAM.SN ENELCHILE.SN MALLPLAZA.SN COPEC.SN CCU.SN | 100% | +3.6% | -4.6% | +2.7% | -5.5% |
+| 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | ENELAM.SN COPEC.SN MALLPLAZA.SN CAP.SN CCU.SN | 1116% | -2.3% | -7.2% | -2.8% | -7.7% |
+| 景气度 全部 (>= $50m) Strong Buy 等权 | ENELAM.SN ENELCHILE.SN COPEC.SN MALLPLAZA.SN CCU.SN | 93% | +4.1% | -3.9% | +3.2% | -4.8% |
 | 景气度 全部 (>= $50m) 前 20 名 | COPEC.SN VAPORES.SN ILC.SN CHILE.SN ANDINA-B.SN | 102% | +1.2% | -3.7% | +0.3% | -4.6% |
-| 景气度 全部 (>= $50m) AP 仿制 (12 个月) | ENELAM.SN COPEC.SN MALLPLAZA.SN CAP.SN FALABELLA.SN | 1054% | -1.9% | -7.1% | -2.7% | -7.9% |
-| 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | FALABELLA.SN ANDINA-B.SN IAM.SN AGUAS-A.SN CCU.SN |  | -2.5% | -9.1% | -4.1% | -10.6% |
-| 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | FALABELLA.SN CUPRUM.SN HABITAT.SN EMBONOR-B.SN FORUS.SN | 455% | +0.5% | -8.7% | -1.7% | -11.0% |
-| 巴菲特 放宽大盘版,单只上限 5% | FALABELLA.SN CUPRUM.SN HABITAT.SN EMBONOR-B.SN ANDINA-B.SN |  | -1.2% | -8.1% | -3.4% | -10.4% |
+| 景气度 全部 (>= $50m) AP 仿制 (12 个月) | ENELAM.SN COPEC.SN MALLPLAZA.SN CAP.SN CCU.SN | 1116% | -2.3% | -7.2% | -3.2% | -8.0% |
+| 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | FALABELLA.SN ANDINA-B.SN IAM.SN AGUAS-A.SN CCU.SN |  | -2.5% | -9.1% | -4.2% | -10.8% |
+| 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | FALABELLA.SN CUPRUM.SN HABITAT.SN EMBONOR-B.SN FORUS.SN | 463% | +0.5% | -8.7% | -1.9% | -11.1% |
+| 巴菲特 放宽大盘版,单只上限 5% | FALABELLA.SN CUPRUM.SN HABITAT.SN EMBONOR-B.SN ANDINA-B.SN |  | -1.0% | -5.3% | -3.4% | -7.7% |
 
 ## 6. 多重检验
 

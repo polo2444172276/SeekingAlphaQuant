@@ -3,16 +3,16 @@ universe,kept,954,,,
 universe,no yearly income statement,115,,,
 universe,preferred / warrant / right / depositary receipt / note,45,,,
 universe,fund / investment trust / VCT / ETF / SPAC,6,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",915,166030.0,82383.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",916,166161.0,82416.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",80,7302.0,5250.0,005250.KO 267250.KO 010145.KO 007700.KO 329180.KO 006125.KO 004835.KO 011785.KO 456040.KO 027410.KO
-panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",5,964.0,457.0,001795.KO 007110.KO 074610.KO 002420.KO 006490.KO
-panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,43,5603.0,1344.0,035420.KO 016385.KO 001440.KO 042660.KO 012170.KO 101140.KO 081660.KO 009410.KO 001390.KO 104700.KO
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",4,568.0,276.0,001795.KO 950210.KO 074610.KO 002420.KO
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,44,5869.0,1457.0,035420.KO 016385.KO 006490.KO 001440.KO 042660.KO 012170.KO 101140.KO 081660.KO 009410.KO 001390.KO
 panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
-panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),59,1355.0,1355.0,000640.KO 012170.KO 023530.KO 000120.KO 003060.KO 003220.KO 002070.KO 051910.KO 007460.KO 058430.KO
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),59,1354.0,1354.0,000640.KO 012170.KO 023530.KO 000120.KO 003060.KO 003220.KO 002070.KO 051910.KO 007460.KO 058430.KO
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
 panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
-panel,no market cap (no share count),737,71363.0,0.0,
+panel,no market cap (no share count),738,71422.0,0.0,
 panel,close < $0.05,14,570.0,115.0,093230.KO 091090.KO
 panel,market cap not within 1%-100x total assets or > $10tn,83,399.0,243.0,006740.KO 003560.KO 241560.KO 032830.KO 000880.KO 088350.KO 145995.KO 018470.KO 900140.KO 432320.KO
-panel,R6 market cap inconsistent with price history and volume,135,1138.0,678.0,034730.KO 035420.KO 010120.KO 271560.KO 001040.KO 023530.KO 088350.KO 006260.KO 096760.KO 002380.KO
+panel,R6 market cap inconsistent with price history and volume,134,1133.0,673.0,034730.KO 035420.KO 010120.KO 271560.KO 001040.KO 023530.KO 088350.KO 006260.KO 096760.KO 002380.KO
 panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

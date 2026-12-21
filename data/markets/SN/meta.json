@@ -1,12 +1,12 @@
 {
  "exchange": "SN",
  "market": "Santiago",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "fb7982dcd7026c5e",
+ "data_fingerprint": "6f288f37ff144104",
  "storage_parts": {
-  "eod": 3,
+  "eod": 5,
   "fund": 3
  },
  "symbols_in_storage": 258,
@@ -14,18 +14,18 @@
  "symbols_priced_in_universe": 163,
  "symbols_with_prices_ending_early": 69,
  "price_date_first": "1993-09-27",
- "price_date_last": "2026-12-14",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-14"
  ],
  "panel_rows": 14778,
- "clean_panel_rows": 7544,
- "rated_rows": 7079,
+ "clean_panel_rows": 7547,
+ "rated_rows": 7082,
  "rating_months": 235,
  "first_rating_month": "2007-04",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-14",
+ "live_rating_date": "2026-12-18",
  "live_rated": 58,
  "rated_per_month_2012": 38.9,
  "buffett_rows": 297,
@@ -48,7 +48,7 @@
   "interim": 60,
   "annual": 90
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 2,
  "coverage_2012": {
   "micro": {
    "stock_months": 35,
@@ -96,7 +96,7 @@
    "revisions": 0.876,
    "r_sue": 0.788,
    "r_beats": 0.857,
-   "r_ear": 0.998
+   "r_ear": 0.996
   },
   "all": {
    "stock_months": 2112,
@@ -112,5 +112,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 29
+ "runtime_s": 16
 }

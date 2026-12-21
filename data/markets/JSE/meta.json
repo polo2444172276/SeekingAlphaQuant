@@ -1,35 +1,35 @@
 {
  "exchange": "JSE",
  "market": "Johannesburg",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "6d1ede1039d726e4",
+ "data_fingerprint": "3bf9468a333edd73",
  "storage_parts": {
-  "eod": 2,
-  "fund": 4
+  "eod": 5,
+  "fund": 5
  },
- "symbols_in_storage": 480,
+ "symbols_in_storage": 481,
  "symbols_in_universe": 308,
  "symbols_priced_in_universe": 308,
- "symbols_with_prices_ending_early": 130,
+ "symbols_with_prices_ending_early": 131,
  "price_date_first": "1988-04-07",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-14",
-  "2026-12-14"
+  "2026-12-19"
  ],
  "panel_rows": 52009,
- "clean_panel_rows": 38900,
- "rated_rows": 32760,
+ "clean_panel_rows": 38697,
+ "rated_rows": 32580,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
- "live_rated": 124,
- "rated_per_month_2012": 138.7,
+ "live_rating_date": "2026-12-18",
+ "live_rated": 123,
+ "rated_per_month_2012": 137.7,
  "buffett_rows": 2533,
- "buffett_scored_ok_live": 141,
+ "buffett_scored_ok_live": 140,
  "buffett_rebalance_month": 10,
  "buffett_large_n": 100,
  "benchmark": "STX40.JSE",
@@ -56,7 +56,7 @@
   "interim": 90,
   "annual": 120
  },
- "eodhd_credits_this_run": 3,
+ "eodhd_credits_this_run": 4,
  "coverage_2012": {
   "micro": {
    "stock_months": 757,
@@ -71,8 +71,8 @@
    "r_ear": 0.038
   },
   "small": {
-   "stock_months": 3585,
-   "avg_names": 19.9,
+   "stock_months": 3572,
+   "avg_names": 19.8,
    "valuation": 0.843,
    "growth": 0.969,
    "profitability": 0.948,
@@ -107,9 +107,9 @@
    "r_ear": 0.069
   },
   "all": {
-   "stock_months": 11325,
-   "avg_names": 62.9,
-   "valuation": 0.834,
+   "stock_months": 11312,
+   "avg_names": 62.8,
+   "valuation": 0.833,
    "growth": 0.972,
    "profitability": 0.958,
    "momentum": 0.991,
@@ -120,5 +120,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 52
+ "runtime_s": 33
 }

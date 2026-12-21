@@ -1,14 +1,14 @@
 # Buenos Aires(BA):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange BA`,运行日期 2026-12-18,代码版本 `1ff2a56`。价格 1994-08-01 至 2026-12-17;实时评级日 2026-12-17。基准 S&P Merval (MERV.INDX, price index) then ARGT.US at the CCL rate(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange BA`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1994-08-01 至 2026-12-18;实时评级日 2026-12-18。基准 S&P Merval (MERV.INDX, price index) then ARGT.US at the CCL rate(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
 - 微盘 $50m-$300m:Strong Buy 55.3%、前 20 名 55.3%、AP 仿制 65.2%、Strong Sell 58.4%;同组等权 55.3%,基准 58.4%。Strong Buy 相对同组 -0.0%/年,Strong Sell 相对同组 +3.0%/年。
-- 小盘 $300m-$2bn:Strong Buy 48.5%、前 20 名 45.3%、AP 仿制 49.8%、Strong Sell 58.2%;同组等权 45.3%,基准 58.4%。Strong Buy 相对同组 +3.2%/年,Strong Sell 相对同组 +12.9%/年。
+- 小盘 $300m-$2bn:Strong Buy 48.5%、前 20 名 45.3%、AP 仿制 49.8%、Strong Sell 56.0%;同组等权 45.3%,基准 58.4%。Strong Buy 相对同组 +3.2%/年,Strong Sell 相对同组 +10.7%/年。
 - 中盘 $2bn-$10bn:Strong Buy 54.7%、前 20 名 49.2%、AP 仿制 53.5%、Strong Sell 57.9%;同组等权 49.2%,基准 58.4%。Strong Buy 相对同组 +5.5%/年,Strong Sell 相对同组 +8.7%/年。
 - 大盘 >$10bn:Strong Buy 56.0%、前 20 名 56.0%、AP 仿制 58.4%、Strong Sell 58.4%;同组等权 56.0%,基准 58.4%。Strong Buy 相对同组 +0.0%/年,Strong Sell 相对同组 +2.4%/年。
-- 全部 (>= $50m):Strong Buy 49.9%、前 20 名 44.7%、AP 仿制 59.7%、Strong Sell 57.7%;同组等权 44.7%,基准 58.4%。Strong Buy 相对同组 +5.3%/年,Strong Sell 相对同组 +13.0%/年。
+- 全部 (>= $50m):Strong Buy 49.9%、前 20 名 44.7%、AP 仿制 59.7%、Strong Sell 55.5%;同组等权 44.7%,基准 58.4%。Strong Buy 相对同组 +5.3%/年,Strong Sell 相对同组 +10.9%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 58.4%,相对基准 +0.0%,平均 0 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 58.2%,相对基准 -0.1%,平均 0 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 58.5%,相对基准 +0.1%,平均 0 只。
@@ -25,18 +25,18 @@ Storage 中 224 个代码(EODHD 普通股,含退市),通过股票池规则 112 �
 | universe | kept | 112 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 64 |  |
 | universe | no yearly income statement | 48 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 100 | 11492 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 100 | 11495 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 3 | 292 |
-| panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 7 | 760 |
+| panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 7 | 729 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 3 | 490 |
 | panel | market cap > $1.5tn (no listing here is that large) | 0 | 0 |
-| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 21 | 640 |
+| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 21 | 668 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
-| panel | no market cap (no share count) | 79 | 3611 |
+| panel | no market cap (no share count) | 80 | 3623 |
 | panel | close < $0.05 | 25 | 957 |
-| panel | market cap not within 1%-100x total assets or > $10tn | 12 | 201 |
-| panel | R6 market cap inconsistent with price history and volume | 49 | 455 |
+| panel | market cap not within 1%-100x total assets or > $10tn | 12 | 202 |
+| panel | R6 market cap inconsistent with price history and volume | 49 | 454 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
@@ -45,9 +45,9 @@ Storage 中 224 个代码(EODHD 普通股,含退市),通过股票池规则 112 �
 |---|---|---|---|---|---|---|---|---|---|
 | 微盘 $50m-$300m | 1.3 | 100% | 96% | 100% | 100% | 29% | 29% | 28% | 51% |
 | 小盘 $300m-$2bn | 1.8 | 100% | 94% | 94% | 100% | 61% | 61% | 59% | 63% |
-| 中盘 $2bn-$10bn | 3.6 | 99% | 99% | 91% | 99% | 77% | 77% | 73% | 76% |
+| 中盘 $2bn-$10bn | 3.6 | 99% | 99% | 91% | 99% | 77% | 76% | 72% | 75% |
 | 大盘 >$10bn | 1.0 | 100% | 100% | 100% | 100% | 100% | 100% | 67% | 100% |
-| 全部 (>= $50m) | 4.1 | 99% | 97% | 93% | 100% | 67% | 66% | 63% | 69% |
+| 全部 (>= $50m) | 4.1 | 99% | 97% | 93% | 100% | 66% | 66% | 63% | 69% |
 
 ## 2. 景气度模型(SA Quant 式五因子评级):2012 年至今,扣成本
 
@@ -66,7 +66,7 @@ Storage 中 224 个代码(EODHD 普通股,含退市),通过股票池规则 112 �
 | 小盘 $300m-$2bn | 前 20 名 | 1 | 47.4% | 45.3% | -13.1% | +0.0% |  |  | 1.19 | -60% | 1.4 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 0 | 50.0% | 49.8% | -8.5% | +4.5% |  |  | 1.02 | -70% | 0.1 |
 | 小盘 $300m-$2bn | AP 仿制 (不限期) | 0 | 50.0% | 49.8% | -8.5% | +4.5% |  |  | 1.02 | -70% | 0.1 |
-| 小盘 $300m-$2bn | Strong Sell | 0 | 58.3% | 58.2% | -0.2% | +12.9% |  |  | 1.03 | -41% | 0.1 |
+| 小盘 $300m-$2bn | Strong Sell | 0 | 56.1% | 56.0% | -2.4% | +10.7% |  |  | 1.01 | -41% | 0.1 |
 | 小盘 $300m-$2bn | 同组等权 | 1 | 47.4% | 45.3% | -13.1% | +0.0% |  |  | 1.19 | -60% | 1.4 |
 | 小盘 $300m-$2bn | 同组市值加权 | 1 | 48.0% | 46.0% | -12.3% | +0.7% |  |  | 1.19 | -60% | 1.4 |
 | 中盘 $2bn-$10bn | Strong Buy 等权 | 1 | 56.1% | 54.7% | -3.7% | +5.5% |  |  | 1.09 | -50% | 1.6 |
@@ -87,14 +87,14 @@ Storage 中 224 个代码(EODHD 普通股,含退市),通过股票池规则 112 �
 | AP 池 (>= $500m) | 前 20 名 | 2 | 48.7% | 47.3% | -11.1% | +0.0% |  |  | 1.21 | -53% | 1.2 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 0 | 53.5% | 53.1% | -5.3% | +5.8% |  |  | 1.12 | -43% | 0.4 |
 | AP 池 (>= $500m) | AP 仿制 (不限期) | 0 | 54.1% | 53.7% | -4.6% | +6.5% |  |  | 1.13 | -43% | 0.4 |
-| AP 池 (>= $500m) | Strong Sell | 0 | 61.7% | 61.4% | +3.0% | +14.1% |  |  | 1.02 | -39% | 0.3 |
+| AP 池 (>= $500m) | Strong Sell | 0 | 59.4% | 59.2% | +0.8% | +11.9% |  |  | 1.00 | -39% | 0.2 |
 | AP 池 (>= $500m) | 同组等权 | 2 | 48.7% | 47.3% | -11.1% | +0.0% |  |  | 1.21 | -53% | 1.2 |
 | AP 池 (>= $500m) | 同组市值加权 | 2 | 47.4% | 46.2% | -12.1% | -1.1% |  |  | 1.22 | -56% | 1.1 |
 | 全部 (>= $50m) | Strong Buy 等权 | 1 | 53.9% | 49.9% | -8.4% | +5.3% |  |  | 1.12 | -50% | 2.6 |
 | 全部 (>= $50m) | 前 20 名 | 2 | 47.3% | 44.7% | -13.7% | +0.0% |  |  | 1.15 | -50% | 1.7 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 0 | 60.3% | 59.7% | +1.3% | +15.0% |  |  | 1.18 | -43% | 0.5 |
 | 全部 (>= $50m) | AP 仿制 (不限期) | 1 | 53.9% | 53.3% | -5.1% | +8.6% |  |  | 1.05 | -43% | 0.5 |
-| 全部 (>= $50m) | Strong Sell | 0 | 58.0% | 57.7% | -0.7% | +13.0% |  |  | 1.03 | -43% | 0.3 |
+| 全部 (>= $50m) | Strong Sell | 0 | 55.8% | 55.5% | -2.8% | +10.9% |  |  | 1.01 | -43% | 0.2 |
 | 全部 (>= $50m) | 同组等权 | 2 | 47.3% | 44.7% | -13.7% | +0.0% |  |  | 1.15 | -50% | 1.7 |
 | 全部 (>= $50m) | 同组市值加权 | 2 | 45.0% | 43.4% | -15.0% | -1.3% |  |  | 1.19 | -56% | 1.3 |
 
@@ -110,7 +110,7 @@ Storage 中 224 个代码(EODHD 普通股,含退市),通过股票池规则 112 �
 | 小盘 $300m-$2bn | Strong Buy 等权 | 1 | 49.8% | 46.4% | -16.7% | +5.3% |  |  | 1.27 | -60% | 2.3 |
 | 小盘 $300m-$2bn | 前 20 名 | 1 | 44.5% | 41.1% | -21.9% | +0.0% |  |  | 1.26 | -60% | 2.4 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 0 | 48.8% | 48.5% | -14.5% | +7.4% |  |  | 1.03 | -70% | 0.2 |
-| 小盘 $300m-$2bn | Strong Sell | 0 | 63.0% | 62.7% | -0.4% | +21.6% |  |  | 1.04 | -41% | 0.2 |
+| 小盘 $300m-$2bn | Strong Sell | 0 | 59.2% | 59.0% | -4.0% | +17.9% |  |  | 1.01 | -41% | 0.1 |
 | 小盘 $300m-$2bn | 同组等权 | 1 | 44.5% | 41.1% | -21.9% | +0.0% |  |  | 1.26 | -60% | 2.4 |
 | 中盘 $2bn-$10bn | Strong Buy 等权 | 1 | 63.8% | 61.4% | -1.7% | +9.5% |  |  | 1.12 | -50% | 2.7 |
 | 中盘 $2bn-$10bn | 前 20 名 | 2 | 53.5% | 51.9% | -11.1% | +0.0% |  |  | 1.13 | -50% | 1.8 |
@@ -125,12 +125,12 @@ Storage 中 224 个代码(EODHD 普通股,含退市),通过股票池规则 112 �
 | AP 池 (>= $500m) | Strong Buy 等权 | 1 | 65.0% | 61.6% | -1.4% | +13.0% |  |  | 1.27 | -53% | 2.9 |
 | AP 池 (>= $500m) | 前 20 名 | 3 | 50.9% | 48.6% | -14.4% | +0.0% |  |  | 1.29 | -53% | 2.0 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 1 | 59.2% | 58.6% | -4.4% | +10.0% |  |  | 1.17 | -43% | 0.6 |
-| AP 池 (>= $500m) | Strong Sell | 0 | 68.8% | 68.3% | +5.2% | +19.7% |  |  | 1.03 | -39% | 0.5 |
+| AP 池 (>= $500m) | Strong Sell | 0 | 64.8% | 64.4% | +1.4% | +15.9% |  |  | 1.00 | -39% | 0.3 |
 | AP 池 (>= $500m) | 同组等权 | 3 | 50.9% | 48.6% | -14.4% | +0.0% |  |  | 1.29 | -53% | 2.0 |
 | 全部 (>= $50m) | Strong Buy 等权 | 2 | 59.9% | 53.1% | -9.9% | +8.9% |  |  | 1.16 | -50% | 4.3 |
 | 全部 (>= $50m) | 前 20 名 | 4 | 48.6% | 44.2% | -18.8% | +0.0% |  |  | 1.20 | -50% | 2.8 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 1 | 71.3% | 70.2% | +7.2% | +26.0% |  |  | 1.23 | -43% | 0.7 |
-| 全部 (>= $50m) | Strong Sell | 0 | 62.4% | 61.9% | -1.2% | +17.7% |  |  | 1.04 | -43% | 0.5 |
+| 全部 (>= $50m) | Strong Sell | 0 | 58.5% | 58.2% | -4.8% | +14.0% |  |  | 1.01 | -43% | 0.3 |
 | 全部 (>= $50m) | 同组等权 | 4 | 48.6% | 44.2% | -18.8% | +0.0% |  |  | 1.20 | -50% | 2.8 |
 
 ## 3. 巴菲特模型
@@ -141,64 +141,65 @@ Storage 中 224 个代码(EODHD 普通股,含退市),通过股票池规则 112 �
 
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 0 | 58.4% | 58.4% | +0.0% | +5.7% |  |  | 1.00 | -39% | 0.00 |
-| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 0 | 58.2% | 58.4% | -0.1% | +6.3% |  |  | 1.04 | -44% | 0.05 |
-| 放宽大盘版,单只上限 5% | 0 | 58.5% | 58.4% | +0.1% | +6.6% |  |  | 1.04 | -40% | 0.07 |
-| 放宽大盘版,等权 | 0 | 58.5% | 58.4% | +0.1% | +6.6% |  |  | 1.04 | -40% | 0.07 |
+| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 0 | 58.4% | 58.4% | +0.0% | +5.6% |  |  | 1.00 | -39% | 0.00 |
+| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 0 | 58.2% | 58.4% | -0.1% | +6.2% |  |  | 1.04 | -44% | 0.05 |
+| 放宽大盘版,单只上限 5% | 0 | 58.5% | 58.4% | +0.1% | +6.5% |  |  | 1.04 | -40% | 0.07 |
+| 放宽大盘版,等权 | 0 | 58.5% | 58.4% | +0.1% | +6.5% |  |  | 1.04 | -40% | 0.07 |
 | 最大 N 家中质量≥7,市值加权 | 0 | 67.2% | 58.4% | +8.8% | +15.2% |  |  | 1.08 | -52% | 0.11 |
-| 基准:最大 N 家市值加权 | 18 | 50.5% | 58.4% | -7.9% | -1.4% |  |  | 0.96 | -38% | 0.35 |
-| 基准:最大 N 家等权 | 18 | 51.9% | 58.4% | -6.4% | +0.0% |  |  | 0.98 | -37% | 0.26 |
-| 基准:全部(≥$1 亿)等权 | 24 | 52.6% | 58.4% | -5.7% | +0.0% |  |  | 0.97 | -37% | 0.26 |
+| 基准:最大 N 家市值加权 | 18 | 51.3% | 58.4% | -7.0% | -0.7% |  |  | 0.96 | -38% | 0.34 |
+| 基准:最大 N 家等权 | 18 | 52.0% | 58.4% | -6.4% | +0.0% |  |  | 0.98 | -37% | 0.26 |
+| 基准:全部(≥$1 亿)等权 | 24 | 52.7% | 58.4% | -5.6% | +0.0% |  |  | 0.97 | -37% | 0.26 |
 
 **2018-latest**
 
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 0 | 63.0% | 63.0% | +0.0% | +7.9% |  |  | 1.00 | -39% | 0.00 |
-| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 0 | 62.8% | 63.0% | -0.2% | +8.9% |  |  | 1.06 | -44% | 0.09 |
-| 放宽大盘版,单只上限 5% | 0 | 63.2% | 63.0% | +0.2% | +9.4% |  |  | 1.06 | -40% | 0.11 |
-| 放宽大盘版,等权 | 0 | 63.2% | 63.0% | +0.2% | +9.4% |  |  | 1.06 | -40% | 0.11 |
-| 最大 N 家中质量≥7,市值加权 | 1 | 78.5% | 63.0% | +15.5% | +24.7% |  |  | 1.11 | -52% | 0.18 |
-| 基准:最大 N 家市值加权 | 30 | 51.4% | 63.0% | -11.6% | -2.4% |  |  | 0.94 | -38% | 0.54 |
-| 基准:最大 N 家等权 | 30 | 53.8% | 63.0% | -9.2% | +0.0% |  |  | 0.97 | -37% | 0.38 |
-| 基准:全部(≥$1 亿)等权 | 39 | 55.1% | 63.0% | -7.9% | +0.0% |  |  | 0.96 | -37% | 0.37 |
+| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 0 | 63.0% | 63.0% | +0.0% | +7.8% |  |  | 1.00 | -39% | 0.00 |
+| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 0 | 62.8% | 63.0% | -0.2% | +8.8% |  |  | 1.06 | -44% | 0.09 |
+| 放宽大盘版,单只上限 5% | 0 | 63.2% | 63.0% | +0.2% | +9.3% |  |  | 1.06 | -40% | 0.11 |
+| 放宽大盘版,等权 | 0 | 63.2% | 63.0% | +0.2% | +9.3% |  |  | 1.06 | -40% | 0.11 |
+| 最大 N 家中质量≥7,市值加权 | 1 | 78.5% | 63.0% | +15.5% | +24.5% |  |  | 1.11 | -52% | 0.18 |
+| 基准:最大 N 家市值加权 | 30 | 52.8% | 63.0% | -10.2% | -1.1% |  |  | 0.94 | -38% | 0.52 |
+| 基准:最大 N 家等权 | 30 | 54.0% | 63.0% | -9.1% | +0.0% |  |  | 0.97 | -37% | 0.38 |
+| 基准:全部(≥$1 亿)等权 | 39 | 55.2% | 63.0% | -7.8% | +0.0% |  |  | 0.96 | -37% | 0.37 |
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-17,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | VIST.BA | Vista Energy S.A.B. de C.V. | Energy | small | 1,824 | Strong Buy | A | A- | A+ | B | C+ |
-| 2 | PAMP.BA | Pampa Energia SA | Industrials | mid | 3,396 | Buy | C | C+ | B | B+ | A+ |
-| 3 | YPFD.BA | YPF S.A. D | Energy | large | 12,973 | Hold | A+ | C- | A | B- | D+ |
-| 4 | BMA.BA | Banco Macro SA B | Financial Services | mid | 3,527 | Hold | C | D+ | C+ | C+ | B+ |
-| 5 | GGAL.BA | Grupo Financiero Galicia S.A | Financial Services | mid | 4,512 | Sell | C- | C+ | D | C- | C |
+| 1 | VIST.BA | Vista Energy S.A.B. de C.V. | Energy | small | 1,862 | Buy | A+ | A- | A+ | C+ | C+ |
+| 2 | PAMP.BA | Pampa Energia SA | Industrials | mid | 3,765 | Buy | C | C+ | B | B+ | A+ |
+| 3 | YPFD.BA | YPF S.A. D | Energy | large | 14,192 | Hold | A+ | C- | A | B- | D+ |
+| 4 | TGSU2.BA | Transportadora de Gas del Su | Energy | mid | 3,508 | Hold | D+ | C | A- | B- | C+ |
+| 5 | BMA.BA | Banco Macro SA B | Financial Services | mid | 3,894 | Hold | C- | D+ | C+ | C+ | B+ |
+| 6 | GGAL.BA | Grupo Financiero Galicia S.A | Financial Services | mid | 5,135 | Sell | C- | C+ | D | C- | C |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | GBAN.BA | Naturgy BAN SA | general | 261 | 7.38 | 1.00 | 8.38 |  | 是 |
-| 2 | TRAN.BA | Compania de Transporte de En | general | 732 | 7.38 | 0.85 | 8.23 |  | 是 |
-| 3 | CEPU.BA | Central Puerto S.A. | general | 1,593 | 7.68 | 0.00 | 7.68 | 是 |  |
-| 4 | GCLA.BA | Grupo Clarin S.A. | cyclical | 111 | 7.51 | 0.00 | 7.51 |  |  |
-| 5 | CAPX.BA | Capex S.A | cyclical | 276 | 6.71 | 0.30 | 7.01 |  |  |
-| 6 | CTIO.BA | Consultatio SA | cyclical | 438 | 6.30 | 0.30 | 6.60 |  |  |
-| 7 | TGSU2.BA | Transportadora de Gas del Su | cyclical | 3,230 | 6.32 | 0.19 | 6.51 |  |  |
-| 8 | PATA.BA | Importadora y Exportadora de | cyclical | 271 | 5.66 | 0.30 | 5.96 |  |  |
-| 9 | PAMP.BA | Pampa Energia SA | general | 3,396 | 5.38 | 0.00 | 5.38 |  |  |
-| 10 | DGCU2.BA | Distribuidora de Gas Cuyana  | general | 155 | 5.27 | 0.00 | 5.27 |  |  |
-| 11 | MOLI.BA | Molinos Rio de la Plata SA | general | 231 | 4.15 | 1.00 | 5.15 |  |  |
-| 12 | CECO2.BA | Enel Generacion Costanera SA | general | 158 | 4.73 | 0.34 | 5.07 |  |  |
-| 13 | IRSA.BA | IRSA Inversiones y Represent | cyclical | 971 | 4.81 | 0.00 | 4.81 |  |  |
-| 14 | ALUA.BA | Aluar Aluminio Argentino | cyclical | 1,390 | 4.59 | 0.00 | 4.59 |  |  |
-| 15 | TGNO4.BA | Transportadora de Gas del No | cyclical | 686 | 4.29 | 0.00 | 4.29 |  |  |
-| 16 | CGPA2.BA | Camuzzi Gas Pampeana SA | general | 260 | 4.07 | 0.00 | 4.07 |  |  |
-| 17 | AUSO.BA | Autopistas del Sol | general | 125 | 4.06 | 0.00 | 4.06 |  |  |
-| 18 | LEDE.BA | Ledesma SAAI | general | 150 | 3.77 | 0.00 | 3.77 |  |  |
-| 19 | MIRG.BA | Mirgor S.A. | general | 168 | 3.35 | 0.00 | 3.35 |  |  |
-| 20 | CRES.BA | Cresud SA | general | 588 | 3.02 | 0.00 | 3.02 |  |  |
+| 1 | GBAN.BA | Naturgy BAN SA | general | 285 | 7.38 | 1.00 | 8.38 |  |  |
+| 2 | TRAN.BA | Compania de Transporte de En | general | 829 | 7.38 | 0.76 | 8.14 |  | 是 |
+| 3 | CEPU.BA | Central Puerto S.A. | general | 1,755 | 7.68 | 0.00 | 7.68 | 是 |  |
+| 4 | GCLA.BA | Grupo Clarin S.A. | cyclical | 108 | 7.51 | 0.00 | 7.51 |  |  |
+| 5 | CAPX.BA | Capex S.A | cyclical | 301 | 6.71 | 0.30 | 7.01 |  |  |
+| 6 | CTIO.BA | Consultatio SA | cyclical | 436 | 6.30 | 0.30 | 6.60 |  |  |
+| 7 | TGSU2.BA | Transportadora de Gas del Su | cyclical | 3,508 | 6.32 | 0.19 | 6.51 |  |  |
+| 8 | PATA.BA | Importadora y Exportadora de | cyclical | 285 | 5.66 | 0.30 | 5.96 |  |  |
+| 9 | PAMP.BA | Pampa Energia SA | general | 3,765 | 5.38 | 0.00 | 5.38 |  |  |
+| 10 | DGCU2.BA | Distribuidora de Gas Cuyana  | general | 164 | 5.27 | 0.00 | 5.27 |  |  |
+| 11 | CECO2.BA | Enel Generacion Costanera SA | general | 179 | 4.73 | 0.32 | 5.05 |  |  |
+| 12 | MOLI.BA | Molinos Rio de la Plata SA | general | 298 | 4.15 | 0.73 | 4.88 |  |  |
+| 13 | IRSA.BA | IRSA Inversiones y Represent | cyclical | 1,006 | 4.81 | 0.00 | 4.81 |  |  |
+| 14 | ALUA.BA | Aluar Aluminio Argentino | cyclical | 1,454 | 4.59 | 0.00 | 4.59 |  |  |
+| 15 | TGNO4.BA | Transportadora de Gas del No | cyclical | 774 | 4.29 | 0.00 | 4.29 |  |  |
+| 16 | CGPA2.BA | Camuzzi Gas Pampeana SA | general | 270 | 4.07 | 0.00 | 4.07 |  |  |
+| 17 | AUSO.BA | Autopistas del Sol | general | 139 | 4.06 | 0.00 | 4.06 |  |  |
+| 18 | HAVA.BA | Havanna Holding SA | cyclical | 102 | 3.76 | 0.22 | 3.98 |  |  |
+| 19 | LEDE.BA | Ledesma SAAI | general | 173 | 3.77 | 0.00 | 3.77 |  |  |
+| 20 | MIRG.BA | Mirgor S.A. | general | 164 | 3.35 | 0.00 | 3.35 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
@@ -222,9 +223,9 @@ Storage 中 224 个代码(EODHD 普通股,含退市),通过股票池规则 112 �
 | 景气度 全部 (>= $50m) Strong Buy 等权 | SUPV.BA BBAR.BA GGAL.BA TGNO4.BA CEPU.BA | 441% | -8.4% | -11.7% | +5.3% | +2.0% |
 | 景气度 全部 (>= $50m) 前 20 名 | TGNO4.BA BBAR.BA CEPU.BA VALO.BA GGAL.BA |  | -13.7% | -16.4% | +0.0% | -2.7% |
 | 景气度 全部 (>= $50m) AP 仿制 (12 个月) | VALO.BA GGAL.BA SUPV.BA VIST.BA PAMP.BA | 135% | +1.3% | -5.8% | +15.0% | +7.9% |
-| 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) |  |  | +0.0% | +0.0% | +5.7% | +5.7% |
-| 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | TRAN.BA GBAN.BA | 100% | -0.1% | +0.0% | +6.3% | +6.4% |
-| 巴菲特 放宽大盘版,单只上限 5% | TRAN.BA GBAN.BA | 100% | +0.1% | +0.0% | +6.6% | +6.4% |
+| 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) |  |  | +0.0% | +0.0% | +5.6% | +5.6% |
+| 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | TRAN.BA GBAN.BA | 100% | -0.1% | +0.0% | +6.2% | +6.4% |
+| 巴菲特 放宽大盘版,单只上限 5% | TRAN.BA GBAN.BA | 100% | +0.1% | +0.0% | +6.5% | +6.4% |
 
 ## 6. 多重检验
 

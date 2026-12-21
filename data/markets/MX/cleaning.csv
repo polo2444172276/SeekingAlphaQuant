@@ -3,12 +3,12 @@ universe,not a primary listing (foreign issuer / secondary line),309,,,
 universe,kept,189,,,
 universe,no yearly income statement,129,,,
 universe,fund / investment trust / VCT / ETF / SPAC,1,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",181,26498.0,11570.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",181,26499.0,11571.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",17,948.0,685.0,SIGMAFA.MX MEXCHEM.MX ALFAA.MX OHLMEX.MX PINFRAL.MX AMXA.MX FEXI21.MX FNOVA17.MX FEMSAUB.MX AEROMEX.MX
 panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",2,405.0,238.0,TLEVISACPO.MX AXTELCPO.MX
 panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,1,26.0,0.0,UNIFINA.MX
 panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
-panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),52,2405.0,2405.0,FEMSAUBD.MX AMXB.MX GLENN.MX AMXA.MX FRES.MX GCC.MX MLN.MX FPLUS16.MX AEROMEX.MX ELEKTRA.MX
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),52,2404.0,2404.0,FEMSAUBD.MX AMXB.MX GLENN.MX AMXA.MX FRES.MX GCC.MX MLN.MX FPLUS16.MX AEROMEX.MX ELEKTRA.MX
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
 panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
 panel,no market cap (no share count),159,14012.0,0.0,

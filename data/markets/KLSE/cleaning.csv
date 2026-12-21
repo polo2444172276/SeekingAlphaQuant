@@ -4,16 +4,16 @@ universe,no yearly income statement,106,,,
 universe,not a primary listing (foreign issuer / secondary line),25,,,
 universe,fund / investment trust / VCT / ETF / SPAC,19,,,
 universe,preferred / warrant / right / depositary receipt / note,1,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",1121,151532.0,70388.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",1125,151715.0,70535.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",33,1122.0,565.0,SIME.KLSE 4197.KLSE 3816.KLSE MISC.KLSE 5089.KLSE 5235SS.KLSE CHHB.KLSE BIMB.KLSE 5258.KLSE 5983.KLSE
-panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",6,1022.0,762.0,4464.KLSE 9008.KLSE 0188.KLSE 5239.KLSE 5218.KLSE 5037.KLSE
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",5,860.0,626.0,4464.KLSE 0188.KLSE 5239.KLSE 5218.KLSE 5037.KLSE
 panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,36,3255.0,1316.0,6947.KLSE 0152.KLSE 5136.KLSE 0072.KLSE 2739.KLSE 9822.KLSE 7081.KLSE 7212.KLSE 0034.KLSE 0085.KLSE
 panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
-panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),28,634.0,634.0,0091.KLSE 3816.KLSE 2771.KLSE 4707.KLSE 1082.KLSE 5235SS.KLSE 1619.KLSE 2062.KLSE 1899.KLSE 3034.KLSE
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),28,632.0,632.0,0091.KLSE 3816.KLSE 2771.KLSE 4707.KLSE 1082.KLSE 5235SS.KLSE 1619.KLSE 2062.KLSE 1899.KLSE 3034.KLSE
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
 panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
-panel,no market cap (no share count),624,17187.0,0.0,
-panel,close < $0.05,539,25953.0,3441.0,0091.KLSE 0165.KLSE 5238.KLSE 0018.KLSE 0170.KLSE 0036.KLSE 0010.KLSE 0066.KLSE 7145.KLSE 7096.KLSE
+panel,no market cap (no share count),625,17212.0,0.0,
+panel,close < $0.05,542,25987.0,3472.0,0091.KLSE 0165.KLSE 5238.KLSE 0018.KLSE 0170.KLSE 0036.KLSE 0010.KLSE 0066.KLSE 7145.KLSE 7096.KLSE
 panel,market cap not within 1%-100x total assets or > $10tn,14,65.0,35.0,5199.KLSE 1619.KLSE 0066.KLSE 5351.KLSE 2771.KLSE 0045.KLSE 4235.KLSE
 panel,R6 market cap inconsistent with price history and volume,82,676.0,269.0,6947.KLSE 5238.KLSE 1619.KLSE 0041.KLSE 7439.KLSE 5151.KLSE 7081.KLSE 5296.KLSE 0020.KLSE 7187.KLSE
 panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

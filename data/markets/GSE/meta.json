@@ -3,10 +3,10 @@
  "market": "GSE",
  "status": "skipped",
  "reason": "only 0 common stocks with statements after the universe rules (minimum 50)",
- "run_date": "2026-12-14",
- "git_sha": "167701a",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "fb0380d9c7de06fd",
+ "data_fingerprint": "24d170423cd60c47",
  "symbols_in_storage": 48,
  "symbols_in_universe": 0
 }

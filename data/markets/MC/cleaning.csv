@@ -2,16 +2,16 @@ stage,rule,symbols,rows,rows_ge_50m,examples
 universe,kept,302,,,
 universe,no yearly income statement,46,,,
 universe,not a primary listing (foreign issuer / secondary line),11,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",289,33298.0,25350.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",290,33304.0,25357.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",12,731.0,437.0,REE.MC OHL.MC GRF-P.MC DGI.MC INY.MC SCBYT.MC NAT.MC YGGC.MC YHTI.MC UMB.MC
 panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",2,311.0,79.0,YMAT.MC RIO.MC
-panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,12,842.0,393.0,PRS.MC GCO.MC NYE.MC ISE.MC VER.MC CIE.MC NXT.MC MCM.MC MDF.MC TR1.MC
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,12,852.0,401.0,PRS.MC GCO.MC NYE.MC ISE.MC VER.MC CIE.MC CITY.MC NXT.MC MCM.MC MDF.MC
 panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
-panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),40,936.0,936.0,BKIA.MC UBS.MC EZE.MC EIDF.MC AI.MC ELE.MC CDR.MC COL.MC PRS.MC FCC.MC
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),40,920.0,920.0,BKIA.MC UBS.MC EZE.MC EIDF.MC AI.MC ELE.MC CDR.MC COL.MC PRS.MC FCC.MC
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
 panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
 panel,no market cap (no share count),86,3050.0,0.0,
-panel,close < $0.05,14,421.0,242.0,COL.MC DIA.MC UBS.MC SQRL.MC ABG.MC VER.MC MDF.MC OLE.MC
-panel,market cap not within 1%-100x total assets or > $10tn,14,56.0,23.0,SAB.MC NHH.MC LBK.MC CITY.MC ABG.MC
+panel,close < $0.05,14,424.0,242.0,COL.MC DIA.MC UBS.MC SQRL.MC ABG.MC VER.MC MDF.MC OLE.MC
+panel,market cap not within 1%-100x total assets or > $10tn,13,48.0,15.0,SAB.MC NHH.MC LBK.MC ABG.MC
 panel,R6 market cap inconsistent with price history and volume,34,417.0,277.0,SAB.MC HOME.MC COL.MC EZE.MC GAM.MC RJF.MC ADX.MC SOL.MC TL5.MC NAT.MC
 panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

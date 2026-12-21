@@ -1,152 +1,153 @@
 rating_date,symbol,name,isin,sector,industry,branch,status,market_cap,adv_usd,vol_1y,quality_score,value_score,total_score,quality_passed,expected_return,owner_yield,median_op_margin,median_rotic,ten_year_yield,stmt_currency,latest_fy,in_topn,S0_pass,large_q7_v05_pass
-2026-12-11,NONG.OL,Sparebank 1 Nord-Norge,NO0006000801,Financial Services,Banks - Regional,bank,ok,1.80617e+09,1.12903e+06,0.186736,9,1,10,6,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,KID.OL,Kid ASA,NO0010743545,Consumer Cyclical,Specialty Retail,general,ok,6.27661e+08,920675,0.241639,8.9,1,9.9,8,0.127253,0.0772531,0.136866,0.430139,0.041003,NOK,2025-12-31,False,True,False
-2026-12-11,ORK.OL,Orkla ASA,NO0003733800,Consumer Defensive,Packaged Foods,general,ok,1.04983e+10,1.5527e+07,0.216177,9,0.88,9.88,9,0.0927333,0.0427333,0.103917,0.24058,0.041003,NOK,2025-12-31,True,False,True
-2026-12-11,SOAG.OL,Sparebank 1 Ostfold Akershus,NO0010285562,Financial Services,Banks - Regional,bank,ok,5.85359e+08,7999.47,0.23153,8.81,1,9.81,5,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,RING.OL,Sparebank 1 Ringerike Hadeland,NO0006390400,Financial Services,Banks - Regional,bank,ok,7.15754e+08,15032,0.141182,8.69,0.96,9.65,5,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,MEDI.OL,Medistim ASA,NO0010159684,Healthcare,Medical Devices,general,ok,6.24954e+08,516967,0.329768,8.98,0.5,9.48,8,0.0702694,0.0202694,0.250613,0.621792,0.041003,NOK,2025-12-31,False,True,False
-2026-12-11,NHY.OL,Norsk Hydro ASA,NO0005052605,Basic Materials,Aluminum,cyclical,ok,1.24665e+10,2.52799e+07,0.32598,8.67,0.77,9.44,4,,,,,0.041003,NOK,2025-12-31,True,False,True
-2026-12-11,EPR.OL,Europris ASA,NO0010735343,Consumer Defensive,Discount Stores,general,ok,1.39035e+09,1.82833e+06,0.198068,8.42,1,9.42,7,0.149571,0.0995707,0.111018,0.534591,0.041003,NOK,2025-12-31,True,True,True
-2026-12-11,MELG.OL,Melhus Sparebank,NO0006001908,Financial Services,Banks - Regional,bank,ok,5.20821e+07,1058.52,0.189154,8.27,1,9.27,5,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,ITERA.OL,Itera ASA,NO0010001118,Technology,Information Technology Services,general,ok,4.89747e+07,6036.9,0.423236,8.22,1,9.22,6,0.185629,0.142524,0.087084,7.27508,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,BOUV.OL,Bouvet,NO0010360266,Technology,Information Technology Services,general,ok,5.20738e+08,435882,0.308647,8.15,1,9.15,7,0.130376,0.0803762,0.118222,5.21795,0.041003,NOK,2025-12-31,False,True,False
-2026-12-11,TEL.OL,Telenor ASA,NO0010063308,Communication Services,Telecom Services,general,ok,1.82346e+10,2.23952e+07,0.243848,8.43,0.7,9.13,8,0.082038,0.0798015,0.212594,0.206902,0.041003,NOK,2025-12-31,True,False,True
-2026-12-11,JAREN.OL,Jaeren Sparebank,NO0010359433,Financial Services,Banks - Regional,bank,ok,1.63075e+08,10086.6,0.175615,8.11,1,9.11,5,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,MULTI.OL,Multiconsult AS,NO0010734338,Industrials,Engineering & Construction,general,ok,3.68576e+08,180788,0.272333,8.09,1,9.09,7,0.140808,0.0908076,0.0769504,0.44937,0.041003,NOK,2025-12-31,False,True,False
-2026-12-11,SPOG.OL,Sparebanken Ost,NO0006222009,Financial Services,Banks - Regional,bank,ok,1.47982e+08,69471.6,0.164907,8.04,1,9.04,3,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,BRG.OL,Borregaard ASA,NO0010657505,Basic Materials,Specialty Chemicals,general,ok,1.56681e+09,1.17029e+06,0.258681,8.27,0.73,9,7,0.0842215,0.0342215,0.166148,0.173895,0.041003,NOK,2025-12-31,True,True,True
-2026-12-11,MORG.OL,Sparebanken Møre,NO0012483207,Financial Services,Banks - Regional,bank,ok,5.3913e+08,161703,0.195023,7.96,1,8.96,1,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,PARB.OL,Pareto Bank ASA,NO0010397581,Financial Services,Banks - Regional,bank,ok,3.62815e+08,630778,0.260981,7.93,1,8.93,5,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,WAWI.OL,Wallenius Wilhelmsen Logistics ASA,NO0010571680,Industrials,Marine Shipping,cyclical,ok,7.0786e+09,4.39714e+06,0.31855,8.1,0.81,8.91,4,,,,,0.041003,USD,2025-12-31,True,True,True
-2026-12-11,AKRBP.OL,Aker BP ASA,NO0010345853,Energy,Oil & Gas E&P,cyclical,ok,1.87965e+10,3.66803e+07,0.365527,8.1,0.79,8.89,4,,,,,0.041003,USD,2025-12-31,True,False,True
-2026-12-11,CONTX.OL,ContextVision AB,SE0014731154,Healthcare,Health Information Services,general,ok,3.08976e+07,57168.6,0.565995,7.85,1,8.85,7,0.121451,0.071451,0.187411,1.05227,0.041003,SEK,2025-12-31,False,False,False
-2026-12-11,ABG.OL,ABG Sundal Collier Holding ASA,NO0003021909,Financial Services,Capital Markets,bank,ok,3.46992e+08,197339,0.157166,8.34,0.5,8.84,5,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,KOG.OL,Kongsberg Gruppen ASA,NO0013536151,Industrials,Aerospace & Defense,general,ok,3.42944e+10,3.64454e+07,0.405021,8.23,0.44,8.67,7,0.0668006,0.0168006,0.0917863,0.326175,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,DNB.OL,DnB ASA,NO0010161896,Financial Services,Banks - Regional,bank,ok,4.49991e+10,4.63931e+07,0.160887,7.8,0.83,8.63,2,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,MING.OL,Sparebank 1 SMN,NO0006390301,Financial Services,Banks - Regional,bank,ok,3.1158e+09,1.80602e+06,0.180298,7.5,1,8.5,5,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,VVL.OL,Voss Veksel og Landmandsbank ASA,NO0003025009,Financial Services,Banks - Regional,bank,ok,9.74841e+07,6110.23,0.266684,7.41,1,8.41,3,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,VEI.OL,Veidekke ASA,NO0005806802,Industrials,Engineering & Construction,general,ok,3.23599e+09,1.76998e+06,0.183956,7.39,1,8.39,6,0.112208,0.0622084,0.0365422,1.02175,0.041003,NOK,2025-12-31,True,True,True
-2026-12-11,YAR.OL,Yara International ASA,NO0010208051,Basic Materials,Agricultural Inputs,cyclical,ok,9.82149e+09,1.82649e+07,0.33876,7.73,0.63,8.36,2,,,,,0.041003,USD,2025-12-31,True,False,True
-2026-12-11,AFG.OL,AF Gruppen ASA,NO0003078107,Industrials,Engineering & Construction,general,ok,2.47305e+09,831446,0.190804,7.27,1,8.27,6,0.110529,0.064142,0.0459603,0.589575,0.041003,NOK,2025-12-31,True,True,True
-2026-12-11,GYL.OL,Gyldendal ASA,NO0004288200,Communication Services,Publishing,cyclical,ok,9.32446e+07,242.495,0.426511,7.4,0.83,8.23,2,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,EQNR.OL,Equinor ASA,NO0010096985,Energy,Oil & Gas Integrated,cyclical,ok,8.72339e+10,1.12925e+08,0.40166,7.2,0.99,8.19,4,,,,,0.041003,USD,2025-12-31,True,False,True
-2026-12-11,ATEA.OL,Atea ASA,NO0004822503,Technology,Information Technology Services,general,ok,1.90914e+09,1.19905e+06,0.233152,7.6,0.59,8.19,6,0.0756663,0.0556846,0.0249747,0.244343,0.041003,NOK,2025-12-31,True,True,True
-2026-12-11,SPOL.OL,SpareBank 1 Østlandet,NO0010751910,Financial Services,Banks - Regional,bank,ok,2.74185e+09,617638,0.190147,7.15,1,8.15,4,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,WSTEP.OL,Webstep ASA,NO0010609662,Technology,Information Technology Services,general,ok,3.23749e+07,11840.1,0.33587,7.06,1,8.06,4,0.233187,0.236806,0.0753442,0.247371,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,NORCO.OL,Norconsult ASA,NO0013052209,Industrials,Engineering & Construction,general,ok,1.14861e+09,956018,0.24147,6.81,1,7.81,6,0.141282,0.0912824,0.0752657,0.429217,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,SKUE.OL,Skue Sparebank,NO0006001809,Financial Services,Banks - Regional,bank,ok,2.03341e+08,14956,0.189205,6.67,1,7.67,3,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,AURG.OL,Aurskog Sparebank,NO0006001601,Financial Services,Banks - Regional,bank,ok,1.21298e+08,4174.29,0.155053,6.66,1,7.66,3,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,AUSS.OL,Austevoll Seafood ASA,NO0010073489,Consumer Defensive,Farm Products,general,ok,1.80182e+09,875776,0.217299,7.14,0.5,7.64,4,0.0704635,0.0804972,0.136196,0.422029,0.041003,NOK,2025-12-31,True,True,True
-2026-12-11,DNO.OL,Dno ASA,NO0003921009,Energy,Oil & Gas E&P,cyclical,ok,1.93106e+09,5.20167e+06,0.378789,6.56,1,7.56,2,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,GRONG.OL,Grong Sparebank,NO0010636491,Financial Services,Banks - Regional,bank,ok,6.98835e+07,4713.89,0.258429,6.56,1,7.56,2,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,ODFB.OL,Odfjell B,NO0003399917,Industrials,Marine Shipping,cyclical,ok,9.92026e+08,150065,0.304187,6.85,0.7,7.55,2,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,HAFNI.OL,Hafnia Ltd,BMG4233B1090,Industrials,Marine Shipping,cyclical,ok,4.58996e+09,7.13471e+06,0.367327,6.63,0.91,7.54,1,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,WWI.OL,Wilh Wilhelmsen Holding ASA A,NO0010571698,Industrials,Marine Shipping,cyclical,ok,3.92999e+09,1.52118e+06,0.26274,7.23,0.3,7.53,4,,,,,0.041003,USD,2025-12-31,True,True,False
-2026-12-11,ODF.OL,Odfjell SE,NO0003399909,Industrials,Marine Shipping,cyclical,ok,9.96803e+08,497120,0.324201,6.77,0.7,7.47,2,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,SOGN.OL,Sogn Sparebank,NO0006000603,Financial Services,Banks - Regional,bank,ok,1.85682e+07,5484.63,0.268576,6.45,1,7.45,3,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,LSG.OL,Lerøy Seafood Group ASA,NO0003096208,Consumer Defensive,Packaged Foods,general,ok,2.67008e+09,1.85818e+06,0.224672,7.26,0.18,7.44,4,0.0519052,0.0572722,0.111905,0.237708,0.041003,NOK,2025-12-31,True,True,False
-2026-12-11,TOM.OL,Tomra Systems ASA,NO0012470089,Industrials,Waste Management,general,ok,2.33817e+09,6.08576e+06,0.436856,6.42,1,7.42,3,0.119857,0.169857,0.124319,0.339024,0.041003,EUR,2025-12-31,True,False,False
-2026-12-11,GJF.OL,Gjensidige Forsikring ASA,NO0010582521,Financial Services,Insurance - Property & Casualty,insurance,ok,1.43456e+10,7.717e+06,0.192169,7.39,0,7.39,3,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,MOWI.OL,Mowi ASA,NO0003054108,Consumer Defensive,Farm Products,general,ok,1.21928e+10,2.31492e+07,0.22816,7.1,0.29,7.39,4,0.0581906,0.0365909,0.172461,0.214415,0.041003,EUR,2025-12-31,True,False,False
-2026-12-11,ELK.OL,Elkem ASA,NO0010816093,Basic Materials,Specialty Chemicals,cyclical,ok,1.21085e+09,2.83842e+06,0.383457,6.78,0.48,7.26,3,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,NORBT.OL,Norbit ASA,NO0010856511,Technology,Scientific & Technical Instruments,cyclical,ok,1.17521e+09,2.17481e+06,0.400364,7.21,0,7.21,2,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,AASB.OL,Aasen Sparebank,NO0010672181,Financial Services,Banks - Regional,bank,ok,2.36511e+07,774.134,0.280583,6.1,1,7.1,2,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,WWIB.OL,Wilh Wilhelmsen Holding ASA B,NO0010576010,Industrials,Marine Shipping,cyclical,ok,3.81735e+09,595119,0.271789,6.78,0.3,7.08,3,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,ROMER.OL,Romerike Sparebank,NO0010808405,Financial Services,Banks - Regional,bank,ok,1.23762e+08,6233.85,0.240015,5.98,1,6.98,2,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,HELG.OL,Helgeland Sparebank,NO0010029804,Financial Services,Banks - Regional,bank,ok,4.87955e+08,28546.7,0.276151,5.79,1,6.79,2,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,VISTN.OL,Vistin Pharma ASA,NO0010734122,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,8.20321e+07,8802.84,0.242427,6.78,0,6.78,6,0.0270259,0.0270259,0.123984,0.225726,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,BWLPG.OL,BW LPG Ltd,SGXZ69436764,Energy,Oil & Gas Midstream,cyclical,ok,3.40669e+09,6.96958e+06,0.385361,5.83,0.91,6.74,2,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,PROT.OL,Protector Forsikring ASA,NO0010209331,Financial Services,Insurance - Property & Casualty,insurance,ok,4.32404e+09,3.75348e+06,0.247643,6.59,0.09,6.68,2,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,SALM.OL,SalMar ASA,NO0010310956,Consumer Defensive,Farm Products,general,ok,7.86355e+09,1.07158e+07,0.301139,6.06,0.46,6.52,4,0.0682414,0.0282776,0.238683,0.332953,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,KIT.OL,Kitron ASA,NO0003079709,Technology,Electronic Components,general,ok,2.01187e+09,6.5259e+06,0.429551,5.92,0.57,6.49,4,0.0747377,0.0329979,0.0678679,0.183283,0.041003,EUR,2025-12-31,True,False,False
-2026-12-11,STRO.OL,Strongpoint ASA,NO0010098247,Industrials,Business Equipment & Supplies,cyclical,ok,5.14006e+07,18353.3,0.268704,5.48,1,6.48,1,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,SNOR.OL,Sparebank 1 Nordvest,NO0010691660,Financial Services,Banks - Regional,bank,ok,1.69454e+08,7935,0.217135,5.41,1,6.41,3,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,FFSB.OL,Flekkefjord Sparebank,,Financial Services,Banks - Regional,bank,ok,1.67822e+07,2289.68,0.185888,5.22,1,6.22,3,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,NISB.OL,Nidaros Sparebank,NO0010733082,Financial Services,Banks - Regional,bank,ok,1.18909e+07,168.623,0.235699,5.21,1,6.21,2,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,BAKKA.OL,P/f Bakkafrost,FO0000000179,Consumer Defensive,Farm Products,general,ok,2.41378e+09,4.39552e+06,0.292559,6.16,0,6.16,4,0.00668602,0.0142846,0.192766,0.152453,0.041003,DKK,2025-12-31,True,False,False
-2026-12-11,ENTRA.OL,Entra ASA,NO0010716418,Real Estate,Real Estate Services,cyclical,ok,1.8878e+09,945633,0.17962,5.67,0.3,5.97,3,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,BONHR.OL,Bonheur,NO0003110603,Industrials,Conglomerates,cyclical,ok,1.22722e+09,764731,0.243729,5.21,0.7,5.91,1,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,NOD.OL,Nordic Semiconductor ASA,NO0003055501,Technology,Semiconductors,cyclical,ok,3.51449e+09,1.42386e+07,0.418503,5.57,0.3,5.87,2,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,SNI.OL,Stolt-Nielsen Limited,BMG850801025,Industrials,Marine Shipping,cyclical,ok,2.21301e+09,916258,0.322475,5.27,0.55,5.82,2,,,,,0.041003,USD,2025-11-30,True,False,False
-2026-12-11,INSTA.OL,Instabank ASA,NO0010762792,Financial Services,Banks - Regional,bank,ok,2.24311e+08,52973.2,0.246869,5.21,0.5,5.71,3,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,NKR.OL,Nekkar Asa,NO0003049405,Industrials,Specialty Industrial Machinery,cyclical,ok,2.34572e+08,266219,0.352523,5.4,0.3,5.7,3,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,OKEA.OL,Okea ASA,NO0010816895,Energy,Oil & Gas E&P,cyclical,ok,4.6854e+08,1.28062e+06,0.451668,4.95,0.7,5.65,2,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,KCC.OL,Klaveness Combination Carriers ASA,NO0010833262,Industrials,Marine Shipping,cyclical,ok,6.52422e+08,829305,0.283793,5.32,0.3,5.62,2,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,AKSO.OL,Aker Solutions ASA,NO0010716582,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.71537e+09,1.56677e+06,0.33399,4.91,0.7,5.61,1,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,BMA.OL,Byggma,NO0003087603,Industrials,Building Products & Equipment,cyclical,ok,1.65658e+08,5115.77,0.554634,5.2,0.3,5.5,0,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,VEND.OL,VEND MARKETPLACES ASA,NO0010736879,Communication Services,Internet Content & Information,cyclical,ok,4.56701e+09,1.32893e+07,0.344155,5.48,0,5.48,2,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,SDSD.OL,SD Standard Drilling PLC,CY0101550917,Energy,Oil & Gas Equipment & Services,cyclical,ok,9.22773e+07,426.344,0.240658,5.4,0.07,5.47,2,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,HAVI.OL,Havila Shipping ASA,NO0010257728,Industrials,Marine Shipping,cyclical,ok,2.04718e+07,13728.4,0.766671,5.4,0.06,5.46,2,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,GSF.OL,Grieg Seafood ASA,NO0010365521,Consumer Defensive,Farm Products,general,ok,2.372e+08,540696,0.298079,5.45,0,5.45,4,,,0.120371,0.198753,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,KOA.OL,Kongsberg Automotive Holding ASA,NO0003033102,Consumer Cyclical,Auto Parts,cyclical,ok,1.90925e+08,264739,0.292199,4.91,0.54,5.45,1,,,,,0.041003,EUR,2025-12-31,False,False,False
-2026-12-11,BWE.OL,BW Energy Ltd,BMG0702P1086,Energy,Oil & Gas E&P,cyclical,ok,1.26394e+09,840521,0.436681,5.14,0.3,5.44,2,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,AZT.OL,Arcticzymes Technologies ASA,NO0010014632,Healthcare,Biotechnology,general,ok,1.25797e+08,79612.9,0.465629,5.34,0,5.34,4,0.0209999,0.0209999,0.00558052,-0.0120843,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,SATS.OL,Sats ASA,NO0010863285,Consumer Cyclical,Leisure,cyclical,ok,9.26916e+08,1.83791e+06,0.25904,4.57,0.7,5.27,1,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,SMOP.OL,Smartoptics Group AS,NO0011012502,Technology,Communication Equipment,cyclical,ok,5.81574e+08,1.25091e+06,0.563096,4.95,0,4.95,2,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,SBO.OL,Selvaag Bolig ASA,NO0010612450,Real Estate,Real Estate - Development,general,ok,2.85418e+08,59727.9,0.216056,4.89,0,4.89,3,-0.0245059,-0.0245059,0.15289,0.126504,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,ENDUR.OL,Endur ASA,NO0012555459,Industrials,Engineering & Construction,general,ok,7.76832e+08,1.57008e+06,0.267081,4.01,0.86,4.87,3,0.0916718,0.0416718,-0.00243801,-0.0255013,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,POL.OL,Polaris Media,NO0010466022,Communication Services,Publishing,cyclical,ok,2.9947e+08,3517.38,0.365679,4.05,0.76,4.81,2,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,AQUA.OL,Aqualis ASA,NO0010715394,Industrials,Specialty Business Services,cyclical,ok,1.06931e+08,30523.4,0.301593,4.24,0.43,4.67,1,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,SUBC.OL,Subsea 7 S.A.,LU0075646355,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.11175e+10,8.62248e+06,0.347201,4.5,0.08,4.58,2,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,KOMPL.OL,Komplett AS,NO0011016040,Consumer Cyclical,Internet Retail,general,ok,1.23092e+08,30855.9,0.39526,3.5,1,4.5,3,0.564729,0.514729,-0.000341964,-0.00829673,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,SCANA.OL,Scana ASA,NO0003053308,Industrials,Specialty Industrial Machinery,general,ok,6.64044e+07,58320.7,0.281465,3.5,1,4.5,3,0.118475,0.118475,0.000406816,-0.0287483,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,REACH.OL,Reach Subsea,NO0003117202,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.83423e+08,129558,0.430679,3.56,0.92,4.48,1,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,FRO.OL,Frontline Ltd,CY0200352116,Energy,Oil & Gas Midstream,cyclical,ok,1.0036e+10,4.33839e+07,0.446753,4.27,0.18,4.45,2,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,TGS.OL,TGS NOPEC Geophysical Company ASA,NO0003078800,Energy,Oil & Gas Equipment & Services,cyclical,ok,2.65518e+09,4.86093e+06,0.403455,3.76,0.69,4.45,1,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,PSE.OL,Petrolia SE,CY0102630916,Energy,Oil & Gas Equipment & Services,cyclical,ok,3.70942e+07,12424.4,0.390916,3.6,0.7,4.3,1,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,STB.OL,Storebrand ASA,NO0003053605,Financial Services,Financial Conglomerates,bank,ok,8.16982e+09,1.08542e+07,0.192284,3.88,0.41,4.29,2,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,PHO.OL,Photocure,NO0010000045,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,1.18528e+08,279770,0.423494,4.27,0,4.27,4,0.00183707,0.00183707,-0.0267129,-0.0573953,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,SOFF.OL,Solstad Offshore,NO0003080608,Energy,Oil & Gas Equipment & Services,cyclical,ok,7.81787e+08,715455,0.309211,3.45,0.7,4.15,1,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,LINK.OL,Link Mobility Group Holding ASA,NO0010894231,Communication Services,Telecom Services,general,ok,6.97055e+08,1.68658e+06,0.438905,3.24,0.9,4.14,2,0.0939232,0.0439232,0.0137404,0.00403311,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,BEWI.OL,Bewi Asa,NO0010890965,Consumer Cyclical,Packaging & Containers,cyclical,ok,4.37537e+08,83383.9,0.360738,3.75,0.3,4.05,1,,,,,0.041003,EUR,2025-12-31,False,False,False
-2026-12-11,GOD.OL,Goodtech,NO0004913609,Industrials,Engineering & Construction,general,ok,4.79791e+07,243972,0.367609,3.42,0.58,4,2,0.0754866,0.0754866,0.00239306,0.0030294,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,NORTH.OL,North Energy ASA,NO0010550056,Financial Services,Asset Management,general,ok,2.75842e+07,6046.38,0.29098,4,0,4,4,-0.122751,-0.122751,-20.7611,-0.116176,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,AKAST.OL,Akastor ASA,NO0010215684,Energy,Oil & Gas Equipment & Services,cyclical,ok,2.7071e+08,595092,0.33362,3.56,0.3,3.86,1,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,ALNG.OL,Awilco LNG ASA,NO0010607971,Energy,Oil & Gas Midstream,cyclical,ok,8.25488e+07,29251.8,0.65066,2.7,1,3.7,1,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,WEST.OL,Western Bulk Chartering AS,NO0010768096,Industrials,Marine Shipping,cyclical,ok,8.09384e+07,18078.1,0.439244,2.7,1,3.7,1,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,JIN.OL,Jinhui Shipping and Transportation Limited,BMG5137R1088,Industrials,Marine Shipping,cyclical,ok,7.31571e+07,24378.3,0.295043,2.87,0.7,3.57,1,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,AKER.OL,Aker ASA,NO0010234552,Industrials,Conglomerates,general,ok,7.01321e+09,1.33566e+07,0.355945,3.5,0,3.5,2,-0.00774881,-0.00774881,0.0368462,0.0405711,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,HUNT.OL,Hunter Group ASA,NO0010283211,Energy,Oil & Gas Midstream,general,ok,3.18494e+08,8.21933e+06,0.90414,3.5,0,3.5,3,0.0150929,0.0150929,0.424623,0.038632,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,OTEC.OL,Otello Corporation ASA,NO0010040611,Communication Services,Advertising Agencies,general,ok,1.22357e+08,160965,0.33373,3.5,0,3.5,3,0.00759986,0.00759986,-0.110024,-0.215768,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,ARR.OL,Arribatec Solutions ASA,NO0003108102,Technology,Information Technology Services,general,ok,3.85003e+07,137770,0.517988,3.5,0,3.5,3,-0.0527384,-0.0527384,-0.145368,-0.314397,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,ROM.OL,RomReal Limited,BMG763301022,Real Estate,Real Estate Services,general,ok,1.07302e+07,111.104,0.706528,3.5,0,3.5,3,-0.242395,-0.242395,-0.419746,-0.0279636,0.041003,EUR,2025-12-31,False,False,False
-2026-12-11,GENT.OL,Gentian Diagnostics AS,NO0010748866,Healthcare,Medical Devices,general,ok,6.68289e+07,10734.8,0.538533,3.49,0,3.49,2,-0.0143488,-0.0143488,-0.267794,-0.408845,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,EQVA.OL,Eqva ASA,NO0010708605,Utilities,Utilities - Renewable,general,ok,1.83409e+07,12257.6,0.386013,2.18,1,3.18,2,0.330954,0.380954,0.0157594,0.0525355,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,BWO.OL,BW Offshore Ltd,BMG1738J1247,Energy,Oil & Gas Equipment & Services,cyclical,ok,7.60571e+08,322895,0.330942,2.7,0.31,3.01,1,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,ABTEC.OL,Aqua Bio Technology ASA,,Healthcare,Biotechnology,general,ok,7.31768e+06,586.026,0.892206,3,0,3,3,-0.348424,-0.348424,-11.4491,-29.3417,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,AKVA.OL,Akva Group,NO0003097503,Industrials,Farm & Heavy Construction Machinery,cyclical,ok,5.88682e+08,50204.8,0.32848,2.99,0,2.99,0,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,SCATC.OL,Scatec Solar OL,NO0010715139,Utilities,Utilities - Renewable,general,ok,1.47468e+09,5.35021e+06,0.42054,2.98,0,2.98,2,-0.0462736,-0.0462736,0.609021,0.0770527,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,MGN.OL,Magnora ASA,NO0010187032,Utilities,Utilities - Renewable,general,ok,1.46937e+08,732484,0.416667,2.97,0,2.97,2,-0.0436763,-0.0436763,0.224079,0.112754,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,NORAM.OL,NorAm Drilling AS,NO0010360019,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.85479e+08,326951,0.336196,2.95,0,2.95,1,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,NAS.OL,Norwegian Air Shuttle ASA,NO0010196140,Industrials,Airlines,cyclical,ok,1.50275e+09,6.99683e+06,0.371347,2.7,0,2.7,1,,,,,0.041003,NOK,2025-12-31,True,False,False
-2026-12-11,GEOS.OL,Golden Energy Offshore Services AS,NO0010813843,Industrials,Marine Shipping,cyclical,ok,4.75473e+07,7758.83,0.625434,2.52,0,2.52,1,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,NAPA.OL,Napatech A/S,DK0060520450,Technology,Communication Equipment,general,ok,4.20156e+08,1.04978e+06,0.683685,2.5,0,2.5,2,-0.0203087,-0.0203087,-0.147972,-0.879605,0.041003,DKK,2025-12-31,False,False,False
-2026-12-11,EAM.OL,EAM Solar ASA,NO0010607781,Utilities,Utilities - Renewable,general,ok,8.95712e+06,62959.8,2.41015,2.5,0,2.5,2,-0.10843,-0.10843,-1.35656,-0.514147,0.041003,EUR,2025-12-31,False,False,False
-2026-12-11,NAVA.OL,Navamedic ASA,NO0010205966,Healthcare,Medical Distribution,general,ok,2.48334e+07,26712.9,0.392557,2.42,0,2.42,2,0.0391148,0.0391148,-0.00300763,-0.0832488,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,PLT.OL,Polight ASA,NO0012535832,Technology,Electronic Components,general,ok,3.04272e+08,1.04921e+06,0.626819,2.41,0,2.41,2,-0.0310559,-0.0310559,-13.9938,-1.90351,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,NEL.OL,Nel ASA,NO0010081235,Industrials,Specialty Industrial Machinery,general,ok,3.54798e+08,362964,0.591514,2.39,0,2.39,2,-0.49167,-0.49167,-0.52523,-0.790409,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,NRC.OL,NRC Group ASA,NO0003679102,Industrials,Engineering & Construction,general,ok,1.57039e+08,319071,0.438796,2.09,0.24,2.33,1,0.0551664,0.0988615,0.0064525,0.00235849,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,PEN.OL,Panoro Energy ASA,NO0010564701,Energy,Oil & Gas E&P,cyclical,ok,3.80599e+08,1.59967e+06,0.398961,2.13,0,2.13,0,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,ODL.OL,Odfjell Drilling Ltd,BMG671801022,Energy,Oil & Gas Drilling,cyclical,ok,2.47363e+09,2.73802e+06,0.274752,1.8,0.3,2.1,1,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,HEX.OL,Hexagon Composites ASA,NO0003067902,Consumer Cyclical,Packaging & Containers,general,ok,4.07748e+08,1.33401e+06,0.557095,2,0,2,2,-0.0836448,-0.0836448,-0.0204199,-0.0793059,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,CRNA.OL,Circio Holding ASA,NO0013033795,Healthcare,Biotechnology,general,ok,1.84663e+08,2.95736e+06,1.12287,2,0,2,2,-0.042406,-0.042406,-812.724,-0.536291,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,IDEX.OL,Idex ASA,NO0003070609,Technology,Software - Application,general,ok,8.86053e+07,128232,0.977511,2,0,2,2,-0.27013,-0.27013,-19.8208,-9.15147,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,NYKD.OL,Nykode Therapeutics ASA,NO0010714785,Healthcare,Biotechnology,general,ok,8.60145e+07,255776,0.765637,2,0,2,2,-1.68828,-1.68828,-5.46728,-inf,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,BALT.OL,Baltic Sea Properties AS,NO0010810476,Real Estate,Real Estate Services,cyclical,ok,4.16805e+07,1497.03,0.380329,1.8,0.12,1.92,1,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,BOR.OL,Borgestad A,NO0003111700,Basic Materials,Building Materials,cyclical,ok,5.47082e+07,13135.4,0.283456,1.8,0,1.8,0,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,ISLAX.OL,Icelandic Salmon As,NO0010724701,Consumer Defensive,Farm Products,general,ok,1.46302e+08,1467.49,0.447442,1.5,0,1.5,1,-0.043747,-0.043747,0.0462052,0.0270917,0.041003,EUR,2025-12-31,False,False,False
-2026-12-11,NOHAL.OL,Nordic Halibut AS,NO0003058109,Consumer Defensive,Farm Products,general,ok,1.37925e+08,2432.01,0.347739,1.5,0,1.5,1,-0.330993,-0.330993,-0.456669,-0.0833119,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,HDLY.OL,Huddly AS,NO0013470534,Technology,Communication Equipment,general,ok,3.66518e+07,17504.1,0.814048,1.5,0,1.5,1,-0.539623,-0.539623,-0.725486,-0.900233,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,BSP.OL,Black Sea Property A/S,,Consumer Cyclical,Lodging,general,ok,1.04007e+06,225.203,1.28156,1.5,0,1.5,1,-0.120462,-0.120462,-1.51096,-0.0632907,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,EIOF.OL,Eidesvik Offshore ASA,NO0010263023,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.2914e+08,8369.04,0.287548,1.22,0.09,1.31,0,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,BNOR.OL,BlueNord ASA,NO0010379266,Energy,Oil & Gas E&P,cyclical,ok,1.26466e+09,4.4597e+06,0.33634,0.61,0.65,1.26,0,,,,,0.041003,USD,2025-12-31,True,False,False
-2026-12-11,TECH.OL,Techstep ASA,NO0012916131,Technology,Communication Equipment,general,ok,9.93708e+06,88127,1.95657,1.18,0,1.18,1,-0.331244,-0.331244,-0.0324744,-0.129096,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,HBC.OL,Hofseth Biocare ASA,NO0010598683,Consumer Defensive,Packaged Foods,general,ok,4.45839e+07,12152.5,0.64179,1,0,1,1,-0.0883394,-0.0883394,-1.12093,-0.699646,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,NSKOG.OL,Norske Skog Asa,NO0010861115,Basic Materials,Paper & Paper Products,cyclical,ok,3.54395e+08,688065,0.6009,0.9,0,0.9,0,,,,,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,ZENA.OL,Zenith Energy Ltd,CA98936C1068,Energy,Oil & Gas E&P,cyclical,ok,4.03349e+07,234611,0.867363,0.9,0,0.9,0,,,,,0.041003,CAD,2026-03-31,False,False,False
-2026-12-11,IOX.OL,Interoil Exploration and Production ASA,NO0010284318,Energy,Oil & Gas E&P,cyclical,ok,3.34002e+06,20618.3,2.17369,0.9,0,0.9,0,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,VOW.OL,Vow ASA,NO0010708068,Industrials,Pollution & Treatment Controls,general,ok,5.4949e+07,324907,0.541653,0.18,0,0.18,0,-0.10441,-0.10441,0.027001,0.00745573,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,OBSRV.OL,Observe Medical Asa,NO0010865009,Healthcare,Medical Devices,general,ok,1.20454e+07,20400.3,0.804732,0.16,0,0.16,0,-0.271758,-0.271758,-7.78655,-1.30002,0.041003,NOK,2025-12-31,False,False,False
-2026-12-11,PRS.OL,Prosafe SE,NO0010861990,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.33975e+08,521174,0.539317,0.08,0,0.08,0,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,DDRIL.OL,Dolphin Drilling AS,NO0012595950,Energy,Oil & Gas Drilling,cyclical,ok,1.1205e+08,313655,0.537084,0,0,0,0,,,,,0.041003,USD,2025-12-31,False,False,False
-2026-12-11,DOFG.OL,DOF Group ASA,NO0012851874,Industrials,Engineering & Construction,general,insufficient_history,3.48127e+09,3.86705e+06,0.27224,,,,,,,,,0.041003,USD,2025-12-31,True,False,False
+2026-12-18,NONG.OL,Sparebank 1 Nord-Norge,NO0006000801,Financial Services,Banks - Regional,bank,ok,1.82178e+09,1.16437e+06,0.189339,9,1,10,6,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,KID.OL,Kid ASA,NO0010743545,Consumer Cyclical,Specialty Retail,general,ok,6.19042e+08,908031,0.240403,8.9,1,9.9,8,0.127253,0.0772531,0.136866,0.430139,0.042438,NOK,2025-12-31,False,True,False
+2026-12-18,ORK.OL,Orkla ASA,NO0003733800,Consumer Defensive,Packaged Foods,general,ok,1.04398e+10,1.55338e+07,0.215541,9,0.87,9.87,9,0.0924168,0.0424168,0.103917,0.24058,0.042438,NOK,2025-12-31,True,False,True
+2026-12-18,SOAG.OL,Sparebank 1 Ostfold Akershus,NO0010285562,Financial Services,Banks - Regional,bank,ok,5.7732e+08,7889.61,0.233785,8.81,1,9.81,5,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,RING.OL,Sparebank 1 Ringerike Hadeland,NO0006390400,Financial Services,Banks - Regional,bank,ok,7.02976e+08,13513.6,0.140988,8.69,0.96,9.65,5,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,MEDI.OL,Medistim ASA,NO0010159684,Healthcare,Medical Devices,general,ok,6.18184e+08,574488,0.324634,8.98,0.48,9.46,8,0.0702078,0.0202078,0.250613,0.621792,0.042438,NOK,2025-12-31,False,True,False
+2026-12-18,EPR.OL,Europris ASA,NO0010735343,Consumer Defensive,Discount Stores,general,ok,1.35503e+09,1.90573e+06,0.197474,8.42,1,9.42,7,0.150762,0.100762,0.111018,0.534591,0.042438,NOK,2025-12-31,True,True,True
+2026-12-18,NHY.OL,Norsk Hydro ASA,NO0005052605,Basic Materials,Aluminum,cyclical,ok,1.27673e+10,2.80406e+07,0.325746,8.67,0.71,9.38,4,,,,,0.042438,NOK,2025-12-31,True,False,True
+2026-12-18,MELG.OL,Melhus Sparebank,NO0006001908,Financial Services,Banks - Regional,bank,ok,5.16691e+07,1277.41,0.188373,8.27,1,9.27,5,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,ITERA.OL,Itera ASA,NO0010001118,Technology,Information Technology Services,general,ok,4.70141e+07,6442.77,0.424025,8.22,1,9.22,6,0.190064,0.146959,0.087084,7.27508,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,BOUV.OL,Bouvet,NO0010360266,Technology,Information Technology Services,general,ok,5.42006e+08,449689,0.308059,8.15,1,9.15,7,0.125662,0.0756615,0.118222,5.21795,0.042438,NOK,2025-12-31,False,True,False
+2026-12-18,JAREN.OL,Jaeren Sparebank,NO0010359433,Financial Services,Banks - Regional,bank,ok,1.54374e+08,10155.1,0.181513,8.11,1,9.11,5,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,TEL.OL,Telenor ASA,NO0010063308,Communication Services,Telecom Services,general,ok,1.84949e+10,2.21956e+07,0.245531,8.43,0.66,9.09,8,0.0803502,0.0781137,0.212594,0.206902,0.042438,NOK,2025-12-31,True,False,True
+2026-12-18,MULTI.OL,Multiconsult AS,NO0010734338,Industrials,Engineering & Construction,general,ok,3.72807e+08,158134,0.270215,8.09,1,9.09,7,0.138923,0.088923,0.0769504,0.44937,0.042438,NOK,2025-12-31,False,True,False
+2026-12-18,SPOG.OL,Sparebanken Ost,NO0006222009,Financial Services,Banks - Regional,bank,ok,1.4523e+08,65987.5,0.164798,8.04,1,9.04,3,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,BRG.OL,Borregaard ASA,NO0010657505,Basic Materials,Specialty Chemicals,general,ok,1.58284e+09,1.2035e+06,0.257217,8.27,0.71,8.98,7,0.0834848,0.0334848,0.166148,0.173895,0.042438,NOK,2025-12-31,True,True,True
+2026-12-18,MORG.OL,Sparebanken Møre,NO0012483207,Financial Services,Banks - Regional,bank,ok,5.38313e+08,172301,0.194403,7.96,1,8.96,1,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,PARB.OL,Pareto Bank ASA,NO0010397581,Financial Services,Banks - Regional,bank,ok,3.65826e+08,656371,0.260409,7.93,1,8.93,5,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,WAWI.OL,Wallenius Wilhelmsen Logistics ASA,NO0010571680,Industrials,Marine Shipping,cyclical,ok,7.04429e+09,4.47133e+06,0.317052,8.1,0.81,8.91,4,,,,,0.042438,USD,2025-12-31,True,True,True
+2026-12-18,AKRBP.OL,Aker BP ASA,NO0010345853,Energy,Oil & Gas E&P,cyclical,ok,1.89014e+10,3.7258e+07,0.366878,8.1,0.77,8.87,4,,,,,0.042438,USD,2025-12-31,True,False,True
+2026-12-18,CONTX.OL,ContextVision AB,SE0014731154,Healthcare,Health Information Services,general,ok,3.07663e+07,46772.8,0.564013,7.85,1,8.85,7,0.120035,0.0700348,0.187411,1.05227,0.042438,SEK,2025-12-31,False,False,False
+2026-12-18,ABG.OL,ABG Sundal Collier Holding ASA,NO0003021909,Financial Services,Capital Markets,bank,ok,3.52566e+08,211368,0.157397,8.34,0.5,8.84,5,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,KOG.OL,Kongsberg Gruppen ASA,NO0013536151,Industrials,Aerospace & Defense,general,ok,3.33873e+10,3.72082e+07,0.406257,8.23,0.43,8.66,7,0.0670322,0.0170322,0.0917863,0.326175,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,DNB.OL,DnB ASA,NO0010161896,Financial Services,Banks - Regional,bank,ok,4.45644e+10,4.90761e+07,0.162985,7.8,0.83,8.63,2,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,MING.OL,Sparebank 1 SMN,NO0006390301,Financial Services,Banks - Regional,bank,ok,3.11591e+09,1.8372e+06,0.181507,7.5,1,8.5,5,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,VVL.OL,Voss Veksel og Landmandsbank ASA,NO0003025009,Financial Services,Banks - Regional,bank,ok,1.00516e+08,7076.58,0.267823,7.41,1,8.41,3,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,VEI.OL,Veidekke ASA,NO0005806802,Industrials,Engineering & Construction,general,ok,3.23838e+09,1.75231e+06,0.183338,7.39,1,8.39,6,0.111187,0.0611874,0.0365422,1.02175,0.042438,NOK,2025-12-31,True,True,True
+2026-12-18,YAR.OL,Yara International ASA,NO0010208051,Basic Materials,Agricultural Inputs,cyclical,ok,9.96438e+09,1.79655e+07,0.339216,7.73,0.6,8.33,2,,,,,0.042438,USD,2025-12-31,True,False,True
+2026-12-18,AFG.OL,AF Gruppen ASA,NO0003078107,Industrials,Engineering & Construction,general,ok,2.5009e+09,769875,0.190452,7.27,1,8.27,6,0.10878,0.0623932,0.0459603,0.589575,0.042438,NOK,2025-12-31,True,True,True
+2026-12-18,GYL.OL,Gyldendal ASA,NO0004288200,Communication Services,Publishing,cyclical,ok,9.37942e+07,239.165,0.426976,7.4,0.83,8.23,2,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,EQNR.OL,Equinor ASA,NO0010096985,Energy,Oil & Gas Integrated,cyclical,ok,8.84558e+10,1.11374e+08,0.402259,7.2,0.99,8.19,4,,,,,0.042438,USD,2025-12-31,True,False,True
+2026-12-18,SPOL.OL,SpareBank 1 Østlandet,NO0010751910,Financial Services,Banks - Regional,bank,ok,2.71834e+09,664863,0.193116,7.15,1,8.15,4,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,ATEA.OL,Atea ASA,NO0004822503,Technology,Information Technology Services,general,ok,2.06414e+09,1.3243e+06,0.235897,7.6,0.49,8.09,6,0.0705292,0.0505476,0.0249747,0.244343,0.042438,NOK,2025-12-31,True,True,False
+2026-12-18,WSTEP.OL,Webstep ASA,NO0010609662,Technology,Information Technology Services,general,ok,3.03136e+07,12921.9,0.337815,7.06,1,8.06,4,0.252436,0.256056,0.0753442,0.247371,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,NORCO.OL,Norconsult ASA,NO0013052209,Industrials,Engineering & Construction,general,ok,1.18094e+09,1.02338e+06,0.242259,6.81,1,7.81,6,0.137423,0.0874233,0.0752657,0.429217,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,SKUE.OL,Skue Sparebank,NO0006001809,Financial Services,Banks - Regional,bank,ok,2.00577e+08,14502.9,0.186862,6.67,1,7.67,3,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,AURG.OL,Aurskog Sparebank,NO0006001601,Financial Services,Banks - Regional,bank,ok,1.21465e+08,6311.8,0.155777,6.66,1,7.66,3,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,AUSS.OL,Austevoll Seafood ASA,NO0010073489,Consumer Defensive,Farm Products,general,ok,1.75506e+09,867645,0.219303,7.14,0.5,7.64,4,0.0712617,0.0812953,0.136196,0.422029,0.042438,NOK,2025-12-31,True,True,True
+2026-12-18,HAFNI.OL,Hafnia Ltd,BMG4233B1090,Industrials,Marine Shipping,cyclical,ok,4.11313e+09,7.19473e+06,0.420184,6.63,1,7.63,1,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,DNO.OL,Dno ASA,NO0003921009,Energy,Oil & Gas E&P,cyclical,ok,1.99155e+09,4.78473e+06,0.378976,6.56,1,7.56,2,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,GRONG.OL,Grong Sparebank,NO0010636491,Financial Services,Banks - Regional,bank,ok,6.74349e+07,3374.04,0.259698,6.56,1,7.56,2,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,ODFB.OL,Odfjell B,NO0003399917,Industrials,Marine Shipping,cyclical,ok,1.01452e+09,140284,0.303362,6.85,0.7,7.55,2,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,WWI.OL,Wilh Wilhelmsen Holding ASA A,NO0010571698,Industrials,Marine Shipping,cyclical,ok,3.93363e+09,1.56905e+06,0.263865,7.23,0.3,7.53,4,,,,,0.042438,USD,2025-12-31,True,True,False
+2026-12-18,LSG.OL,Lerøy Seafood Group ASA,NO0003096208,Consumer Defensive,Packaged Foods,general,ok,2.54012e+09,1.91466e+06,0.22613,7.26,0.2,7.46,4,0.0537088,0.0590758,0.111905,0.237708,0.042438,NOK,2025-12-31,True,True,False
+2026-12-18,ODF.OL,Odfjell SE,NO0003399909,Industrials,Marine Shipping,cyclical,ok,1.01766e+09,452962,0.325431,6.77,0.69,7.46,2,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,SOGN.OL,Sogn Sparebank,NO0006000603,Financial Services,Banks - Regional,bank,ok,1.81344e+07,4703.02,0.269106,6.45,1,7.45,3,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,TOM.OL,Tomra Systems ASA,NO0012470089,Industrials,Waste Management,general,ok,2.42187e+09,6.20908e+06,0.436691,6.42,1,7.42,3,0.114657,0.164657,0.124319,0.339024,0.042438,EUR,2025-12-31,True,False,False
+2026-12-18,MOWI.OL,Mowi ASA,NO0003054108,Consumer Defensive,Farm Products,general,ok,1.1492e+10,2.31271e+07,0.229702,7.1,0.3,7.4,4,0.0599391,0.0383395,0.172461,0.214415,0.042438,EUR,2025-12-31,True,False,False
+2026-12-18,GJF.OL,Gjensidige Forsikring ASA,NO0010582521,Financial Services,Insurance - Property & Casualty,insurance,ok,1.4337e+10,8.09551e+06,0.193032,7.39,0,7.39,3,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,ELK.OL,Elkem ASA,NO0010816093,Basic Materials,Specialty Chemicals,cyclical,ok,1.24239e+09,2.79944e+06,0.383316,6.78,0.46,7.24,3,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,NORBT.OL,Norbit ASA,NO0010856511,Technology,Scientific & Technical Instruments,cyclical,ok,1.17937e+09,2.14495e+06,0.400578,7.21,0,7.21,2,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,AASB.OL,Aasen Sparebank,NO0010672181,Financial Services,Banks - Regional,bank,ok,2.40089e+07,853.834,0.280872,6.1,1,7.1,2,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,WWIB.OL,Wilh Wilhelmsen Holding ASA B,NO0010576010,Industrials,Marine Shipping,cyclical,ok,3.87602e+09,625051,0.273897,6.78,0.3,7.08,3,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,ROMER.OL,Romerike Sparebank,NO0010808405,Financial Services,Banks - Regional,bank,ok,1.22063e+08,3242.9,0.239381,5.98,1,6.98,2,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,HELG.OL,Helgeland Sparebank,NO0010029804,Financial Services,Banks - Regional,bank,ok,4.7056e+08,32681.8,0.275903,5.79,1,6.79,2,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,VISTN.OL,Vistin Pharma ASA,NO0010734122,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,8.00261e+07,8517.73,0.242578,6.78,0,6.78,6,0.0273291,0.0273291,0.123984,0.225726,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,BWLPG.OL,BW LPG Ltd,SGXZ69436764,Energy,Oil & Gas Midstream,cyclical,ok,3.45926e+09,6.69653e+06,0.387747,5.83,0.87,6.7,2,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,PROT.OL,Protector Forsikring ASA,NO0010209331,Financial Services,Insurance - Property & Casualty,insurance,ok,4.19936e+09,3.70193e+06,0.247956,6.59,0.07,6.66,2,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,SALM.OL,SalMar ASA,NO0010310956,Consumer Defensive,Farm Products,general,ok,7.29224e+09,1.06995e+07,0.305408,6.06,0.47,6.53,4,0.0696421,0.0296783,0.238683,0.332953,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,STRO.OL,Strongpoint ASA,NO0010098247,Industrials,Business Equipment & Supplies,cyclical,ok,4.11783e+07,25931.9,0.334591,5.48,1,6.48,1,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,KIT.OL,Kitron ASA,NO0003079709,Technology,Electronic Components,general,ok,2.03412e+09,6.65713e+06,0.429738,5.92,0.55,6.47,4,0.0743031,0.0325633,0.0678679,0.183283,0.042438,EUR,2025-12-31,True,False,False
+2026-12-18,SNOR.OL,Sparebank 1 Nordvest,NO0010691660,Financial Services,Banks - Regional,bank,ok,1.67127e+08,7826.03,0.216,5.41,1,6.41,3,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,FFSB.OL,Flekkefjord Sparebank,,Financial Services,Banks - Regional,bank,ok,1.6625e+07,2571.92,0.182068,5.22,1,6.22,3,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,NISB.OL,Nidaros Sparebank,NO0010733082,Financial Services,Banks - Regional,bank,ok,1.11905e+07,103.995,0.240193,5.21,1,6.21,2,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,BAKKA.OL,P/f Bakkafrost,FO0000000179,Consumer Defensive,Farm Products,general,ok,2.34657e+09,4.47392e+06,0.291531,6.16,0,6.16,4,0.00688762,0.0144862,0.192766,0.152453,0.042438,DKK,2025-12-31,True,False,False
+2026-12-18,HAVI.OL,Havila Shipping ASA,NO0010257728,Industrials,Marine Shipping,cyclical,ok,2.46108e+07,13615.7,0.761439,5.4,0.76,6.16,2,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,ENTRA.OL,Entra ASA,NO0010716418,Real Estate,Real Estate Services,cyclical,ok,1.87985e+09,967275,0.180117,5.67,0.3,5.97,3,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,BONHR.OL,Bonheur,NO0003110603,Industrials,Conglomerates,cyclical,ok,1.22934e+09,754229,0.243019,5.21,0.7,5.91,1,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,INSTA.OL,Instabank ASA,NO0010762792,Financial Services,Banks - Regional,bank,ok,1.96342e+08,55613.5,0.299414,5.21,0.69,5.9,3,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,NOD.OL,Nordic Semiconductor ASA,NO0003055501,Technology,Semiconductors,cyclical,ok,3.70109e+09,1.51819e+07,0.42103,5.57,0.3,5.87,2,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,SNI.OL,Stolt-Nielsen Limited,BMG850801025,Industrials,Marine Shipping,cyclical,ok,2.21554e+09,890482,0.322015,5.27,0.53,5.8,2,,,,,0.042438,USD,2025-11-30,True,False,False
+2026-12-18,NKR.OL,Nekkar Asa,NO0003049405,Industrials,Specialty Industrial Machinery,cyclical,ok,2.27309e+08,289261,0.352194,5.4,0.3,5.7,3,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,OKEA.OL,Okea ASA,NO0010816895,Energy,Oil & Gas E&P,cyclical,ok,4.925e+08,1.26303e+06,0.449952,4.95,0.7,5.65,2,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,KCC.OL,Klaveness Combination Carriers ASA,NO0010833262,Industrials,Marine Shipping,cyclical,ok,6.21111e+08,814939,0.289841,5.32,0.3,5.62,2,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,AKSO.OL,Aker Solutions ASA,NO0010716582,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.7619e+09,1.53012e+06,0.333632,4.91,0.7,5.61,1,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,BMA.OL,Byggma,NO0003087603,Industrials,Building Products & Equipment,cyclical,ok,1.67537e+08,3882.36,0.569144,5.2,0.3,5.5,0,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,VEND.OL,VEND MARKETPLACES ASA,NO0010736879,Communication Services,Internet Content & Information,cyclical,ok,4.52007e+09,1.31068e+07,0.342121,5.48,0,5.48,2,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,SDSD.OL,SD Standard Drilling PLC,CY0101550917,Energy,Oil & Gas Equipment & Services,cyclical,ok,9.02299e+07,491.668,0.24632,5.4,0.07,5.47,2,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,GSF.OL,Grieg Seafood ASA,NO0010365521,Consumer Defensive,Farm Products,general,ok,2.28155e+08,539621,0.297288,5.45,0,5.45,4,,,0.120371,0.198753,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,BWE.OL,BW Energy Ltd,BMG0702P1086,Energy,Oil & Gas E&P,cyclical,ok,1.26836e+09,828978,0.436139,5.14,0.3,5.44,2,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,KOA.OL,Kongsberg Automotive Holding ASA,NO0003033102,Consumer Cyclical,Auto Parts,cyclical,ok,1.91542e+08,265716,0.271577,4.91,0.52,5.43,1,,,,,0.042438,EUR,2025-12-31,False,False,False
+2026-12-18,AZT.OL,Arcticzymes Technologies ASA,NO0010014632,Healthcare,Biotechnology,general,ok,1.26601e+08,84777.2,0.448811,5.34,0,5.34,4,0.0205075,0.0205075,0.00558052,-0.0120843,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,SATS.OL,Sats ASA,NO0010863285,Consumer Cyclical,Leisure,cyclical,ok,9.18948e+08,1.81267e+06,0.258286,4.57,0.7,5.27,1,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,SMOP.OL,Smartoptics Group AS,NO0011012502,Technology,Communication Equipment,cyclical,ok,6.43584e+08,1.36369e+06,0.559583,4.95,0,4.95,2,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,SBO.OL,Selvaag Bolig ASA,NO0010612450,Real Estate,Real Estate - Development,general,ok,2.8382e+08,52305.5,0.213934,4.89,0,4.89,3,-0.024351,-0.024351,0.15289,0.126504,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,ENDUR.OL,Endur ASA,NO0012555459,Industrials,Engineering & Construction,general,ok,8.24866e+08,1.54851e+06,0.267872,4.01,0.8,4.81,3,0.0886294,0.0386294,-0.00243801,-0.0255013,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,POL.OL,Polaris Media,NO0010466022,Communication Services,Publishing,cyclical,ok,3.00215e+08,2783.12,0.361432,4.05,0.72,4.77,2,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,AQUA.OL,Aqualis ASA,NO0010715394,Industrials,Specialty Business Services,cyclical,ok,1.06784e+08,30104.2,0.300536,4.24,0.42,4.66,1,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,SUBC.OL,Subsea 7 S.A.,LU0075646355,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.12879e+10,9.5757e+06,0.347826,4.5,0.06,4.56,2,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,KOMPL.OL,Komplett AS,NO0011016040,Consumer Cyclical,Internet Retail,general,ok,1.21055e+08,30432.1,0.401471,3.5,1,4.5,3,0.566221,0.516221,-0.000341964,-0.00829673,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,SCANA.OL,Scana ASA,NO0003053308,Industrials,Specialty Industrial Machinery,general,ok,6.45764e+07,55929.4,0.279593,3.5,1,4.5,3,0.120155,0.120155,0.000406816,-0.0287483,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,REACH.OL,Reach Subsea,NO0003117202,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.68584e+08,126865,0.430649,3.56,0.92,4.48,1,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,FRO.OL,Frontline Ltd,CY0200352116,Energy,Oil & Gas Midstream,cyclical,ok,1.01631e+10,4.14798e+07,0.450684,4.27,0.18,4.45,2,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,TGS.OL,TGS NOPEC Geophysical Company ASA,NO0003078800,Energy,Oil & Gas Equipment & Services,cyclical,ok,2.8311e+09,4.89872e+06,0.40375,3.76,0.61,4.37,1,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,PSE.OL,Petrolia SE,CY0102630916,Energy,Oil & Gas Equipment & Services,cyclical,ok,3.51214e+07,12147,0.388714,3.6,0.7,4.3,1,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,PHO.OL,Photocure,NO0010000045,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,1.19169e+08,309334,0.424035,4.27,0,4.27,4,0.00179753,0.00179753,-0.0267129,-0.0573953,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,STB.OL,Storebrand ASA,NO0003053605,Financial Services,Financial Conglomerates,bank,ok,8.29279e+09,1.11436e+07,0.193461,3.88,0.33,4.21,2,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,LINK.OL,Link Mobility Group Holding ASA,NO0010894231,Communication Services,Telecom Services,general,ok,6.46447e+08,1.69028e+06,0.443445,3.24,0.93,4.17,2,0.0961606,0.0461606,0.0137404,0.00403311,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,SOFF.OL,Solstad Offshore,NO0003080608,Energy,Oil & Gas Equipment & Services,cyclical,ok,7.77511e+08,665957,0.309049,3.45,0.7,4.15,1,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,BEWI.OL,Bewi Asa,NO0010890965,Consumer Cyclical,Packaging & Containers,cyclical,ok,4.29183e+08,77690.7,0.361102,3.75,0.3,4.05,1,,,,,0.042438,EUR,2025-12-31,False,False,False
+2026-12-18,NORTH.OL,North Energy ASA,NO0010550056,Financial Services,Asset Management,general,ok,2.68566e+07,5326.32,0.290964,4,0,4,4,-0.125293,-0.125293,-20.7611,-0.116176,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,AKAST.OL,Akastor ASA,NO0010215684,Energy,Oil & Gas Equipment & Services,cyclical,ok,2.74296e+08,612076,0.331684,3.56,0.3,3.86,1,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,GOD.OL,Goodtech,NO0004913609,Industrials,Engineering & Construction,general,ok,5.17844e+07,235916,0.363312,3.42,0.42,3.84,2,0.0668882,0.0668882,0.00239306,0.0030294,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,WEST.OL,Western Bulk Chartering AS,NO0010768096,Industrials,Marine Shipping,cyclical,ok,8.20984e+07,16388.1,0.444586,2.7,1,3.7,1,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,ALNG.OL,Awilco LNG ASA,NO0010607971,Energy,Oil & Gas Midstream,cyclical,ok,8.09809e+07,27783.7,0.651094,2.7,1,3.7,1,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,JIN.OL,Jinhui Shipping and Transportation Limited,BMG5137R1088,Industrials,Marine Shipping,cyclical,ok,7.21524e+07,23985.2,0.294927,2.87,0.7,3.57,1,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,AKER.OL,Aker ASA,NO0010234552,Industrials,Conglomerates,general,ok,7.36624e+09,1.28994e+07,0.358571,3.5,0,3.5,2,-0.00742986,-0.00742986,0.0368462,0.0405711,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,HUNT.OL,Hunter Group ASA,NO0010283211,Energy,Oil & Gas Midstream,general,ok,3.73603e+08,8.06447e+06,0.912141,3.5,0,3.5,3,0.0128364,0.0128364,0.424623,0.038632,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,OTEC.OL,Otello Corporation ASA,NO0010040611,Communication Services,Advertising Agencies,general,ok,1.20405e+08,158754,0.332927,3.5,0,3.5,3,0.00774176,0.00774176,-0.110024,-0.215768,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,ARR.OL,Arribatec Solutions ASA,NO0003108102,Technology,Information Technology Services,general,ok,3.89009e+07,143025,0.515495,3.5,0,3.5,3,-0.0512274,-0.0512274,-0.145368,-0.314397,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,ROM.OL,RomReal Limited,BMG763301022,Real Estate,Real Estate Services,general,ok,1.05828e+07,35.9818,0.68964,3.5,0,3.5,3,-0.24984,-0.24984,-0.419746,-0.0279636,0.042438,EUR,2025-12-31,False,False,False
+2026-12-18,GENT.OL,Gentian Diagnostics AS,NO0010748866,Healthcare,Medical Devices,general,ok,7.02031e+07,11211,0.547896,3.49,0,3.49,2,-0.0133173,-0.0133173,-0.267794,-0.408845,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,EQVA.OL,Eqva ASA,NO0010708605,Utilities,Utilities - Renewable,general,ok,1.74272e+07,12218,0.395657,2.18,1,3.18,2,0.342888,0.392888,0.0157594,0.0525355,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,ABTEC.OL,Aqua Bio Technology ASA,,Healthcare,Biotechnology,general,ok,7.18647e+06,717.196,0.885547,3,0,3,3,-0.349964,-0.349964,-11.4491,-29.3417,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,AKVA.OL,Akva Group,NO0003097503,Industrials,Farm & Heavy Construction Machinery,cyclical,ok,5.80597e+08,46151.9,0.327835,2.99,0,2.99,0,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,SCATC.OL,Scatec Solar OL,NO0010715139,Utilities,Utilities - Renewable,general,ok,1.45049e+09,5.27673e+06,0.420636,2.98,0,2.98,2,-0.046322,-0.046322,0.609021,0.0770527,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,BWO.OL,BW Offshore Ltd,BMG1738J1247,Energy,Oil & Gas Equipment & Services,cyclical,ok,7.86061e+08,314476,0.330811,2.7,0.28,2.98,1,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,MGN.OL,Magnora ASA,NO0010187032,Utilities,Utilities - Renewable,general,ok,1.46691e+08,669711,0.415746,2.97,0,2.97,2,-0.0430777,-0.0430777,0.224079,0.112754,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,NORAM.OL,NorAm Drilling AS,NO0010360019,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.87446e+08,315393,0.338712,2.95,0,2.95,1,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,NAS.OL,Norwegian Air Shuttle ASA,NO0010196140,Industrials,Airlines,cyclical,ok,1.47115e+09,6.85435e+06,0.370133,2.7,0,2.7,1,,,,,0.042438,NOK,2025-12-31,True,False,False
+2026-12-18,GEOS.OL,Golden Energy Offshore Services AS,NO0010813843,Industrials,Marine Shipping,cyclical,ok,4.54945e+07,7800.05,0.579587,2.52,0,2.52,1,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,NAPA.OL,Napatech A/S,DK0060520450,Technology,Communication Equipment,general,ok,4.38568e+08,1.01875e+06,0.688039,2.5,0,2.5,2,-0.0192003,-0.0192003,-0.147972,-0.879605,0.042438,DKK,2025-12-31,False,False,False
+2026-12-18,EAM.OL,EAM Solar ASA,NO0010607781,Utilities,Utilities - Renewable,general,ok,9.59616e+06,61034.3,2.40294,2.5,0,2.5,2,-0.100734,-0.100734,-1.35656,-0.514147,0.042438,EUR,2025-12-31,False,False,False
+2026-12-18,NAVA.OL,Navamedic ASA,NO0010205966,Healthcare,Medical Distribution,general,ok,2.53247e+07,25695.2,0.389474,2.42,0,2.42,2,0.038145,0.038145,-0.00300763,-0.0832488,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,PLT.OL,Polight ASA,NO0012535832,Technology,Electronic Components,general,ok,3.04783e+08,1.0348e+06,0.626778,2.41,0,2.41,2,-0.0305299,-0.0305299,-13.9938,-1.90351,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,NEL.OL,Nel ASA,NO0010081235,Industrials,Specialty Industrial Machinery,general,ok,3.32429e+08,357979,0.591882,2.39,0,2.39,2,-0.541807,-0.541807,-0.52523,-0.790409,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,NRC.OL,NRC Group ASA,NO0003679102,Industrials,Engineering & Construction,general,ok,1.64466e+08,299211,0.436753,2.09,0.14,2.23,1,0.0502451,0.0939403,0.0064525,0.00235849,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,PEN.OL,Panoro Energy ASA,NO0010564701,Energy,Oil & Gas E&P,cyclical,ok,3.87862e+08,1.42284e+06,0.400564,2.13,0,2.13,0,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,ODL.OL,Odfjell Drilling Ltd,BMG671801022,Energy,Oil & Gas Drilling,cyclical,ok,2.55855e+09,2.72788e+06,0.274999,1.8,0.3,2.1,1,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,HEX.OL,Hexagon Composites ASA,NO0003067902,Consumer Cyclical,Packaging & Containers,general,ok,4.22289e+08,1.31569e+06,0.554612,2,0,2,2,-0.0804209,-0.0804209,-0.0204199,-0.0793059,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,CRNA.OL,Circio Holding ASA,NO0013033795,Healthcare,Biotechnology,general,ok,1.88372e+08,2.81479e+06,1.11738,2,0,2,2,-0.041002,-0.041002,-812.724,-0.536291,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,IDEX.OL,Idex ASA,NO0003070609,Technology,Software - Application,general,ok,1.07319e+08,193718,0.980391,2,0,2,2,-0.223047,-0.223047,-19.8208,-9.15147,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,NYKD.OL,Nykode Therapeutics ASA,NO0010714785,Healthcare,Biotechnology,general,ok,9.40613e+07,247105,0.781245,2,0,2,2,-1.28602,-1.28602,-5.46728,-inf,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,BALT.OL,Baltic Sea Properties AS,NO0010810476,Real Estate,Real Estate Services,cyclical,ok,4.09368e+07,1476.48,0.384893,1.8,0.12,1.92,1,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,BOR.OL,Borgestad A,NO0003111700,Basic Materials,Building Materials,cyclical,ok,5.49945e+07,15777.8,0.266993,1.8,0,1.8,0,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,ISLAX.OL,Icelandic Salmon As,NO0010724701,Consumer Defensive,Farm Products,general,ok,1.44293e+08,1447.33,0.45665,1.5,0,1.5,1,-0.0440315,-0.0440315,0.0462052,0.0270917,0.042438,EUR,2025-12-31,False,False,False
+2026-12-18,NOHAL.OL,Nordic Halibut AS,NO0003058109,Consumer Defensive,Farm Products,general,ok,1.34951e+08,2529.81,0.349404,1.5,0,1.5,1,-0.333449,-0.333449,-0.456669,-0.0833119,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,HDLY.OL,Huddly AS,NO0013470534,Technology,Communication Equipment,general,ok,3.64994e+07,15748.9,0.812212,1.5,0,1.5,1,-0.534173,-0.534173,-0.725486,-0.900233,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,BSP.OL,Black Sea Property A/S,,Consumer Cyclical,Lodging,general,ok,1.02579e+06,222.11,1.26975,1.5,0,1.5,1,-0.120462,-0.120462,-1.51096,-0.0632907,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,EIOF.OL,Eidesvik Offshore ASA,NO0010263023,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.33156e+08,9074.54,0.287017,1.22,0.09,1.31,0,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,BNOR.OL,BlueNord ASA,NO0010379266,Energy,Oil & Gas E&P,cyclical,ok,1.2587e+09,4.19358e+06,0.333838,0.61,0.63,1.24,0,,,,,0.042438,USD,2025-12-31,True,False,False
+2026-12-18,TECH.OL,Techstep ASA,NO0012916131,Technology,Communication Equipment,general,ok,1.46454e+07,89148.5,2.02885,1.18,0,1.18,1,-0.229803,-0.229803,-0.0324744,-0.129096,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,HBC.OL,Hofseth Biocare ASA,NO0010598683,Consumer Defensive,Packaged Foods,general,ok,4.41724e+07,11985.6,0.633918,1,0,1,1,-0.0879962,-0.0879962,-1.12093,-0.699646,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,NSKOG.OL,Norske Skog Asa,NO0010861115,Basic Materials,Paper & Paper Products,cyclical,ok,3.52473e+08,659690,0.596531,0.9,0,0.9,0,,,,,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,ZENA.OL,Zenith Energy Ltd,CA98936C1068,Energy,Oil & Gas E&P,cyclical,ok,3.42451e+07,257031,0.868156,0.9,0,0.9,0,,,,,0.042438,CAD,2026-03-31,False,False,False
+2026-12-18,IOX.OL,Interoil Exploration and Production ASA,NO0010284318,Energy,Oil & Gas E&P,cyclical,ok,3.01464e+06,16989.4,2.16624,0.9,0,0.9,0,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,INDCT.OL,Induct AS,NO0010536048,Healthcare,Health Information Services,general,ok,1.67578e+06,6145.57,0.834327,0.87,0,0.87,0,-0.602339,-0.602339,-0.381318,-0.673988,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,VOW.OL,Vow ASA,NO0010708068,Industrials,Pollution & Treatment Controls,general,ok,5.41368e+07,311930,0.503046,0.18,0,0.18,0,-0.10452,-0.10452,0.027001,0.00745573,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,OBSRV.OL,Observe Medical Asa,NO0010865009,Healthcare,Medical Devices,general,ok,1.1529e+07,19687.4,0.784242,0.16,0,0.16,0,-0.279473,-0.279473,-7.78655,-1.30002,0.042438,NOK,2025-12-31,False,False,False
+2026-12-18,PRS.OL,Prosafe SE,NO0010861990,Energy,Oil & Gas Equipment & Services,cyclical,ok,1.5241e+08,514016,0.546696,0.08,0,0.08,0,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,DDRIL.OL,Dolphin Drilling AS,NO0012595950,Energy,Oil & Gas Drilling,cyclical,ok,1.24224e+08,313958,0.546716,0,0,0,0,,,,,0.042438,USD,2025-12-31,False,False,False
+2026-12-18,DOFG.OL,DOF Group ASA,NO0012851874,Industrials,Engineering & Construction,general,insufficient_history,3.54579e+09,4.29509e+06,0.271417,,,,,,,,,0.042438,USD,2025-12-31,True,False,False

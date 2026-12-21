@@ -1,6 +1,6 @@
 # Taiwan (TWSE)(TW):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange TW`,运行日期 2026-12-15,代码版本 `388131c`。价格 1981-01-05 至 2026-12-11;实时评级日 2026-12-11。基准 Yuanta Taiwan Top 50 (0050.TW)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange TW`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1981-01-05 至 2026-12-18;实时评级日 2026-12-18。基准 Yuanta Taiwan Top 50 (0050.TW)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -8,7 +8,7 @@
 - 小盘 $300m-$2bn:Strong Buy 13.6%、前 20 名 14.8%、AP 仿制 7.6%、Strong Sell -7.5%;同组等权 8.6%,基准 18.0%。Strong Buy 相对同组 +5.0%/年,Strong Sell 相对同组 -16.0%/年。
 - 中盘 $2bn-$10bn:Strong Buy 15.5%、前 20 名 16.5%、AP 仿制 6.2%、Strong Sell 2.2%;同组等权 11.3%,基准 18.0%。Strong Buy 相对同组 +4.2%/年,Strong Sell 相对同组 -9.0%/年。
 - 大盘 >$10bn:Strong Buy 11.9%、前 20 名 14.1%、AP 仿制 9.8%、Strong Sell 10.8%;同组等权 12.3%,基准 18.0%。Strong Buy 相对同组 -0.4%/年,Strong Sell 相对同组 -1.5%/年。
-- 全部 (>= $50m):Strong Buy 13.1%、前 20 名 16.0%、AP 仿制 6.4%、Strong Sell -6.2%;同组等权 9.2%,基准 18.0%。Strong Buy 相对同组 +3.9%/年,Strong Sell 相对同组 -15.5%/年。
+- 全部 (>= $50m):Strong Buy 13.1%、前 20 名 16.0%、AP 仿制 6.4%、Strong Sell -6.2%;同组等权 9.2%,基准 18.0%。Strong Buy 相对同组 +3.8%/年,Strong Sell 相对同组 -15.5%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 11.5%,相对基准 -6.5%,平均 93 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 20.2%,相对基准 +2.2%,平均 29 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 13.3%,相对基准 -4.7%,平均 29 只。
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 1207 个代码(EODHD 普通股,含退市),通过股票池规则 1113 个,其中有价格 1113 个;价格序列在最新日前结束(退市/停牌)的 55 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 834.0 只,最新一期 915 只。
+Storage 中 1207 个代码(EODHD 普通股,含退市),通过股票池规则 1113 个,其中有价格 1113 个;价格序列在最新日前结束(退市/停牌)的 56 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 834.0 只,最新一期 921 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -27,12 +27,12 @@ Storage 中 1207 个代码(EODHD 普通股,含退市),通过股票池规则 1113
 | universe | preferred / warrant / right / depositary receipt / note | 25 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 21 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 3 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 1106 | 234281 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 1106 | 234280 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 2 | 152 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 5 | 1287 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 3 | 466 |
 | panel | market cap > $1.5tn (no listing here is that large) | 16 | 120 |
-| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 61 | 942 |
+| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 61 | 943 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 731 | 32739 |
@@ -45,7 +45,7 @@ Storage 中 1207 个代码(EODHD 普通股,含退市),通过股票池规则 1113
 
 | 组 | 月均股票数 | 估值 | 成长 | 盈利 | 动量 | 修正 | SUE | 超预期次数 | 财报日反应 |
 |---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | 224.7 | 93% | 99% | 100% | 99% | 40% | 29% | 38% | 78% |
+| 微盘 $50m-$300m | 224.6 | 93% | 99% | 100% | 99% | 40% | 29% | 38% | 78% |
 | 小盘 $300m-$2bn | 180.6 | 96% | 99% | 100% | 100% | 73% | 64% | 70% | 84% |
 | 中盘 $2bn-$10bn | 70.5 | 98% | 100% | 100% | 100% | 88% | 82% | 87% | 93% |
 | 大盘 >$10bn | 22.7 | 98% | 100% | 100% | 100% | 96% | 92% | 96% | 96% |
@@ -92,7 +92,7 @@ Storage 中 1207 个代码(EODHD 普通股,含退市),通过股票池规则 1113
 | AP 池 (>= $500m) | Strong Sell | 6 | -0.3% | -5.7% | -23.7% | -16.3% | -8.0% | -1.33 | 0.85 | -82% | 4.8 |
 | AP 池 (>= $500m) | 同组等权 | 218 | 11.7% | 10.6% | -7.3% | +0.0% | +3.4% | 1.06 | 0.75 | -22% | 0.8 |
 | AP 池 (>= $500m) | 同组市值加权 | 218 | 16.5% | 16.2% | -1.8% | +5.5% | +5.8% | 1.89 | 0.93 | -26% | 0.3 |
-| 全部 (>= $50m) | Strong Buy 等权 | 35 | 19.7% | 13.1% | -4.9% | +3.9% | +6.1% | 1.41 | 0.75 | -37% | 3.8 |
+| 全部 (>= $50m) | Strong Buy 等权 | 35 | 19.7% | 13.1% | -4.9% | +3.8% | +6.1% | 1.41 | 0.75 | -37% | 3.8 |
 | 全部 (>= $50m) | 前 20 名 | 20 | 23.1% | 16.0% | -2.0% | +6.7% | +9.8% | 1.97 | 0.67 | -41% | 4.1 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 23 | 8.5% | 6.4% | -11.6% | -2.9% | -0.0% | -0.01 | 0.66 | -41% | 1.4 |
 | 全部 (>= $50m) | AP 仿制 (不限期) | 108 | 11.8% | 11.0% | -7.0% | +1.7% | +5.8% | 1.76 | 0.60 | -23% | 0.5 |
@@ -133,7 +133,7 @@ Storage 中 1207 个代码(EODHD 普通股,含退市),通过股票池规则 1113
 | 全部 (>= $50m) | 前 20 名 | 20 | 22.3% | 15.5% | -6.8% | +5.0% | +12.3% | 1.75 | 0.66 | -41% | 4.2 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 23 | 7.3% | 5.3% | -17.0% | -5.2% | +1.8% | 0.29 | 0.66 | -41% | 1.4 |
 | 全部 (>= $50m) | Strong Sell | 24 | 5.4% | -3.0% | -25.3% | -13.6% | -0.4% | -0.07 | 0.74 | -46% | 4.4 |
-| 全部 (>= $50m) | 同组等权 | 555 | 12.8% | 10.6% | -11.7% | +0.0% | +7.6% | 1.64 | 0.72 | -24% | 1.1 |
+| 全部 (>= $50m) | 同组等权 | 555 | 12.8% | 10.6% | -11.7% | +0.0% | +7.6% | 1.65 | 0.72 | -24% | 1.1 |
 
 ## 3. 巴菲特模型
 
@@ -167,54 +167,54 @@ Storage 中 1207 个代码(EODHD 普通股,含退市),通过股票池规则 1113
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 2605.TW | Sincere Navigation Corp | Industrials | small | 540 | Strong Buy | A+ | A+ | A+ | B | A+ |
-| 2 | 2615.TW | Wan Hai Lines Ltd | Industrials | mid | 8,384 | Strong Buy | A+ | B- | A | A | A |
-| 3 | 2027.TW | Ta Chen Stainless Pipe Co Lt | Basic Materials | mid | 4,045 | Strong Buy | B+ | A | A | A | B+ |
-| 4 | 2408.TW | Nanya Technology Corp | Technology | large | 33,917 | Strong Buy | A | A+ | A+ | B+ | B- |
-| 5 | 6782.TW | Visco Vision Inc. | Healthcare | small | 643 | Strong Buy | B- | A- | A+ | A+ | A- |
-| 6 | 5522.TW | Farglory Land Development Co | Real Estate | small | 1,461 | Strong Buy | B+ | B+ | B+ | A- | A |
-| 7 | 1808.TW | Run Long Construction Co Ltd | Real Estate | small | 928 | Strong Buy | B+ | A+ | A | A+ | C+ |
-| 8 | 3006.TW | Elite Semiconductor Memory T | Technology | small | 1,626 | Strong Buy | C+ | A+ | A+ | B | A+ |
-| 9 | 9933.TW | CTCI Corp | Industrials | small | 1,909 | Strong Buy | A+ | B | B- | A+ | A- |
-| 10 | 6757.TW | Tigerair Taiwan Co. Ltd. | Industrials | small | 705 | Strong Buy | A | B+ | A | B | B+ |
-| 11 | 2618.TW | Eva Airways Corp | Industrials | mid | 7,565 | Strong Buy | A- | B- | B+ | A+ | A |
-| 12 | 7711.TW | ASRock Rack Incorporation | Technology | small | 755 | Strong Buy | B+ | A | B | B+ | A+ |
-| 13 | 2006.TW | Tung Ho Steel Enterprise Cor | Basic Materials | small | 1,956 | Strong Buy | B | C+ | A | A+ | A |
-| 14 | 2727.TW | Wowprime Corp | Consumer Cyclical | small | 573 | Strong Buy | B+ | A- | A | A- | B- |
-| 15 | 1709.TW | Formosan Union Chemical Corp | Basic Materials | small | 519 | Strong Buy | B | A+ | A- | A+ | C+ |
-| 16 | 5515.TW | Chien Kuo Construction Co Lt | Industrials | micro | 257 | Strong Buy | A+ | B+ | B+ | A- | C+ |
-| 17 | 3044.TW | Tripod Technology Corp | Technology | mid | 7,667 | Strong Buy | C+ | B+ | A | A | A- |
-| 18 | 4967.TW | Team Group Inc | Technology | small | 597 | Strong Buy | A+ | A+ | A- | B | C+ |
-| 19 | 2404.TW | United Integrated Services C | Industrials | mid | 5,061 | Strong Buy | A- | A | A+ | C+ | B+ |
-| 20 | 2855.TW | President Securities Corp | Financial Services | mid | 2,258 | Strong Buy | B+ | A | A | A- | C+ |
+| 1 | 2027.TW | Ta Chen Stainless Pipe Co Lt | Basic Materials | mid | 4,220 | Strong Buy | B+ | A | A | A+ | B+ |
+| 2 | 2605.TW | Sincere Navigation Corp | Industrials | small | 525 | Strong Buy | A+ | A+ | A+ | C+ | A+ |
+| 3 | 2615.TW | Wan Hai Lines Ltd | Industrials | mid | 8,358 | Strong Buy | A+ | B- | A | B+ | A |
+| 4 | 5522.TW | Farglory Land Development Co | Real Estate | small | 1,523 | Strong Buy | B+ | B+ | B+ | A | A- |
+| 5 | 6782.TW | Visco Vision Inc. | Healthcare | small | 659 | Strong Buy | B- | A- | A+ | A+ | A- |
+| 6 | 1808.TW | Run Long Construction Co Ltd | Real Estate | small | 912 | Strong Buy | B+ | A+ | A | A+ | C+ |
+| 7 | 6757.TW | Tigerair Taiwan Co. Ltd. | Industrials | small | 742 | Strong Buy | A | B+ | A | B | B+ |
+| 8 | 9933.TW | CTCI Corp | Industrials | small | 1,890 | Strong Buy | A+ | B | B- | A+ | A- |
+| 9 | 2408.TW | Nanya Technology Corp | Technology | large | 30,125 | Strong Buy | A+ | A+ | A+ | C+ | B |
+| 10 | 2727.TW | Wowprime Corp | Consumer Cyclical | small | 578 | Strong Buy | B+ | A- | A | A- | B- |
+| 11 | 4155.TW | Ok Biotech Co Ltd | Healthcare | micro | 70 | Strong Buy | A+ | A | B | A+ | C+ |
+| 12 | 3006.TW | Elite Semiconductor Memory T | Technology | small | 1,655 | Strong Buy | C+ | A+ | A+ | B- | A+ |
+| 13 | 2006.TW | Tung Ho Steel Enterprise Cor | Basic Materials | small | 1,936 | Strong Buy | B+ | C+ | A | A+ | A- |
+| 14 | 7711.TW | ASRock Rack Incorporation | Technology | small | 762 | Strong Buy | B+ | A | B | B | A+ |
+| 15 | 1216.TW | Uni-President Enterprises Co | Consumer Defensive | large | 13,327 | Strong Buy | B | B | B- | A+ | A+ |
+| 16 | 2855.TW | President Securities Corp | Financial Services | mid | 2,340 | Strong Buy | B+ | A | A | A | C+ |
+| 17 | 2618.TW | Eva Airways Corp | Industrials | mid | 7,972 | Strong Buy | B+ | B- | B+ | A+ | A |
+| 18 | 1709.TW | Formosan Union Chemical Corp | Basic Materials | small | 508 | Strong Buy | B | A+ | A- | A+ | C+ |
+| 19 | 3044.TW | Tripod Technology Corp | Technology | mid | 8,325 | Strong Buy | C+ | B+ | A | A | A- |
+| 20 | 6753.TW | Lungteh Shipbldg Co Ltd | Industrials | small | 428 | Strong Buy | B | A- | A- | B- | A |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1723.TW | China Steel Chemical Corp | cyclical | 480 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 2 | 5471.TW | Sonix Technology Co Ltd | cyclical | 187 | 9.00 | 1.00 | 10.00 |  |  |
-| 3 | 2114.TW | Hsin Yung Chien Co Ltd | cyclical | 203 | 8.99 | 1.00 | 9.99 |  |  |
-| 4 | 8464.TW | Nien Made Enterprise Co Ltd | general | 3,214 | 8.98 | 1.00 | 9.98 | 是 | 是 |
-| 5 | 6277.TW | Aten International Co Ltd | general | 250 | 8.98 | 1.00 | 9.98 | 是 |  |
-| 6 | 3130.TW | 104 Corporation | general | 209 | 8.98 | 1.00 | 9.98 | 是 |  |
-| 7 | 9942.TW | Nak Sealing Technologies Cor | cyclical | 275 | 9.00 | 0.94 | 9.94 | 是 |  |
+| 2 | 5471.TW | Sonix Technology Co Ltd | cyclical | 204 | 9.00 | 1.00 | 10.00 |  |  |
+| 3 | 2114.TW | Hsin Yung Chien Co Ltd | cyclical | 205 | 8.99 | 1.00 | 9.99 |  |  |
+| 4 | 8464.TW | Nien Made Enterprise Co Ltd | general | 3,099 | 8.98 | 1.00 | 9.98 | 是 | 是 |
+| 5 | 6277.TW | Aten International Co Ltd | general | 298 | 8.98 | 1.00 | 9.98 | 是 |  |
+| 6 | 3130.TW | 104 Corporation | general | 218 | 8.98 | 1.00 | 9.98 | 是 |  |
+| 7 | 9942.TW | Nak Sealing Technologies Cor | cyclical | 274 | 9.00 | 0.94 | 9.94 | 是 |  |
 | 8 | 2420.TW | Zippy Technology Corp | general | 221 | 8.90 | 1.00 | 9.90 | 是 |  |
-| 9 | 6183.TW | Trade-Van Information Servic | general | 454 | 9.00 | 0.88 | 9.88 |  |  |
-| 10 | 2108.TW | Nantex Industry Co Ltd | cyclical | 359 | 8.86 | 1.00 | 9.86 | 是 |  |
-| 11 | 9927.TW | Thye Ming Industrial Co Ltd | cyclical | 184 | 8.86 | 0.98 | 9.84 | 是 |  |
-| 12 | 9911.TW | Taiwan Sakura Corp | general | 517 | 8.84 | 0.95 | 9.79 | 是 |  |
-| 13 | 2233.TW | Turvo International Co Ltd | general | 174 | 8.78 | 1.00 | 9.78 |  |  |
-| 14 | 2423.TW | Good Will Instrument Co Ltd | general | 259 | 9.00 | 0.73 | 9.73 |  |  |
-| 15 | 1109.TW | Hsing Ta Cement Co Ltd | cyclical | 119 | 8.73 | 1.00 | 9.73 |  |  |
-| 16 | 2428.TW | Thinking Electronic Industri | general | 577 | 8.72 | 1.00 | 9.72 |  |  |
-| 17 | 6192.TW | Lumax International Corp Ltd | general | 275 | 8.72 | 1.00 | 9.72 | 是 |  |
-| 18 | 2441.TW | Greatek Electronics Inc | cyclical | 1,577 | 8.68 | 1.00 | 9.68 |  |  |
-| 19 | 2707.TW | Formosa International Hotels | general | 642 | 8.68 | 1.00 | 9.68 | 是 |  |
+| 9 | 2108.TW | Nantex Industry Co Ltd | cyclical | 367 | 8.86 | 1.00 | 9.86 | 是 |  |
+| 10 | 6183.TW | Trade-Van Information Servic | general | 477 | 9.00 | 0.85 | 9.85 |  |  |
+| 11 | 9927.TW | Thye Ming Industrial Co Ltd | cyclical | 185 | 8.86 | 0.98 | 9.84 | 是 |  |
+| 12 | 9911.TW | Taiwan Sakura Corp | general | 520 | 8.84 | 0.95 | 9.79 | 是 |  |
+| 13 | 2233.TW | Turvo International Co Ltd | general | 216 | 8.78 | 1.00 | 9.78 |  |  |
+| 14 | 1109.TW | Hsing Ta Cement Co Ltd | cyclical | 119 | 8.73 | 1.00 | 9.73 |  |  |
+| 15 | 2428.TW | Thinking Electronic Industri | general | 605 | 8.72 | 1.00 | 9.72 |  |  |
+| 16 | 6192.TW | Lumax International Corp Ltd | general | 279 | 8.72 | 1.00 | 9.72 | 是 |  |
+| 17 | 2423.TW | Good Will Instrument Co Ltd | general | 267 | 9.00 | 0.71 | 9.71 |  |  |
+| 18 | 2441.TW | Greatek Electronics Inc | cyclical | 1,550 | 8.68 | 1.00 | 9.68 |  |  |
+| 19 | 2707.TW | Formosa International Hotels | general | 628 | 8.68 | 1.00 | 9.68 | 是 |  |
 | 20 | 9930.TW | CHC Resources Corp | cyclical | 440 | 8.71 | 0.96 | 9.67 | 是 |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
@@ -236,7 +236,7 @@ Storage 中 1207 个代码(EODHD 普通股,含退市),通过股票池规则 1113
 | 景气度 AP 池 (>= $500m) Strong Buy 等权 | 2615.TW 1476.TW 2603.TW 2609.TW 2345.TW | 76% | -0.5% | -4.3% | +6.8% | +3.0% |
 | 景气度 AP 池 (>= $500m) 前 20 名 | 2615.TW 2609.TW 2327.TW 2603.TW 3231.TW | 110% | -1.5% | -4.9% | +5.8% | +2.4% |
 | 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | 1476.TW 2492.TW 3231.TW 4958.TW 2383.TW |  | -7.8% | -11.1% | -0.5% | -3.8% |
-| 景气度 全部 (>= $50m) Strong Buy 等权 | 2615.TW 7610.TW 2609.TW 3563.TW 2603.TW | 113% | -4.9% | -6.8% | +3.9% | +1.9% |
+| 景气度 全部 (>= $50m) Strong Buy 等权 | 2615.TW 7610.TW 2609.TW 3563.TW 2603.TW | 113% | -4.9% | -6.8% | +3.8% | +1.9% |
 | 景气度 全部 (>= $50m) 前 20 名 | 2615.TW 2609.TW 2636.TW 2603.TW 3563.TW | 71% | -2.0% | -6.0% | +6.7% | +2.7% |
 | 景气度 全部 (>= $50m) AP 仿制 (12 个月) | 1476.TW 2636.TW 3563.TW 4958.TW 2603.TW |  | -11.6% | -13.9% | -2.9% | -5.2% |
 | 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 2439.TW 2395.TW 1707.TW 3443.TW 2404.TW |  | -6.5% | -7.3% | -0.4% | -1.3% |

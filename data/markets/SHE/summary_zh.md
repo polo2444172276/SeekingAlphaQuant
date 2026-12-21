@@ -1,14 +1,14 @@
 # Shenzhen(SHE):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange SHE`,运行日期 2026-12-15,代码版本 `388131c`。价格 1991-01-02 至 2026-12-11;实时评级日 2026-12-11。基准 CSI 300 ETF (159919.SHE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange SHE`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1991-01-02 至 2026-12-18;实时评级日 2026-12-18。基准 CSI 300 ETF (159919.SHE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
 - 微盘 $50m-$300m:Strong Buy 27.0%、前 20 名 31.2%、AP 仿制 9.2%、Strong Sell 8.4%;同组等权 31.3%,基准 5.0%。Strong Buy 相对同组 -4.3%/年,Strong Sell 相对同组 -22.9%/年。
 - 小盘 $300m-$2bn:Strong Buy 13.6%、前 20 名 17.9%、AP 仿制 9.3%、Strong Sell 2.1%;同组等权 8.6%,基准 5.0%。Strong Buy 相对同组 +4.9%/年,Strong Sell 相对同组 -6.6%/年。
 - 中盘 $2bn-$10bn:Strong Buy 9.3%、前 20 名 11.7%、AP 仿制 10.2%、Strong Sell -15.3%;同组等权 1.8%,基准 5.0%。Strong Buy 相对同组 +7.5%/年,Strong Sell 相对同组 -17.1%/年。
-- 大盘 >$10bn:Strong Buy 3.0%、前 20 名 3.6%、AP 仿制 5.1%、Strong Sell 1.8%;同组等权 3.0%,基准 5.0%。Strong Buy 相对同组 +0.1%/年,Strong Sell 相对同组 -1.2%/年。
-- 全部 (>= $50m):Strong Buy 12.9%、前 20 名 16.1%、AP 仿制 10.7%、Strong Sell 4.6%;同组等权 9.7%,基准 5.0%。Strong Buy 相对同组 +3.1%/年,Strong Sell 相对同组 -5.2%/年。
+- 大盘 >$10bn:Strong Buy 3.1%、前 20 名 3.6%、AP 仿制 5.1%、Strong Sell 1.8%;同组等权 3.0%,基准 5.0%。Strong Buy 相对同组 +0.1%/年,Strong Sell 相对同组 -1.2%/年。
+- 全部 (>= $50m):Strong Buy 12.9%、前 20 名 16.1%、AP 仿制 10.7%、Strong Sell 4.6%;同组等权 9.7%,基准 5.0%。Strong Buy 相对同组 +3.2%/年,Strong Sell 相对同组 -5.2%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 11.0%,相对基准 +6.0%,平均 40 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 11.1%,相对基准 +6.0%,平均 19 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 8.6%,相对基准 +3.5%,平均 19 只。
@@ -18,16 +18,16 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 3113 个代码(EODHD 普通股,含退市),通过股票池规则 3087 个,其中有价格 3087 个;价格序列在最新日前结束(退市/停牌)的 147 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 2089.8 只,最新一期 2881 只。
+Storage 中 3114 个代码(EODHD 普通股,含退市),通过股票池规则 3087 个,其中有价格 3087 个;价格序列在最新日前结束(退市/停牌)的 148 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 2089.9 只,最新一期 2883 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
 | universe | kept | 3087 |  |
-| universe | no yearly income statement | 22 |  |
+| universe | no yearly income statement | 23 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 2 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 1 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 1 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 3056 | 458418 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 3057 | 458425 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 39 | 5720 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 0 | 0 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 8 | 574 |
@@ -38,15 +38,15 @@ Storage 中 3113 个代码(EODHD 普通股,含退市),通过股票池规则 3087
 | panel | no market cap (no share count) | 242 | 19359 |
 | panel | close < $0.05 | 49 | 69 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 57 | 404 |
-| panel | R6 market cap inconsistent with price history and volume | 309 | 1705 |
+| panel | R6 market cap inconsistent with price history and volume | 309 | 1706 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
 
 | 组 | 月均股票数 | 估值 | 成长 | 盈利 | 动量 | 修正 | SUE | 超预期次数 | 财报日反应 |
 |---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | 215.4 | 96% | 98% | 100% | 96% | 1% | 1% | 1% | 76% |
-| 小盘 $300m-$2bn | 1481.5 | 95% | 99% | 99% | 98% | 7% | 5% | 6% | 83% |
+| 微盘 $50m-$300m | 215.5 | 96% | 98% | 100% | 96% | 1% | 1% | 1% | 76% |
+| 小盘 $300m-$2bn | 1481.4 | 95% | 99% | 99% | 98% | 7% | 5% | 6% | 83% |
 | 中盘 $2bn-$10bn | 308.8 | 96% | 99% | 99% | 99% | 38% | 33% | 36% | 89% |
 | 大盘 >$10bn | 41.9 | 97% | 100% | 100% | 99% | 79% | 74% | 77% | 92% |
 | 全部 (>= $50m) | 2045.2 | 96% | 99% | 99% | 98% | 12% | 10% | 11% | 83% |
@@ -78,21 +78,21 @@ Storage 中 3113 个代码(EODHD 普通股,含退市),通过股票池规则 3087
 | 中盘 $2bn-$10bn | Strong Sell | 5 | -12.2% | -15.3% | -20.3% | -17.1% |  |  | 1.14 | -92% | 5.7 |
 | 中盘 $2bn-$10bn | 同组等权 | 313 | 3.0% | 1.8% | -3.2% | +0.0% |  |  | 1.00 | -62% | 1.7 |
 | 中盘 $2bn-$10bn | 同组市值加权 | 313 | 2.9% | 2.0% | -3.0% | +0.2% |  |  | 1.01 | -61% | 1.2 |
-| 大盘 >$10bn | Strong Buy 等权 | 10 | 4.9% | 3.0% | -2.0% | +0.1% |  |  | 1.09 | -74% | 4.6 |
+| 大盘 >$10bn | Strong Buy 等权 | 10 | 5.0% | 3.1% | -2.0% | +0.1% |  |  | 1.09 | -74% | 4.6 |
 | 大盘 >$10bn | 前 20 名 | 18 | 4.7% | 3.6% | -1.4% | +0.6% |  |  | 1.09 | -61% | 2.7 |
 | 大盘 >$10bn | AP 仿制 (12 个月) | 12 | 5.8% | 5.1% | +0.1% | +2.1% |  |  | 1.14 | -62% | 1.7 |
 | 大盘 >$10bn | AP 仿制 (不限期) | 29 | 5.0% | 4.7% | -0.4% | +1.7% |  |  | 1.05 | -48% | 0.8 |
 | 大盘 >$10bn | Strong Sell | 0 | 2.2% | 1.8% | -3.2% | -1.2% |  |  | 0.89 | -45% | 0.9 |
 | 大盘 >$10bn | 同组等权 | 42 | 3.7% | 3.0% | -2.1% | +0.0% |  |  | 1.11 | -48% | 1.6 |
 | 大盘 >$10bn | 同组市值加权 | 42 | 3.3% | 2.9% | -2.2% | -0.1% |  |  | 1.12 | -49% | 1.0 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 94 | 15.1% | 11.6% | +6.5% | +5.7% |  |  | 0.88 | -42% | 3.7 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 94 | 15.1% | 11.6% | +6.6% | +5.7% |  |  | 0.88 | -42% | 3.7 |
 | AP 池 (>= $500m) | 前 20 名 | 20 | 19.0% | 14.7% | +9.7% | +8.9% |  |  | 0.94 | -45% | 4.7 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 22 | 11.0% | 9.8% | +4.8% | +3.9% |  |  | 0.92 | -40% | 1.5 |
 | AP 池 (>= $500m) | AP 仿制 (不限期) | 92 | 8.0% | 7.4% | +2.3% | +1.5% |  |  | 0.89 | -41% | 0.8 |
 | AP 池 (>= $500m) | Strong Sell | 52 | 1.1% | -3.5% | -8.5% | -9.3% |  |  | 1.04 | -80% | 4.4 |
 | AP 池 (>= $500m) | 同组等权 | 1414 | 6.9% | 5.8% | +0.8% | +0.0% |  |  | 0.94 | -57% | 1.0 |
 | AP 池 (>= $500m) | 同组市值加权 | 1414 | 4.4% | 3.9% | -1.1% | -1.9% |  |  | 1.00 | -55% | 0.5 |
-| 全部 (>= $50m) | Strong Buy 等权 | 105 | 16.6% | 12.9% | +7.9% | +3.1% |  |  | 0.89 | -43% | 3.6 |
+| 全部 (>= $50m) | Strong Buy 等权 | 105 | 16.6% | 12.9% | +7.9% | +3.2% |  |  | 0.89 | -43% | 3.6 |
 | 全部 (>= $50m) | 前 20 名 | 20 | 20.6% | 16.1% | +11.1% | +6.4% |  |  | 0.95 | -45% | 4.7 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 22 | 11.9% | 10.7% | +5.7% | +0.9% |  |  | 0.92 | -41% | 1.6 |
 | 全部 (>= $50m) | AP 仿制 (不限期) | 94 | 8.7% | 8.1% | +3.0% | -1.7% |  |  | 0.90 | -39% | 0.8 |
@@ -107,9 +107,9 @@ Storage 中 3113 个代码(EODHD 普通股,含退市),通过股票池规则 3087
 | 微盘 $50m-$300m | Strong Buy 等权 | 43 | 18.8% | 3.4% | +1.9% | -10.9% |  |  | 0.92 | -56% | 7.4 |
 | 微盘 $50m-$300m | 前 20 名 | 20 | 25.5% | 13.6% | +12.0% | -0.8% |  |  | 0.85 | -28% | 5.5 |
 | 微盘 $50m-$300m | AP 仿制 (12 个月) | 5 | 8.0% | 5.0% | +3.5% | -9.3% |  |  | 0.87 | -33% | 1.7 |
-| 微盘 $50m-$300m | Strong Sell | 32 | 8.7% | -1.9% | -3.4% | -16.2% |  |  | 0.90 | -64% | 5.3 |
+| 微盘 $50m-$300m | Strong Sell | 32 | 8.8% | -1.8% | -3.3% | -16.1% |  |  | 0.90 | -64% | 5.3 |
 | 微盘 $50m-$300m | 同组等权 | 261 | 21.3% | 14.3% | +12.8% | +0.0% |  |  | 0.81 | -30% | 3.4 |
-| 小盘 $300m-$2bn | Strong Buy 等权 | 69 | 10.5% | 5.7% | +4.2% | +1.1% |  |  | 0.94 | -32% | 4.2 |
+| 小盘 $300m-$2bn | Strong Buy 等权 | 69 | 10.5% | 5.8% | +4.2% | +1.1% |  |  | 0.94 | -32% | 4.2 |
 | 小盘 $300m-$2bn | 前 20 名 | 20 | 14.9% | 9.3% | +7.8% | +4.7% |  |  | 0.89 | -32% | 4.8 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 23 | 4.1% | 2.5% | +1.0% | -2.1% |  |  | 1.03 | -37% | 1.4 |
 | 小盘 $300m-$2bn | Strong Sell | 85 | 3.3% | -1.7% | -3.2% | -6.3% |  |  | 1.08 | -48% | 4.4 |
@@ -119,17 +119,17 @@ Storage 中 3113 个代码(EODHD 普通股,含退市),通过股票池规则 3087
 | 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 23 | 6.5% | 5.6% | +4.1% | +5.5% |  |  | 1.00 | -42% | 1.4 |
 | 中盘 $2bn-$10bn | Strong Sell | 6 | -12.2% | -15.6% | -17.1% | -15.6% |  |  | 1.30 | -81% | 6.1 |
 | 中盘 $2bn-$10bn | 同组等权 | 376 | 1.1% | 0.1% | -1.4% | +0.0% |  |  | 1.12 | -45% | 1.6 |
-| 大盘 >$10bn | Strong Buy 等权 | 14 | -1.3% | -3.0% | -4.5% | -5.0% |  |  | 1.20 | -74% | 4.5 |
+| 大盘 >$10bn | Strong Buy 等权 | 14 | -1.2% | -2.9% | -4.5% | -4.9% |  |  | 1.20 | -74% | 4.5 |
 | 大盘 >$10bn | 前 20 名 | 20 | 3.3% | 2.1% | +0.5% | +0.1% |  |  | 1.18 | -61% | 3.1 |
 | 大盘 >$10bn | AP 仿制 (12 个月) | 16 | 3.4% | 2.8% | +1.2% | +0.8% |  |  | 1.30 | -62% | 1.4 |
 | 大盘 >$10bn | Strong Sell | 0 | -0.1% | -0.5% | -2.0% | -2.5% |  |  | 1.08 | -41% | 0.9 |
 | 大盘 >$10bn | 同组等权 | 59 | 2.6% | 2.0% | +0.5% | +0.0% |  |  | 1.21 | -48% | 1.3 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 113 | 9.0% | 5.8% | +4.3% | +3.8% |  |  | 1.00 | -39% | 3.6 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 113 | 9.1% | 5.8% | +4.3% | +3.8% |  |  | 1.00 | -39% | 3.6 |
 | AP 池 (>= $500m) | 前 20 名 | 20 | 13.8% | 9.9% | +8.4% | +7.8% |  |  | 1.10 | -36% | 4.8 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 23 | 6.4% | 5.3% | +3.8% | +3.3% |  |  | 1.06 | -37% | 1.4 |
 | AP 池 (>= $500m) | Strong Sell | 59 | -3.3% | -7.6% | -9.1% | -9.7% |  |  | 1.19 | -66% | 4.4 |
 | AP 池 (>= $500m) | 同组等权 | 1672 | 2.9% | 2.0% | +0.5% | +0.0% |  |  | 1.05 | -38% | 0.9 |
-| 全部 (>= $50m) | Strong Buy 等权 | 126 | 10.1% | 6.6% | +5.1% | +0.8% |  |  | 1.01 | -35% | 3.6 |
+| 全部 (>= $50m) | Strong Buy 等权 | 126 | 10.1% | 6.7% | +5.2% | +0.8% |  |  | 1.01 | -35% | 3.6 |
 | 全部 (>= $50m) | 前 20 名 | 20 | 14.6% | 10.5% | +9.0% | +4.6% |  |  | 1.11 | -33% | 4.8 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 23 | 6.9% | 5.8% | +4.3% | -0.1% |  |  | 1.07 | -37% | 1.5 |
 | 全部 (>= $50m) | Strong Sell | 124 | 5.7% | 0.7% | -0.8% | -5.2% |  |  | 1.02 | -49% | 3.8 |
@@ -167,55 +167,55 @@ Storage 中 3113 个代码(EODHD 普通股,含退市),通过股票池规则 3087
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 003010.SHE | Guangzhou Ruoyuchen Informat | Communication Services | small | 1,601 | Strong Buy | A- | A+ | A+ | A+ | A+ |
-| 2 | 002128.SHE | Huolinhe Opencut Coal Indust | Energy | large | 11,435 | Strong Buy | A | B+ | A+ | A+ | A+ |
-| 3 | 002648.SHE | Zhejiang Satellite Petrochem | Basic Materials | large | 12,852 | Strong Buy | A | B+ | A+ | A+ | A+ |
-| 4 | 002468.SHE | STO Express Co Ltd | Industrials | mid | 3,389 | Strong Buy | A+ | A | B | A+ | A+ |
-| 5 | 002415.SHE | Hangzhou Hikvision Digital T | Technology | large | 47,708 | Strong Buy | A | B- | A+ | A+ | A |
-| 6 | 000333.SHE | Midea Group Co Ltd | Consumer Cyclical | large | 106,557 | Strong Buy | B+ | B | A | A | A+ |
-| 7 | 300012.SHE | Centre Testing Intl Shenzhen | Industrials | mid | 4,173 | Strong Buy | B | B+ | A+ | A+ | A |
-| 8 | 002727.SHE | Yunnan Hongxiang Yixintang | Healthcare | small | 1,201 | Strong Buy | A+ | A- | B- | A+ | A |
-| 9 | 000729.SHE | Beijing Yanjing Brewery Co L | Consumer Defensive | mid | 5,412 | Strong Buy | A | B+ | A | A- | B+ |
-| 10 | 300483.SHE | Sino Prima Gas Technology Co | Energy | small | 1,072 | Strong Buy | A+ | A+ | A+ | A- | C+ |
-| 11 | 002850.SHE | Shenzhen Kedali Industry Co  | Technology | mid | 6,358 | Strong Buy | A | B+ | A- | B+ | A |
-| 12 | 002511.SHE | C&S Paper Co Ltd | Consumer Defensive | small | 1,452 | Strong Buy | A+ | B+ | B+ | B | A+ |
-| 13 | 002606.SHE | Dalian Insulator Group Co Lt | Industrials | small | 822 | Strong Buy | A | A | A+ | A | C+ |
-| 14 | 300244.SHE | Zhejiang DiAn Diagnostics Co | Healthcare | small | 1,688 | Strong Buy | A+ | B+ | B- | A- | A+ |
-| 15 | 002841.SHE | Guangzhou Shiyuan Electronic | Technology | mid | 4,378 | Strong Buy | A+ | A | A- | A+ | C+ |
-| 16 | 002444.SHE | Hangzhou Great Star Industri | Industrials | mid | 4,870 | Strong Buy | A- | B- | A+ | B+ | A+ |
-| 17 | 300613.SHE | Shanghai Fullhan Microelectr | Technology | mid | 2,790 | Strong Buy | B+ | A | A+ | A+ | C+ |
-| 18 | 002541.SHE | Anhui Honglu Steel Construct | Industrials | mid | 2,045 | Strong Buy | A+ | B+ | B- | A | A- |
-| 19 | 002345.SHE | Guangdong CHJ Industry Co Lt | Consumer Cyclical | small | 1,249 | Strong Buy | A+ | A | A+ | A- | C+ |
-| 20 | 300223.SHE | Ingenic Semiconductor | Technology | mid | 7,007 | Strong Buy | A | A | A+ | C | A+ |
+| 1 | 003010.SHE | Guangzhou Ruoyuchen Informat | Communication Services | small | 1,493 | Strong Buy | A- | A+ | A+ | A | A+ |
+| 2 | 002128.SHE | Huolinhe Opencut Coal Indust | Energy | large | 11,553 | Strong Buy | A | B+ | A+ | A+ | A+ |
+| 3 | 002648.SHE | Zhejiang Satellite Petrochem | Basic Materials | large | 13,122 | Strong Buy | A | B+ | A+ | A+ | A+ |
+| 4 | 002468.SHE | STO Express Co Ltd | Industrials | mid | 3,425 | Strong Buy | A+ | A | B | A+ | A+ |
+| 5 | 002415.SHE | Hangzhou Hikvision Digital T | Technology | large | 48,899 | Strong Buy | A | B- | A+ | A+ | A |
+| 6 | 000333.SHE | Midea Group Co Ltd | Consumer Cyclical | large | 106,243 | Strong Buy | B+ | B | A | A+ | A+ |
+| 7 | 002850.SHE | Shenzhen Kedali Industry Co  | Technology | mid | 6,627 | Strong Buy | A | B+ | A- | A- | A |
+| 8 | 000729.SHE | Beijing Yanjing Brewery Co L | Consumer Defensive | mid | 5,187 | Strong Buy | A | B+ | A | A | B+ |
+| 9 | 300012.SHE | Centre Testing Intl Shenzhen | Industrials | mid | 4,131 | Strong Buy | B | B+ | A+ | A+ | A |
+| 10 | 002727.SHE | Yunnan Hongxiang Yixintang | Healthcare | small | 1,208 | Strong Buy | A+ | A- | B- | A+ | A |
+| 11 | 002511.SHE | C&S Paper Co Ltd | Consumer Defensive | small | 1,421 | Strong Buy | A+ | B+ | B+ | B | A+ |
+| 12 | 002606.SHE | Dalian Insulator Group Co Lt | Industrials | small | 840 | Strong Buy | A | A | A+ | A | C+ |
+| 13 | 002841.SHE | Guangzhou Shiyuan Electronic | Technology | mid | 4,497 | Strong Buy | A+ | A | A | A+ | C+ |
+| 14 | 000807.SHE | Yunnan Aluminium Co Ltd | Basic Materials | large | 10,465 | Strong Buy | A+ | A- | A+ | B- | A- |
+| 15 | 300244.SHE | Zhejiang DiAn Diagnostics Co | Healthcare | small | 1,721 | Strong Buy | A+ | B+ | B- | A- | A+ |
+| 16 | 000933.SHE | Henan Shenhuo Coal & Power C | Basic Materials | mid | 7,213 | Strong Buy | A+ | B+ | A+ | B | B+ |
+| 17 | 002444.SHE | Hangzhou Great Star Industri | Industrials | mid | 4,886 | Strong Buy | A- | B- | A+ | B+ | A+ |
+| 18 | 002541.SHE | Anhui Honglu Steel Construct | Industrials | mid | 2,076 | Strong Buy | A+ | B+ | B- | A | A- |
+| 19 | 300483.SHE | Sino Prima Gas Technology Co | Energy | small | 1,052 | Strong Buy | A+ | A+ | A+ | B+ | C+ |
+| 20 | 300613.SHE | Shanghai Fullhan Microelectr | Technology | mid | 2,653 | Strong Buy | B+ | A | A+ | A+ | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 002508.SHE | Hangzhou Robam Appliances Co | general | 2,283 | 9.00 | 1.00 | 10.00 |  |  |
-| 2 | 002818.SHE | Chengdu Fusen Noble-House In | general | 1,296 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 3 | 002687.SHE | Zhejiang Giuseppe Garment Co | general | 521 | 9.00 | 1.00 | 10.00 |  |  |
-| 4 | 000672.SHE | Gansu Shangfeng Cement Co Lt | cyclical | 1,774 | 8.99 | 1.00 | 9.99 |  |  |
-| 5 | 000848.SHE | He Bei Cheng De LoLo Co Ltd | general | 1,226 | 8.99 | 1.00 | 9.99 |  |  |
-| 6 | 002293.SHE | Luolai Home Textile Co Ltd | general | 1,675 | 8.94 | 1.00 | 9.94 |  |  |
-| 7 | 002327.SHE | Shenzhen Fuanna Bedding and  | general | 733 | 8.94 | 1.00 | 9.94 | 是 |  |
-| 8 | 000999.SHE | China Resources Sanjiu Medic | general | 6,725 | 8.88 | 1.00 | 9.88 |  | 是 |
-| 9 | 002690.SHE | Hefei Meiya Optoelectronic T | general | 2,546 | 8.96 | 0.88 | 9.84 |  |  |
-| 10 | 002415.SHE | Hangzhou Hikvision Digital T | general | 47,708 | 8.94 | 0.89 | 9.83 |  | 是 |
-| 11 | 002372.SHE | Zhejiang Weixing New Buildin | general | 2,123 | 8.88 | 0.94 | 9.82 |  |  |
-| 12 | 002075.SHE | Jiangsu Shagang Co Ltd | cyclical | 992 | 8.80 | 1.00 | 9.80 | 是 |  |
-| 13 | 002107.SHE | Shandong Wohua Pharmaceutica | general | 475 | 8.90 | 0.86 | 9.76 |  |  |
-| 14 | 002558.SHE | Giant Network Group Co Ltd | general | 5,476 | 8.89 | 0.86 | 9.75 |  | 是 |
-| 15 | 002563.SHE | Zhejiang Semir Garment Co Lt | general | 2,569 | 8.75 | 1.00 | 9.75 |  |  |
-| 16 | 000513.SHE | Livzon Pharmaceutical Group  | general | 3,988 | 8.74 | 1.00 | 9.74 |  | 是 |
-| 17 | 000858.SHE | Wuliangye Yibin Co Ltd | general | 45,088 | 8.71 | 1.00 | 9.71 |  | 是 |
-| 18 | 002085.SHE | Zhejiang Wanfeng Auto Wheel  | cyclical | 2,615 | 8.75 | 0.96 | 9.71 |  |  |
-| 19 | 002763.SHE | Shenzhen Huijie Group Co Ltd | general | 430 | 8.69 | 1.00 | 9.69 | 是 |  |
-| 20 | 300653.SHE | Yantai Zhenghai Bio-Tech Co  | general | 339 | 8.65 | 1.00 | 9.65 | 是 |  |
+| 1 | 002508.SHE | Hangzhou Robam Appliances Co | general | 2,179 | 9.00 | 1.00 | 10.00 |  |  |
+| 2 | 002818.SHE | Chengdu Fusen Noble-House In | general | 1,273 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 3 | 002687.SHE | Zhejiang Giuseppe Garment Co | general | 542 | 9.00 | 1.00 | 10.00 |  |  |
+| 4 | 000672.SHE | Gansu Shangfeng Cement Co Lt | cyclical | 1,806 | 8.99 | 1.00 | 9.99 |  |  |
+| 5 | 000848.SHE | He Bei Cheng De LoLo Co Ltd | general | 1,238 | 8.99 | 1.00 | 9.99 |  |  |
+| 6 | 002293.SHE | Luolai Home Textile Co Ltd | general | 1,670 | 8.94 | 1.00 | 9.94 |  |  |
+| 7 | 002327.SHE | Shenzhen Fuanna Bedding and  | general | 711 | 8.94 | 1.00 | 9.94 | 是 |  |
+| 8 | 000999.SHE | China Resources Sanjiu Medic | general | 6,840 | 8.88 | 1.00 | 9.88 |  | 是 |
+| 9 | 002372.SHE | Zhejiang Weixing New Buildin | general | 2,065 | 8.88 | 0.97 | 9.85 |  |  |
+| 10 | 002690.SHE | Hefei Meiya Optoelectronic T | general | 2,541 | 8.96 | 0.88 | 9.84 |  |  |
+| 11 | 002415.SHE | Hangzhou Hikvision Digital T | general | 48,899 | 8.94 | 0.87 | 9.81 |  | 是 |
+| 12 | 002075.SHE | Jiangsu Shagang Co Ltd | cyclical | 1,008 | 8.80 | 1.00 | 9.80 |  |  |
+| 13 | 002558.SHE | Giant Network Group Co Ltd | general | 5,239 | 8.89 | 0.89 | 9.78 |  | 是 |
+| 14 | 002107.SHE | Shandong Wohua Pharmaceutica | general | 470 | 8.90 | 0.87 | 9.77 |  |  |
+| 15 | 002563.SHE | Zhejiang Semir Garment Co Lt | general | 2,533 | 8.75 | 1.00 | 9.75 |  |  |
+| 16 | 000513.SHE | Livzon Pharmaceutical Group  | general | 3,962 | 8.74 | 1.00 | 9.74 |  | 是 |
+| 17 | 000858.SHE | Wuliangye Yibin Co Ltd | general | 44,114 | 8.71 | 1.00 | 9.71 |  | 是 |
+| 18 | 002085.SHE | Zhejiang Wanfeng Auto Wheel  | cyclical | 2,573 | 8.75 | 0.96 | 9.71 |  |  |
+| 19 | 002763.SHE | Shenzhen Huijie Group Co Ltd | general | 429 | 8.69 | 1.00 | 9.69 | 是 |  |
+| 20 | 300653.SHE | Yantai Zhenghai Bio-Tech Co  | general | 334 | 8.65 | 1.00 | 9.65 | 是 |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
@@ -230,13 +230,13 @@ Storage 中 3113 个代码(EODHD 普通股,含退市),通过股票池规则 3087
 | 景气度 中盘 $2bn-$10bn Strong Buy 等权 | 002463.SHE 002236.SHE 000783.SHE 300394.SHE 300017.SHE | 27% | +4.3% | +2.5% | +7.5% | +5.7% |
 | 景气度 中盘 $2bn-$10bn 前 20 名 | 002353.SHE 300394.SHE 000723.SHE 300373.SHE 002463.SHE | 29% | +6.6% | +3.4% | +9.8% | +6.6% |
 | 景气度 中盘 $2bn-$10bn AP 仿制 (12 个月) | 300502.SHE 002463.SHE 002353.SHE 002085.SHE 002271.SHE | 50% | +5.1% | +2.1% | +8.4% | +5.3% |
-| 景气度 大盘 >$10bn Strong Buy 等权 | 300308.SHE 000895.SHE 002415.SHE 002475.SHE 000651.SHE | 299% | -2.0% | -9.9% | +0.1% | -7.9% |
+| 景气度 大盘 >$10bn Strong Buy 等权 | 300308.SHE 000895.SHE 002415.SHE 002475.SHE 000651.SHE | 295% | -2.0% | -9.9% | +0.1% | -7.9% |
 | 景气度 大盘 >$10bn 前 20 名 | 300308.SHE 300502.SHE 300274.SHE 000333.SHE 000002.SHE | 349% | -1.4% | -4.6% | +0.6% | -2.6% |
 | 景气度 大盘 >$10bn AP 仿制 (12 个月) | 000651.SHE 002415.SHE 000858.SHE 300502.SHE 300274.SHE | 220% | +0.1% | -6.3% | +2.1% | -4.3% |
-| 景气度 AP 池 (>= $500m) Strong Buy 等权 | 300017.SHE 002508.SHE 002681.SHE 300251.SHE 002085.SHE | 11% | +6.5% | +5.5% | +5.7% | +4.7% |
+| 景气度 AP 池 (>= $500m) Strong Buy 等权 | 300017.SHE 002508.SHE 002681.SHE 300251.SHE 002085.SHE | 11% | +6.6% | +5.6% | +5.7% | +4.8% |
 | 景气度 AP 池 (>= $500m) 前 20 名 | 300502.SHE 002517.SHE 300476.SHE 002463.SHE 002475.SHE | 24% | +9.7% | +6.2% | +8.9% | +5.4% |
 | 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | 300502.SHE 002463.SHE 000651.SHE 002271.SHE 002508.SHE | 48% | +4.8% | +1.5% | +3.9% | +0.7% |
-| 景气度 全部 (>= $50m) Strong Buy 等权 | 300017.SHE 300014.SHE 002326.SHE 002508.SHE 002085.SHE | 9% | +7.9% | +7.0% | +3.1% | +2.3% |
+| 景气度 全部 (>= $50m) Strong Buy 等权 | 300017.SHE 300014.SHE 002326.SHE 002508.SHE 002085.SHE | 9% | +7.9% | +7.0% | +3.2% | +2.3% |
 | 景气度 全部 (>= $50m) 前 20 名 | 300502.SHE 002517.SHE 300476.SHE 300533.SHE 002463.SHE | 21% | +11.1% | +8.1% | +6.4% | +3.4% |
 | 景气度 全部 (>= $50m) AP 仿制 (12 个月) | 300502.SHE 002463.SHE 000651.SHE 002271.SHE 002508.SHE | 42% | +5.7% | +2.3% | +0.9% | -2.5% |
 | 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 002213.SHE 000668.SHE 000626.SHE 300641.SHE 000880.SHE | 72% | +6.0% | -0.9% | +1.9% | -5.1% |

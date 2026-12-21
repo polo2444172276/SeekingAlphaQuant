@@ -3,7 +3,7 @@ universe,kept,274,,,
 universe,no yearly income statement,10,,,
 universe,not a primary listing (foreign issuer / secondary line),6,,,
 universe,fund / investment trust / VCT / ETF / SPAC,2,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",263,35368.0,23818.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",264,35375.0,23825.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",51,3544.0,2373.0,LUMO.HE OTE1V.HE METSO.HE HIAB.HE KOJAMO.HE NELES.HE YIT.HE CGCBV.HE METSO_old.HE LINDEX.HE
 panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",0,0.0,0.0,
 panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,7,698.0,385.0,DIGIGR.HE DUELL.HE SUMMA.HE TRH1V.HE PAMPALO.HE NXTMH.HE EXL1V.HE

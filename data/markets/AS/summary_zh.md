@@ -1,6 +1,6 @@
 # Amsterdam(AS):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange AS`,运行日期 2026-12-15,代码版本 `388131c`。价格 1983-01-04 至 2026-12-11;实时评级日 2026-12-11。基准 iShares AEX (IAEX.AS)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange AS`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1983-01-04 至 2026-12-18;实时评级日 2026-12-18。基准 iShares AEX (IAEX.AS)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 257 个代码(EODHD 普通股,含退市),通过股票池规则 159 个,其中有价格 159 个;价格序列在最新日前结束(退市/停牌)的 68 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 65.3 只,最新一期 71 只。
+Storage 中 257 个代码(EODHD 普通股,含退市),通过股票池规则 159 个,其中有价格 159 个;价格序列在最新日前结束(退市/停牌)的 68 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 65.4 只,最新一期 72 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -166,55 +166,55 @@ Storage 中 257 个代码(EODHD 普通股,含退市),通过股票池规则 159 �
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | LKFT.AS | LAKEFRONT BIOTHERAPEUTICS NV | Healthcare | mid | 2,369 | Strong Buy | A+ | A+ | B+ | A+ | A- |
-| 2 | THEON.AS | Theon International Plc | Industrials | mid | 3,702 | Strong Buy | C+ | A | B+ | A+ | B+ |
-| 3 | SBMO.AS | SBM Offshore N.V. | Energy | mid | 6,563 | Strong Buy | A- | A | B+ | B+ | C+ |
-| 4 | CVC.AS | CVC Capital Partners PLC | Financial Services | large | 16,830 | Strong Buy | B- | B+ | A+ | B+ | C+ |
-| 5 | BAMNB.AS | Koninklijke BAM Groep NV | Industrials | mid | 3,828 | Buy | B | A+ | C | A+ | C+ |
-| 6 | PHIA.AS | Koninklijke Philips NV | Healthcare | large | 27,999 | Buy | B- | B | B- | B+ | B+ |
-| 7 | AGN.AS | Aegon NV | Financial Services | large | 12,634 | Buy | A | A | C | B | C+ |
-| 8 | RAND.AS | Randstad NV | Industrials | mid | 7,889 | Buy | B | C+ | C- | A | A+ |
-| 9 | HAVAS.AS | HAVAS SA | Communication Services | small | 1,947 | Buy | A+ | C+ | B | B | C+ |
-| 10 | ABN.AS | ABN Amro Group NV | Financial Services | large | 33,016 | Buy | C+ | A- | C+ | B | B- |
-| 11 | WKL.AS | Wolters Kluwer N.V. | Industrials | large | 22,808 | Buy | C- | C+ | A+ | A- | C+ |
-| 12 | VLK.AS | Van Lanschot NV | Financial Services | mid | 2,770 | Buy | B- | A- | B- | C+ | C+ |
-| 13 | AKZA.AS | Akzo Nobel NV | Basic Materials | large | 12,439 | Hold | B | C+ | B- | B+ | C |
-| 14 | VPK.AS | Koninklijke Vopak NV | Energy | mid | 7,099 | Hold | C+ | D+ | A- | A | C+ |
-| 15 | HEIJM.AS | Koninklijke Heijmans N.V. | Industrials | mid | 2,407 | Hold | B | B+ | B- | C | C+ |
-| 16 | ASML.AS | ASML Holding N.V. | Technology | large | 502,373 | Hold | F | A | A+ | C | C+ |
-| 17 | AD.AS | Koninklijke Ahold Delhaize N | Consumer Defensive | large | 34,353 | Hold | B+ | C- | C+ | C+ | B |
-| 18 | HEIA.AS | Heineken | Consumer Defensive | large | 50,918 | Hold | C | C- | B | B+ | C+ |
-| 19 | FLOW.AS | Flow Traders BV | Financial Services | small | 1,133 | Hold | C+ | A+ | A | D+ | D |
-| 20 | NN.AS | NN Group NV | Financial Services | large | 21,986 | Hold | B+ | F | B- | B | C+ |
+| 1 | LKFT.AS | LAKEFRONT BIOTHERAPEUTICS NV | Healthcare | mid | 2,195 | Strong Buy | A+ | A+ | B+ | A+ | A- |
+| 2 | THEON.AS | Theon International Plc | Industrials | mid | 3,700 | Strong Buy | C+ | A | B+ | A+ | B+ |
+| 3 | SBMO.AS | SBM Offshore N.V. | Energy | mid | 6,863 | Strong Buy | A- | A | B+ | B+ | C+ |
+| 4 | BAMNB.AS | Koninklijke BAM Groep NV | Industrials | mid | 3,821 | Strong Buy | B+ | A+ | C+ | A | C+ |
+| 5 | CVC.AS | CVC Capital Partners PLC | Financial Services | large | 16,963 | Buy | C+ | B+ | A+ | B | C+ |
+| 6 | RAND.AS | Randstad NV | Industrials | mid | 8,179 | Buy | B | C+ | C- | A+ | A+ |
+| 7 | PHIA.AS | Koninklijke Philips NV | Healthcare | large | 28,543 | Buy | B- | B | B- | B+ | B+ |
+| 8 | VPK.AS | Koninklijke Vopak NV | Energy | mid | 8,101 | Buy | C+ | C+ | A+ | A | C+ |
+| 9 | AGN.AS | Aegon NV | Financial Services | large | 13,159 | Buy | A | A | C | B | C+ |
+| 10 | HAVAS.AS | HAVAS SA | Communication Services | small | 1,932 | Buy | A+ | C+ | B | B | C+ |
+| 11 | WKL.AS | Wolters Kluwer N.V. | Industrials | large | 23,056 | Buy | C- | C+ | A | A | C+ |
+| 12 | ASML.AS | ASML Holding N.V. | Technology | large | 545,923 | Buy | F | A+ | A+ | C+ | C+ |
+| 13 | ABN.AS | ABN Amro Group NV | Financial Services | large | 32,462 | Buy | C+ | A- | C+ | B- | B- |
+| 14 | AKZA.AS | Akzo Nobel NV | Basic Materials | large | 12,176 | Hold | B | C+ | B- | B+ | C |
+| 15 | VLK.AS | Van Lanschot NV | Financial Services | mid | 2,793 | Hold | B- | A- | B- | C | C+ |
+| 16 | HEIJM.AS | Koninklijke Heijmans N.V. | Industrials | mid | 2,471 | Hold | B | B+ | B- | C | C+ |
+| 17 | AD.AS | Koninklijke Ahold Delhaize N | Consumer Defensive | large | 33,823 | Hold | B+ | C- | C+ | C+ | B |
+| 18 | HEIA.AS | Heineken | Consumer Defensive | large | 48,377 | Hold | C+ | C- | B | B+ | C+ |
+| 19 | FLOW.AS | Flow Traders BV | Financial Services | small | 1,130 | Hold | C+ | A | A | D+ | D |
+| 20 | ECMPA.AS | Eurocommercial Properties N. | Real Estate | small | 1,655 | Hold | B- | C- | B+ | B- | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | WKL.AS | Wolters Kluwer N.V. | general | 22,808 | 8.64 | 0.98 | 9.62 |  | 是 |
-| 2 | LIGHT.AS | Signify N.V. | general | 1,846 | 8.20 | 1.00 | 9.20 | 是 | 是 |
-| 3 | ASML.AS | ASML Holding N.V. | cyclical | 502,373 | 8.97 | 0.19 | 9.16 |  |  |
-| 4 | ASM.AS | ASM International NV | cyclical | 32,648 | 9.00 | 0.14 | 9.14 |  |  |
-| 5 | ADYEN.AS | Adyen NV | general | 27,651 | 8.04 | 1.00 | 9.04 |  | 是 |
-| 6 | BESI.AS | BE Semiconductor Industries  | cyclical | 11,881 | 8.58 | 0.30 | 8.88 |  |  |
-| 7 | NEDAP.AS | NV Nederlandsche Apparatenfa | general | 643 | 8.06 | 0.72 | 8.78 | 是 | 是 |
-| 8 | BRNL.AS | Brunel International NV | general | 353 | 7.76 | 1.00 | 8.76 | 是 | 是 |
-| 9 | HYDRA.AS | Hydratec Industries NV | cyclical | 265 | 8.02 | 0.70 | 8.72 |  | 是 |
-| 10 | RAND.AS | Randstad NV | general | 7,889 | 7.46 | 1.00 | 8.46 |  | 是 |
-| 11 | HEIA.AS | Heineken | general | 50,918 | 7.97 | 0.35 | 8.32 |  |  |
-| 12 | KPN.AS | Koninklijke KPN NV | general | 18,434 | 7.50 | 0.77 | 8.27 |  | 是 |
-| 13 | ARCAD.AS | Arcadis N.V. | general | 4,490 | 7.19 | 1.00 | 8.19 | 是 | 是 |
-| 14 | AALB.AS | Aalberts Industries NV | general | 4,613 | 7.98 | 0.00 | 7.98 |  |  |
-| 15 | AD.AS | Koninklijke Ahold Delhaize N | general | 34,353 | 6.88 | 1.00 | 7.88 |  |  |
-| 16 | AKZA.AS | Akzo Nobel NV | general | 12,439 | 7.21 | 0.67 | 7.88 |  | 是 |
-| 17 | APAM.AS | Aperam SA | cyclical | 2,517 | 6.83 | 1.00 | 7.83 |  |  |
-| 18 | FFARM.AS | ForFarmers NV | general | 582 | 6.70 | 0.96 | 7.66 |  |  |
-| 19 | MT.AS | ArcelorMittal SA | cyclical | 44,578 | 6.68 | 0.81 | 7.49 |  |  |
-| 20 | VPK.AS | Koninklijke Vopak NV | general | 7,099 | 6.50 | 0.79 | 7.29 |  |  |
+| 1 | WKL.AS | Wolters Kluwer N.V. | general | 23,056 | 8.64 | 0.97 | 9.61 |  | 是 |
+| 2 | LIGHT.AS | Signify N.V. | general | 1,882 | 8.20 | 1.00 | 9.20 | 是 | 是 |
+| 3 | ASML.AS | ASML Holding N.V. | cyclical | 545,923 | 8.97 | 0.19 | 9.16 |  |  |
+| 4 | ASM.AS | ASM International NV | cyclical | 34,426 | 9.00 | 0.14 | 9.14 |  |  |
+| 5 | ADYEN.AS | Adyen NV | general | 27,854 | 8.04 | 1.00 | 9.04 |  | 是 |
+| 6 | BESI.AS | BE Semiconductor Industries  | cyclical | 12,695 | 8.58 | 0.30 | 8.88 |  |  |
+| 7 | NEDAP.AS | NV Nederlandsche Apparatenfa | general | 647 | 8.06 | 0.71 | 8.77 | 是 | 是 |
+| 8 | BRNL.AS | Brunel International NV | general | 359 | 7.76 | 1.00 | 8.76 | 是 | 是 |
+| 9 | HYDRA.AS | Hydratec Industries NV | cyclical | 255 | 8.02 | 0.70 | 8.72 |  | 是 |
+| 10 | RAND.AS | Randstad NV | general | 8,179 | 7.46 | 1.00 | 8.46 |  | 是 |
+| 11 | HEIA.AS | Heineken | general | 48,377 | 7.97 | 0.37 | 8.34 |  |  |
+| 12 | KPN.AS | Koninklijke KPN NV | general | 19,187 | 7.50 | 0.74 | 8.24 |  | 是 |
+| 13 | ARCAD.AS | Arcadis N.V. | general | 4,585 | 7.19 | 1.00 | 8.19 | 是 | 是 |
+| 14 | AALB.AS | Aalberts Industries NV | general | 4,736 | 7.98 | 0.00 | 7.98 |  |  |
+| 15 | AKZA.AS | Akzo Nobel NV | general | 12,176 | 7.21 | 0.68 | 7.89 |  | 是 |
+| 16 | AD.AS | Koninklijke Ahold Delhaize N | general | 33,823 | 6.88 | 1.00 | 7.88 |  |  |
+| 17 | APAM.AS | Aperam SA | cyclical | 2,543 | 6.83 | 1.00 | 7.83 |  |  |
+| 18 | FFARM.AS | ForFarmers NV | general | 584 | 6.70 | 0.95 | 7.65 |  |  |
+| 19 | MT.AS | ArcelorMittal SA | cyclical | 43,279 | 6.68 | 0.84 | 7.52 |  |  |
+| 20 | VPK.AS | Koninklijke Vopak NV | general | 8,101 | 6.50 | 0.73 | 7.23 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

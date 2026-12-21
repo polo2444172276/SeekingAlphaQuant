@@ -1,12 +1,12 @@
 {
  "exchange": "AT",
  "market": "Athens",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "b75cc26e2625e9d9",
+ "data_fingerprint": "92920d48f853a051",
  "storage_parts": {
-  "eod": 1,
+  "eod": 3,
   "fund": 3
  },
  "symbols_in_storage": 226,
@@ -14,7 +14,7 @@
  "symbols_priced_in_universe": 187,
  "symbols_with_prices_ending_early": 61,
  "price_date_first": "1986-01-02",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-14"
@@ -25,7 +25,7 @@
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
+ "live_rating_date": "2026-12-18",
  "live_rated": 69,
  "rated_per_month_2012": 47.0,
  "buffett_rows": 762,
@@ -62,7 +62,7 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 1,
+ "eodhd_credits_this_run": 2,
  "coverage_2012": {
   "micro": {
    "stock_months": 416,
@@ -77,26 +77,26 @@
    "r_ear": 0.37
   },
   "small": {
-   "stock_months": 625,
+   "stock_months": 626,
    "avg_names": 3.6,
-   "valuation": 0.678,
+   "valuation": 0.679,
    "growth": 0.957,
    "profitability": 0.909,
    "momentum": 0.995,
-   "revisions": 0.341,
+   "revisions": 0.34,
    "r_sue": 0.171,
-   "r_beats": 0.322,
-   "r_ear": 0.541
+   "r_beats": 0.321,
+   "r_ear": 0.54
   },
   "mid": {
-   "stock_months": 1130,
+   "stock_months": 1129,
    "avg_names": 6.6,
    "valuation": 0.844,
    "growth": 0.977,
    "profitability": 0.956,
    "momentum": 0.988,
-   "revisions": 0.622,
-   "r_sue": 0.491,
+   "revisions": 0.623,
+   "r_sue": 0.492,
    "r_beats": 0.61,
    "r_ear": 0.686
   },
@@ -126,5 +126,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 36
+ "runtime_s": 25
 }

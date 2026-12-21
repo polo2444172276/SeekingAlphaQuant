@@ -1,6 +1,6 @@
 # Copenhagen(CO):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange CO`,运行日期 2026-12-15,代码版本 `388131c`。价格 1985-01-02 至 2026-12-11;实时评级日 2026-12-11。基准 Sparindex OMX C25 KL (SPIC25KL.CO)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange CO`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1985-01-02 至 2026-12-18;实时评级日 2026-12-18。基准 Sparindex OMX C25 KL (SPIC25KL.CO)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,11 +18,11 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 727 个代码(EODHD 普通股,含退市),通过股票池规则 231 个,其中有价格 231 个;价格序列在最新日前结束(退市/停牌)的 95 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 79.4 只,最新一期 84 只。
+Storage 中 729 个代码(EODHD 普通股,含退市),通过股票池规则 231 个,其中有价格 231 个;价格序列在最新日前结束(退市/停牌)的 95 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 79.4 只,最新一期 83 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
-| universe | no yearly income statement | 482 |  |
+| universe | no yearly income statement | 484 |  |
 | universe | kept | 231 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 12 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 1 |  |
@@ -167,55 +167,55 @@ Storage 中 727 个代码(EODHD 普通股,含退市),通过股票池规则 231 �
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | TRMD-A.CO | TORM plc | Energy | mid | 3,684 | Strong Buy | A- | A+ | A+ | A | C+ |
-| 2 | HLUN-B.CO | H Lundbeck A/S | Healthcare | large | 10,663 | Strong Buy | C+ | B+ | A | A+ | A |
-| 3 | PNDORA.CO | Pandora A/S | Consumer Cyclical | large | 10,070 | Strong Buy | C | C | A+ | A | A+ |
-| 4 | GUBRA.CO | Gubra A/S | Healthcare | small | 715 | Strong Buy | A | A+ | A+ | F | C+ |
-| 5 | NOVO-B.CO | Novo Nordisk A/S | Healthcare | large | 182,582 | Buy | B- | B- | A+ | C | A- |
-| 6 | SCHO.CO | Schouw & Co. | Industrials | mid | 3,060 | Buy | B | B- | D+ | A+ | B+ |
-| 7 | RBREW.CO | Royal Unibrew A/S | Consumer Defensive | mid | 3,479 | Buy | B- | B- | B+ | C+ | B |
-| 8 | NTG.CO | NTG Nordic Transport Group A | Industrials | small | 1,023 | Buy | C+ | B+ | C | A+ | C |
-| 9 | ISS.CO | ISS A/S | Industrials | mid | 7,211 | Hold | C+ | B- | B | A- | C+ |
-| 10 | GMAB.CO | Genmab A/S | Healthcare | large | 34,858 | Hold | F | C- | B+ | A+ | A |
-| 11 | BIOMAR.CO | BioMar Group A/S | Consumer Defensive | small | 1,839 | Hold | B | C+ | B- | B- | C+ |
-| 12 | DNORD.CO | Dampskibsselskabet Norden AS | Industrials | small | 1,458 | Hold | A | C+ | C | B- | C+ |
-| 13 | COLO-B.CO | Coloplast A/S | Healthcare | large | 15,585 | Hold | D | B- | A | B- | B |
-| 14 | TRYG.CO | Tryg A/S | Financial Services | large | 14,596 | Hold | C- | C | B | B | B+ |
-| 15 | AMBU-B.CO | Ambu A/S | Healthcare | mid | 3,438 | Hold | D | B+ | B | B+ | C |
-| 16 | CHEMM.CO | ChemoMetec A/S | Healthcare | small | 1,770 | Hold | F | C+ | A+ | A- | C+ |
-| 17 | JYSK.CO | Jyske Bank A/S | Financial Services | mid | 8,454 | Hold | C | C | C+ | B | B+ |
-| 18 | MAERSK-B.CO | A.P. Møller - Mærsk A/S | Industrials | large | 43,514 | Hold | A- | B | C | B- | D |
-| 19 | ALSYDB.CO | AL Sydbank A/S | Financial Services | mid | 8,529 | Hold | D | B+ | D+ | B+ | B+ |
-| 20 | CARL-B.CO | Carlsberg A/S | Consumer Defensive | large | 19,325 | Hold | C- | C+ | B- | B+ | C+ |
+| 1 | TRMD-A.CO | TORM plc | Energy | mid | 3,817 | Strong Buy | A- | A+ | A+ | A- | C+ |
+| 2 | HLUN-B.CO | H Lundbeck A/S | Healthcare | large | 10,611 | Strong Buy | C+ | A- | A | A+ | A |
+| 3 | PNDORA.CO | Pandora A/S | Consumer Cyclical | mid | 9,734 | Strong Buy | C | C | A+ | A | A+ |
+| 4 | GUBRA.CO | Gubra A/S | Healthcare | small | 706 | Strong Buy | A | A+ | A+ | F | C+ |
+| 5 | NOVO-B.CO | Novo Nordisk A/S | Healthcare | large | 172,026 | Buy | B- | B | A+ | C- | A- |
+| 6 | SCHO.CO | Schouw & Co. | Industrials | mid | 3,069 | Buy | B+ | B- | D+ | A | A- |
+| 7 | NTG.CO | NTG Nordic Transport Group A | Industrials | small | 1,028 | Buy | C+ | B+ | C | A+ | C |
+| 8 | GMAB.CO | Genmab A/S | Healthcare | large | 32,203 | Buy | F | C- | B+ | A+ | A |
+| 9 | RBREW.CO | Royal Unibrew A/S | Consumer Defensive | mid | 3,289 | Hold | B- | B- | B+ | C | B |
+| 10 | ISS.CO | ISS A/S | Industrials | mid | 7,201 | Hold | C+ | B- | B | B+ | C+ |
+| 11 | DNORD.CO | Dampskibsselskabet Norden AS | Industrials | small | 1,487 | Hold | A | C+ | C | B | C+ |
+| 12 | BIOMAR.CO | BioMar Group A/S | Consumer Defensive | small | 1,816 | Hold | B | C+ | B | C+ | C+ |
+| 13 | COLO-B.CO | Coloplast A/S | Healthcare | large | 15,165 | Hold | D | B- | A | B- | B |
+| 14 | CHEMM.CO | ChemoMetec A/S | Healthcare | small | 1,809 | Hold | F | C+ | A+ | A | C+ |
+| 15 | TRYG.CO | Tryg A/S | Financial Services | large | 14,505 | Hold | C- | C | B | B | B+ |
+| 16 | MAERSK-B.CO | A.P. Møller - Mærsk A/S | Industrials | large | 44,137 | Hold | B+ | B | C+ | B | D |
+| 17 | CARL-B.CO | Carlsberg A/S | Consumer Defensive | large | 19,417 | Hold | C- | B- | B- | B+ | C+ |
+| 18 | AMBU-B.CO | Ambu A/S | Healthcare | mid | 3,423 | Hold | D | B+ | B | B+ | C |
+| 19 | ALK-B.CO | ALK-Abelló A/S | Healthcare | mid | 7,883 | Hold | D- | A | A | B- | D+ |
+| 20 | JYSK.CO | Jyske Bank A/S | Financial Services | mid | 8,291 | Hold | C | C | B- | B- | B+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | NOVO-B.CO | Novo Nordisk A/S | general | 182,582 | 9.00 | 0.96 | 9.96 |  | 是 |
-| 2 | UIE.CO | UIE PLC | general | 1,707 | 8.87 | 1.00 | 9.87 | 是 | 是 |
-| 3 | MAERSK-B.CO | A.P. Møller - Mærsk A/S | cyclical | 43,514 | 8.70 | 1.00 | 9.70 |  | 是 |
-| 4 | PNDORA.CO | Pandora A/S | general | 10,070 | 8.63 | 0.89 | 9.52 |  | 是 |
-| 5 | RBREW.CO | Royal Unibrew A/S | general | 3,479 | 8.52 | 0.71 | 9.23 | 是 | 是 |
-| 6 | HLUN-B.CO | H Lundbeck A/S | general | 10,663 | 8.91 | 0.08 | 8.99 | 是 |  |
-| 7 | GMAB.CO | Genmab A/S | general | 34,858 | 7.95 | 1.00 | 8.95 |  | 是 |
-| 8 | DEMANT.CO | Demant A/S | general | 11,299 | 8.00 | 0.70 | 8.70 |  | 是 |
-| 9 | ROCK-B.CO | ROCKWOOL International A/S | general | 5,301 | 7.91 | 0.70 | 8.61 |  | 是 |
-| 10 | CHEMM.CO | ChemoMetec A/S | general | 1,770 | 8.14 | 0.46 | 8.60 |  |  |
-| 11 | CARL-B.CO | Carlsberg A/S | general | 19,325 | 8.00 | 0.41 | 8.41 |  |  |
-| 12 | DNORD.CO | Dampskibsselskabet Norden AS | cyclical | 1,458 | 7.05 | 1.00 | 8.05 |  | 是 |
-| 13 | MATAS.CO | Matas A/S | general | 352 | 7.33 | 0.68 | 8.01 | 是 |  |
-| 14 | RTX.CO | RTX A/S | cyclical | 113 | 6.99 | 0.99 | 7.98 |  |  |
-| 15 | PAAL-B.CO | Per Aarsleff Holding A/S | general | 1,937 | 7.70 | 0.13 | 7.83 | 是 |  |
-| 16 | NETC.CO | Netcompany Group A/S | general | 2,403 | 7.07 | 0.68 | 7.75 | 是 | 是 |
-| 17 | NORTHM.CO | North Media A/S | cyclical | 119 | 6.75 | 1.00 | 7.75 |  |  |
-| 18 | AMBU-B.CO | Ambu A/S | general | 3,438 | 7.39 | 0.00 | 7.39 | 是 |  |
-| 19 | COLO-B.CO | Coloplast A/S | general | 15,585 | 7.25 | 0.06 | 7.31 |  |  |
-| 20 | SPG.CO | SP Group A/S | general | 681 | 6.49 | 0.65 | 7.14 |  |  |
+| 1 | NOVO-B.CO | Novo Nordisk A/S | general | 172,026 | 9.00 | 0.99 | 9.99 |  | 是 |
+| 2 | UIE.CO | UIE PLC | general | 1,691 | 8.87 | 1.00 | 9.87 | 是 | 是 |
+| 3 | MAERSK-B.CO | A.P. Møller - Mærsk A/S | cyclical | 44,137 | 8.70 | 1.00 | 9.70 |  | 是 |
+| 4 | PNDORA.CO | Pandora A/S | general | 9,734 | 8.63 | 0.91 | 9.54 |  | 是 |
+| 5 | RBREW.CO | Royal Unibrew A/S | general | 3,289 | 8.52 | 0.73 | 9.25 | 是 | 是 |
+| 6 | HLUN-B.CO | H Lundbeck A/S | general | 10,611 | 8.91 | 0.07 | 8.98 | 是 |  |
+| 7 | GMAB.CO | Genmab A/S | general | 32,203 | 7.95 | 1.00 | 8.95 |  | 是 |
+| 8 | DEMANT.CO | Demant A/S | general | 12,082 | 8.00 | 0.67 | 8.67 |  | 是 |
+| 9 | ROCK-B.CO | ROCKWOOL International A/S | general | 5,135 | 7.91 | 0.72 | 8.63 |  | 是 |
+| 10 | CHEMM.CO | ChemoMetec A/S | general | 1,809 | 8.14 | 0.45 | 8.59 |  |  |
+| 11 | CARL-B.CO | Carlsberg A/S | general | 19,417 | 8.00 | 0.40 | 8.40 |  |  |
+| 12 | DNORD.CO | Dampskibsselskabet Norden AS | cyclical | 1,487 | 7.05 | 1.00 | 8.05 |  | 是 |
+| 13 | MATAS.CO | Matas A/S | general | 337 | 7.33 | 0.69 | 8.02 | 是 |  |
+| 14 | RTX.CO | RTX A/S | cyclical | 112 | 6.99 | 0.96 | 7.95 |  |  |
+| 15 | PAAL-B.CO | Per Aarsleff Holding A/S | general | 1,914 | 7.70 | 0.12 | 7.82 | 是 |  |
+| 16 | NORTHM.CO | North Media A/S | cyclical | 118 | 6.75 | 1.00 | 7.75 |  |  |
+| 17 | NETC.CO | Netcompany Group A/S | general | 2,490 | 7.07 | 0.66 | 7.73 | 是 | 是 |
+| 18 | AMBU-B.CO | Ambu A/S | general | 3,423 | 7.39 | 0.00 | 7.39 | 是 |  |
+| 19 | COLO-B.CO | Coloplast A/S | general | 15,165 | 7.25 | 0.06 | 7.31 |  |  |
+| 20 | SPG.CO | SP Group A/S | general | 694 | 6.49 | 0.64 | 7.13 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

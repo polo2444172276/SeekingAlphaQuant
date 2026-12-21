@@ -1,14 +1,14 @@
 # Pakistan (PSX)(KAR):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange KAR`,运行日期 2026-12-18,代码版本 `1ff2a56`。价格 1995-04-03 至 2026-12-11;实时评级日 2026-12-11。基准 KSE-100 (KSE100.INDX; PSX ETFs start 2022)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange KAR`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1995-04-03 至 2026-12-18;实时评级日 2026-12-18。基准 KSE-100 (KSE100.INDX; PSX ETFs start 2022)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
-- 微盘 $50m-$300m:Strong Buy -3.7%、前 20 名 4.8%、AP 仿制 19.1%、Strong Sell -15.1%;同组等权 4.4%,基准 15.6%。Strong Buy 相对同组 -8.1%/年,Strong Sell 相对同组 -19.5%/年。
-- 小盘 $300m-$2bn:Strong Buy -5.1%、前 20 名 1.7%、AP 仿制 13.4%、Strong Sell 16.4%;同组等权 1.7%,基准 15.6%。Strong Buy 相对同组 -6.7%/年,Strong Sell 相对同组 +14.8%/年。
-- 中盘 $2bn-$10bn:Strong Buy -3.2%、前 20 名 -1.7%、AP 仿制 13.1%、Strong Sell 15.6%;同组等权 -1.7%,基准 15.6%。Strong Buy 相对同组 -1.4%/年,Strong Sell 相对同组 +17.3%/年。
+- 微盘 $50m-$300m:Strong Buy -3.4%、前 20 名 4.9%、AP 仿制 19.1%、Strong Sell -16.0%;同组等权 4.4%,基准 15.6%。Strong Buy 相对同组 -7.8%/年,Strong Sell 相对同组 -20.4%/年。
+- 小盘 $300m-$2bn:Strong Buy -4.6%、前 20 名 1.7%、AP 仿制 13.4%、Strong Sell 16.4%;同组等权 1.7%,基准 15.6%。Strong Buy 相对同组 -6.2%/年,Strong Sell 相对同组 +14.8%/年。
+- 中盘 $2bn-$10bn:Strong Buy -2.7%、前 20 名 -1.7%、AP 仿制 13.1%、Strong Sell 15.6%;同组等权 -1.7%,基准 15.6%。Strong Buy 相对同组 -1.0%/年,Strong Sell 相对同组 +17.3%/年。
 - 大盘 >$10bn:Strong Buy 15.6%、前 20 名 15.6%、AP 仿制 15.6%、Strong Sell 15.6%;同组等权 15.6%,基准 15.6%。Strong Buy 相对同组 +0.0%/年,Strong Sell 相对同组 +0.0%/年。
-- 全部 (>= $50m):Strong Buy -4.3%、前 20 名 5.7%、AP 仿制 21.0%、Strong Sell -15.3%;同组等权 4.4%,基准 15.6%。Strong Buy 相对同组 -8.7%/年,Strong Sell 相对同组 -19.7%/年。
+- 全部 (>= $50m):Strong Buy -3.5%、前 20 名 5.7%、AP 仿制 21.0%、Strong Sell -16.1%;同组等权 4.4%,基准 15.6%。Strong Buy 相对同组 -8.0%/年,Strong Sell 相对同组 -20.6%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 14.7%,相对基准 -0.9%,平均 1 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 15.2%,相对基准 -0.3%,平均 1 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 15.4%,相对基准 -0.2%,平均 1 只。
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 个,其中有价格 111 个;价格序列在最新日前结束(退市/停牌)的 10 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 73.9 只,最新一期 78 只。
+Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 个,其中有价格 111 个;价格序列在最新日前结束(退市/停牌)的 10 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 73.4 只,最新一期 76 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 104 | 1191 |
-| panel | close < $0.05 | 23 | 776 |
+| panel | close < $0.05 | 23 | 777 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 2 | 66 |
 | panel | R6 market cap inconsistent with price history and volume | 7 | 54 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
@@ -53,21 +53,21 @@ Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 
 
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | Strong Buy 等权 | 7 | 8.2% | -3.7% | -19.3% | -8.1% |  |  | 1.01 | -79% | 5.9 |
-| 微盘 $50m-$300m | 前 20 名 | 14 | 10.0% | 4.8% | -10.8% | +0.4% |  |  | 1.28 | -60% | 2.5 |
+| 微盘 $50m-$300m | Strong Buy 等权 | 7 | 9.2% | -3.4% | -19.0% | -7.8% |  |  | 1.03 | -78% | 6.2 |
+| 微盘 $50m-$300m | 前 20 名 | 14 | 10.2% | 4.9% | -10.7% | +0.5% |  |  | 1.28 | -60% | 2.5 |
 | 微盘 $50m-$300m | AP 仿制 (12 个月) | 1 | 21.9% | 19.1% | +3.5% | +14.7% |  |  | 0.79 | -61% | 1.2 |
-| 微盘 $50m-$300m | AP 仿制 (不限期) | 3 | 24.8% | 23.0% | +7.4% | +18.6% |  |  | 0.69 | -53% | 0.9 |
-| 微盘 $50m-$300m | Strong Sell | 1 | -9.5% | -15.1% | -30.7% | -19.5% |  |  | 1.39 | -91% | 3.2 |
+| 微盘 $50m-$300m | AP 仿制 (不限期) | 3 | 29.1% | 27.2% | +11.6% | +22.8% |  |  | 0.65 | -53% | 0.9 |
+| 微盘 $50m-$300m | Strong Sell | 1 | -10.3% | -16.0% | -31.5% | -20.4% |  |  | 1.37 | -92% | 3.2 |
 | 微盘 $50m-$300m | 同组等权 | 15 | 9.3% | 4.4% | -11.2% | +0.0% |  |  | 1.29 | -61% | 2.3 |
 | 微盘 $50m-$300m | 同组市值加权 | 15 | 7.1% | 2.4% | -13.2% | -2.0% |  |  | 1.26 | -61% | 2.3 |
-| 小盘 $300m-$2bn | Strong Buy 等权 | 2 | -0.5% | -5.1% | -20.6% | -6.7% |  |  | 1.06 | -71% | 4.6 |
+| 小盘 $300m-$2bn | Strong Buy 等权 | 2 | 0.0% | -4.6% | -20.1% | -6.2% |  |  | 1.06 | -70% | 4.6 |
 | 小盘 $300m-$2bn | 前 20 名 | 3 | 5.3% | 1.7% | -13.9% | +0.0% |  |  | 1.06 | -63% | 3.4 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 1 | 13.9% | 13.4% | -2.1% | +11.8% |  |  | 1.03 | -40% | 0.4 |
 | 小盘 $300m-$2bn | AP 仿制 (不限期) | 1 | 9.3% | 9.0% | -6.6% | +7.3% |  |  | 1.05 | -41% | 0.3 |
 | 小盘 $300m-$2bn | Strong Sell | 0 | 16.5% | 16.4% | +0.9% | +14.8% |  |  | 1.02 | -40% | 0.1 |
 | 小盘 $300m-$2bn | 同组等权 | 3 | 5.3% | 1.7% | -13.9% | +0.0% |  |  | 1.06 | -63% | 3.4 |
 | 小盘 $300m-$2bn | 同组市值加权 | 3 | 4.8% | 1.2% | -14.3% | -0.4% |  |  | 1.04 | -64% | 3.4 |
-| 中盘 $2bn-$10bn | Strong Buy 等权 | 1 | -2.1% | -3.2% | -18.7% | -1.4% |  |  | 1.03 | -63% | 1.8 |
+| 中盘 $2bn-$10bn | Strong Buy 等权 | 1 | -1.7% | -2.7% | -18.3% | -1.0% |  |  | 1.03 | -61% | 1.7 |
 | 中盘 $2bn-$10bn | 前 20 名 | 1 | -0.8% | -1.7% | -17.3% | +0.0% |  |  | 1.08 | -63% | 1.5 |
 | 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 0 | 13.2% | 13.1% | -2.5% | +14.8% |  |  | 1.00 | -57% | 0.1 |
 | 中盘 $2bn-$10bn | AP 仿制 (不限期) | 0 | 11.5% | 11.4% | -4.2% | +13.1% |  |  | 1.06 | -57% | 0.1 |
@@ -81,18 +81,18 @@ Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 
 | 大盘 >$10bn | Strong Sell | 0 | 15.6% | 15.6% | +0.0% | +0.0% |  |  | 1.00 | -40% | 0.0 |
 | 大盘 >$10bn | 同组等权 | 0 | 15.6% | 15.6% | +0.0% | +0.0% |  |  | 1.00 | -40% | 0.0 |
 | 大盘 >$10bn | 同组市值加权 | 0 | 15.6% | 15.6% | +0.0% | +0.0% |  |  | 1.00 | -40% | 0.0 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 2 | 5.6% | 2.3% | -13.3% | -0.7% |  |  | 1.05 | -73% | 3.6 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 2 | 6.0% | 2.7% | -12.9% | -0.3% |  |  | 1.05 | -72% | 3.6 |
 | AP 池 (>= $500m) | 前 20 名 | 3 | 5.6% | 3.0% | -12.6% | +0.0% |  |  | 1.07 | -67% | 2.8 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 0 | 10.1% | 9.7% | -5.9% | +6.8% |  |  | 1.00 | -57% | 0.4 |
 | AP 池 (>= $500m) | AP 仿制 (不限期) | 1 | 4.2% | 3.9% | -11.7% | +0.9% |  |  | 1.12 | -57% | 0.4 |
 | AP 池 (>= $500m) | Strong Sell | 0 | 15.6% | 15.6% | +0.0% | +12.6% |  |  | 1.00 | -40% | 0.0 |
 | AP 池 (>= $500m) | 同组等权 | 3 | 5.6% | 3.0% | -12.6% | +0.0% |  |  | 1.07 | -67% | 2.8 |
 | AP 池 (>= $500m) | 同组市值加权 | 3 | 1.0% | -1.3% | -16.8% | -4.2% |  |  | 1.09 | -68% | 2.6 |
-| 全部 (>= $50m) | Strong Buy 等权 | 4 | 6.1% | -4.3% | -19.8% | -8.7% |  |  | 0.99 | -78% | 6.3 |
-| 全部 (>= $50m) | 前 20 名 | 15 | 10.6% | 5.7% | -9.8% | +1.3% |  |  | 1.23 | -61% | 2.6 |
+| 全部 (>= $50m) | Strong Buy 等权 | 4 | 7.4% | -3.5% | -19.1% | -8.0% |  |  | 1.00 | -76% | 6.5 |
+| 全部 (>= $50m) | 前 20 名 | 15 | 10.6% | 5.7% | -9.9% | +1.3% |  |  | 1.23 | -61% | 2.6 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 2 | 23.9% | 21.0% | +5.5% | +16.6% |  |  | 0.89 | -61% | 1.6 |
-| 全部 (>= $50m) | AP 仿制 (不限期) | 4 | 24.3% | 22.5% | +7.0% | +18.1% |  |  | 0.82 | -54% | 0.9 |
-| 全部 (>= $50m) | Strong Sell | 1 | -9.6% | -15.3% | -30.8% | -19.7% |  |  | 1.39 | -91% | 3.3 |
+| 全部 (>= $50m) | AP 仿制 (不限期) | 4 | 28.5% | 26.7% | +11.1% | +22.3% |  |  | 0.79 | -54% | 0.9 |
+| 全部 (>= $50m) | Strong Sell | 1 | -10.4% | -16.1% | -31.7% | -20.6% |  |  | 1.37 | -92% | 3.3 |
 | 全部 (>= $50m) | 同组等权 | 20 | 8.6% | 4.4% | -11.1% | +0.0% |  |  | 1.26 | -62% | 2.2 |
 | 全部 (>= $50m) | 同组市值加权 | 20 | 2.0% | -1.5% | -17.1% | -6.0% |  |  | 1.16 | -68% | 2.6 |
 
@@ -100,17 +100,17 @@ Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 
 
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | Strong Buy 等权 | 8 | 9.1% | -3.9% | -20.9% | -8.5% |  |  | 1.01 | -75% | 6.5 |
-| 微盘 $50m-$300m | 前 20 名 | 15 | 10.8% | 5.1% | -11.9% | +0.5% |  |  | 1.30 | -56% | 2.7 |
+| 微盘 $50m-$300m | Strong Buy 等权 | 8 | 10.2% | -3.5% | -20.6% | -8.2% |  |  | 1.04 | -75% | 6.7 |
+| 微盘 $50m-$300m | 前 20 名 | 15 | 10.9% | 5.2% | -11.8% | +0.6% |  |  | 1.30 | -56% | 2.7 |
 | 微盘 $50m-$300m | AP 仿制 (12 个月) | 1 | 23.9% | 20.9% | +3.8% | +16.2% |  |  | 0.76 | -60% | 1.4 |
-| 微盘 $50m-$300m | Strong Sell | 1 | -10.7% | -16.8% | -33.8% | -21.4% |  |  | 1.43 | -90% | 3.6 |
+| 微盘 $50m-$300m | Strong Sell | 1 | -11.6% | -17.8% | -34.8% | -22.4% |  |  | 1.41 | -91% | 3.6 |
 | 微盘 $50m-$300m | 同组等权 | 17 | 9.9% | 4.6% | -12.4% | +0.0% |  |  | 1.31 | -57% | 2.5 |
-| 小盘 $300m-$2bn | Strong Buy 等权 | 2 | -0.8% | -5.9% | -22.9% | -7.6% |  |  | 1.05 | -67% | 5.1 |
+| 小盘 $300m-$2bn | Strong Buy 等权 | 2 | -0.2% | -5.3% | -22.3% | -7.1% |  |  | 1.05 | -65% | 5.1 |
 | 小盘 $300m-$2bn | 前 20 名 | 4 | 5.8% | 1.8% | -15.2% | +0.0% |  |  | 1.05 | -57% | 3.7 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 1 | 15.1% | 14.6% | -2.5% | +12.8% |  |  | 1.04 | -35% | 0.5 |
 | 小盘 $300m-$2bn | Strong Sell | 0 | 18.2% | 18.0% | +1.0% | +16.2% |  |  | 1.02 | -35% | 0.1 |
 | 小盘 $300m-$2bn | 同组等权 | 4 | 5.8% | 1.8% | -15.2% | +0.0% |  |  | 1.05 | -57% | 3.7 |
-| 中盘 $2bn-$10bn | Strong Buy 等权 | 1 | -2.5% | -3.7% | -20.7% | -1.6% |  |  | 1.05 | -58% | 2.0 |
+| 中盘 $2bn-$10bn | Strong Buy 等权 | 1 | -2.1% | -3.2% | -20.2% | -1.1% |  |  | 1.04 | -56% | 1.9 |
 | 中盘 $2bn-$10bn | 前 20 名 | 1 | -1.0% | -2.1% | -19.1% | +0.0% |  |  | 1.10 | -59% | 1.7 |
 | 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 0 | 14.3% | 14.2% | -2.9% | +16.2% |  |  | 1.00 | -54% | 0.2 |
 | 中盘 $2bn-$10bn | Strong Sell | 0 | 17.0% | 17.0% | +0.0% | +19.1% |  |  | 1.00 | -35% | 0.0 |
@@ -120,15 +120,15 @@ Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 
 | 大盘 >$10bn | AP 仿制 (12 个月) | 0 | 17.0% | 17.0% | +0.0% | +0.0% |  |  | 1.00 | -35% | 0.0 |
 | 大盘 >$10bn | Strong Sell | 0 | 17.0% | 17.0% | +0.0% | +0.0% |  |  | 1.00 | -35% | 0.0 |
 | 大盘 >$10bn | 同组等权 | 0 | 17.0% | 17.0% | +0.0% | +0.0% |  |  | 1.00 | -35% | 0.0 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 2 | 5.8% | 2.0% | -15.0% | -0.8% |  |  | 1.06 | -70% | 4.0 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 2 | 6.2% | 2.5% | -14.5% | -0.3% |  |  | 1.06 | -69% | 4.0 |
 | AP 池 (>= $500m) | 前 20 名 | 4 | 5.8% | 2.8% | -14.2% | +0.0% |  |  | 1.08 | -64% | 3.2 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 1 | 10.7% | 10.3% | -6.7% | +7.5% |  |  | 1.00 | -54% | 0.5 |
 | AP 池 (>= $500m) | Strong Sell | 0 | 17.0% | 17.0% | +0.0% | +14.2% |  |  | 1.00 | -35% | 0.0 |
 | AP 池 (>= $500m) | 同组等权 | 4 | 5.8% | 2.8% | -14.2% | +0.0% |  |  | 1.08 | -64% | 3.2 |
-| 全部 (>= $50m) | Strong Buy 等权 | 4 | 6.7% | -4.6% | -21.6% | -9.4% |  |  | 0.98 | -74% | 6.9 |
-| 全部 (>= $50m) | 前 20 名 | 17 | 11.6% | 6.3% | -10.7% | +1.5% |  |  | 1.24 | -55% | 2.8 |
+| 全部 (>= $50m) | Strong Buy 等权 | 4 | 8.3% | -3.7% | -20.7% | -8.5% |  |  | 1.00 | -72% | 7.1 |
+| 全部 (>= $50m) | 前 20 名 | 17 | 11.6% | 6.3% | -10.8% | +1.5% |  |  | 1.24 | -55% | 2.8 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 2 | 26.3% | 23.1% | +6.1% | +18.3% |  |  | 0.87 | -60% | 1.7 |
-| 全部 (>= $50m) | Strong Sell | 1 | -10.8% | -17.0% | -34.0% | -21.8% |  |  | 1.43 | -91% | 3.6 |
+| 全部 (>= $50m) | Strong Sell | 1 | -11.7% | -17.9% | -35.0% | -22.7% |  |  | 1.41 | -91% | 3.6 |
 | 全部 (>= $50m) | 同组等权 | 22 | 9.4% | 4.8% | -12.2% | +0.0% |  |  | 1.27 | -58% | 2.4 |
 
 ## 3. 巴菲特模型
@@ -146,98 +146,98 @@ Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 
 | 最大 N 家中质量≥7,市值加权 | 2 | 14.0% | 15.6% | -1.5% | -4.5% |  |  | 0.98 | -40% | 0.14 |
 | 基准:最大 N 家市值加权 | 83 | 13.9% | 15.6% | -1.7% | -4.7% |  |  | 0.98 | -47% | 0.17 |
 | 基准:最大 N 家等权 | 83 | 18.6% | 15.6% | +3.0% | +0.0% |  |  | 1.01 | -48% | 0.25 |
-| 基准:全部(≥$1 亿)等权 | 54 | 14.2% | 15.6% | -1.4% | +0.0% |  |  | 0.98 | -51% | 0.31 |
+| 基准:全部(≥$1 亿)等权 | 53 | 14.2% | 15.6% | -1.4% | +0.0% |  |  | 0.98 | -51% | 0.31 |
 
 **2018-latest**
 
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 1 | 16.0% | 17.0% | -1.0% | +0.7% |  |  | 0.99 | -35% | 0.15 |
+| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 1 | 16.0% | 17.0% | -1.0% | +0.8% |  |  | 0.99 | -35% | 0.15 |
 | 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 1 | 16.6% | 17.0% | -0.4% | -4.0% |  |  | 1.00 | -35% | 0.06 |
 | 放宽大盘版,单只上限 5% | 1 | 16.8% | 17.0% | -0.2% | -3.8% |  |  | 1.00 | -35% | 0.06 |
 | 放宽大盘版,等权 | 1 | 16.8% | 17.0% | -0.2% | -3.8% |  |  | 1.00 | -35% | 0.06 |
 | 最大 N 家中质量≥7,市值加权 | 3 | 15.3% | 17.0% | -1.8% | -5.4% |  |  | 0.98 | -35% | 0.16 |
 | 基准:最大 N 家市值加权 | 95 | 15.3% | 17.0% | -1.8% | -5.4% |  |  | 0.98 | -42% | 0.14 |
 | 基准:最大 N 家等权 | 95 | 20.6% | 17.0% | +3.6% | +0.0% |  |  | 1.01 | -42% | 0.23 |
-| 基准:全部(≥$1 亿)等权 | 60 | 15.3% | 17.0% | -1.7% | +0.0% |  |  | 0.97 | -46% | 0.29 |
+| 基准:全部(≥$1 亿)等权 | 60 | 15.3% | 17.0% | -1.8% | +0.0% |  |  | 0.97 | -46% | 0.29 |
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | NRL.KAR | National Refinery Ltd | Energy | micro | 126 | Strong Buy | A+ | A+ | B- | B | C+ |
-| 2 | GHNI.KAR | Ghandhara Industries Ltd | Consumer Cyclical | micro | 178 | Buy | C+ | C+ | A | A | C+ |
-| 3 | ATRL.KAR | Attock Refinery Ltd | Energy | small | 338 | Buy | A+ | C+ | B | B- | C+ |
-| 4 | MLCF.KAR | Maple Leaf Cement Factory Lt | Basic Materials | small | 394 | Hold | C | C+ | B- | A- | C+ |
-| 5 | FFC.KAR | Fauji Fertilizer Company Ltd | Basic Materials | mid | 3,005 | Hold | D- | C+ | A | A | C+ |
-| 6 | HBL.KAR | Habib Bank Ltd | Financial Services | small | 1,527 | Hold | B+ | C+ | B- | C+ | C+ |
-| 7 | OGDC.KAR | Oil and Gas Development Co L | Energy | mid | 4,530 | Hold | C+ | C+ | A | C | C+ |
-| 8 | AICL.KAR | Adamjee Insurance Company Lt | Financial Services | micro | 103 | Hold | A- | C+ | D+ | B | C+ |
-| 9 | PPL.KAR | Pakistan Petroleum Ltd | Energy | mid | 2,042 | Hold | B- | C+ | B+ | C- | C+ |
-| 10 | DGKC.KAR | D G Khan Cement Company Ltd | Basic Materials | small | 322 | Hold | B- | B- | C | B- | C+ |
-| 11 | UBL.KAR | United Bank Ltd | Financial Services | mid | 2,677 | Hold | B+ | C+ | B+ | F | C+ |
-| 12 | PSO.KAR | Pakistan State Oil Company L | Energy | small | 601 | Hold | A+ | D+ | C- | B- | C+ |
-| 13 | HUBC.KAR | Hub Power Company Ltd | Utilities | small | 992 | Hold | C- | F | B+ | B+ | C+ |
-| 14 | PAEL.KAR | Pak Elektron Ltd | Consumer Cyclical | micro | 107 | Hold | B | B | C | F | C+ |
-| 15 | LUCK.KAR | Lucky Cement Ltd | Basic Materials | mid | 2,224 | Hold | C- | C+ | C+ | C- | C+ |
-| 16 | NML.KAR | Nishat Mills Ltd | Consumer Cyclical | micro | 163 | Hold | B | C+ | D | D+ | C+ |
-| 17 | SNGP.KAR | Sui Northern Gas Pipelines L | Utilities | micro | 200 | Sell | A | F | C- | D | C+ |
-| 18 | NCPL.KAR | Nishat Chunian Power Ltd | Utilities | micro | 63 | Sell | D+ | C+ | D+ | D+ | C+ |
-| 19 | SEARL.KAR | The Searle Company Ltd | Healthcare | micro | 165 | Sell | D- | C+ | C- | D | C+ |
-| 20 | NPL.KAR | Nishat Power Ltd | Utilities | micro | 62 | Sell | D+ | B- | D | F | C+ |
+| 1 | NRL.KAR | National Refinery Ltd | Energy | micro | 123 | Strong Buy | A+ | A+ | C+ | B+ | C+ |
+| 2 | GHNI.KAR | Ghandhara Industries Ltd | Consumer Cyclical | micro | 166 | Buy | B- | C+ | B+ | A+ | C+ |
+| 3 | ATRL.KAR | Attock Refinery Ltd | Energy | small | 326 | Buy | A+ | C+ | B- | C+ | C+ |
+| 4 | FFC.KAR | Fauji Fertilizer Company Ltd | Basic Materials | mid | 3,004 | Hold | F | C+ | A | A | C+ |
+| 5 | OGDC.KAR | Oil and Gas Development Co L | Energy | mid | 4,403 | Hold | C+ | C+ | A+ | C | C+ |
+| 6 | MLCF.KAR | Maple Leaf Cement Factory Lt | Basic Materials | small | 381 | Hold | C | C+ | B | B+ | C+ |
+| 7 | PPL.KAR | Pakistan Petroleum Ltd | Energy | small | 1,999 | Hold | B | C+ | B+ | C- | C+ |
+| 8 | UBL.KAR | United Bank Ltd | Financial Services | mid | 2,738 | Hold | B+ | C+ | B+ | F | C+ |
+| 9 | PSO.KAR | Pakistan State Oil Company L | Energy | small | 590 | Hold | A+ | C- | C- | C+ | C+ |
+| 10 | DGKC.KAR | D G Khan Cement Company Ltd | Basic Materials | small | 310 | Hold | C | C+ | C | B- | C+ |
+| 11 | AICL.KAR | Adamjee Insurance Company Lt | Financial Services | micro | 101 | Hold | B+ | C- | D | B | C+ |
+| 12 | HUBC.KAR | Hub Power Company Ltd | Utilities | small | 976 | Hold | C- | F | A- | B+ | C+ |
+| 13 | LUCK.KAR | Lucky Cement Ltd | Basic Materials | mid | 2,171 | Hold | C- | C+ | B | C+ | C+ |
+| 14 | PAEL.KAR | Pak Elektron Ltd | Consumer Cyclical | micro | 98 | Hold | B | B- | C- | F | C+ |
+| 15 | NML.KAR | Nishat Mills Ltd | Consumer Cyclical | micro | 154 | Hold | B | C+ | D | D | C+ |
+| 16 | SNGP.KAR | Sui Northern Gas Pipelines L | Utilities | micro | 186 | Sell | A | F | C- | F | C+ |
+| 17 | SEARL.KAR | The Searle Company Ltd | Healthcare | micro | 159 | Sell | D | C+ | C- | D+ | C+ |
+| 18 | NPL.KAR | Nishat Power Ltd | Utilities | micro | 58 | Sell | D+ | B- | D- | F | C+ |
+| 19 | NCPL.KAR | Nishat Chunian Power Ltd | Utilities | micro | 55 | Sell | D+ | C+ | D | F | C+ |
+| 20 | SSGC.KAR | Sui Southern Gas Co Ltd | Utilities | micro | 71 | Strong Sell | F | C | F | D | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | INDU.KAR | Indus Motor Company Ltd | cyclical | 521 | 8.74 | 0.33 | 9.07 |  |  |
+| 1 | INDU.KAR | Indus Motor Company Ltd | cyclical | 512 | 8.74 | 0.34 | 9.08 |  |  |
 | 2 | DCR.KAR | Dolmen City REIT | general | 311 | 8.00 | 1.00 | 9.00 |  | 是 |
-| 3 | OGDC.KAR | Oil and Gas Development Co L | general | 4,530 | 7.92 | 1.00 | 8.92 | 是 | 是 |
-| 4 | EFERT.KAR | Engro Fertilizers Ltd | cyclical | 1,052 | 8.09 | 0.47 | 8.56 | 是 |  |
-| 5 | JDWS.KAR | JDW Sugar Mills Ltd | general | 192 | 7.48 | 1.00 | 8.48 |  | 是 |
-| 6 | FATIMA.KAR | Fatima Fertilizer Company Lt | cyclical | 1,141 | 8.10 | 0.37 | 8.47 |  |  |
-| 7 | HCAR.KAR | Honda Atlas Cars (Pakistan)  | cyclical | 101 | 8.13 | 0.30 | 8.43 |  |  |
-| 8 | HUBC.KAR | Hub Power Company Ltd | general | 992 | 8.35 | 0.00 | 8.35 | 是 |  |
-| 9 | POL.KAR | Pakistan Oilfields Ltd | general | 686 | 8.33 | 0.00 | 8.33 | 是 |  |
-| 10 | FFC.KAR | Fauji Fertilizer Company Ltd | cyclical | 3,005 | 7.79 | 0.35 | 8.14 | 是 |  |
-| 11 | PPL.KAR | Pakistan Petroleum Ltd | general | 2,042 | 7.56 | 0.53 | 8.09 | 是 | 是 |
-| 12 | AGP.KAR | AGP Ltd | general | 154 | 7.00 | 1.00 | 8.00 |  | 是 |
-| 13 | SEARL.KAR | The Searle Company Ltd | general | 165 | 6.89 | 1.00 | 7.89 |  |  |
-| 14 | AHCL.KAR | Arif Habib Corporation Ltd | general | 213 | 6.56 | 1.00 | 7.56 |  |  |
-| 15 | ATLH.KAR | Atlas Honda Ltd | general | 731 | 7.50 | 0.01 | 7.51 |  |  |
-| 16 | ABOT.KAR | Abbott Laboratories Pakistan | general | 365 | 6.45 | 1.00 | 7.45 |  |  |
-| 17 | NATF.KAR | National Foods Ltd | general | 291 | 6.43 | 1.00 | 7.43 |  |  |
-| 18 | LUCK.KAR | Lucky Cement Ltd | general | 2,224 | 6.39 | 1.00 | 7.39 |  |  |
-| 19 | KOHC.KAR | Kohat Cement Company Ltd | general | 301 | 6.23 | 1.00 | 7.23 |  |  |
-| 20 | PSO.KAR | Pakistan State Oil Company L | cyclical | 601 | 7.00 | 0.22 | 7.22 | 是 |  |
+| 3 | OGDC.KAR | Oil and Gas Development Co L | general | 4,403 | 7.92 | 1.00 | 8.92 | 是 | 是 |
+| 4 | EFERT.KAR | Engro Fertilizers Ltd | cyclical | 1,087 | 8.09 | 0.46 | 8.55 | 是 |  |
+| 5 | JDWS.KAR | JDW Sugar Mills Ltd | general | 189 | 7.48 | 1.00 | 8.48 |  | 是 |
+| 6 | FATIMA.KAR | Fatima Fertilizer Company Lt | cyclical | 1,119 | 8.10 | 0.37 | 8.47 |  |  |
+| 7 | HUBC.KAR | Hub Power Company Ltd | general | 976 | 8.35 | 0.00 | 8.35 | 是 |  |
+| 8 | POL.KAR | Pakistan Oilfields Ltd | general | 690 | 8.33 | 0.00 | 8.33 | 是 |  |
+| 9 | FFC.KAR | Fauji Fertilizer Company Ltd | cyclical | 3,004 | 7.79 | 0.35 | 8.14 | 是 |  |
+| 10 | PPL.KAR | Pakistan Petroleum Ltd | general | 1,999 | 7.56 | 0.48 | 8.04 | 是 |  |
+| 11 | AGP.KAR | AGP Ltd | general | 154 | 7.00 | 1.00 | 8.00 |  | 是 |
+| 12 | SEARL.KAR | The Searle Company Ltd | general | 159 | 6.89 | 1.00 | 7.89 |  |  |
+| 13 | ATLH.KAR | Atlas Honda Ltd | general | 726 | 7.50 | 0.00 | 7.50 |  |  |
+| 14 | ABOT.KAR | Abbott Laboratories Pakistan | general | 371 | 6.45 | 1.00 | 7.45 |  |  |
+| 15 | LUCK.KAR | Lucky Cement Ltd | general | 2,171 | 6.39 | 1.00 | 7.39 |  |  |
+| 16 | KOHC.KAR | Kohat Cement Company Ltd | general | 295 | 6.23 | 1.00 | 7.23 |  |  |
+| 17 | PSO.KAR | Pakistan State Oil Company L | cyclical | 590 | 7.00 | 0.22 | 7.22 | 是 |  |
+| 18 | BWCL.KAR | Bestway Cement Ltd | general | 958 | 6.20 | 1.00 | 7.20 |  |  |
+| 19 | ISL.KAR | International Steels Ltd | general | 126 | 6.19 | 1.00 | 7.19 |  |  |
+| 20 | PTC.KAR | Pakistan Telecommunication C | general | 776 | 6.04 | 1.00 | 7.04 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
 | 组合 | 贡献最大的 5 只 | 占超额 | 超额 vs 基准 | 去掉后 | 超额 vs 同组 | 去掉后 |
 |---|---|---|---|---|---|---|
-| 景气度 微盘 $50m-$300m Strong Buy 等权 | GHNI.KAR EPCL.KAR CEPB.KAR FFBL.KAR KAPCO.KAR |  | -19.3% | -25.3% | -8.1% | -14.1% |
-| 景气度 微盘 $50m-$300m 前 20 名 | BAFL.KAR GHNI.KAR FFBL.KAR DGKC.KAR LUCK.KAR |  | -10.8% | -14.1% | +0.4% | -3.0% |
+| 景气度 微盘 $50m-$300m Strong Buy 等权 | GHNI.KAR EPCL.KAR CEPB.KAR FFBL.KAR KAPCO.KAR |  | -19.0% | -24.9% | -7.8% | -13.7% |
+| 景气度 微盘 $50m-$300m 前 20 名 | BAFL.KAR GHNI.KAR FFBL.KAR DGKC.KAR LUCK.KAR |  | -10.7% | -14.1% | +0.5% | -3.0% |
 | 景气度 微盘 $50m-$300m AP 仿制 (12 个月) | EFERT.KAR ATRL.KAR FABL.KAR BAFL.KAR POL.KAR | 182% | +3.5% | -15.9% | +14.7% | -4.7% |
-| 景气度 小盘 $300m-$2bn Strong Buy 等权 | FFC.KAR ENGRO.KAR PSO.KAR MEBL.KAR MLCF.KAR |  | -20.6% | -26.7% | -6.7% | -12.8% |
+| 景气度 小盘 $300m-$2bn Strong Buy 等权 | ENGRO.KAR FFC.KAR PSO.KAR MEBL.KAR MLCF.KAR |  | -20.1% | -26.7% | -6.2% | -12.8% |
 | 景气度 小盘 $300m-$2bn 前 20 名 | ENGRO.KAR PSO.KAR NBP.KAR PTC.KAR MEBL.KAR |  | -13.9% | -20.8% | +0.0% | -6.9% |
 | 景气度 小盘 $300m-$2bn AP 仿制 (12 个月) | FFC.KAR MLCF.KAR AKBL.KAR HBL.KAR DGKC.KAR |  | -2.1% | -5.0% | +11.8% | +8.9% |
-| 景气度 中盘 $2bn-$10bn Strong Buy 等权 | MEBL.KAR FFC.KAR PPL.KAR UBL.KAR LUCK.KAR |  | -18.7% | -9.9% | -1.4% | +7.4% |
+| 景气度 中盘 $2bn-$10bn Strong Buy 等权 | MEBL.KAR PPL.KAR FFC.KAR UBL.KAR LUCK.KAR |  | -18.3% | -9.9% | -1.0% | +7.4% |
 | 景气度 中盘 $2bn-$10bn 前 20 名 | MEBL.KAR NBP.KAR FFC.KAR PPL.KAR UBL.KAR |  | -17.3% | -14.9% | +0.0% | +2.4% |
 | 景气度 中盘 $2bn-$10bn AP 仿制 (12 个月) | FFC.KAR OGDC.KAR |  | -2.5% | +0.0% | +14.8% | +17.3% |
 | 景气度 大盘 >$10bn Strong Buy 等权 |  |  | +0.0% | +0.0% | +0.0% | +0.0% |
 | 景气度 大盘 >$10bn 前 20 名 |  |  | +0.0% | +0.0% | +0.0% | +0.0% |
 | 景气度 大盘 >$10bn AP 仿制 (12 个月) |  |  | +0.0% | +0.0% | +0.0% | +0.0% |
-| 景气度 AP 池 (>= $500m) Strong Buy 等权 | FFC.KAR ENGRO.KAR NBP.KAR PSO.KAR EFERT.KAR |  | -13.3% | -21.8% | -0.7% | -9.2% |
+| 景气度 AP 池 (>= $500m) Strong Buy 等权 | ENGRO.KAR FFC.KAR NBP.KAR PSO.KAR EFERT.KAR |  | -12.9% | -21.4% | -0.3% | -8.8% |
 | 景气度 AP 池 (>= $500m) 前 20 名 | ENGRO.KAR NBP.KAR MEBL.KAR PTC.KAR FFC.KAR |  | -12.6% | -18.9% | +0.0% | -6.3% |
 | 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | FFC.KAR HBL.KAR NBP.KAR LUCK.KAR OGDC.KAR |  | -5.9% | +0.0% | +6.8% | +12.6% |
-| 景气度 全部 (>= $50m) Strong Buy 等权 | EPCL.KAR CEPB.KAR FFBL.KAR KAPCO.KAR POL.KAR |  | -19.8% | -24.8% | -8.7% | -13.6% |
-| 景气度 全部 (>= $50m) 前 20 名 | BAFL.KAR FFBL.KAR NBP.KAR ENGRO.KAR GATM.KAR |  | -9.8% | -12.0% | +1.3% | -0.9% |
+| 景气度 全部 (>= $50m) Strong Buy 等权 | EPCL.KAR CEPB.KAR FFBL.KAR KAPCO.KAR POL.KAR |  | -19.1% | -23.4% | -8.0% | -12.3% |
+| 景气度 全部 (>= $50m) 前 20 名 | BAFL.KAR FFBL.KAR NBP.KAR ENGRO.KAR GATM.KAR |  | -9.9% | -11.9% | +1.3% | -0.8% |
 | 景气度 全部 (>= $50m) AP 仿制 (12 个月) | EFERT.KAR ATRL.KAR FABL.KAR BAFL.KAR MLCF.KAR | 167% | +5.5% | -16.7% | +16.6% | -5.6% |
 | 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | EFERT.KAR FFC.KAR PPL.KAR PSO.KAR OGDC.KAR |  | -0.9% | -0.8% | +0.5% | +0.6% |
 | 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | EFERT.KAR AGTL.KAR LOTCHEM.KAR JDWS.KAR AGP.KAR |  | -0.3% | -0.5% | -3.3% | -3.4% |
-| 巴菲特 放宽大盘版,单只上限 5% | AGTL.KAR EFERT.KAR LOTCHEM.KAR JDWS.KAR AGP.KAR |  | -0.2% | -0.6% | -3.2% | -3.6% |
+| 巴菲特 放宽大盘版,单只上限 5% | AGTL.KAR EFERT.KAR LOTCHEM.KAR JDWS.KAR AGP.KAR |  | -0.2% | -0.6% | -3.2% | -3.5% |
 
 ## 6. 多重检验
 

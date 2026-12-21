@@ -1,35 +1,35 @@
 {
  "exchange": "JK",
  "market": "Indonesia (IDX)",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "9c63fdb6d56bd408",
+ "data_fingerprint": "e3949e8e24dc27cb",
  "storage_parts": {
-  "eod": 4,
-  "fund": 8
+  "eod": 6,
+  "fund": 9
  },
  "symbols_in_storage": 1018,
  "symbols_in_universe": 982,
  "symbols_priced_in_universe": 982,
  "symbols_with_prices_ending_early": 67,
  "price_date_first": "1989-09-19",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-14",
-  "2026-12-14"
+  "2026-12-19"
  ],
- "panel_rows": 145941,
- "clean_panel_rows": 38688,
- "rated_rows": 35335,
+ "panel_rows": 145940,
+ "clean_panel_rows": 38564,
+ "rated_rows": 35211,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
- "live_rated": 165,
- "rated_per_month_2012": 167.7,
+ "live_rating_date": "2026-12-18",
+ "live_rated": 161,
+ "rated_per_month_2012": 167.0,
  "buffett_rows": 7075,
- "buffett_scored_ok_live": 144,
+ "buffett_scored_ok_live": 141,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 100,
  "benchmark": "JKSE.INDX",
@@ -47,22 +47,22 @@
   "interim": 60,
   "annual": 90
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 2,
  "coverage_2012": {
   "micro": {
-   "stock_months": 1391,
+   "stock_months": 1389,
    "avg_names": 7.7,
    "valuation": 0.962,
    "growth": 0.922,
    "profitability": 0.955,
-   "momentum": 0.894,
+   "momentum": 0.893,
    "revisions": 0.017,
    "r_sue": 0.014,
    "r_beats": 0.014,
-   "r_ear": 0.673
+   "r_ear": 0.674
   },
   "small": {
-   "stock_months": 3563,
+   "stock_months": 3559,
    "avg_names": 19.8,
    "valuation": 0.989,
    "growth": 0.979,
@@ -70,7 +70,7 @@
    "momentum": 0.973,
    "revisions": 0.382,
    "r_sue": 0.334,
-   "r_beats": 0.359,
+   "r_beats": 0.36,
    "r_ear": 0.817
   },
   "mid": {
@@ -98,18 +98,18 @@
    "r_ear": 0.883
   },
   "all": {
-   "stock_months": 10375,
+   "stock_months": 10369,
    "avg_names": 57.6,
    "valuation": 0.985,
    "growth": 0.977,
    "profitability": 0.99,
    "momentum": 0.971,
    "revisions": 0.526,
-   "r_sue": 0.472,
-   "r_beats": 0.509,
+   "r_sue": 0.473,
+   "r_beats": 0.51,
    "r_ear": 0.82
   }
  },
  "n_variants": 35,
- "runtime_s": 87
+ "runtime_s": 51
 }

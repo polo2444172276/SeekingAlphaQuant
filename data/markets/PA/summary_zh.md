@@ -1,6 +1,6 @@
 # Paris(PA):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange PA`,运行日期 2026-12-15,代码版本 `388131c`。价格 1985-01-02 至 2026-12-11;实时评级日 2026-12-11。基准 Amundi CAC 40 (CAC.PA)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange PA`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1985-01-02 至 2026-12-18;实时评级日 2026-12-18。基准 Amundi CAC 40 (CAC.PA)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 1564 个代码(EODHD 普通股,含退市),通过股票池规则 1065 个,其中有价格 1065 个;价格序列在最新日前结束(退市/停牌)的 460 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 343.2 只,最新一期 310 只。
+Storage 中 1564 个代码(EODHD 普通股,含退市),通过股票池规则 1065 个,其中有价格 1065 个;价格序列在最新日前结束(退市/停牌)的 460 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 343.2 只,最新一期 312 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -26,18 +26,18 @@ Storage 中 1564 个代码(EODHD 普通股,含退市),通过股票池规则 1065
 | universe | no yearly income statement | 439 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 40 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 20 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 1003 | 143621 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 1003 | 143620 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 178 | 13266 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 12 | 1584 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 42 | 3651 |
 | panel | market cap > $1.5tn (no listing here is that large) | 7 | 119 |
-| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 119 | 6017 |
+| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 119 | 6016 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
-| panel | no market cap (no share count) | 336 | 14756 |
-| panel | close < $0.05 | 57 | 1278 |
+| panel | no market cap (no share count) | 335 | 14754 |
+| panel | close < $0.05 | 57 | 1276 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 95 | 1225 |
-| panel | R6 market cap inconsistent with price history and volume | 179 | 1959 |
+| panel | R6 market cap inconsistent with price history and volume | 179 | 1960 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
@@ -45,7 +45,7 @@ Storage 中 1564 个代码(EODHD 普通股,含退市),通过股票池规则 1065
 | 组 | 月均股票数 | 估值 | 成长 | 盈利 | 动量 | 修正 | SUE | 超预期次数 | 财报日反应 |
 |---|---|---|---|---|---|---|---|---|---|
 | 微盘 $50m-$300m | 19.8 | 85% | 96% | 86% | 98% | 26% | 21% | 23% | 46% |
-| 小盘 $300m-$2bn | 19.2 | 95% | 98% | 91% | 98% | 45% | 36% | 42% | 67% |
+| 小盘 $300m-$2bn | 19.2 | 95% | 98% | 91% | 99% | 45% | 36% | 42% | 67% |
 | 中盘 $2bn-$10bn | 46.3 | 95% | 97% | 89% | 99% | 60% | 48% | 57% | 77% |
 | 大盘 >$10bn | 46.6 | 82% | 90% | 75% | 100% | 71% | 60% | 68% | 77% |
 | 全部 (>= $50m) | 131.8 | 89% | 95% | 84% | 99% | 56% | 46% | 54% | 71% |
@@ -166,55 +166,55 @@ Storage 中 1564 个代码(EODHD 普通股,含退市),通过股票池规则 1065
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | SAN.PA | Sanofi SA | Healthcare | large | 127,240 | Strong Buy | B+ | A- | A+ | A+ | A+ |
-| 2 | AF.PA | Air France-KLM SA | Industrials | mid | 4,601 | Strong Buy | A+ | B | B | A+ | A+ |
-| 3 | TTE.PA | TotalEnergies SE | Energy | large | 185,340 | Strong Buy | A | A- | A+ | B+ | B |
-| 4 | GLE.PA | Societe Generale S.A. | Financial Services | large | 51,006 | Strong Buy | A+ | A+ | B+ | C+ | B+ |
-| 5 | URW.PA | Unibail-Rodamco-Westfield | Real Estate | large | 14,945 | Strong Buy | B+ | B+ | A | A- | C+ |
-| 6 | PUB.PA | Publicis Groupe SA | Communication Services | large | 28,659 | Strong Buy | C+ | A- | A- | A+ | C+ |
-| 7 | IPN.PA | Ipsen SA | Healthcare | large | 15,858 | Strong Buy | B- | B+ | A+ | B+ | C+ |
-| 8 | PLX.PA | PLUXEE NV | Industrials | small | 1,706 | Strong Buy | A | A | A | C | C+ |
-| 9 | ARG.PA | Argan SA | Real Estate | mid | 2,005 | Strong Buy | C+ | B | A+ | A+ | C+ |
-| 10 | DEC.PA | JC Decaux SA | Communication Services | mid | 6,095 | Strong Buy | B- | B | B+ | A+ | C+ |
-| 11 | DSY.PA | Dassault Systemes SE | Technology | large | 32,186 | Buy | C | C+ | A | B | A+ |
-| 12 | PLNW.PA | Planisware SAS | Technology | small | 1,823 | Buy | C- | A- | A | A- | C+ |
-| 13 | SOP.PA | Sopra Steria Group SA | Technology | mid | 3,917 | Buy | A+ | C- | B | A | C+ |
-| 14 | ERF.PA | Eurofins Scientific SE | Healthcare | large | 17,896 | Buy | B- | B- | B+ | A+ | C+ |
-| 15 | VK.PA | Vallourec | Basic Materials | mid | 4,276 | Buy | B | B- | A | C- | B+ |
-| 16 | GTT.PA | Gaztransport & Technigaz SAS | Energy | mid | 7,859 | Buy | C- | A+ | A+ | B | C+ |
-| 17 | FDJU.PA | FDJ United | Consumer Cyclical | mid | 4,571 | Buy | C | B+ | A+ | B+ | C+ |
-| 18 | CLARI.PA | Clariane SE | Healthcare | small | 1,794 | Buy | B+ | B | C+ | A- | C+ |
-| 19 | VCT.PA | Vicat S.A. | Basic Materials | mid | 3,241 | Buy | B+ | B- | B | B | C+ |
-| 20 | ITP.PA | Interparfums SA | Consumer Defensive | mid | 3,436 | Buy | D+ | B+ | A+ | A+ | C+ |
+| 1 | SAN.PA | Sanofi SA | Healthcare | large | 125,179 | Strong Buy | A- | A- | A+ | A+ | A+ |
+| 2 | TTE.PA | TotalEnergies SE | Energy | large | 186,060 | Strong Buy | A+ | A- | A- | A- | A+ |
+| 3 | AF.PA | Air France-KLM SA | Industrials | mid | 4,448 | Strong Buy | A+ | B | B | A+ | A+ |
+| 4 | GLE.PA | Societe Generale S.A. | Financial Services | large | 51,966 | Strong Buy | A+ | A+ | B+ | B- | B+ |
+| 5 | URW.PA | Unibail-Rodamco-Westfield | Real Estate | large | 15,005 | Strong Buy | B+ | B+ | A | A- | C+ |
+| 6 | ARG.PA | Argan SA | Real Estate | small | 1,711 | Strong Buy | B | B | A+ | A+ | C+ |
+| 7 | PLX.PA | PLUXEE NV | Industrials | small | 1,714 | Strong Buy | A | A | A | C | C+ |
+| 8 | IPN.PA | Ipsen SA | Healthcare | large | 15,426 | Strong Buy | B- | B+ | A+ | B+ | C+ |
+| 9 | PUB.PA | Publicis Groupe SA | Communication Services | large | 27,549 | Strong Buy | D+ | A- | A+ | A- | C+ |
+| 10 | DSY.PA | Dassault Systemes SE | Technology | large | 33,424 | Buy | C | C+ | A | B- | A+ |
+| 11 | DEC.PA | JC Decaux SA | Communication Services | mid | 6,152 | Buy | C- | B+ | A | A | C+ |
+| 12 | VK.PA | Vallourec | Basic Materials | mid | 4,426 | Buy | B+ | B- | A+ | C- | B+ |
+| 13 | FDJU.PA | FDJ United | Consumer Cyclical | mid | 4,664 | Buy | C | B+ | A+ | B+ | C+ |
+| 14 | LI.PA | Klepierre SA | Real Estate | large | 12,121 | Buy | C | B- | A+ | A+ | C+ |
+| 15 | GTT.PA | Gaztransport & Technigaz SAS | Energy | mid | 7,988 | Buy | C | A | A+ | B- | C+ |
+| 16 | CLARI.PA | Clariane SE | Healthcare | small | 1,779 | Buy | B+ | B | C+ | A | C+ |
+| 17 | SOP.PA | Sopra Steria Group SA | Technology | mid | 4,139 | Buy | A+ | C- | B | A- | C+ |
+| 18 | PLNW.PA | Planisware SAS | Technology | small | 1,944 | Buy | C- | A- | A | B+ | C+ |
+| 19 | RUI.PA | Rubis SCA | Energy | mid | 4,053 | Buy | B+ | C+ | B | A | C+ |
+| 20 | ERF.PA | Eurofins Scientific SE | Healthcare | large | 18,309 | Buy | C+ | B- | B+ | A+ | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | BB.PA | Société BIC SA | general | 2,805 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 2 | ALFPC.PA | Fountaine Pajo | cyclical | 139 | 9.00 | 1.00 | 10.00 |  |  |
-| 3 | MC.PA | LVMH Moët Hennessy - Louis V | general | 207,089 | 8.97 | 1.00 | 9.97 |  | 是 |
-| 4 | IPN.PA | Ipsen SA | general | 15,858 | 8.95 | 1.00 | 9.95 |  | 是 |
-| 5 | TRI.PA | Trigano S.A. | cyclical | 2,651 | 8.92 | 1.00 | 9.92 | 是 | 是 |
-| 6 | ALGEV.PA | Gevelot | cyclical | 153 | 8.89 | 1.00 | 9.89 |  |  |
-| 7 | DSY.PA | Dassault Systemes SE | general | 32,186 | 8.94 | 0.89 | 9.83 |  | 是 |
-| 8 | ALPM.PA | Precia S.A. | general | 113 | 8.71 | 1.00 | 9.71 |  |  |
-| 9 | SAN.PA | Sanofi SA | general | 127,240 | 8.69 | 1.00 | 9.69 |  | 是 |
-| 10 | RMS.PA | Hermes International SCA | general | 139,272 | 8.99 | 0.65 | 9.64 |  | 是 |
-| 11 | LR.PA | Legrand SA | general | 37,499 | 8.96 | 0.67 | 9.63 |  | 是 |
-| 12 | IPS.PA | Ipsos SA | general | 1,572 | 8.50 | 1.00 | 9.50 | 是 | 是 |
-| 13 | ABCA.PA | ABC arbitrage SA | general | 369 | 8.50 | 1.00 | 9.50 | 是 |  |
-| 14 | ALTPC.PA | Societe Marseillaise du Tunn | general | 125 | 8.50 | 1.00 | 9.50 |  |  |
-| 15 | EQS.PA | Equasens S. A. | general | 502 | 8.49 | 1.00 | 9.49 | 是 |  |
-| 16 | OR.PA | LOréal S.A. | general | 266,319 | 9.00 | 0.47 | 9.47 |  |  |
-| 17 | VETO.PA | Vetoquinol | general | 1,157 | 8.45 | 1.00 | 9.45 | 是 | 是 |
-| 18 | KOF.PA | Kaufman Et Broad | cyclical | 438 | 8.44 | 1.00 | 9.44 | 是 |  |
-| 19 | ML.PA | Compagnie Generale des Etabl | general | 24,063 | 8.43 | 1.00 | 9.43 |  | 是 |
-| 20 | SWP.PA | Sword Group S.E | cyclical | 383 | 9.00 | 0.42 | 9.42 | 是 |  |
+| 1 | BB.PA | Société BIC SA | general | 2,761 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 2 | ALFPC.PA | Fountaine Pajo | cyclical | 136 | 9.00 | 1.00 | 10.00 |  |  |
+| 3 | MC.PA | LVMH Moët Hennessy - Louis V | general | 196,071 | 8.97 | 1.00 | 9.97 |  | 是 |
+| 4 | IPN.PA | Ipsen SA | general | 15,426 | 8.95 | 1.00 | 9.95 |  | 是 |
+| 5 | TRI.PA | Trigano S.A. | cyclical | 2,601 | 8.92 | 1.00 | 9.92 | 是 | 是 |
+| 6 | ALGEV.PA | Gevelot | cyclical | 147 | 8.89 | 1.00 | 9.89 |  |  |
+| 7 | DSY.PA | Dassault Systemes SE | general | 33,424 | 8.94 | 0.86 | 9.80 |  | 是 |
+| 8 | ALPM.PA | Precia S.A. | general | 106 | 8.71 | 1.00 | 9.71 |  |  |
+| 9 | SAN.PA | Sanofi SA | general | 125,179 | 8.69 | 1.00 | 9.69 |  | 是 |
+| 10 | RMS.PA | Hermes International SCA | general | 132,455 | 8.99 | 0.68 | 9.67 |  | 是 |
+| 11 | LR.PA | Legrand SA | general | 38,741 | 8.96 | 0.65 | 9.61 |  | 是 |
+| 12 | IPS.PA | Ipsos SA | general | 1,588 | 8.50 | 1.00 | 9.50 | 是 | 是 |
+| 13 | ABCA.PA | ABC arbitrage SA | general | 379 | 8.50 | 1.00 | 9.50 | 是 |  |
+| 14 | ALTPC.PA | Societe Marseillaise du Tunn | general | 124 | 8.50 | 1.00 | 9.50 |  |  |
+| 15 | EQS.PA | Equasens S. A. | general | 482 | 8.49 | 1.00 | 9.49 | 是 |  |
+| 16 | OR.PA | LOréal S.A. | general | 260,285 | 9.00 | 0.47 | 9.47 |  |  |
+| 17 | VETO.PA | Vetoquinol | general | 1,137 | 8.45 | 1.00 | 9.45 | 是 | 是 |
+| 18 | KOF.PA | Kaufman Et Broad | cyclical | 425 | 8.44 | 1.00 | 9.44 | 是 |  |
+| 19 | ML.PA | Compagnie Generale des Etabl | general | 23,861 | 8.43 | 1.00 | 9.43 |  | 是 |
+| 20 | SWP.PA | Sword Group S.E | cyclical | 438 | 9.00 | 0.34 | 9.34 | 是 |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

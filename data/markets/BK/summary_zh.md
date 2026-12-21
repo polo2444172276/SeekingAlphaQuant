@@ -1,6 +1,6 @@
 # Thailand (SET)(BK):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange BK`,运行日期 2026-12-15,代码版本 `388131c`。价格 1983-08-26 至 2026-12-11;实时评级日 2026-12-11。基准 ThaiDEX SET50 ETF (TDEX.BK, from 2007-09)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange BK`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1983-08-26 至 2026-12-18;实时评级日 2026-12-18。基准 ThaiDEX SET50 ETF (TDEX.BK, from 2007-09)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 2269 个代码(EODHD 普通股,含退市),通过股票池规则 1589 个,其中有价格 1589 个;价格序列在最新日前结束(退市/停牌)的 758 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 376.5 只,最新一期 350 只。
+Storage 中 2269 个代码(EODHD 普通股,含退市),通过股票池规则 1589 个,其中有价格 1589 个;价格序列在最新日前结束(退市/停牌)的 758 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 376.5 只,最新一期 348 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -167,55 +167,55 @@ Storage 中 2269 个代码(EODHD 普通股,含退市),通过股票池规则 1589
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | SPRC.BK | Star Petroleum Refining Co L | Energy | small | 1,552 | Strong Buy | A | A+ | B | A- | B+ |
-| 2 | MAJOR.BK | Major Cineplex Group Public  | Communication Services | micro | 190 | Strong Buy | B+ | B+ | B | A | A+ |
-| 3 | KLINIQ.BK | The Klinique Med Clinic PCL | Consumer Cyclical | micro | 240 | Strong Buy | C | A+ | A | A+ | A- |
-| 4 | TOP.BK | Thai Oil Public Company Limi | Energy | mid | 3,437 | Strong Buy | A+ | A- | B+ | B- | B+ |
-| 5 | MGC.BK | Millennium Grp Corp (Asia) | Consumer Cyclical | micro | 197 | Strong Buy | A+ | A | B- | B- | B+ |
-| 6 | AMATA.BK | Amata Corporation Public Com | Real Estate | small | 830 | Strong Buy | B+ | C+ | A- | B- | A+ |
-| 7 | XO.BK | Exotic Food Public Company L | Consumer Defensive | micro | 291 | Strong Buy | F | A+ | A+ | A+ | B+ |
-| 8 | BBGI.BK | BBGI PCL | Basic Materials | micro | 217 | Buy | A | A+ | B- | B | C+ |
-| 9 | IRPC.BK | IRPC Public Company Limited | Energy | small | 1,214 | Buy | A+ | B+ | C+ | B | B |
-| 10 | TCAP.BK | Thanachart Capital Public Co | Financial Services | mid | 2,368 | Buy | C+ | B- | B+ | A- | B+ |
-| 11 | TKN.BK | Taokaenoi Food & Marketing P | Consumer Defensive | micro | 219 | Buy | C+ | A | B+ | A+ | C+ |
-| 12 | BA.BK | Bangkok Airways Public Compa | Industrials | small | 1,145 | Buy | C | C+ | B+ | A | A+ |
-| 13 | SINGER.BK | Singer Thailand Public Compa | Financial Services | micro | 250 | Buy | B+ | A- | D+ | A | B+ |
-| 14 | PTTEP.BK | PTT Exploration and Producti | Energy | large | 16,486 | Buy | B+ | B+ | A+ | C | B- |
-| 15 | TACC.BK | T.A.C. Consumer Public Compa | Consumer Defensive | micro | 104 | Buy | B- | A | A | C+ | C+ |
-| 16 | NEO.BK | Neo Corporate  Pcl | Consumer Defensive | micro | 183 | Buy | B+ | A- | C+ | B- | B- |
-| 17 | OSP.BK | Osotspa Public Company Limit | Consumer Defensive | small | 1,915 | Buy | C- | B- | A+ | A | B |
-| 18 | CPN.BK | Central Pattana Public Compa | Real Estate | mid | 8,558 | Buy | C+ | B- | A+ | C+ | A- |
-| 19 | PTTGC.BK | PTT Global Chemical Public C | Basic Materials | mid | 4,966 | Buy | A- | B+ | C | B- | B+ |
-| 20 | PSL.BK | Precious Shipping Public Com | Industrials | small | 383 | Buy | B+ | A- | B | B | C |
+| 1 | SPRC.BK | Star Petroleum Refining Co L | Energy | small | 1,625 | Strong Buy | A | A+ | B | A- | B+ |
+| 2 | KLINIQ.BK | The Klinique Med Clinic PCL | Consumer Cyclical | micro | 232 | Strong Buy | C | A+ | A | A+ | A- |
+| 3 | MAJOR.BK | Major Cineplex Group Public  | Communication Services | micro | 188 | Strong Buy | B+ | B+ | B | A | A+ |
+| 4 | TOP.BK | Thai Oil Public Company Limi | Energy | mid | 3,530 | Strong Buy | A+ | A- | B+ | B | B+ |
+| 5 | AMATA.BK | Amata Corporation Public Com | Real Estate | small | 845 | Strong Buy | A- | B- | A- | B | A+ |
+| 6 | XO.BK | Exotic Food Public Company L | Consumer Defensive | micro | 273 | Strong Buy | D | A+ | A+ | A+ | B+ |
+| 7 | IRPC.BK | IRPC Public Company Limited | Energy | small | 1,224 | Strong Buy | A+ | B+ | C+ | B+ | B |
+| 8 | BBGI.BK | BBGI PCL | Basic Materials | micro | 222 | Strong Buy | A | A+ | B- | B+ | C+ |
+| 9 | TKN.BK | Taokaenoi Food & Marketing P | Consumer Defensive | micro | 219 | Buy | C | A | B+ | A+ | C+ |
+| 10 | MGC.BK | Millennium Grp Corp (Asia) | Consumer Cyclical | micro | 209 | Buy | A+ | A | B- | B- | C+ |
+| 11 | PTTGC.BK | PTT Global Chemical Public C | Basic Materials | mid | 5,025 | Buy | A- | B+ | C | B- | A- |
+| 12 | TCAP.BK | Thanachart Capital Public Co | Financial Services | mid | 2,418 | Buy | C+ | B- | B+ | B+ | B+ |
+| 13 | PTTEP.BK | PTT Exploration and Producti | Energy | large | 16,225 | Buy | B+ | B+ | A+ | C | B- |
+| 14 | TACC.BK | T.A.C. Consumer Public Compa | Consumer Defensive | micro | 105 | Buy | B- | A | A | B- | C+ |
+| 15 | SINGER.BK | Singer Thailand Public Compa | Financial Services | micro | 253 | Buy | B | A- | D+ | A+ | B+ |
+| 16 | BA.BK | Bangkok Airways Public Compa | Industrials | small | 1,144 | Buy | C | C+ | B+ | B+ | A+ |
+| 17 | OSP.BK | Osotspa Public Company Limit | Consumer Defensive | small | 1,833 | Buy | C- | B- | A+ | A | B |
+| 18 | NEO.BK | Neo Corporate  Pcl | Consumer Defensive | micro | 176 | Buy | A- | A- | C+ | C+ | B- |
+| 19 | PSL.BK | Precious Shipping Public Com | Industrials | small | 374 | Buy | B+ | A- | B | B | C |
+| 20 | GUNKUL.BK | Gunkul Engineering Public Co | Utilities | small | 1,160 | Buy | D | A | B | B+ | B+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | PTT.BK | PTT Public Company Limited | cyclical | 31,532 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 2 | PTTEP.BK | PTT Exploration and Producti | cyclical | 16,486 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 3 | PB.BK | President Bakery Public Comp | general | 603 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 4 | ALUCON.BK | Alucon Public Company Limite | cyclical | 331 | 9.00 | 1.00 | 10.00 |  |  |
+| 1 | PTT.BK | PTT Public Company Limited | cyclical | 31,314 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 2 | PTTEP.BK | PTT Exploration and Producti | cyclical | 16,225 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 3 | PB.BK | President Bakery Public Comp | general | 602 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 4 | ALUCON.BK | Alucon Public Company Limite | cyclical | 335 | 9.00 | 1.00 | 10.00 |  |  |
 | 5 | LANNA.BK | Lanna Resources Public Compa | cyclical | 228 | 9.00 | 1.00 | 10.00 |  |  |
-| 6 | SAT.BK | Somboon Advance Technology P | cyclical | 215 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 7 | UTP.BK | United Paper Public Company  | cyclical | 163 | 9.00 | 1.00 | 10.00 |  |  |
-| 8 | MEGA.BK | Mega Lifesciences Public Com | general | 917 | 8.97 | 1.00 | 9.97 | 是 | 是 |
-| 9 | MC.BK | MC Group Public Company Limi | general | 260 | 9.00 | 0.93 | 9.93 | 是 |  |
+| 6 | SAT.BK | Somboon Advance Technology P | cyclical | 218 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 7 | UTP.BK | United Paper Public Company  | cyclical | 161 | 9.00 | 1.00 | 10.00 |  |  |
+| 8 | MEGA.BK | Mega Lifesciences Public Com | general | 900 | 8.97 | 1.00 | 9.97 | 是 | 是 |
+| 9 | MC.BK | MC Group Public Company Limi | general | 257 | 9.00 | 0.94 | 9.94 | 是 |  |
 | 10 | SABINA.BK | Sabina Public Company Limite | general | 158 | 8.93 | 1.00 | 9.93 |  |  |
-| 11 | TASCO.BK | Tipco Asphalt Public Company | cyclical | 721 | 8.91 | 1.00 | 9.91 | 是 | 是 |
-| 12 | SAUCE.BK | Thaitheparos Public Company  | general | 435 | 8.86 | 0.99 | 9.85 |  |  |
-| 13 | MCS.BK | M.C.S. Steel Public Company  | cyclical | 111 | 8.93 | 0.90 | 9.83 |  |  |
-| 14 | TTW.BK | TTW Public Company Limited | general | 1,140 | 9.00 | 0.82 | 9.82 | 是 | 是 |
-| 15 | TOA.BK | TOA Paint (Thailand) Public  | general | 894 | 8.79 | 1.00 | 9.79 | 是 | 是 |
+| 11 | TASCO.BK | Tipco Asphalt Public Company | cyclical | 691 | 8.91 | 1.00 | 9.91 | 是 | 是 |
+| 12 | SAUCE.BK | Thaitheparos Public Company  | general | 434 | 8.86 | 0.99 | 9.85 |  |  |
+| 13 | MCS.BK | M.C.S. Steel Public Company  | cyclical | 112 | 8.93 | 0.90 | 9.83 |  |  |
+| 14 | TOA.BK | TOA Paint (Thailand) Public  | general | 866 | 8.79 | 1.00 | 9.79 | 是 | 是 |
+| 15 | TTW.BK | TTW Public Company Limited | general | 1,185 | 9.00 | 0.78 | 9.78 | 是 | 是 |
 | 16 | SPG.BK | Siam Pan Group PCL | general | 126 | 8.68 | 1.00 | 9.68 |  |  |
 | 17 | PTL.BK | Polyplex (Thailand) Public C | cyclical | 368 | 8.58 | 1.00 | 9.58 |  |  |
-| 18 | PM.BK | Premier Marketing Public Com | general | 170 | 8.83 | 0.75 | 9.58 |  |  |
-| 19 | BOL.BK | Business Online PCL | general | 121 | 8.55 | 1.00 | 9.55 |  |  |
-| 20 | BDMS.BK | Bangkok Dusit Medical Servic | general | 9,782 | 8.68 | 0.83 | 9.51 |  | 是 |
+| 18 | PM.BK | Premier Marketing Public Com | general | 171 | 8.83 | 0.75 | 9.58 |  |  |
+| 19 | BOL.BK | Business Online PCL | general | 122 | 8.55 | 1.00 | 9.55 |  |  |
+| 20 | BDMS.BK | Bangkok Dusit Medical Servic | general | 9,602 | 8.68 | 0.84 | 9.52 |  | 是 |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

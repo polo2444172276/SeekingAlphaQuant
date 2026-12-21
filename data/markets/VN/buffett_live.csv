@@ -1,6 +1,6 @@
 rating_date,symbol,name,isin,sector,industry,branch,status,market_cap,adv_usd,vol_1y,quality_score,value_score,total_score,quality_passed,expected_return,owner_yield,median_op_margin,median_rotic,ten_year_yield,stmt_currency,latest_fy,in_topn,S0_pass,large_q7_v05_pass
-2026-12-16,BCM.VN,Becamex Investment and Industrial Development Group JSC,VN000000BCM3,Real Estate,Real Estate - Diversified,general,insufficient_history,1.26462e+09,627306,0.393417,,,,,,,,,0.045011,VND,2025-12-31,True,False,False
-2026-12-16,VIX.VN,VIX Securities JSC,VN000000VIX5,Financial Services,Capital Markets,general,insufficient_history,1.16465e+09,1.52469e+07,0.440236,,,,,,,,,0.045011,VND,2025-12-31,True,False,False
-2026-12-16,VOS.VN,Vietnam Ocean Shipping JSC,VN000000VOS3,Industrials,Marine Shipping,general,insufficient_history,5.37078e+07,341790,0.415161,,,,,,,,,0.045011,VND,2025-12-31,False,False,False
-2026-12-16,TDC.VN,Binh Duong Trade and Development JSC,VN000000TDC4,Basic Materials,Building Materials,general,insufficient_history,2.77718e+07,8066.44,0.247043,,,,,,,,,0.045011,VND,2025-12-31,False,False,False
-2026-12-16,VIP.VN,Vietnam Petroleum Transport JSC,VN000000VIP1,Industrials,Marine Shipping,general,insufficient_history,2.49539e+07,11835.8,0.221336,,,,,,,,,0.045011,VND,2025-12-31,False,False,False
+2026-12-18,BCM.VN,Becamex Investment and Industrial Development Group JSC,VN000000BCM3,Real Estate,Real Estate - Diversified,general,insufficient_history,1.25072e+09,578958,0.393361,,,,,,,,,0.045065,VND,2025-12-31,True,False,False
+2026-12-18,VIX.VN,VIX Securities JSC,VN000000VIX5,Financial Services,Capital Markets,general,insufficient_history,1.15971e+09,1.47956e+07,0.433439,,,,,,,,,0.045065,VND,2025-12-31,True,False,False
+2026-12-18,VOS.VN,Vietnam Ocean Shipping JSC,VN000000VOS3,Industrials,Marine Shipping,general,insufficient_history,5.5319e+07,221030,0.408416,,,,,,,,,0.045065,VND,2025-12-31,False,False,False
+2026-12-18,TDC.VN,Binh Duong Trade and Development JSC,VN000000TDC4,Basic Materials,Building Materials,general,insufficient_history,2.83575e+07,7995.45,0.248167,,,,,,,,,0.045065,VND,2025-12-31,False,False,False
+2026-12-18,VIP.VN,Vietnam Petroleum Transport JSC,VN000000VIP1,Industrials,Marine Shipping,general,insufficient_history,2.56369e+07,11704.2,0.224158,,,,,,,,,0.045065,VND,2025-12-31,False,False,False

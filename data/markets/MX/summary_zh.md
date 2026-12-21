@@ -1,14 +1,14 @@
 # Mexico (BMV)(MX):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange MX`,运行日期 2026-12-15,代码版本 `388131c`。价格 1993-04-06 至 2026-12-11;实时评级日 2026-12-11。基准 iShares NAFTRAC (S&P/BMV IPC, NAFTRACISHRS.MX)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange MX`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1996-01-02 至 2026-12-18;实时评级日 2026-12-18。基准 iShares NAFTRAC (S&P/BMV IPC, NAFTRACISHRS.MX)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
 - 微盘 $50m-$300m:Strong Buy -0.9%、前 20 名 -0.9%、AP 仿制 4.9%、Strong Sell 0.7%;同组等权 -0.9%,基准 4.9%。Strong Buy 相对同组 +0.0%/年,Strong Sell 相对同组 +1.6%/年。
 - 小盘 $300m-$2bn:Strong Buy 14.1%、前 20 名 15.3%、AP 仿制 3.3%、Strong Sell 3.3%;同组等权 15.3%,基准 4.9%。Strong Buy 相对同组 -1.2%/年,Strong Sell 相对同组 -12.0%/年。
 - 中盘 $2bn-$10bn:Strong Buy 13.8%、前 20 名 16.6%、AP 仿制 10.1%、Strong Sell 12.1%;同组等权 16.6%,基准 4.9%。Strong Buy 相对同组 -2.8%/年,Strong Sell 相对同组 -4.5%/年。
-- 大盘 >$10bn:Strong Buy 9.0%、前 20 名 8.9%、AP 仿制 4.6%、Strong Sell 7.1%;同组等权 8.9%,基准 4.9%。Strong Buy 相对同组 +0.0%/年,Strong Sell 相对同组 -1.9%/年。
-- 全部 (>= $50m):Strong Buy 10.6%、前 20 名 12.7%、AP 仿制 11.1%、Strong Sell 5.5%;同组等权 13.5%,基准 4.9%。Strong Buy 相对同组 -2.9%/年,Strong Sell 相对同组 -8.0%/年。
+- 大盘 >$10bn:Strong Buy 9.0%、前 20 名 8.9%、AP 仿制 4.6%、Strong Sell 7.0%;同组等权 8.9%,基准 4.9%。Strong Buy 相对同组 +0.0%/年,Strong Sell 相对同组 -1.9%/年。
+- 全部 (>= $50m):Strong Buy 10.6%、前 20 名 12.6%、AP 仿制 11.1%、Strong Sell 5.4%;同组等权 13.5%,基准 4.9%。Strong Buy 相对同组 -2.9%/年,Strong Sell 相对同组 -8.1%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 4.1%,相对基准 -0.8%,平均 2 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 8.7%,相对基准 +3.8%,平均 2 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 10.5%,相对基准 +5.6%,平均 2 只。
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 个,其中有价格 189 个;价格序列在最新日前结束(退市/停牌)的 66 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 61.0 只,最新一期 74 只。
+Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 个,其中有价格 189 个;价格序列在最新日前结束(退市/停牌)的 66 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 61.0 只,最新一期 75 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -26,12 +26,12 @@ Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 �
 | universe | kept | 189 |  |
 | universe | no yearly income statement | 129 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 1 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 181 | 26498 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 181 | 26499 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 17 | 948 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 2 | 405 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 1 | 26 |
 | panel | market cap > $1.5tn (no listing here is that large) | 0 | 0 |
-| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 52 | 2405 |
+| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 52 | 2404 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 159 | 14012 |
@@ -76,26 +76,26 @@ Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 �
 | 中盘 $2bn-$10bn | AP 仿制 (不限期) | 3 | 9.7% | 9.4% | +4.5% | -7.2% | +3.6% | 0.50 | 1.15 | -47% | 0.5 |
 | 中盘 $2bn-$10bn | Strong Sell | 0 | 12.7% | 12.1% | +7.2% | -4.5% | +8.6% | 1.10 | 0.96 | -32% | 1.2 |
 | 中盘 $2bn-$10bn | 同组等权 | 13 | 17.1% | 16.6% | +11.7% | +0.0% | +9.3% | 1.34 | 0.79 | -41% | 0.8 |
-| 中盘 $2bn-$10bn | 同组市值加权 | 13 | 16.3% | 15.8% | +10.9% | -0.7% | +8.4% | 1.24 | 0.76 | -40% | 0.8 |
-| 大盘 >$10bn | Strong Buy 等权 | 4 | 10.0% | 9.0% | +4.1% | +0.0% | +1.6% | 0.30 | 0.87 | -27% | 3.1 |
-| 大盘 >$10bn | 前 20 名 | 7 | 9.2% | 8.9% | +4.1% | +0.0% | +0.1% | 0.02 | 0.91 | -22% | 0.9 |
+| 中盘 $2bn-$10bn | 同组市值加权 | 13 | 16.3% | 15.8% | +10.9% | -0.7% | +8.5% | 1.24 | 0.76 | -40% | 0.8 |
+| 大盘 >$10bn | Strong Buy 等权 | 4 | 10.0% | 9.0% | +4.1% | +0.0% | +1.5% | 0.30 | 0.87 | -27% | 3.1 |
+| 大盘 >$10bn | 前 20 名 | 7 | 9.2% | 8.9% | +4.1% | +0.0% | +0.1% | 0.03 | 0.91 | -22% | 0.9 |
 | 大盘 >$10bn | AP 仿制 (12 个月) | 1 | 4.8% | 4.6% | -0.3% | -4.4% | -5.8% | -1.08 | 1.02 | -47% | 0.6 |
 | 大盘 >$10bn | AP 仿制 (不限期) | 1 | 4.4% | 4.2% | -0.7% | -4.7% | -7.1% | -1.36 | 0.97 | -51% | 0.5 |
-| 大盘 >$10bn | Strong Sell | 0 | 7.3% | 7.1% | +2.2% | -1.9% | -2.7% | -0.52 | 0.96 | -39% | 0.7 |
-| 大盘 >$10bn | 同组等权 | 7 | 9.2% | 8.9% | +4.1% | +0.0% | +0.1% | 0.02 | 0.91 | -22% | 0.9 |
-| 大盘 >$10bn | 同组市值加权 | 7 | 8.6% | 8.5% | +3.6% | -0.4% | -0.8% | -0.19 | 0.88 | -23% | 0.4 |
+| 大盘 >$10bn | Strong Sell | 0 | 7.2% | 7.0% | +2.1% | -1.9% | -2.8% | -0.54 | 0.96 | -39% | 0.7 |
+| 大盘 >$10bn | 同组等权 | 7 | 9.2% | 8.9% | +4.1% | +0.0% | +0.1% | 0.03 | 0.91 | -22% | 0.9 |
+| 大盘 >$10bn | 同组市值加权 | 7 | 8.6% | 8.5% | +3.6% | -0.5% | -0.8% | -0.19 | 0.88 | -23% | 0.4 |
 | AP 池 (>= $500m) | Strong Buy 等权 | 3 | 15.4% | 12.3% | +7.4% | -0.4% | +2.6% | 0.36 | 0.77 | -39% | 4.8 |
-| AP 池 (>= $500m) | 前 20 名 | 14 | 12.7% | 11.8% | +7.0% | -0.9% | +2.7% | 0.53 | 0.90 | -34% | 1.3 |
+| AP 池 (>= $500m) | 前 20 名 | 14 | 12.7% | 11.8% | +6.9% | -0.9% | +2.7% | 0.53 | 0.90 | -34% | 1.3 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 3 | 11.6% | 10.6% | +5.7% | -2.1% | +2.4% | 0.39 | 1.13 | -49% | 1.4 |
-| AP 池 (>= $500m) | AP 仿制 (不限期) | 6 | 10.5% | 9.9% | +5.1% | -2.8% | +2.4% | 0.46 | 1.01 | -39% | 0.7 |
-| AP 池 (>= $500m) | Strong Sell | 0 | 12.1% | 10.9% | +6.0% | -1.8% | +6.3% | 0.71 | 1.19 | -56% | 1.9 |
+| AP 池 (>= $500m) | AP 仿制 (不限期) | 6 | 10.5% | 9.9% | +5.1% | -2.7% | +2.4% | 0.46 | 1.01 | -39% | 0.7 |
+| AP 池 (>= $500m) | Strong Sell | 0 | 12.0% | 10.8% | +5.9% | -1.9% | +6.2% | 0.70 | 1.19 | -56% | 2.0 |
 | AP 池 (>= $500m) | 同组等权 | 23 | 13.1% | 12.7% | +7.8% | +0.0% | +4.3% | 0.82 | 0.92 | -33% | 0.6 |
 | AP 池 (>= $500m) | 同组市值加权 | 23 | 8.6% | 8.4% | +3.6% | -4.2% | -0.6% | -0.14 | 0.89 | -22% | 0.3 |
 | 全部 (>= $50m) | Strong Buy 等权 | 3 | 13.7% | 10.6% | +5.7% | -2.9% | +0.2% | 0.03 | 0.82 | -41% | 4.8 |
-| 全部 (>= $50m) | 前 20 名 | 15 | 13.7% | 12.7% | +7.9% | -0.7% | +3.7% | 0.72 | 0.90 | -33% | 1.4 |
+| 全部 (>= $50m) | 前 20 名 | 15 | 13.6% | 12.6% | +7.8% | -0.8% | +3.7% | 0.71 | 0.90 | -33% | 1.4 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 3 | 12.1% | 11.1% | +6.3% | -2.3% | +3.0% | 0.47 | 1.10 | -47% | 1.4 |
 | 全部 (>= $50m) | AP 仿制 (不限期) | 6 | 10.9% | 10.4% | +5.5% | -3.1% | +2.9% | 0.54 | 0.99 | -39% | 0.7 |
-| 全部 (>= $50m) | Strong Sell | 1 | 7.3% | 5.5% | +0.6% | -8.0% | +5.1% | 0.54 | 1.21 | -63% | 2.3 |
+| 全部 (>= $50m) | Strong Sell | 1 | 7.3% | 5.4% | +0.5% | -8.1% | +5.0% | 0.53 | 1.21 | -63% | 2.3 |
 | 全部 (>= $50m) | 同组等权 | 26 | 14.0% | 13.5% | +8.6% | +0.0% | +4.9% | 0.92 | 0.92 | -33% | 0.7 |
 | 全部 (>= $50m) | 同组市值加权 | 26 | 8.7% | 8.6% | +3.7% | -4.9% | -0.5% | -0.10 | 0.89 | -22% | 0.3 |
 
@@ -109,7 +109,7 @@ Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 �
 | 微盘 $50m-$300m | Strong Sell | 0 | -2.9% | -4.0% | -8.2% | +3.1% | -2.3% | -0.25 | 1.04 | -60% | 0.6 |
 | 微盘 $50m-$300m | 同组等权 | 0 | -5.0% | -7.1% | -11.4% | +0.0% | -6.5% | -0.53 | 1.04 | -83% | 1.2 |
 | 小盘 $300m-$2bn | Strong Buy 等权 | 4 | 17.1% | 12.8% | +8.6% | +0.9% | +6.4% | 0.57 | 0.83 | -45% | 3.8 |
-| 小盘 $300m-$2bn | 前 20 名 | 7 | 14.2% | 12.0% | +7.7% | +0.0% | +12.2% | 1.35 | 1.22 | -39% | 2.1 |
+| 小盘 $300m-$2bn | 前 20 名 | 7 | 14.2% | 12.0% | +7.7% | -0.0% | +12.2% | 1.35 | 1.22 | -39% | 2.1 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 1 | -0.9% | -2.0% | -6.3% | -14.0% | -0.8% | -0.08 | 1.13 | -54% | 1.2 |
 | 小盘 $300m-$2bn | Strong Sell | 0 | 6.4% | 5.5% | +1.2% | -6.5% | +3.5% | 0.30 | 1.42 | -48% | 0.9 |
 | 小盘 $300m-$2bn | 同组等权 | 7 | 14.2% | 12.0% | +7.7% | +0.0% | +12.2% | 1.35 | 1.22 | -39% | 2.1 |
@@ -118,20 +118,20 @@ Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 �
 | 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 2 | 10.7% | 9.9% | +5.7% | +3.3% | +6.9% | 0.75 | 1.13 | -47% | 1.4 |
 | 中盘 $2bn-$10bn | Strong Sell | 0 | 17.0% | 16.0% | +11.7% | +9.3% | +18.4% | 1.59 | 0.96 | -32% | 1.7 |
 | 中盘 $2bn-$10bn | 同组等权 | 20 | 7.2% | 6.6% | +2.4% | +0.0% | +2.4% | 0.35 | 0.96 | -39% | 1.0 |
-| 大盘 >$10bn | Strong Buy 等权 | 6 | 11.5% | 10.2% | +5.9% | -0.5% | +7.3% | 0.97 | 0.88 | -27% | 3.9 |
-| 大盘 >$10bn | 前 20 名 | 10 | 11.1% | 10.7% | +6.4% | -0.0% | +4.2% | 0.70 | 0.93 | -22% | 1.0 |
+| 大盘 >$10bn | Strong Buy 等权 | 6 | 11.5% | 10.2% | +5.9% | -0.5% | +7.3% | 0.96 | 0.88 | -27% | 3.9 |
+| 大盘 >$10bn | 前 20 名 | 10 | 11.1% | 10.7% | +6.4% | +0.0% | +4.2% | 0.70 | 0.93 | -22% | 1.0 |
 | 大盘 >$10bn | AP 仿制 (12 个月) | 1 | 2.3% | 2.0% | -2.3% | -8.7% | -4.2% | -0.52 | 1.05 | -47% | 0.8 |
-| 大盘 >$10bn | Strong Sell | 0 | 6.6% | 6.3% | +2.0% | -4.4% | -1.4% | -0.21 | 0.94 | -39% | 1.0 |
+| 大盘 >$10bn | Strong Sell | 0 | 6.5% | 6.2% | +1.9% | -4.5% | -1.5% | -0.22 | 0.94 | -39% | 1.1 |
 | 大盘 >$10bn | 同组等权 | 10 | 11.1% | 10.7% | +6.4% | +0.0% | +4.2% | 0.70 | 0.93 | -22% | 1.0 |
 | AP 池 (>= $500m) | Strong Buy 等权 | 4 | 15.1% | 11.8% | +7.5% | +2.7% | +6.8% | 0.65 | 0.88 | -39% | 5.3 |
-| AP 池 (>= $500m) | 前 20 名 | 20 | 8.3% | 7.2% | +3.0% | -1.9% | +2.1% | 0.32 | 1.01 | -34% | 1.7 |
+| AP 池 (>= $500m) | 前 20 名 | 20 | 8.2% | 7.2% | +2.9% | -1.9% | +2.1% | 0.32 | 1.01 | -34% | 1.7 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 4 | 6.8% | 5.7% | +1.5% | -3.4% | +3.1% | 0.38 | 1.27 | -49% | 1.7 |
-| AP 池 (>= $500m) | Strong Sell | 1 | 16.9% | 15.1% | +10.8% | +6.0% | +16.3% | 1.20 | 1.25 | -53% | 2.8 |
+| AP 池 (>= $500m) | Strong Sell | 1 | 16.8% | 14.9% | +10.7% | +5.8% | +16.1% | 1.19 | 1.25 | -53% | 3.0 |
 | AP 池 (>= $500m) | 同组等权 | 34 | 9.5% | 9.1% | +4.8% | +0.0% | +4.9% | 0.72 | 1.03 | -32% | 0.6 |
 | 全部 (>= $50m) | Strong Buy 等权 | 4 | 12.8% | 9.5% | +5.2% | -0.0% | +3.7% | 0.37 | 0.96 | -41% | 5.4 |
-| 全部 (>= $50m) | 前 20 名 | 20 | 9.0% | 7.8% | +3.5% | -1.7% | +3.0% | 0.45 | 1.00 | -33% | 1.8 |
+| 全部 (>= $50m) | 前 20 名 | 20 | 8.8% | 7.6% | +3.4% | -1.9% | +2.9% | 0.43 | 1.00 | -33% | 1.8 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 4 | 7.7% | 6.6% | +2.3% | -2.9% | +3.8% | 0.48 | 1.24 | -47% | 1.7 |
-| 全部 (>= $50m) | Strong Sell | 1 | 7.4% | 4.6% | +0.3% | -4.9% | +11.9% | 0.84 | 1.28 | -63% | 3.4 |
+| 全部 (>= $50m) | Strong Sell | 1 | 7.3% | 4.5% | +0.2% | -5.0% | +11.8% | 0.82 | 1.28 | -63% | 3.5 |
 | 全部 (>= $50m) | 同组等权 | 37 | 10.0% | 9.5% | +5.2% | +0.0% | +5.3% | 0.79 | 1.03 | -32% | 0.7 |
 
 ## 3. 巴菲特模型
@@ -143,7 +143,7 @@ Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 �
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 2 | 4.1% | 4.9% | -0.8% | -8.7% | -2.5% | -0.48 | 0.89 | -41% | 0.27 |
-| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 2 | 8.7% | 4.9% | +3.8% | -4.5% | +2.7% | 0.35 | 1.17 | -46% | 0.34 |
+| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 2 | 8.7% | 4.9% | +3.8% | -4.5% | +2.7% | 0.36 | 1.17 | -46% | 0.34 |
 | 放宽大盘版,单只上限 5% | 2 | 10.5% | 4.9% | +5.6% | -2.8% | +4.3% | 0.59 | 1.15 | -46% | 0.37 |
 | 放宽大盘版,等权 | 2 | 10.5% | 4.9% | +5.6% | -2.8% | +4.3% | 0.59 | 1.15 | -46% | 0.37 |
 | 最大 N 家中质量≥7,市值加权 | 6 | 8.9% | 4.9% | +4.0% | -4.3% | -0.5% | -0.10 | 0.89 | -33% | 0.13 |
@@ -156,65 +156,65 @@ Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 �
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 3 | 2.5% | 4.3% | -1.8% | -4.9% | -1.2% | -0.16 | 0.85 | -41% | 0.39 |
-| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 3 | 16.3% | 4.3% | +12.1% | +8.0% | +14.0% | 1.30 | 1.22 | -38% | 0.46 |
-| 放宽大盘版,单只上限 5% | 3 | 19.5% | 4.3% | +15.2% | +11.2% | +17.6% | 1.72 | 1.20 | -37% | 0.52 |
-| 放宽大盘版,等权 | 3 | 19.5% | 4.3% | +15.2% | +11.2% | +17.6% | 1.72 | 1.20 | -37% | 0.52 |
-| 最大 N 家中质量≥7,市值加权 | 8 | 8.2% | 4.3% | +4.0% | -0.1% | +1.1% | 0.17 | 0.91 | -32% | 0.22 |
-| 基准:最大 N 家市值加权 | 50 | 7.8% | 4.3% | +3.5% | -0.5% | +1.2% | 0.20 | 0.91 | -23% | 0.13 |
+| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 3 | 16.3% | 4.3% | +12.1% | +8.0% | +14.1% | 1.31 | 1.22 | -38% | 0.46 |
+| 放宽大盘版,单只上限 5% | 3 | 19.5% | 4.3% | +15.2% | +11.2% | +17.6% | 1.73 | 1.20 | -37% | 0.52 |
+| 放宽大盘版,等权 | 3 | 19.5% | 4.3% | +15.2% | +11.2% | +17.6% | 1.73 | 1.20 | -37% | 0.52 |
+| 最大 N 家中质量≥7,市值加权 | 8 | 8.2% | 4.3% | +3.9% | -0.1% | +1.1% | 0.17 | 0.91 | -32% | 0.22 |
+| 基准:最大 N 家市值加权 | 50 | 7.8% | 4.3% | +3.5% | -0.5% | +1.2% | 0.21 | 0.90 | -23% | 0.13 |
 | 基准:最大 N 家等权 | 50 | 8.3% | 4.3% | +4.0% | +0.0% | +3.9% | 0.61 | 0.94 | -31% | 0.23 |
 | 基准:全部(≥$1 亿)等权 | 86 | 7.4% | 4.3% | +3.1% | +0.0% | +2.3% | 0.42 | 0.68 | -29% | 0.21 |
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | FUNO11.MX | Fibra UNO | Real Estate | mid | 6,853 | Strong Buy | C | B | A | A+ | A+ |
-| 2 | VESTA.MX | Corporación Inmobiliaria Ves | Real Estate | mid | 3,212 | Strong Buy | D+ | A- | A- | A- | B+ |
-| 3 | FMTY14.MX | Fibra Mty S.A.P.I. de C.V. | Real Estate | mid | 4,027 | Strong Buy | F | A+ | B | B+ | A+ |
-| 4 | GAPB.MX | Grupo Aeroportuario del Pací | Industrials | large | 13,148 | Strong Buy | F | B+ | A | B | A |
-| 5 | AMXB.MX | AMERICA MOVIL SAB DE CV | Communication Services | large | 73,154 | Buy | C+ | C+ | A- | B+ | B- |
-| 6 | MEGACPO.MX | Megacable Holdings S. A. B.  | Consumer Cyclical | mid | 2,487 | Buy | B- | B | B- | C+ | B |
-| 7 | PINFRA.MX | Promotora y Operadora de Inf | Industrials | mid | 5,835 | Buy | C | C+ | B+ | B+ | B |
-| 8 | ALPEKA.MX | ALPEK S.A.B. de C.V | Basic Materials | small | 1,387 | Buy | A+ | C+ | C | B- | B+ |
-| 9 | PE&OLES.MX | Industrias Peñoles S.A.B. de | Basic Materials | large | 13,691 | Buy | A- | A+ | A+ | F | C- |
-| 10 | GENTERA.MX | Gentera S.A.B. de C.V | Financial Services | mid | 2,863 | Hold | B+ | C+ | A | D | B |
-| 11 | GRUMAB.MX | Gruma S.A.B. de C.V. | Consumer Defensive | mid | 5,053 | Hold | B | C+ | B | C+ | B- |
-| 12 | BIMBOA.MX | Grupo Bimbo S.A.B. de C.V | Consumer Defensive | large | 15,830 | Hold | C | C- | C+ | A | A- |
-| 13 | GMEXICOB.MX | Grupo México S.A.B. de C.V | Basic Materials | large | 78,172 | Hold | C | C+ | A+ | C | B |
-| 14 | Q.MX | Quálitas Controladora S.A.B. | Financial Services | mid | 3,730 | Hold | C- | C+ | C+ | B+ | A- |
-| 15 | KOFUBL.MX | Coca-Cola FEMSA S.A.B. de C. | Consumer Defensive | large | 23,560 | Hold | D+ | B | B | A | C |
-| 16 | RA.MX | Regional S.A.B. de C.V | Financial Services | small | 1,998 | Hold | B+ | C+ | C | B | C |
-| 17 | CHDRAUIB.MX | Grupo Comercial Chedraui S.A | Consumer Defensive | mid | 5,593 | Hold | B | C+ | C | B | C+ |
-| 18 | ALSEA.MX | Alsea S.A.B. de C.V | Consumer Cyclical | mid | 2,282 | Hold | B- | B- | B+ | B+ | F |
-| 19 | OMAB.MX | Grupo Aeroportuario del Cent | Industrials | mid | 4,847 | Hold | D | B- | A+ | B | C- |
-| 20 | VOLARA.MX | Controladora Vuela Compañía  | Industrials | small | 983 | Hold | D+ | C | F | A+ | A+ |
+| 1 | FUNO11.MX | Fibra UNO | Real Estate | mid | 6,762 | Strong Buy | C | B | A | A | A+ |
+| 2 | VESTA.MX | Corporación Inmobiliaria Ves | Real Estate | mid | 3,253 | Strong Buy | D+ | A- | A- | A- | B+ |
+| 3 | FMTY14.MX | Fibra Mty S.A.P.I. de C.V. | Real Estate | mid | 4,014 | Strong Buy | F | A+ | B | B+ | A+ |
+| 4 | MEGACPO.MX | Megacable Holdings S. A. B.  | Consumer Cyclical | mid | 2,668 | Strong Buy | B- | B | B- | B | B+ |
+| 5 | GAPB.MX | Grupo Aeroportuario del Pací | Industrials | large | 13,563 | Buy | F | B+ | A | B | A |
+| 6 | AMXB.MX | AMERICA MOVIL SAB DE CV | Communication Services | large | 74,488 | Buy | C+ | C+ | B+ | A- | B- |
+| 7 | ALPEKA.MX | ALPEK S.A.B. de C.V | Basic Materials | small | 1,436 | Buy | A+ | C+ | C- | B- | B+ |
+| 8 | PINFRA.MX | Promotora y Operadora de Inf | Industrials | mid | 5,834 | Buy | C | C+ | B+ | B | B |
+| 9 | GENTERA.MX | Gentera S.A.B. de C.V | Financial Services | mid | 2,973 | Buy | B+ | C+ | A- | C- | B |
+| 10 | VISTAA.MX | Vista Oil & Gas S.A.B. de C. | Energy | mid | 5,656 | Buy | A- | A+ | A+ | D+ | D |
+| 11 | PE&OLES.MX | Industrias Peñoles S.A.B. de | Basic Materials | large | 13,333 | Buy | A- | A | A+ | F | C- |
+| 12 | GMEXICOB.MX | Grupo México S.A.B. de C.V | Basic Materials | large | 80,472 | Buy | C | C+ | A+ | C+ | B |
+| 13 | GRUMAB.MX | Gruma S.A.B. de C.V. | Consumer Defensive | mid | 5,100 | Buy | B- | C+ | B | B- | B- |
+| 14 | BIMBOA.MX | Grupo Bimbo S.A.B. de C.V | Consumer Defensive | large | 16,386 | Hold | C | C- | C+ | A+ | A- |
+| 15 | Q.MX | Quálitas Controladora S.A.B. | Financial Services | mid | 3,805 | Hold | C- | C+ | C+ | B+ | A- |
+| 16 | KOFUBL.MX | Coca-Cola FEMSA S.A.B. de C. | Consumer Defensive | large | 23,923 | Hold | D+ | B- | B | A+ | C |
+| 17 | RA.MX | Regional S.A.B. de C.V | Financial Services | mid | 2,013 | Hold | B+ | C+ | C+ | B | C+ |
+| 18 | CHDRAUIB.MX | Grupo Comercial Chedraui S.A | Consumer Defensive | mid | 5,666 | Hold | B | C+ | C | B | C+ |
+| 19 | BBAJIOO.MX | Banco del Bajío S.A. Institu | Financial Services | mid | 3,214 | Hold | B+ | C+ | B | C | C- |
+| 20 | OMAB.MX | Grupo Aeroportuario del Cent | Industrials | mid | 4,768 | Hold | D | B- | A+ | B- | C |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | PINFRA.MX | Promotora y Operadora de Inf | general | 5,835 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 2 | BOLSAA.MX | Bolsa Mexicana de Valores S. | general | 1,051 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 3 | HERDEZ.MX | Grupo Herdez S.A.B. de C.V | general | 818 | 8.98 | 1.00 | 9.98 |  | 是 |
-| 4 | KIMBERA.MX | Kimberly-Clark de México S.  | general | 5,636 | 8.93 | 1.00 | 9.93 | 是 | 是 |
-| 5 | AC.MX | Arca Continental S.A.B. de C | general | 21,071 | 9.00 | 0.62 | 9.62 |  | 是 |
-| 6 | GRUMAB.MX | Gruma S.A.B. de C.V. | general | 5,053 | 8.60 | 1.00 | 9.60 | 是 | 是 |
+| 1 | PINFRA.MX | Promotora y Operadora de Inf | general | 5,834 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 2 | BOLSAA.MX | Bolsa Mexicana de Valores S. | general | 1,057 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 3 | HERDEZ.MX | Grupo Herdez S.A.B. de C.V | general | 844 | 8.98 | 1.00 | 9.98 |  | 是 |
+| 4 | KIMBERA.MX | Kimberly-Clark de México S.  | general | 5,505 | 8.93 | 1.00 | 9.93 | 是 | 是 |
+| 5 | AC.MX | Arca Continental S.A.B. de C | general | 20,944 | 9.00 | 0.64 | 9.64 |  | 是 |
+| 6 | GRUMAB.MX | Gruma S.A.B. de C.V. | general | 5,100 | 8.60 | 1.00 | 9.60 | 是 | 是 |
 | 7 | MEDICAB.MX | Médica Sur S.A.B. de C.V | general | 230 | 8.51 | 1.00 | 9.51 |  |  |
-| 8 | OMAB.MX | Grupo Aeroportuario del Cent | general | 4,847 | 8.53 | 0.38 | 8.91 |  |  |
-| 9 | LABB.MX | Genomma Lab Internacional S. | general | 648 | 7.89 | 1.00 | 8.89 | 是 | 是 |
-| 10 | PE&OLES.MX | Industrias Peñoles S.A.B. de | cyclical | 13,691 | 8.10 | 0.70 | 8.80 |  | 是 |
-| 11 | CHDRAUIB.MX | Grupo Comercial Chedraui S.A | general | 5,593 | 7.79 | 1.00 | 8.79 | 是 | 是 |
-| 12 | AMXB.MX | AMERICA MOVIL SAB DE CV | general | 73,154 | 8.71 | 0.00 | 8.71 |  |  |
-| 13 | KOFUBL.MX | Coca-Cola FEMSA S.A.B. de C. | general | 23,560 | 8.66 | 0.00 | 8.66 |  |  |
-| 14 | WALMEX.MX | Wal-Mart de México S.A.B. de | general | 43,800 | 8.39 | 0.00 | 8.39 |  |  |
-| 15 | GMEXICOB.MX | Grupo México S.A.B. de C.V | cyclical | 78,172 | 8.10 | 0.27 | 8.37 |  |  |
-| 16 | DANHOS13.MX | Fibra Danhos | general | 2,348 | 7.26 | 1.00 | 8.26 | 是 | 是 |
-| 17 | CEMEXCPO.MX | CEMEX S.A.B. de C.V. | cyclical | 41,038 | 7.23 | 0.93 | 8.16 |  | 是 |
-| 18 | CUERVO.MX | Becle S.A.B. de C.V | general | 2,349 | 8.00 | 0.00 | 8.00 | 是 |  |
-| 19 | GAPB.MX | Grupo Aeroportuario del Pací | general | 13,148 | 7.99 | 0.00 | 7.99 |  |  |
-| 20 | ASURB.MX | Grupo Aeroportuario del Sure | general | 8,294 | 7.84 | 0.00 | 7.84 |  |  |
+| 8 | OMAB.MX | Grupo Aeroportuario del Cent | general | 4,768 | 8.53 | 0.46 | 8.99 |  |  |
+| 9 | LABB.MX | Genomma Lab Internacional S. | general | 662 | 7.89 | 1.00 | 8.89 | 是 | 是 |
+| 10 | PE&OLES.MX | Industrias Peñoles S.A.B. de | cyclical | 13,333 | 8.10 | 0.70 | 8.80 |  | 是 |
+| 11 | CHDRAUIB.MX | Grupo Comercial Chedraui S.A | general | 5,666 | 7.79 | 1.00 | 8.79 | 是 | 是 |
+| 12 | AMXB.MX | AMERICA MOVIL SAB DE CV | general | 74,488 | 8.71 | 0.00 | 8.71 |  |  |
+| 13 | KOFUBL.MX | Coca-Cola FEMSA S.A.B. de C. | general | 23,923 | 8.66 | 0.00 | 8.66 |  |  |
+| 14 | WALMEX.MX | Wal-Mart de México S.A.B. de | general | 42,643 | 8.39 | 0.00 | 8.39 |  |  |
+| 15 | GMEXICOB.MX | Grupo México S.A.B. de C.V | cyclical | 80,472 | 8.10 | 0.26 | 8.36 |  |  |
+| 16 | DANHOS13.MX | Fibra Danhos | general | 2,327 | 7.26 | 1.00 | 8.26 | 是 | 是 |
+| 17 | CEMEXCPO.MX | CEMEX S.A.B. de C.V. | cyclical | 39,345 | 7.23 | 0.97 | 8.20 |  | 是 |
+| 18 | CUERVO.MX | Becle S.A.B. de C.V | general | 2,313 | 8.00 | 0.00 | 8.00 | 是 |  |
+| 19 | GAPB.MX | Grupo Aeroportuario del Pací | general | 13,563 | 7.99 | 0.00 | 7.99 |  |  |
+| 20 | ASURB.MX | Grupo Aeroportuario del Sure | general | 8,191 | 7.84 | 0.00 | 7.84 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
@@ -233,10 +233,10 @@ Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 �
 | 景气度 大盘 >$10bn 前 20 名 | FEMSAUBD.MX GMEXICOB.MX GFNORTEO.MX KOFUBL.MX AC.MX | 96% | +4.1% | -0.5% | +0.0% | -4.6% |
 | 景气度 大盘 >$10bn AP 仿制 (12 个月) | GMEXICOB.MX AMXL.MX FEMSAUBD.MX PE&OLES.MX AMXB.MX | 430% | -0.3% | -1.8% | -4.4% | -5.9% |
 | 景气度 AP 池 (>= $500m) Strong Buy 等权 | RA.MX GRUMAB.MX GENTERA.MX OMAB.MX CHDRAUIB.MX | 74% | +7.4% | +3.7% | -0.4% | -4.1% |
-| 景气度 AP 池 (>= $500m) 前 20 名 | GRUMAB.MX RA.MX FEMSAUBD.MX OMAB.MX GMEXICOB.MX | 89% | +7.0% | -0.2% | -0.9% | -8.0% |
+| 景气度 AP 池 (>= $500m) 前 20 名 | GRUMAB.MX RA.MX FEMSAUBD.MX OMAB.MX GMEXICOB.MX | 90% | +6.9% | -0.3% | -0.9% | -8.1% |
 | 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | RA.MX GRUMAB.MX Q.MX OMAB.MX CHDRAUIB.MX | 107% | +5.7% | -7.3% | -2.1% | -15.1% |
 | 景气度 全部 (>= $50m) Strong Buy 等权 | RA.MX GRUMAB.MX OMAB.MX GENTERA.MX PE&OLES.MX | 79% | +5.7% | +1.0% | -2.9% | -7.5% |
-| 景气度 全部 (>= $50m) 前 20 名 | GRUMAB.MX RA.MX FEMSAUBD.MX OMAB.MX ELEKTRA.MX | 80% | +7.9% | -0.1% | -0.7% | -8.7% |
+| 景气度 全部 (>= $50m) 前 20 名 | GRUMAB.MX RA.MX FEMSAUBD.MX OMAB.MX ELEKTRA.MX | 81% | +7.8% | -0.1% | -0.8% | -8.7% |
 | 景气度 全部 (>= $50m) AP 仿制 (12 个月) | RA.MX GRUMAB.MX OMAB.MX CHDRAUIB.MX Q.MX | 102% | +6.3% | -4.6% | -2.3% | -13.2% |
 | 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | PINFRA.MX GCARSOA1.MX GCC.MX BOLSAA.MX KOFUBL.MX |  | -0.8% | -2.3% | -8.7% | -10.2% |
 | 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | GMEXICOB.MX GCC.MX PE&OLES.MX CEMEXCPO.MX AC.MX | 142% | +3.8% | +0.2% | -4.5% | -8.1% |

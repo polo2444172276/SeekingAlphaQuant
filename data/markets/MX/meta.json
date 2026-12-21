@@ -1,32 +1,32 @@
 {
  "exchange": "MX",
  "market": "Mexico (BMV)",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "d5b5798c45ad7abd",
+ "data_fingerprint": "5c038ba3fc0822bd",
  "storage_parts": {
-  "eod": 3,
-  "fund": 5
+  "eod": 5,
+  "fund": 9
  },
  "symbols_in_storage": 628,
  "symbols_in_universe": 189,
  "symbols_priced_in_universe": 189,
  "symbols_with_prices_ending_early": 66,
- "price_date_first": "1993-04-06",
- "price_date_last": "2026-12-11",
+ "price_date_first": "1996-01-02",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-15",
-  "2026-12-15"
+  "2026-12-21"
  ],
  "panel_rows": 30282,
- "clean_panel_rows": 11802,
- "rated_rows": 11318,
+ "clean_panel_rows": 11803,
+ "rated_rows": 11319,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
- "live_rated": 74,
+ "live_rating_date": "2026-12-18",
+ "live_rated": 75,
  "rated_per_month_2012": 61.0,
  "buffett_rows": 1026,
  "buffett_scored_ok_live": 64,
@@ -54,7 +54,7 @@
   "interim": 45,
   "annual": 120
  },
- "eodhd_credits_this_run": 1,
+ "eodhd_credits_this_run": 2,
  "coverage_2012": {
   "micro": {
    "stock_months": 38,
@@ -69,7 +69,7 @@
    "r_ear": 0.947
   },
   "small": {
-   "stock_months": 913,
+   "stock_months": 912,
    "avg_names": 5.1,
    "valuation": 0.993,
    "growth": 0.961,
@@ -81,13 +81,13 @@
    "r_ear": 0.996
   },
   "mid": {
-   "stock_months": 2411,
+   "stock_months": 2413,
    "avg_names": 14.5,
    "valuation": 0.993,
    "growth": 0.96,
    "profitability": 0.969,
    "momentum": 0.992,
-   "revisions": 0.968,
+   "revisions": 0.969,
    "r_sue": 0.958,
    "r_beats": 0.96,
    "r_ear": 0.993
@@ -105,7 +105,7 @@
    "r_ear": 0.995
   },
   "all": {
-   "stock_months": 4616,
+   "stock_months": 4617,
    "avg_names": 25.6,
    "valuation": 0.985,
    "growth": 0.965,
@@ -118,5 +118,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 37
+ "runtime_s": 24
 }

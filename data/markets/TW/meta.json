@@ -1,35 +1,35 @@
 {
  "exchange": "TW",
  "market": "Taiwan (TWSE)",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "004fb810c4b08ada",
+ "data_fingerprint": "4275e068f42e8c84",
  "storage_parts": {
-  "eod": 4,
+  "eod": 6,
   "fund": 9
  },
  "symbols_in_storage": 1207,
  "symbols_in_universe": 1113,
  "symbols_priced_in_universe": 1113,
- "symbols_with_prices_ending_early": 55,
+ "symbols_with_prices_ending_early": 56,
  "price_date_first": "1981-01-05",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-15",
   "2026-12-15"
  ],
  "panel_rows": 237248,
- "clean_panel_rows": 200153,
- "rated_rows": 178322,
+ "clean_panel_rows": 200152,
+ "rated_rows": 178328,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
- "live_rated": 915,
+ "live_rating_date": "2026-12-18",
+ "live_rated": 921,
  "rated_per_month_2012": 834.0,
  "buffett_rows": 13246,
- "buffett_scored_ok_live": 924,
+ "buffett_scored_ok_live": 923,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 150,
  "benchmark": "0050.TW",
@@ -57,11 +57,11 @@
   "interim": 45,
   "annual": 90
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 2,
  "coverage_2012": {
   "micro": {
-   "stock_months": 40439,
-   "avg_names": 224.7,
+   "stock_months": 40434,
+   "avg_names": 224.6,
    "valuation": 0.928,
    "growth": 0.99,
    "profitability": 0.999,
@@ -72,14 +72,14 @@
    "r_ear": 0.775
   },
   "small": {
-   "stock_months": 32502,
+   "stock_months": 32508,
    "avg_names": 180.6,
    "valuation": 0.962,
    "growth": 0.994,
    "profitability": 0.999,
    "momentum": 0.995,
    "revisions": 0.727,
-   "r_sue": 0.638,
+   "r_sue": 0.637,
    "r_beats": 0.703,
    "r_ear": 0.845
   },
@@ -92,7 +92,7 @@
    "momentum": 0.996,
    "revisions": 0.877,
    "r_sue": 0.823,
-   "r_beats": 0.868,
+   "r_beats": 0.867,
    "r_ear": 0.926
   },
   "large": {
@@ -108,7 +108,7 @@
    "r_ear": 0.957
   },
   "all": {
-   "stock_months": 89719,
+   "stock_months": 89720,
    "avg_names": 498.4,
    "valuation": 0.95,
    "growth": 0.993,
@@ -121,5 +121,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 113
+ "runtime_s": 76
 }

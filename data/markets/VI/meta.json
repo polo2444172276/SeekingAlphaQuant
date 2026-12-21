@@ -1,31 +1,31 @@
 {
  "exchange": "VI",
  "market": "Vienna",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "709db09c0e8bd5c0",
+ "data_fingerprint": "72d5a2c550c7aea7",
  "storage_parts": {
-  "eod": 1,
-  "fund": 2
+  "eod": 3,
+  "fund": 3
  },
  "symbols_in_storage": 131,
  "symbols_in_universe": 74,
  "symbols_priced_in_universe": 74,
  "symbols_with_prices_ending_early": 18,
  "price_date_first": "1987-01-02",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-13",
-  "2026-12-13"
+  "2026-12-21"
  ],
  "panel_rows": 13514,
  "clean_panel_rows": 11034,
- "rated_rows": 9835,
+ "rated_rows": 9834,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
+ "live_rating_date": "2026-12-18",
  "live_rated": 43,
  "rated_per_month_2012": 40.3,
  "buffett_rows": 633,
@@ -52,7 +52,7 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
    "stock_months": 88,
@@ -67,19 +67,19 @@
    "r_ear": 0.841
   },
   "small": {
-   "stock_months": 750,
+   "stock_months": 751,
    "avg_names": 4.2,
    "valuation": 0.531,
    "growth": 0.996,
    "profitability": 1.0,
    "momentum": 0.995,
-   "revisions": 0.599,
+   "revisions": 0.598,
    "r_sue": 0.184,
    "r_beats": 0.561,
-   "r_ear": 0.868
+   "r_ear": 0.867
   },
   "mid": {
-   "stock_months": 1799,
+   "stock_months": 1798,
    "avg_names": 10.0,
    "valuation": 0.641,
    "growth": 1.0,
@@ -88,7 +88,7 @@
    "revisions": 0.777,
    "r_sue": 0.471,
    "r_beats": 0.769,
-   "r_ear": 0.848
+   "r_ear": 0.849
   },
   "large": {
    "stock_months": 509,
@@ -116,5 +116,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 29
+ "runtime_s": 22
 }

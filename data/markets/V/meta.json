@@ -1,35 +1,35 @@
 {
  "exchange": "V",
  "market": "TSX Venture",
- "run_date": "2026-12-17",
- "git_sha": "cb000f4",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "43235eafa0c0b348",
+ "data_fingerprint": "c4e1ded7d9b43c0a",
  "storage_parts": {
-  "eod": 12,
-  "fund": 27
+  "eod": 14,
+  "fund": 32
  },
- "symbols_in_storage": 3588,
- "symbols_in_universe": 2828,
- "symbols_priced_in_universe": 2828,
- "symbols_with_prices_ending_early": 1524,
+ "symbols_in_storage": 3589,
+ "symbols_in_universe": 2830,
+ "symbols_priced_in_universe": 2830,
+ "symbols_with_prices_ending_early": 1525,
  "price_date_first": "1981-05-22",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-13",
-  "2026-12-17"
+  "2026-12-21"
  ],
- "panel_rows": 308019,
- "clean_panel_rows": 159147,
- "rated_rows": 27617,
+ "panel_rows": 308473,
+ "clean_panel_rows": 159435,
+ "rated_rows": 27697,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
- "live_rated": 194,
- "rated_per_month_2012": 138.7,
- "buffett_rows": 10138,
- "buffett_scored_ok_live": 488,
+ "live_rating_date": "2026-12-18",
+ "live_rated": 190,
+ "rated_per_month_2012": 139.1,
+ "buffett_rows": 10152,
+ "buffett_scored_ok_live": 487,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 100,
  "benchmark": "XIC.TO",
@@ -58,28 +58,28 @@
  "eodhd_credits_this_run": 0,
  "coverage_2012": {
   "micro": {
-   "stock_months": 2906,
-   "avg_names": 16.1,
-   "valuation": 0.886,
+   "stock_months": 2912,
+   "avg_names": 16.2,
+   "valuation": 0.885,
    "growth": 0.861,
    "profitability": 0.992,
    "momentum": 0.965,
-   "revisions": 0.32,
-   "r_sue": 0.276,
-   "r_beats": 0.274,
-   "r_ear": 0.633
+   "revisions": 0.321,
+   "r_sue": 0.275,
+   "r_beats": 0.275,
+   "r_ear": 0.634
   },
   "small": {
-   "stock_months": 506,
+   "stock_months": 509,
    "avg_names": 4.5,
-   "valuation": 0.947,
-   "growth": 0.832,
+   "valuation": 0.941,
+   "growth": 0.833,
    "profitability": 0.994,
    "momentum": 0.98,
-   "revisions": 0.486,
-   "r_sue": 0.453,
-   "r_beats": 0.427,
-   "r_ear": 0.779
+   "revisions": 0.487,
+   "r_sue": 0.45,
+   "r_beats": 0.428,
+   "r_ear": 0.78
   },
   "mid": {
    "stock_months": 138,
@@ -106,18 +106,18 @@
    "r_ear": 0.973
   },
   "all": {
-   "stock_months": 3587,
-   "avg_names": 19.9,
-   "valuation": 0.891,
-   "growth": 0.862,
+   "stock_months": 3596,
+   "avg_names": 20.0,
+   "valuation": 0.889,
+   "growth": 0.863,
    "profitability": 0.992,
    "momentum": 0.966,
-   "revisions": 0.364,
-   "r_sue": 0.314,
-   "r_beats": 0.316,
+   "revisions": 0.365,
+   "r_sue": 0.313,
+   "r_beats": 0.318,
    "r_ear": 0.667
   }
  },
  "n_variants": 35,
- "runtime_s": 96
+ "runtime_s": 71
 }

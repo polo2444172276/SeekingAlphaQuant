@@ -1,12 +1,12 @@
 {
  "exchange": "WAR",
  "market": "Warsaw",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "e6ae9896b033a6ff",
+ "data_fingerprint": "011f31ed2d458b22",
  "storage_parts": {
-  "eod": 5,
+  "eod": 7,
   "fund": 7
  },
  "symbols_in_storage": 1009,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 720,
  "symbols_with_prices_ending_early": 166,
  "price_date_first": "1995-01-03",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-14"
  ],
  "panel_rows": 94896,
- "clean_panel_rows": 79319,
- "rated_rows": 33229,
+ "clean_panel_rows": 79316,
+ "rated_rows": 33228,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
- "live_rated": 176,
+ "live_rating_date": "2026-12-18",
+ "live_rated": 175,
  "rated_per_month_2012": 154.3,
  "buffett_rows": 3074,
- "buffett_scored_ok_live": 346,
+ "buffett_scored_ok_live": 345,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 60,
  "benchmark": "ETFBW20TR.WAR",
@@ -50,10 +50,10 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 2,
+ "eodhd_credits_this_run": 4,
  "coverage_2012": {
   "micro": {
-   "stock_months": 1329,
+   "stock_months": 1327,
    "avg_names": 7.4,
    "valuation": 0.956,
    "growth": 0.969,
@@ -65,7 +65,7 @@
    "r_ear": 0.925
   },
   "small": {
-   "stock_months": 1494,
+   "stock_months": 1493,
    "avg_names": 8.3,
    "valuation": 0.995,
    "growth": 0.982,
@@ -77,7 +77,7 @@
    "r_ear": 0.948
   },
   "mid": {
-   "stock_months": 2461,
+   "stock_months": 2462,
    "avg_names": 13.7,
    "valuation": 0.998,
    "growth": 0.989,
@@ -101,7 +101,7 @@
    "r_ear": 0.989
   },
   "all": {
-   "stock_months": 5908,
+   "stock_months": 5906,
    "avg_names": 32.8,
    "valuation": 0.987,
    "growth": 0.982,
@@ -114,5 +114,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 59
+ "runtime_s": 34
 }

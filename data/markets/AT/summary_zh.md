@@ -1,6 +1,6 @@
 # Athens(AT):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange AT`,运行日期 2026-12-15,代码版本 `388131c`。价格 1986-01-02 至 2026-12-11;实时评级日 2026-12-11。基准 Athens General Composite (ATG.INDX, price index; AETF.AT has no quotes 2019-07..2023-04)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange AT`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1986-01-02 至 2026-12-18;实时评级日 2026-12-18。基准 Athens General Composite (ATG.INDX, price index; AETF.AT has no quotes 2019-07..2023-04)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -58,11 +58,11 @@ Storage 中 226 个代码(EODHD 普通股,含退市),通过股票池规则 187 �
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 微盘 $50m-$300m | Strong Buy 等权 | 2 | 3.5% | -4.1% | -12.3% | +0.2% | +2.2% | 0.18 | 1.18 | -96% | 3.7 |
-| 微盘 $50m-$300m | 前 20 名 | 2 | 2.8% | -4.3% | -12.5% | +0.0% | +1.8% | 0.15 | 1.18 | -96% | 3.5 |
+| 微盘 $50m-$300m | 前 20 名 | 2 | 2.8% | -4.3% | -12.5% | +0.0% | +1.7% | 0.15 | 1.18 | -96% | 3.5 |
 | 微盘 $50m-$300m | AP 仿制 (12 个月) | 0 | 11.0% | 10.7% | +2.5% | +15.0% | +7.3% | 0.98 | 0.99 | -61% | 0.1 |
 | 微盘 $50m-$300m | AP 仿制 (不限期) | 0 | 8.3% | 8.0% | -0.2% | +12.3% | +5.8% | 0.74 | 1.01 | -61% | 0.1 |
 | 微盘 $50m-$300m | Strong Sell | 0 | 9.0% | 7.6% | -0.6% | +11.9% | +7.5% | 0.83 | 1.07 | -77% | 0.6 |
-| 微盘 $50m-$300m | 同组等权 | 2 | 2.8% | -4.3% | -12.5% | +0.0% | +1.8% | 0.15 | 1.18 | -96% | 3.5 |
+| 微盘 $50m-$300m | 同组等权 | 2 | 2.8% | -4.3% | -12.5% | +0.0% | +1.7% | 0.15 | 1.18 | -96% | 3.5 |
 | 微盘 $50m-$300m | 同组市值加权 | 2 | 1.0% | -5.9% | -14.1% | -1.6% | +0.7% | 0.06 | 1.17 | -96% | 3.4 |
 | 小盘 $300m-$2bn | Strong Buy 等权 | 2 | 11.8% | 7.0% | -1.3% | -10.7% | +10.4% | 0.91 | 1.26 | -71% | 4.0 |
 | 小盘 $300m-$2bn | 前 20 名 | 3 | 22.0% | 17.7% | +9.5% | +0.0% | +22.2% | 1.80 | 1.31 | -66% | 3.2 |
@@ -162,60 +162,60 @@ Storage 中 226 个代码(EODHD 普通股,含退市),通过股票池规则 187 �
 | 放宽大盘版,等权 | 6 | 7.4% | 12.8% | -5.4% | -9.7% | +7.1% | 1.33 | 0.61 | -34% | 0.37 |
 | 最大 N 家中质量≥7,市值加权 | 9 | 9.8% | 12.8% | -3.0% | -7.3% | +5.7% | 0.98 | 0.66 | -32% | 0.16 |
 | 基准:最大 N 家市值加权 | 60 | 14.5% | 12.8% | +1.7% | -2.6% | +12.1% | 1.31 | 0.97 | -41% | 0.14 |
-| 基准:最大 N 家等权 | 60 | 17.1% | 12.8% | +4.3% | +0.0% | +13.8% | 2.30 | 0.75 | -37% | 0.21 |
+| 基准:最大 N 家等权 | 60 | 17.1% | 12.8% | +4.3% | +0.0% | +13.8% | 2.31 | 0.75 | -37% | 0.21 |
 | 基准:全部(≥$1 亿)等权 | 49 | 14.9% | 12.8% | +2.0% | +0.0% | +12.6% | 1.98 | 0.81 | -37% | 0.22 |
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ELPE.AT | Hellenic Petroleum S.A | Energy | mid | 5,578 | Strong Buy | A+ | A+ | A- | A | A+ |
-| 2 | MOH.AT | Motor Oil (Hellas) Corinth R | Energy | mid | 6,243 | Strong Buy | A+ | A | B | B+ | B |
-| 3 | BELA.AT | Jumbo S.A. | Consumer Cyclical | mid | 3,953 | Strong Buy | B+ | B+ | A+ | B+ | C+ |
-| 4 | HTO.AT | Hellenic Telecommunications  | Communication Services | mid | 7,939 | Buy | B | C | A+ | C+ | B+ |
-| 5 | KRI.AT | Kri-Kri Milk Industry S.A | Consumer Defensive | small | 1,479 | Buy | D | A+ | B+ | A+ | C+ |
-| 6 | OPTIMA.AT | Optima bank SA | Unknown | mid | 3,817 | Buy | D+ | B | A | A+ | B- |
-| 7 | AIA.AT | ATHENS INTERNATIONAL AIRPORT | Unknown | mid | 4,112 | Buy | C- | B+ | A+ | B+ | C+ |
-| 8 | EUROB.AT | Eurobank Ergasias Services a | Financial Services | large | 21,047 | Buy | C | C- | B | A | A- |
-| 9 | ALPHA.AT | Alpha Bank S.A. | Financial Services | large | 10,818 | Buy | B- | B | B+ | B+ | C- |
-| 10 | BOCHGR.AT | BOCHGR | Unknown | mid | 4,888 | Hold | A- | C | C+ | B+ | C+ |
-| 11 | TPEIR.AT | Piraeus Financial Holdings S | Financial Services | large | 12,588 | Hold | A | C- | B+ | B | D+ |
-| 12 | PROF.AT | Profile Systems & Software S | Technology | micro | 259 | Hold | F | B | B | A- | C+ |
-| 13 | ETE.AT | National Bank of Greece S.A | Financial Services | large | 15,731 | Hold | B | D+ | B | B | C+ |
-| 14 | ELHA.AT | Elvalhalcor Hellenic Copper  | Industrials | small | 1,273 | Hold | A+ | B- | C | F | C+ |
-| 15 | BYLOT.AT | Ballys Intralot S.A. | Unknown | mid | 2,077 | Hold | D+ | A- | C | C+ | C+ |
-| 16 | GEKTERNA.AT | GEK TERNA Holdings Real Esta | Industrials | mid | 4,766 | Hold | C- | B- | D+ | B | C+ |
-| 17 | PPC.AT | Public Power Corporation S.A | Utilities | large | 12,246 | Hold | B+ | D | C+ | B- | D- |
-| 18 | DIMAND.AT | Dimand S.A. | Real Estate | micro | 293 | Hold | D | C- | D+ | A- | C+ |
-| 19 | CREDIA.AT | CrediaBank S.A. | Financial Services | small | 1,861 | Hold | C+ | C+ | C+ | F | C |
-| 20 | ADMIE.AT | Admie Holding S.A | Utilities | small | 1,678 | Hold | D+ | F | C- | B+ | C+ |
+| 1 | ELPE.AT | Hellenic Petroleum S.A | Energy | mid | 5,636 | Strong Buy | A+ | A+ | A- | A | A+ |
+| 2 | MOH.AT | Motor Oil (Hellas) Corinth R | Energy | mid | 6,167 | Strong Buy | A+ | A | B | B+ | B |
+| 3 | BELA.AT | Jumbo S.A. | Consumer Cyclical | mid | 3,905 | Strong Buy | B+ | B+ | A+ | A- | C+ |
+| 4 | HTO.AT | Hellenic Telecommunications  | Communication Services | mid | 8,419 | Buy | B- | C | A+ | B+ | B+ |
+| 5 | KRI.AT | Kri-Kri Milk Industry S.A | Consumer Defensive | small | 1,492 | Buy | D | A+ | B+ | A+ | C+ |
+| 6 | OPTIMA.AT | Optima bank SA | Unknown | mid | 3,665 | Buy | D+ | B | A | A+ | B- |
+| 7 | AIA.AT | ATHENS INTERNATIONAL AIRPORT | Unknown | mid | 3,947 | Buy | C- | B+ | A+ | B | C+ |
+| 8 | EUROB.AT | Eurobank Ergasias Services a | Financial Services | large | 20,232 | Buy | C | C- | B | A | A- |
+| 9 | BOCHGR.AT | BOCHGR | Unknown | mid | 4,771 | Buy | A- | C | C+ | B+ | C+ |
+| 10 | ALPHA.AT | Alpha Bank S.A. | Financial Services | large | 10,076 | Hold | B- | B | B+ | B- | C- |
+| 11 | TPEIR.AT | Piraeus Financial Holdings S | Financial Services | large | 12,191 | Hold | A | C- | B+ | B | D+ |
+| 12 | ETE.AT | National Bank of Greece S.A | Financial Services | large | 14,871 | Hold | B | D+ | B | B | C+ |
+| 13 | PROF.AT | Profile Systems & Software S | Technology | micro | 246 | Hold | F | B | B | B+ | C+ |
+| 14 | ELHA.AT | Elvalhalcor Hellenic Copper  | Industrials | small | 1,212 | Hold | A+ | B- | C | D- | C+ |
+| 15 | BYLOT.AT | Ballys Intralot S.A. | Unknown | small | 1,827 | Hold | C- | A- | C | D+ | C+ |
+| 16 | PPC.AT | Public Power Corporation S.A | Utilities | large | 12,179 | Hold | A- | D | C+ | B- | D- |
+| 17 | GEKTERNA.AT | GEK TERNA Holdings Real Esta | Industrials | mid | 4,309 | Hold | D+ | B- | D+ | B- | C+ |
+| 18 | CREDIA.AT | CrediaBank S.A. | Financial Services | small | 1,828 | Hold | C+ | C+ | C+ | F | C |
+| 19 | ADMIE.AT | Admie Holding S.A | Utilities | small | 1,747 | Hold | D | F | C- | A- | C+ |
+| 20 | DIMAND.AT | Dimand S.A. | Real Estate | micro | 268 | Hold | D | C- | D+ | B+ | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | BELA.AT | Jumbo S.A. | general | 3,953 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 2 | HTO.AT | Hellenic Telecommunications  | cyclical | 7,939 | 9.00 | 0.69 | 9.69 | 是 | 是 |
-| 3 | EXAE.AT | Hellenic Exchanges - Athens  | general | 695 | 8.86 | 0.77 | 9.63 | 是 | 是 |
-| 4 | SAR.AT | Gr. Sarantis S.A. | general | 812 | 8.24 | 0.92 | 9.16 | 是 | 是 |
-| 5 | PLAKR.AT | Plastika Kritis S.A. | general | 440 | 8.13 | 1.00 | 9.13 |  | 是 |
-| 6 | INLIF.AT | Interlife General Insurance  | general | 148 | 7.97 | 1.00 | 8.97 |  | 是 |
-| 7 | OLTH.AT | Thessaloniki Port Authority  | cyclical | 411 | 8.10 | 0.76 | 8.86 |  | 是 |
-| 8 | PLAT.AT | Thrace Plastics Holding and  | cyclical | 246 | 8.00 | 0.41 | 8.41 | 是 |  |
-| 9 | PPA.AT | Piraeus Port Authority S.A | cyclical | 1,159 | 8.10 | 0.20 | 8.30 | 是 |  |
-| 10 | QUEST.AT | Quest Holdings S.A | cyclical | 800 | 7.40 | 0.30 | 7.70 | 是 |  |
-| 11 | KRI.AT | Kri-Kri Milk Industry S.A | general | 1,479 | 6.84 | 0.31 | 7.15 |  |  |
-| 12 | PROF.AT | Profile Systems & Software S | general | 259 | 7.11 | 0.00 | 7.11 | 是 |  |
-| 13 | DAIOS.AT | Daios Plastics S.A. | general | 112 | 5.84 | 1.00 | 6.84 |  |  |
-| 14 | ETE.AT | National Bank of Greece S.A | general | 15,731 | 6.14 | 0.57 | 6.71 |  |  |
-| 15 | MOH.AT | Motor Oil (Hellas) Corinth R | cyclical | 6,243 | 6.36 | 0.33 | 6.69 |  |  |
-| 16 | EUROB.AT | Eurobank Ergasias Services a | general | 21,047 | 5.43 | 1.00 | 6.43 |  |  |
-| 17 | OPTIMA.AT | Optima bank SA | cyclical | 3,817 | 6.30 | 0.00 | 6.30 |  |  |
-| 18 | MODA.AT | N. Varveris-Moda Bagno S.A | cyclical | 112 | 6.30 | 0.00 | 6.30 |  |  |
-| 19 | FOYRK.AT | Fourlis Holdings S.A. | general | 215 | 5.43 | 0.67 | 6.10 |  |  |
-| 20 | AIA.AT | ATHENS INTERNATIONAL AIRPORT | cyclical | 4,112 | 5.40 | 0.30 | 5.70 |  |  |
+| 1 | BELA.AT | Jumbo S.A. | general | 3,905 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 2 | EXAE.AT | Hellenic Exchanges - Athens  | general | 690 | 8.86 | 0.77 | 9.63 | 是 | 是 |
+| 3 | HTO.AT | Hellenic Telecommunications  | cyclical | 8,419 | 9.00 | 0.60 | 9.60 | 是 | 是 |
+| 4 | SAR.AT | Gr. Sarantis S.A. | general | 819 | 8.24 | 0.91 | 9.15 | 是 | 是 |
+| 5 | PLAKR.AT | Plastika Kritis S.A. | general | 448 | 8.13 | 1.00 | 9.13 |  | 是 |
+| 6 | INLIF.AT | Interlife General Insurance  | general | 146 | 7.97 | 1.00 | 8.97 |  | 是 |
+| 7 | OLTH.AT | Thessaloniki Port Authority  | cyclical | 412 | 8.10 | 0.74 | 8.84 |  | 是 |
+| 8 | PLAT.AT | Thrace Plastics Holding and  | cyclical | 240 | 8.00 | 0.42 | 8.42 | 是 |  |
+| 9 | PPA.AT | Piraeus Port Authority S.A | cyclical | 1,170 | 8.10 | 0.19 | 8.29 | 是 |  |
+| 10 | QUEST.AT | Quest Holdings S.A | cyclical | 836 | 7.40 | 0.30 | 7.70 | 是 |  |
+| 11 | KRI.AT | Kri-Kri Milk Industry S.A | general | 1,492 | 6.84 | 0.30 | 7.14 |  |  |
+| 12 | PROF.AT | Profile Systems & Software S | general | 246 | 7.11 | 0.00 | 7.11 | 是 |  |
+| 13 | DAIOS.AT | Daios Plastics S.A. | general | 111 | 5.84 | 1.00 | 6.84 |  |  |
+| 14 | ETE.AT | National Bank of Greece S.A | general | 14,871 | 6.14 | 0.63 | 6.77 |  |  |
+| 15 | MOH.AT | Motor Oil (Hellas) Corinth R | cyclical | 6,167 | 6.36 | 0.34 | 6.70 |  |  |
+| 16 | EUROB.AT | Eurobank Ergasias Services a | general | 20,232 | 5.43 | 1.00 | 6.43 |  |  |
+| 17 | OPTIMA.AT | Optima bank SA | cyclical | 3,665 | 6.30 | 0.00 | 6.30 |  |  |
+| 18 | MODA.AT | N. Varveris-Moda Bagno S.A | cyclical | 111 | 6.30 | 0.00 | 6.30 |  |  |
+| 19 | FOYRK.AT | Fourlis Holdings S.A. | general | 203 | 5.43 | 0.67 | 6.10 |  |  |
+| 20 | AIA.AT | ATHENS INTERNATIONAL AIRPORT | cyclical | 3,947 | 5.40 | 0.30 | 5.70 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

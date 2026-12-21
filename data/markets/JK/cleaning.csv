@@ -1,16 +1,16 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
 universe,kept,982,,,
 universe,no yearly income statement,36,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",972,139191.0,72589.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",970,139016.0,72460.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",2,95.0,0.0,CNTB.JK CNTX.JK
-panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",3,629.0,201.0,LPLI.JK MKNT.JK FORU.JK
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",5,803.0,257.0,PRDA.JK LPLI.JK MKNT.JK FORU.JK KKES.JK
 panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,16,1879.0,614.0,SMRA.JK TMAS.JK BYAN.JK MEGA.JK MAPA.JK IMPC.JK ELTY.JK PBID.JK ANDI.JK HILL.JK
 panel,market cap > $1.5tn (no listing here is that large),2,2.0,2.0,DSSA.JK MLPT.JK
 panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),128,4145.0,4145.0,MEGA.JK RMKE.JK RAJA.JK PWON.JK CYBR.JK BCIC.JK HMSP.JK RDTX.JK JKON.JK ULTJ.JK
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
 panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
 panel,no market cap (no share count),366,17985.0,0.0,
-panel,close < $0.05,877,77913.0,33331.0,GOTO.JK BUMI.JK DSSA.JK BRMS.JK FREN.JK CDIA.JK HMSP.JK CUAN.JK MBMA.JK BUKA.JK
+panel,close < $0.05,877,77863.0,33327.0,GOTO.JK BUMI.JK DSSA.JK BRMS.JK FREN.JK CDIA.JK HMSP.JK CUAN.JK MBMA.JK BUKA.JK
 panel,market cap not within 1%-100x total assets or > $10tn,98,4428.0,3839.0,ANTM.JK AKRA.JK LSIP.JK LTLS.JK BREN.JK AMMN.JK DSSA.JK ARTO.JK PTRO.JK CUAN.JK
-panel,R6 market cap inconsistent with price history and volume,31,177.0,84.0,UNVR.JK BWPT.JK HMSP.JK SOHO.JK JRPT.JK MLBI.JK BTEK.JK BSSR.JK SCCO.JK PANI.JK
+panel,R6 market cap inconsistent with price history and volume,30,176.0,83.0,UNVR.JK BWPT.JK HMSP.JK SOHO.JK MLBI.JK BTEK.JK BSSR.JK SCCO.JK PANI.JK ADRO.JK
 panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

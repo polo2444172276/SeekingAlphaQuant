@@ -1,12 +1,12 @@
 {
  "exchange": "PSE",
  "market": "Philippines (PSE)",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "645da9f91c062d0c",
+ "data_fingerprint": "8ebc19ee9ef14e35",
  "storage_parts": {
-  "eod": 2,
+  "eod": 4,
   "fund": 4
  },
  "symbols_in_storage": 399,
@@ -14,21 +14,21 @@
  "symbols_priced_in_universe": 267,
  "symbols_with_prices_ending_early": 76,
  "price_date_first": "1994-06-27",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-14"
  ],
- "panel_rows": 31832,
+ "panel_rows": 31831,
  "clean_panel_rows": 13156,
  "rated_rows": 11669,
  "rating_months": 151,
  "first_rating_month": "2014-04",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
+ "live_rating_date": "2026-12-18",
  "live_rated": 78,
  "rated_per_month_2012": 89.8,
- "buffett_rows": 633,
+ "buffett_rows": 632,
  "buffett_scored_ok_live": 66,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 40,
@@ -47,7 +47,7 @@
   "interim": 45,
   "annual": 105
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 4,
  "coverage_2012": {
   "micro": {
    "stock_months": 181,
@@ -74,9 +74,9 @@
    "r_ear": 0.944
   },
   "mid": {
-   "stock_months": 1675,
+   "stock_months": 1674,
    "avg_names": 14.3,
-   "valuation": 0.899,
+   "valuation": 0.9,
    "growth": 0.848,
    "profitability": 1.0,
    "momentum": 0.993,
@@ -98,9 +98,9 @@
    "r_ear": 0.986
   },
   "all": {
-   "stock_months": 2513,
+   "stock_months": 2512,
    "avg_names": 21.5,
-   "valuation": 0.889,
+   "valuation": 0.89,
    "growth": 0.852,
    "profitability": 0.999,
    "momentum": 0.983,
@@ -111,5 +111,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 26
+ "runtime_s": 19
 }

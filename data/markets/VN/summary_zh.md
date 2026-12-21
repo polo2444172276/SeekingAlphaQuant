@@ -1,14 +1,14 @@
 # Vietnam (HOSE/HNX)(VN):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange VN`,运行日期 2026-12-17,代码版本 `cb000f4`。价格 2000-07-31 至 2026-12-16;实时评级日 2026-12-16。基准 DCVFMVN30 ETF (E1VFVN30.VN; VN-Index price index before 2025-04)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange VN`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 2000-07-31 至 2026-12-18;实时评级日 2026-12-18。基准 DCVFMVN30 ETF (E1VFVN30.VN; VN-Index price index before 2025-04)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
-- 微盘 $50m-$300m:Strong Buy 6.5%、前 20 名 11.2%、AP 仿制 15.5%、Strong Sell 5.5%;同组等权 10.5%,基准 10.4%。Strong Buy 相对同组 -4.0%/年,Strong Sell 相对同组 -4.9%/年。
+- 微盘 $50m-$300m:Strong Buy 7.0%、前 20 名 11.1%、AP 仿制 15.5%、Strong Sell 5.7%;同组等权 10.5%,基准 10.4%。Strong Buy 相对同组 -3.5%/年,Strong Sell 相对同组 -4.8%/年。
 - 小盘 $300m-$2bn:Strong Buy 10.7%、前 20 名 10.9%、AP 仿制 9.9%、Strong Sell 4.5%;同组等权 13.0%,基准 10.4%。Strong Buy 相对同组 -2.3%/年,Strong Sell 相对同组 -8.5%/年。
 - 中盘 $2bn-$10bn:Strong Buy 13.7%、前 20 名 10.6%、AP 仿制 8.2%、Strong Sell 11.3%;同组等权 10.5%,基准 10.4%。Strong Buy 相对同组 +3.2%/年,Strong Sell 相对同组 +0.8%/年。
 - 大盘 >$10bn:Strong Buy 13.5%、前 20 名 7.7%、AP 仿制 18.6%、Strong Sell 11.1%;同组等权 7.7%,基准 10.4%。Strong Buy 相对同组 +5.7%/年,Strong Sell 相对同组 +3.3%/年。
-- 全部 (>= $50m):Strong Buy 10.5%、前 20 名 12.7%、AP 仿制 16.9%、Strong Sell 7.3%;同组等权 11.3%,基准 10.4%。Strong Buy 相对同组 -0.8%/年,Strong Sell 相对同组 -4.0%/年。
+- 全部 (>= $50m):Strong Buy 10.6%、前 20 名 12.6%、AP 仿制 16.9%、Strong Sell 7.4%;同组等权 11.3%,基准 10.4%。Strong Buy 相对同组 -0.7%/年,Strong Sell 相对同组 -3.9%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 10.4%,相对基准 +0.0%,平均 0 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 10.4%,相对基准 +0.0%,平均 0 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 10.4%,相对基准 +0.0%,平均 0 只。
@@ -18,13 +18,13 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 1404 个代码(EODHD 普通股,含退市),通过股票池规则 348 个,其中有价格 348 个;价格序列在最新日前结束(退市/停牌)的 26 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 144.1 只,最新一期 171 只。
+Storage 中 1404 个代码(EODHD 普通股,含退市),通过股票池规则 348 个,其中有价格 348 个;价格序列在最新日前结束(退市/停牌)的 27 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 144.1 只,最新一期 171 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
 | universe | no yearly income statement | 1056 |  |
 | universe | kept | 348 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 347 | 32875 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 347 | 32876 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 0 | 0 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 1 | 82 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 1 | 19 |
@@ -32,7 +32,7 @@ Storage 中 1404 个代码(EODHD 普通股,含退市),通过股票池规则 348 
 | panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 8 | 92 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
-| panel | no market cap (no share count) | 223 | 19419 |
+| panel | no market cap (no share count) | 223 | 19420 |
 | panel | close < $0.05 | 1 | 3 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 2 | 48 |
 | panel | R6 market cap inconsistent with price history and volume | 2 | 18 |
@@ -54,11 +54,11 @@ Storage 中 1404 个代码(EODHD 普通股,含退市),通过股票池规则 348 
 
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | Strong Buy 等权 | 2 | 12.8% | 6.5% | -4.0% | -4.0% |  |  | 1.05 | -71% | 2.8 |
-| 微盘 $50m-$300m | 前 20 名 | 9 | 14.2% | 11.2% | +0.7% | +0.7% |  |  | 1.16 | -53% | 1.3 |
+| 微盘 $50m-$300m | Strong Buy 等权 | 2 | 13.2% | 7.0% | -3.5% | -3.5% |  |  | 1.04 | -71% | 2.7 |
+| 微盘 $50m-$300m | 前 20 名 | 9 | 14.1% | 11.1% | +0.7% | +0.6% |  |  | 1.16 | -53% | 1.3 |
 | 微盘 $50m-$300m | AP 仿制 (12 个月) | 1 | 17.3% | 15.5% | +5.1% | +5.0% |  |  | 1.31 | -68% | 0.8 |
 | 微盘 $50m-$300m | AP 仿制 (不限期) | 3 | 19.3% | 18.2% | +7.8% | +7.8% |  |  | 1.26 | -56% | 0.5 |
-| 微盘 $50m-$300m | Strong Sell | 1 | 10.8% | 5.5% | -4.9% | -4.9% |  |  | 1.18 | -66% | 2.4 |
+| 微盘 $50m-$300m | Strong Sell | 1 | 11.0% | 5.7% | -4.7% | -4.8% |  |  | 1.18 | -65% | 2.4 |
 | 微盘 $50m-$300m | 同组等权 | 19 | 12.2% | 10.5% | +0.1% | +0.0% |  |  | 1.16 | -53% | 0.8 |
 | 微盘 $50m-$300m | 同组市值加权 | 19 | 10.8% | 9.0% | -1.4% | -1.5% |  |  | 1.15 | -53% | 0.9 |
 | 小盘 $300m-$2bn | Strong Buy 等权 | 2 | 13.6% | 10.7% | +0.3% | -2.3% |  |  | 1.13 | -59% | 2.4 |
@@ -83,17 +83,17 @@ Storage 中 1404 个代码(EODHD 普通股,含退市),通过股票池规则 348 
 | 大盘 >$10bn | 同组等权 | 1 | 8.1% | 7.7% | -2.7% | +0.0% |  |  | 0.90 | -46% | 0.9 |
 | 大盘 >$10bn | 同组市值加权 | 1 | 10.0% | 9.6% | -0.8% | +1.9% |  |  | 0.91 | -44% | 0.8 |
 | AP 池 (>= $500m) | Strong Buy 等权 | 2 | 13.4% | 11.5% | +1.1% | +0.4% |  |  | 1.04 | -56% | 2.0 |
-| AP 池 (>= $500m) | 前 20 名 | 9 | 13.9% | 12.9% | +2.5% | +1.8% |  |  | 1.04 | -43% | 1.0 |
+| AP 池 (>= $500m) | 前 20 名 | 9 | 13.8% | 12.8% | +2.4% | +1.7% |  |  | 1.04 | -43% | 1.0 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 2 | 12.0% | 11.4% | +0.9% | +0.2% |  |  | 1.05 | -54% | 0.7 |
 | AP 池 (>= $500m) | AP 仿制 (不限期) | 4 | 11.9% | 11.5% | +1.1% | +0.4% |  |  | 1.04 | -53% | 0.4 |
 | AP 池 (>= $500m) | Strong Sell | 1 | 8.0% | 5.9% | -4.6% | -5.3% |  |  | 0.99 | -51% | 2.3 |
-| AP 池 (>= $500m) | 同组等权 | 22 | 11.5% | 11.1% | +0.7% | +0.0% |  |  | 1.02 | -43% | 0.4 |
+| AP 池 (>= $500m) | 同组等权 | 22 | 11.6% | 11.2% | +0.7% | +0.0% |  |  | 1.02 | -43% | 0.4 |
 | AP 池 (>= $500m) | 同组市值加权 | 22 | 11.5% | 11.3% | +0.9% | +0.1% |  |  | 0.98 | -43% | 0.2 |
-| 全部 (>= $50m) | Strong Buy 等权 | 3 | 13.6% | 10.5% | +0.1% | -0.8% |  |  | 1.16 | -60% | 2.1 |
-| 全部 (>= $50m) | 前 20 名 | 9 | 15.0% | 12.7% | +2.2% | +1.3% |  |  | 1.17 | -54% | 1.4 |
+| 全部 (>= $50m) | Strong Buy 等权 | 3 | 13.7% | 10.6% | +0.2% | -0.7% |  |  | 1.16 | -60% | 2.0 |
+| 全部 (>= $50m) | 前 20 名 | 9 | 15.0% | 12.6% | +2.2% | +1.3% |  |  | 1.17 | -54% | 1.4 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 4 | 18.1% | 16.9% | +6.5% | +5.6% |  |  | 1.31 | -58% | 0.7 |
 | 全部 (>= $50m) | AP 仿制 (不限期) | 7 | 17.6% | 16.8% | +6.4% | +5.5% |  |  | 1.27 | -55% | 0.5 |
-| 全部 (>= $50m) | Strong Sell | 2 | 11.0% | 7.3% | -3.1% | -4.0% |  |  | 1.10 | -46% | 2.3 |
+| 全部 (>= $50m) | Strong Sell | 2 | 11.1% | 7.4% | -3.0% | -3.9% |  |  | 1.10 | -46% | 2.3 |
 | 全部 (>= $50m) | 同组等权 | 47 | 12.3% | 11.3% | +0.9% | +0.0% |  |  | 1.13 | -53% | 0.5 |
 | 全部 (>= $50m) | 同组市值加权 | 47 | 10.6% | 10.2% | -0.2% | -1.1% |  |  | 1.04 | -53% | 0.3 |
 
@@ -101,13 +101,13 @@ Storage 中 1404 个代码(EODHD 普通股,含退市),通过股票池规则 348 
 
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | Strong Buy 等权 | 3 | 8.9% | -1.2% | -6.3% | -6.3% |  |  | 1.07 | -71% | 4.7 |
-| 微盘 $50m-$300m | 前 20 名 | 15 | 11.1% | 6.2% | +1.2% | +1.1% |  |  | 1.24 | -53% | 2.2 |
+| 微盘 $50m-$300m | Strong Buy 等权 | 3 | 9.5% | -0.4% | -5.5% | -5.6% |  |  | 1.06 | -71% | 4.6 |
+| 微盘 $50m-$300m | 前 20 名 | 15 | 10.9% | 6.1% | +1.1% | +1.0% |  |  | 1.24 | -53% | 2.2 |
 | 微盘 $50m-$300m | AP 仿制 (12 个月) | 2 | 16.3% | 13.3% | +8.2% | +8.1% |  |  | 1.46 | -68% | 1.3 |
-| 微盘 $50m-$300m | Strong Sell | 2 | 5.7% | -2.6% | -7.7% | -7.8% |  |  | 1.25 | -66% | 4.0 |
+| 微盘 $50m-$300m | Strong Sell | 2 | 5.9% | -2.4% | -7.5% | -7.6% |  |  | 1.25 | -65% | 4.0 |
 | 微盘 $50m-$300m | 同组等权 | 33 | 7.9% | 5.1% | +0.1% | +0.0% |  |  | 1.24 | -53% | 1.3 |
 | 小盘 $300m-$2bn | Strong Buy 等权 | 3 | 10.2% | 5.5% | +0.4% | -3.7% |  |  | 1.19 | -59% | 4.0 |
-| 小盘 $300m-$2bn | 前 20 名 | 15 | 8.2% | 5.8% | +0.8% | -3.4% |  |  | 1.08 | -52% | 2.0 |
+| 小盘 $300m-$2bn | 前 20 名 | 15 | 8.2% | 5.8% | +0.7% | -3.4% |  |  | 1.08 | -52% | 2.0 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 2 | 5.7% | 4.3% | -0.8% | -4.9% |  |  | 1.06 | -51% | 1.2 |
 | 小盘 $300m-$2bn | Strong Sell | 1 | -0.8% | -4.3% | -9.3% | -13.5% |  |  | 1.00 | -61% | 3.3 |
 | 小盘 $300m-$2bn | 同组等权 | 29 | 10.6% | 9.2% | +4.2% | +0.0% |  |  | 1.13 | -47% | 1.1 |
@@ -122,14 +122,14 @@ Storage 中 1404 个代码(EODHD 普通股,含退市),通过股票池规则 348 
 | 大盘 >$10bn | Strong Sell | 0 | 6.4% | 6.1% | +1.0% | +5.3% |  |  | 0.98 | -43% | 0.7 |
 | 大盘 >$10bn | 同组等权 | 1 | 1.4% | 0.8% | -4.2% | +0.0% |  |  | 0.85 | -46% | 1.5 |
 | AP 池 (>= $500m) | Strong Buy 等权 | 3 | 9.8% | 6.8% | +1.8% | +0.6% |  |  | 1.06 | -56% | 3.4 |
-| AP 池 (>= $500m) | 前 20 名 | 15 | 10.7% | 9.1% | +4.0% | +2.9% |  |  | 1.06 | -43% | 1.7 |
-| AP 池 (>= $500m) | AP 仿制 (12 个月) | 4 | 7.7% | 6.6% | +1.5% | +0.4% |  |  | 1.07 | -54% | 1.3 |
-| AP 池 (>= $500m) | Strong Sell | 2 | 1.2% | -2.1% | -7.2% | -8.3% |  |  | 0.99 | -51% | 3.9 |
-| AP 池 (>= $500m) | 同组等权 | 36 | 6.8% | 6.2% | +1.2% | +0.0% |  |  | 1.03 | -43% | 0.7 |
-| 全部 (>= $50m) | Strong Buy 等权 | 5 | 10.2% | 5.2% | +0.1% | -1.3% |  |  | 1.23 | -60% | 3.4 |
-| 全部 (>= $50m) | 前 20 名 | 15 | 12.4% | 8.7% | +3.6% | +2.1% |  |  | 1.26 | -54% | 2.4 |
+| AP 池 (>= $500m) | 前 20 名 | 15 | 10.5% | 8.9% | +3.9% | +2.7% |  |  | 1.07 | -43% | 1.7 |
+| AP 池 (>= $500m) | AP 仿制 (12 个月) | 4 | 7.7% | 6.6% | +1.5% | +0.3% |  |  | 1.07 | -54% | 1.3 |
+| AP 池 (>= $500m) | Strong Sell | 2 | 1.2% | -2.1% | -7.2% | -8.4% |  |  | 0.99 | -51% | 3.9 |
+| AP 池 (>= $500m) | 同组等权 | 36 | 6.9% | 6.2% | +1.2% | +0.0% |  |  | 1.03 | -43% | 0.7 |
+| 全部 (>= $50m) | Strong Buy 等权 | 5 | 10.4% | 5.3% | +0.3% | -1.2% |  |  | 1.23 | -60% | 3.4 |
+| 全部 (>= $50m) | 前 20 名 | 15 | 12.4% | 8.6% | +3.5% | +2.1% |  |  | 1.26 | -54% | 2.4 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 7 | 17.7% | 15.7% | +10.6% | +9.2% |  |  | 1.46 | -58% | 1.3 |
-| 全部 (>= $50m) | Strong Sell | 4 | 6.0% | 0.1% | -4.9% | -6.4% |  |  | 1.15 | -46% | 3.9 |
+| 全部 (>= $50m) | Strong Sell | 4 | 6.2% | 0.3% | -4.8% | -6.2% |  |  | 1.14 | -46% | 3.9 |
 | 全部 (>= $50m) | 同组等权 | 79 | 8.0% | 6.5% | +1.5% | +0.0% |  |  | 1.19 | -53% | 0.9 |
 
 ## 3. 巴菲特模型
@@ -164,30 +164,30 @@ Storage 中 1404 个代码(EODHD 普通股,含退市),通过股票池规则 348 
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-16,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | VHM.VN | Vinhomes JSC | Real Estate | large | 17,301 | Strong Buy | A+ | A+ | A+ | B- | A+ |
-| 2 | HAG.VN | Hoang Anh Gia Lai JSC | Real Estate | small | 669 | Strong Buy | A | A- | A | B+ | C+ |
-| 3 | MBB.VN | Military Commercial Joint St | Financial Services | mid | 7,011 | Strong Buy | B+ | A+ | A- | B- | B- |
-| 4 | NAB.VN | Nam A Commercial Joint Stock | Financial Services | small | 1,002 | Strong Buy | A | A | C+ | A | C+ |
-| 5 | TPB.VN | Tien Phong Commercial Joint  | Financial Services | small | 1,505 | Strong Buy | A+ | B | B+ | B+ | C+ |
-| 6 | TCB.VN | Vietnam Technological And Co | Financial Services | mid | 8,563 | Strong Buy | C | C+ | A- | A- | A+ |
-| 7 | HDB.VN | Ho Chi Minh City Development | Financial Services | mid | 5,192 | Strong Buy | B | A+ | A- | A | D+ |
-| 8 | NT2.VN | PetroVietnam Power Nhon Trac | Utilities | micro | 251 | Buy | B+ | C+ | B+ | A- | C+ |
-| 9 | VIC.VN | Vingroup JSC | Real Estate | large | 71,199 | Buy | C | A | B | A+ | C+ |
+| 1 | VHM.VN | Vinhomes JSC | Real Estate | large | 17,459 | Strong Buy | A+ | A+ | A+ | B- | A+ |
+| 2 | HAG.VN | Hoang Anh Gia Lai JSC | Real Estate | small | 664 | Strong Buy | A | A- | A | B+ | C+ |
+| 3 | MBB.VN | Military Commercial Joint St | Financial Services | mid | 6,856 | Strong Buy | B+ | A+ | A- | B- | B- |
+| 4 | NAB.VN | Nam A Commercial Joint Stock | Financial Services | small | 1,019 | Strong Buy | A | A | C+ | A+ | C+ |
+| 5 | TPB.VN | Tien Phong Commercial Joint  | Financial Services | small | 1,481 | Strong Buy | A+ | B | B+ | B+ | C+ |
+| 6 | TCB.VN | Vietnam Technological And Co | Financial Services | mid | 8,237 | Strong Buy | B- | C+ | A- | B+ | A+ |
+| 7 | HDB.VN | Ho Chi Minh City Development | Financial Services | mid | 5,067 | Strong Buy | B | A+ | A- | A | D+ |
+| 8 | NT2.VN | PetroVietnam Power Nhon Trac | Utilities | micro | 249 | Buy | B+ | C+ | B+ | A- | C+ |
+| 9 | VIC.VN | Vingroup JSC | Real Estate | large | 69,904 | Buy | C | A | B | A+ | C+ |
 | 10 | HPG.VN | Hoa Phat Group JSC | Basic Materials | mid | 6,413 | Buy | B+ | B+ | B | C- | A- |
-| 11 | VPB.VN | Vietnam Prosperity Joint Sto | Financial Services | mid | 7,596 | Buy | C+ | A- | C+ | B+ | B |
-| 12 | DCM.VN | Petrovietnam Camau Fertilize | Basic Materials | small | 583 | Buy | A- | A- | B+ | D | C+ |
-| 13 | PVT.VN | PetroVietnam Transportation  | Industrials | small | 347 | Buy | A | B | B- | C+ | C+ |
-| 14 | NVL.VN | No Va Land Investment Group  | Real Estate | small | 920 | Buy | B+ | B+ | B- | B- | C+ |
-| 15 | CTG.VN | Vietnam JSCmmercial Bank for | Financial Services | mid | 8,760 | Buy | A- | C+ | B+ | B | C |
-| 16 | DPR.VN | Dong Phu Rubber JSC | Basic Materials | micro | 58 | Buy | A | C- | B | B | C+ |
-| 17 | FRT.VN | FPT Digital Retail JSC | Consumer Cyclical | small | 1,058 | Buy | D | A+ | C | A | B+ |
-| 18 | MSN.VN | Masan Group Corp | Industrials | mid | 3,754 | Buy | C+ | C+ | B- | B- | A+ |
-| 19 | HHV.VN | Deo Ca Traffic Infrastructur | Industrials | micro | 201 | Buy | B | A | B | C | C+ |
-| 20 | VRE.VN | Vincom Retail JSC | Real Estate | small | 1,992 | Buy | B | D+ | B+ | B | B+ |
+| 11 | PVT.VN | PetroVietnam Transportation  | Industrials | small | 387 | Buy | A | B | B- | B | C+ |
+| 12 | VPB.VN | Vietnam Prosperity Joint Sto | Financial Services | mid | 7,577 | Buy | C+ | A- | C+ | B | B |
+| 13 | DCM.VN | Petrovietnam Camau Fertilize | Basic Materials | small | 573 | Buy | A- | A- | B+ | D+ | C+ |
+| 14 | CSV.VN | South Basic Chemicals JSC | Basic Materials | micro | 99 | Buy | B- | A+ | B- | B- | C+ |
+| 15 | FRT.VN | FPT Digital Retail JSC | Consumer Cyclical | small | 1,043 | Buy | D | A+ | C | A+ | B+ |
+| 16 | CTG.VN | Vietnam JSCmmercial Bank for | Financial Services | mid | 8,790 | Buy | A- | C+ | B+ | B | C |
+| 17 | MSN.VN | Masan Group Corp | Industrials | mid | 3,670 | Buy | B- | C+ | B- | B- | A+ |
+| 18 | NVL.VN | No Va Land Investment Group  | Real Estate | small | 921 | Buy | B+ | B+ | B- | C+ | C+ |
+| 19 | ANV.VN | Nam Viet Corp | Consumer Defensive | micro | 176 | Buy | B+ | B+ | B | C- | C+ |
+| 20 | VND.VN | VNDIRECT Securities Corp | Financial Services | small | 759 | Buy | B+ | B- | A+ | C- | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
@@ -198,11 +198,11 @@ Storage 中 1404 个代码(EODHD 普通股,含退市),通过股票池规则 348 
 
 | 组合 | 贡献最大的 5 只 | 占超额 | 超额 vs 基准 | 去掉后 | 超额 vs 同组 | 去掉后 |
 |---|---|---|---|---|---|---|
-| 景气度 微盘 $50m-$300m Strong Buy 等权 | HDC.VN HAH.VN DPR.VN DGC.VN VCI.VN | 208% | -4.0% | -11.8% | -4.0% | -11.8% |
-| 景气度 微盘 $50m-$300m 前 20 名 | HAH.VN PET.VN VCI.VN TCM.VN DBC.VN | 56% | +0.7% | -2.9% | +0.7% | -3.0% |
+| 景气度 微盘 $50m-$300m Strong Buy 等权 | HDC.VN HAH.VN DPR.VN DGC.VN VCI.VN | 197% | -3.5% | -11.2% | -3.5% | -11.2% |
+| 景气度 微盘 $50m-$300m 前 20 名 | HAH.VN PET.VN VCI.VN TCM.VN DPG.VN | 58% | +0.7% | -2.6% | +0.6% | -2.7% |
 | 景气度 微盘 $50m-$300m AP 仿制 (12 个月) | HSG.VN CSV.VN VCI.VN DGC.VN VSC.VN | 144% | +5.1% | -7.1% | +5.0% | -7.2% |
 | 景气度 小盘 $300m-$2bn Strong Buy 等权 | SSI.VN HSG.VN VCI.VN DCM.VN PDR.VN | 161% | +0.3% | -6.2% | -2.3% | -8.8% |
-| 景气度 小盘 $300m-$2bn 前 20 名 | DIG.VN SSI.VN DGC.VN DCM.VN LPB.VN | 100% | +0.5% | -0.8% | -2.1% | -3.4% |
+| 景气度 小盘 $300m-$2bn 前 20 名 | DIG.VN SSI.VN DGC.VN DCM.VN LPB.VN | 101% | +0.5% | -0.9% | -2.1% | -3.5% |
 | 景气度 小盘 $300m-$2bn AP 仿制 (12 个月) | HSG.VN DCM.VN HDG.VN VRE.VN DGC.VN | 316% | -0.5% | -5.5% | -3.1% | -8.1% |
 | 景气度 中盘 $2bn-$10bn Strong Buy 等权 | HPG.VN VHM.VN FPT.VN VPB.VN TCB.VN | 107% | +3.3% | -2.5% | +3.2% | -2.6% |
 | 景气度 中盘 $2bn-$10bn 前 20 名 | FPT.VN HPG.VN VPB.VN CTG.VN MBB.VN | 336% | +0.2% | -2.5% | +0.1% | -2.6% |
@@ -211,10 +211,10 @@ Storage 中 1404 个代码(EODHD 普通股,含退市),通过股票池规则 348 
 | 景气度 大盘 >$10bn 前 20 名 | VIC.VN VHM.VN CTG.VN VPB.VN FPT.VN |  | -2.7% | -5.3% | +0.0% | -2.6% |
 | 景气度 大盘 >$10bn AP 仿制 (12 个月) | VIC.VN VHM.VN | 100% | +8.2% | +0.0% | +10.8% | +2.7% |
 | 景气度 AP 池 (>= $500m) Strong Buy 等权 | HPG.VN VIC.VN TCB.VN DCM.VN VHM.VN | 150% | +1.1% | -3.9% | +0.4% | -4.7% |
-| 景气度 AP 池 (>= $500m) 前 20 名 | VIC.VN DGC.VN DIG.VN MBB.VN LPB.VN | 77% | +2.5% | -0.9% | +1.8% | -1.6% |
+| 景气度 AP 池 (>= $500m) 前 20 名 | VIC.VN DGC.VN DIG.VN MBB.VN LPB.VN | 79% | +2.4% | -0.8% | +1.7% | -1.6% |
 | 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | HPG.VN VIC.VN DCM.VN DGC.VN FPT.VN | 226% | +0.9% | -5.9% | +0.2% | -6.6% |
-| 景气度 全部 (>= $50m) Strong Buy 等权 | HDC.VN VCI.VN VHM.VN SSI.VN DGC.VN | 120% | +0.1% | -4.4% | -0.8% | -5.3% |
-| 景气度 全部 (>= $50m) 前 20 名 | VCI.VN VIC.VN HAH.VN DGC.VN SSI.VN | 53% | +2.2% | -0.3% | +1.3% | -1.2% |
+| 景气度 全部 (>= $50m) Strong Buy 等权 | HDC.VN VCI.VN VHM.VN SSI.VN DGC.VN | 119% | +0.2% | -4.3% | -0.7% | -5.2% |
+| 景气度 全部 (>= $50m) 前 20 名 | VCI.VN VIC.VN HAH.VN DGC.VN SSI.VN | 54% | +2.2% | -0.2% | +1.3% | -1.1% |
 | 景气度 全部 (>= $50m) AP 仿制 (12 个月) | HSG.VN VCI.VN DGC.VN CSV.VN VIC.VN | 104% | +6.5% | -0.9% | +5.6% | -1.8% |
 | 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) |  |  | +0.0% | +0.0% | -1.3% | -1.3% |
 | 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 |  |  | +0.0% | +0.0% | -1.7% | -1.7% |

@@ -1,12 +1,12 @@
 {
  "exchange": "TWO",
  "market": "Taiwan (TPEx)",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "57c25c921600361c",
+ "data_fingerprint": "5e88b4df73c9ae8e",
  "storage_parts": {
-  "eod": 4,
+  "eod": 6,
   "fund": 9
  },
  "symbols_in_storage": 1191,
@@ -14,20 +14,20 @@
  "symbols_priced_in_universe": 1135,
  "symbols_with_prices_ending_early": 74,
  "price_date_first": "1999-08-02",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-15",
   "2026-12-15"
  ],
- "panel_rows": 116718,
+ "panel_rows": 116717,
  "clean_panel_rows": 106153,
- "rated_rows": 69215,
+ "rated_rows": 69179,
  "rating_months": 247,
  "first_rating_month": "2006-04",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
- "live_rated": 597,
- "rated_per_month_2012": 370.7,
+ "live_rating_date": "2026-12-18",
+ "live_rated": 610,
+ "rated_per_month_2012": 370.5,
  "buffett_rows": 2212,
  "buffett_scored_ok_live": 296,
  "buffett_rebalance_month": 4,
@@ -50,22 +50,22 @@
   "interim": 45,
   "annual": 90
  },
- "eodhd_credits_this_run": 0,
+ "eodhd_credits_this_run": 2,
  "coverage_2012": {
   "micro": {
-   "stock_months": 26473,
-   "avg_names": 147.1,
+   "stock_months": 26448,
+   "avg_names": 146.9,
    "valuation": 0.816,
    "growth": 0.924,
    "profitability": 0.991,
    "momentum": 0.99,
-   "revisions": 0.274,
-   "r_sue": 0.164,
+   "revisions": 0.273,
+   "r_sue": 0.163,
    "r_beats": 0.252,
-   "r_ear": 0.552
+   "r_ear": 0.551
   },
   "small": {
-   "stock_months": 9532,
+   "stock_months": 9534,
    "avg_names": 53.0,
    "valuation": 0.76,
    "growth": 0.956,
@@ -101,18 +101,18 @@
    "r_ear": 0.981
   },
   "all": {
-   "stock_months": 37177,
-   "avg_names": 206.5,
+   "stock_months": 37154,
+   "avg_names": 206.4,
    "valuation": 0.803,
    "growth": 0.933,
    "profitability": 0.989,
    "momentum": 0.99,
-   "revisions": 0.39,
+   "revisions": 0.389,
    "r_sue": 0.26,
    "r_beats": 0.368,
    "r_ear": 0.613
   }
  },
  "n_variants": 35,
- "runtime_s": 69
+ "runtime_s": 42
 }

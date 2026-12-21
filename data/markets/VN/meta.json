@@ -1,31 +1,31 @@
 {
  "exchange": "VN",
  "market": "Vietnam (HOSE/HNX)",
- "run_date": "2026-12-17",
- "git_sha": "cb000f4",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "5d1269d8bce099d3",
+ "data_fingerprint": "af564eb01e0a882a",
  "storage_parts": {
-  "eod": 7,
+  "eod": 9,
   "fund": 11
  },
  "symbols_in_storage": 1404,
  "symbols_in_universe": 348,
  "symbols_priced_in_universe": 348,
- "symbols_with_prices_ending_early": 26,
+ "symbols_with_prices_ending_early": 27,
  "price_date_first": "2000-07-31",
- "price_date_last": "2026-12-16",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-15",
   "2026-12-17"
  ],
- "panel_rows": 33068,
+ "panel_rows": 33069,
  "clean_panel_rows": 13387,
  "rated_rows": 12251,
  "rating_months": 199,
  "first_rating_month": "2010-04",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-16",
+ "live_rating_date": "2026-12-18",
  "live_rated": 171,
  "rated_per_month_2012": 144.1,
  "buffett_rows": 13,
@@ -48,10 +48,10 @@
   "interim": 45,
   "annual": 90
  },
- "eodhd_credits_this_run": 4,
+ "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
-   "stock_months": 3521,
+   "stock_months": 3522,
    "avg_names": 41.4,
    "valuation": 0.984,
    "growth": 0.758,
@@ -63,7 +63,7 @@
    "r_ear": 0.959
   },
   "small": {
-   "stock_months": 3179,
+   "stock_months": 3178,
    "avg_names": 38.8,
    "valuation": 0.965,
    "growth": 0.833,
@@ -112,5 +112,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 19
+ "runtime_s": 14
 }

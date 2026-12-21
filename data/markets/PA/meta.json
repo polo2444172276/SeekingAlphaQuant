@@ -1,35 +1,35 @@
 {
  "exchange": "PA",
  "market": "Paris",
- "run_date": "2026-12-15",
- "git_sha": "388131c",
+ "run_date": "2026-12-21",
+ "git_sha": "77bb1b3",
  "script": "scripts/market_models.py",
- "data_fingerprint": "816ba4e76291eeac",
+ "data_fingerprint": "702f75518476df83",
  "storage_parts": {
-  "eod": 6,
-  "fund": 11
+  "eod": 8,
+  "fund": 14
  },
  "symbols_in_storage": 1564,
  "symbols_in_universe": 1065,
  "symbols_priced_in_universe": 1065,
  "symbols_with_prices_ending_early": 460,
  "price_date_first": "1985-01-02",
- "price_date_last": "2026-12-11",
+ "price_date_last": "2026-12-18",
  "fundamentals_fetched": [
   "2026-12-10",
-  "2026-12-10"
+  "2026-12-21"
  ],
- "panel_rows": 168258,
- "clean_panel_rows": 124403,
- "rated_rows": 82163,
+ "panel_rows": 168256,
+ "clean_panel_rows": 124405,
+ "rated_rows": 82164,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-11",
- "live_rated": 310,
+ "live_rating_date": "2026-12-18",
+ "live_rated": 312,
  "rated_per_month_2012": 343.2,
  "buffett_rows": 7424,
- "buffett_scored_ok_live": 427,
+ "buffett_scored_ok_live": 430,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 120,
  "benchmark": "CAC.PA",
@@ -63,10 +63,10 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 4,
+ "eodhd_credits_this_run": 8,
  "coverage_2012": {
   "micro": {
-   "stock_months": 3558,
+   "stock_months": 3560,
    "avg_names": 19.8,
    "valuation": 0.854,
    "growth": 0.958,
@@ -78,31 +78,31 @@
    "r_ear": 0.463
   },
   "small": {
-   "stock_months": 3448,
+   "stock_months": 3449,
    "avg_names": 19.2,
    "valuation": 0.951,
    "growth": 0.985,
    "profitability": 0.906,
-   "momentum": 0.985,
+   "momentum": 0.986,
    "revisions": 0.45,
    "r_sue": 0.365,
    "r_beats": 0.415,
    "r_ear": 0.67
   },
   "mid": {
-   "stock_months": 8334,
+   "stock_months": 8336,
    "avg_names": 46.3,
    "valuation": 0.954,
    "growth": 0.972,
    "profitability": 0.891,
    "momentum": 0.993,
-   "revisions": 0.596,
+   "revisions": 0.595,
    "r_sue": 0.482,
    "r_beats": 0.569,
    "r_ear": 0.769
   },
   "large": {
-   "stock_months": 8390,
+   "stock_months": 8388,
    "avg_names": 46.6,
    "valuation": 0.823,
    "growth": 0.905,
@@ -114,7 +114,7 @@
    "r_ear": 0.774
   },
   "all": {
-   "stock_months": 23730,
+   "stock_months": 23733,
    "avg_names": 131.8,
    "valuation": 0.892,
    "growth": 0.948,
@@ -127,5 +127,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 107
+ "runtime_s": 58
 }

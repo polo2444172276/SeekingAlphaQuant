@@ -1,6 +1,6 @@
 # Shanghai(SHG):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange SHG`,运行日期 2026-12-15,代码版本 `388131c`。价格 1990-04-02 至 2026-12-11;实时评级日 2026-12-11。基准 CSI 300 ETF (510300.SHG)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange SHG`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1990-04-02 至 2026-12-18;实时评级日 2026-12-18。基准 CSI 300 ETF (510300.SHG)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 2499 个代码(EODHD 普通股,含退市),通过股票池规则 2455 个,其中有价格 2455 个;价格序列在最新日前结束(退市/停牌)的 105 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 1550.6 只,最新一期 2316 只。
+Storage 中 2499 个代码(EODHD 普通股,含退市),通过股票池规则 2455 个,其中有价格 2455 个;价格序列在最新日前结束(退市/停牌)的 105 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 1550.6 只,最新一期 2315 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -27,18 +27,18 @@ Storage 中 2499 个代码(EODHD 普通股,含退市),通过股票池规则 2455
 | universe | fund / investment trust / VCT / ETF / SPAC | 1 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 1 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 1 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 2446 | 360626 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 2446 | 360624 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 1 | 44 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 1 | 75 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 7 | 652 |
 | panel | market cap > $1.5tn (no listing here is that large) | 14 | 94 |
-| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 654 | 5975 |
+| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 654 | 5976 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 129 | 14497 |
 | panel | close < $0.05 | 25 | 38 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 42 | 189 |
-| panel | R6 market cap inconsistent with price history and volume | 211 | 1600 |
+| panel | R6 market cap inconsistent with price history and volume | 212 | 1600 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
@@ -77,28 +77,28 @@ Storage 中 2499 个代码(EODHD 普通股,含退市),通过股票池规则 2455
 | 中盘 $2bn-$10bn | AP 仿制 (不限期) | 82 | 10.2% | 9.7% | +5.3% | +7.6% |  |  | 0.84 | -43% | 0.8 |
 | 中盘 $2bn-$10bn | Strong Sell | 8 | -3.5% | -6.7% | -11.1% | -8.8% |  |  | 1.19 | -86% | 5.5 |
 | 中盘 $2bn-$10bn | 同组等权 | 348 | 3.1% | 2.1% | -2.3% | +0.0% |  |  | 0.96 | -62% | 1.5 |
-| 中盘 $2bn-$10bn | 同组市值加权 | 348 | 2.9% | 2.1% | -2.3% | +0.1% |  |  | 0.96 | -60% | 1.1 |
+| 中盘 $2bn-$10bn | 同组市值加权 | 348 | 2.9% | 2.2% | -2.2% | +0.1% |  |  | 0.96 | -60% | 1.1 |
 | 大盘 >$10bn | Strong Buy 等权 | 13 | 14.1% | 12.1% | +7.7% | +7.3% |  |  | 0.93 | -41% | 4.4 |
 | 大盘 >$10bn | 前 20 名 | 20 | 10.3% | 8.9% | +4.5% | +4.1% |  |  | 0.99 | -46% | 3.3 |
 | 大盘 >$10bn | AP 仿制 (12 个月) | 15 | 7.1% | 6.4% | +2.0% | +1.7% |  |  | 0.89 | -43% | 1.6 |
 | 大盘 >$10bn | AP 仿制 (不限期) | 42 | 7.6% | 7.3% | +2.9% | +2.6% |  |  | 0.90 | -38% | 0.7 |
 | 大盘 >$10bn | Strong Sell | 1 | -0.3% | -1.2% | -5.6% | -5.9% |  |  | 1.02 | -70% | 2.4 |
 | 大盘 >$10bn | 同组等权 | 89 | 5.3% | 4.7% | +0.3% | +0.0% |  |  | 0.98 | -45% | 1.2 |
-| 大盘 >$10bn | 同组市值加权 | 89 | 5.2% | 4.9% | +0.5% | +0.1% |  |  | 0.90 | -42% | 0.9 |
+| 大盘 >$10bn | 同组市值加权 | 89 | 5.3% | 4.9% | +0.5% | +0.1% |  |  | 0.90 | -42% | 0.9 |
 | AP 池 (>= $500m) | Strong Buy 等权 | 72 | 16.1% | 12.8% | +8.4% | +8.0% |  |  | 0.89 | -45% | 3.7 |
 | AP 池 (>= $500m) | 前 20 名 | 20 | 15.5% | 11.8% | +7.4% | +7.0% |  |  | 0.92 | -51% | 4.6 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 23 | 13.8% | 12.7% | +8.3% | +7.9% |  |  | 0.95 | -41% | 1.5 |
 | AP 池 (>= $500m) | AP 仿制 (不限期) | 103 | 8.7% | 8.2% | +3.8% | +3.3% |  |  | 0.85 | -41% | 0.8 |
 | AP 池 (>= $500m) | Strong Sell | 41 | 2.0% | -2.4% | -6.8% | -7.2% |  |  | 1.03 | -79% | 4.4 |
 | AP 池 (>= $500m) | 同组等权 | 1162 | 5.6% | 4.8% | +0.4% | +0.0% |  |  | 0.93 | -57% | 0.8 |
-| AP 池 (>= $500m) | 同组市值加权 | 1162 | 4.8% | 4.4% | +0.0% | -0.4% |  |  | 0.90 | -43% | 0.6 |
+| AP 池 (>= $500m) | 同组市值加权 | 1162 | 4.8% | 4.5% | +0.1% | -0.4% |  |  | 0.90 | -43% | 0.6 |
 | 全部 (>= $50m) | Strong Buy 等权 | 78 | 16.4% | 13.0% | +8.6% | +6.1% |  |  | 0.89 | -45% | 3.7 |
 | 全部 (>= $50m) | 前 20 名 | 20 | 15.0% | 11.2% | +6.8% | +4.3% |  |  | 0.92 | -51% | 4.7 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 22 | 14.2% | 13.1% | +8.7% | +6.2% |  |  | 0.97 | -42% | 1.5 |
 | 全部 (>= $50m) | AP 仿制 (不限期) | 100 | 9.3% | 8.7% | +4.3% | +1.8% |  |  | 0.86 | -42% | 0.8 |
 | 全部 (>= $50m) | Strong Sell | 75 | 8.0% | 3.1% | -1.3% | -3.7% |  |  | 0.92 | -69% | 3.9 |
 | 全部 (>= $50m) | 同组等权 | 1524 | 7.5% | 6.9% | +2.5% | +0.0% |  |  | 0.91 | -55% | 0.6 |
-| 全部 (>= $50m) | 同组市值加权 | 1524 | 4.7% | 4.4% | -0.0% | -2.5% |  |  | 0.90 | -44% | 0.6 |
+| 全部 (>= $50m) | 同组市值加权 | 1524 | 4.7% | 4.4% | +0.0% | -2.5% |  |  | 0.90 | -44% | 0.6 |
 
 ### 2018 年至今(退市股覆盖较完整的时段)
 
@@ -157,9 +157,9 @@ Storage 中 2499 个代码(EODHD 普通股,含退市),通过股票池规则 2455
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 47 | 5.0% | 0.7% | +4.3% | +0.8% |  |  | 0.66 | -25% | 0.73 |
-| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 23 | 4.1% | 0.7% | +3.5% | +2.4% |  |  | 0.56 | -28% | 0.50 |
+| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 23 | 4.1% | 0.7% | +3.5% | +2.3% |  |  | 0.56 | -28% | 0.50 |
 | 放宽大盘版,单只上限 5% | 23 | -0.7% | 0.7% | -1.4% | -2.5% |  |  | 0.62 | -34% | 0.49 |
-| 放宽大盘版,等权 | 23 | -1.7% | 0.7% | -2.3% | -3.4% |  |  | 0.65 | -37% | 0.52 |
+| 放宽大盘版,等权 | 23 | -1.7% | 0.7% | -2.3% | -3.5% |  |  | 0.65 | -37% | 0.52 |
 | 最大 N 家中质量≥7,市值加权 | 49 | 3.7% | 0.7% | +3.0% | +1.9% |  |  | 0.75 | -35% | 0.27 |
 | 基准:最大 N 家市值加权 | 300 | 1.9% | 0.7% | +1.2% | +0.1% |  |  | 0.79 | -24% | 0.20 |
 | 基准:最大 N 家等权 | 300 | 1.8% | 0.7% | +1.1% | +0.0% |  |  | 0.92 | -29% | 0.28 |
@@ -167,55 +167,55 @@ Storage 中 2499 个代码(EODHD 普通股,含退市),通过股票池规则 2455
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 600233.SHG | YTO Express Group Co Ltd | Industrials | mid | 9,874 | Strong Buy | A+ | B+ | B+ | A | A+ |
-| 2 | 688019.SHG | Anji Microelectronics Tech C | Technology | mid | 8,308 | Strong Buy | B- | A- | A+ | A+ | A+ |
-| 3 | 601233.SHG | TongKun Group Co Ltd | Consumer Cyclical | mid | 6,931 | Strong Buy | A+ | A+ | B | B+ | A+ |
-| 4 | 600428.SHG | COSCO SHIPPING Specialized C | Industrials | mid | 4,867 | Strong Buy | A+ | A+ | A+ | A+ | C+ |
-| 5 | 688002.SHG | Raytron Technology Co Ltd | Technology | mid | 8,538 | Strong Buy | B+ | A+ | A+ | B+ | B |
-| 6 | 601156.SHG | Eastern Air Logistics Co Ltd | Industrials | mid | 4,895 | Strong Buy | A+ | B | A | A+ | B+ |
-| 7 | 603129.SHG | Zhejiang CFMoto Power Co Ltd | Consumer Cyclical | mid | 7,149 | Strong Buy | B | A+ | A+ | A+ | B+ |
-| 8 | 600989.SHG | Ningxia Baofeng Energy Group | Basic Materials | large | 23,159 | Strong Buy | B+ | A | A+ | A- | B |
-| 9 | 603236.SHG | Quectel Wireless Solutions C | Technology | mid | 4,672 | Strong Buy | B+ | B+ | B | A | A+ |
-| 10 | 600267.SHG | Zhejiang Hisun Pharmaceutica | Healthcare | mid | 2,208 | Strong Buy | A+ | C+ | A- | A+ | A |
-| 11 | 601872.SHG | China Merchants Energy Shipp | Energy | large | 18,780 | Strong Buy | B | A+ | A+ | B+ | B+ |
-| 12 | 603444.SHG | G-bits Network Technology Xi | Communication Services | mid | 3,628 | Strong Buy | A- | A | A+ | C+ | A+ |
-| 13 | 603345.SHG | Fujian Anjoy Foods Co Ltd | Consumer Defensive | mid | 4,827 | Strong Buy | A | A- | B | A | B |
-| 14 | 600754.SHG | Shanghai Jin Jiang Internati | Consumer Cyclical | mid | 3,743 | Strong Buy | B+ | B+ | B | A | A |
-| 15 | 600018.SHG | Shanghai International Port  | Industrials | large | 20,557 | Strong Buy | A- | B- | B+ | A+ | A+ |
-| 16 | 600801.SHG | Huaxin Cement Co Ltd A | Basic Materials | mid | 8,277 | Strong Buy | B+ | B | B+ | A+ | B+ |
-| 17 | 601728.SHG | China Telecom Corp Ltd | Communication Services | large | 92,858 | Strong Buy | A+ | B+ | B+ | B+ | B+ |
-| 18 | 605189.SHG | Wuhu Fuchun Dye and Weave Co | Consumer Cyclical | small | 516 | Strong Buy | A+ | A+ | B+ | A | C+ |
-| 19 | 601900.SHG | Southern Publishing&Media Co | Communication Services | mid | 2,025 | Strong Buy | A+ | B+ | A+ | A- | C+ |
-| 20 | 603369.SHG | Jiangsu King's Luck Brewery  | Consumer Defensive | mid | 6,246 | Strong Buy | B | B | A- | A- | A+ |
+| 1 | 600233.SHG | YTO Express Group Co Ltd | Industrials | mid | 9,728 | Strong Buy | A+ | B+ | B+ | A | A+ |
+| 2 | 688019.SHG | Anji Microelectronics Tech C | Technology | mid | 8,111 | Strong Buy | B- | A- | A+ | A+ | A+ |
+| 3 | 601233.SHG | TongKun Group Co Ltd | Consumer Cyclical | mid | 7,000 | Strong Buy | A+ | A+ | B | B+ | A+ |
+| 4 | 600428.SHG | COSCO SHIPPING Specialized C | Industrials | mid | 5,148 | Strong Buy | A+ | A+ | A+ | A+ | C+ |
+| 5 | 688002.SHG | Raytron Technology Co Ltd | Technology | mid | 8,697 | Strong Buy | B+ | A+ | A+ | B+ | B+ |
+| 6 | 601156.SHG | Eastern Air Logistics Co Ltd | Industrials | mid | 4,971 | Strong Buy | A+ | B | A | A+ | B+ |
+| 7 | 600989.SHG | Ningxia Baofeng Energy Group | Basic Materials | large | 23,520 | Strong Buy | B+ | A | A+ | A- | B |
+| 8 | 603444.SHG | G-bits Network Technology Xi | Communication Services | mid | 3,515 | Strong Buy | A- | A | A+ | C+ | A+ |
+| 9 | 603129.SHG | Zhejiang CFMoto Power Co Ltd | Consumer Cyclical | mid | 7,633 | Strong Buy | B- | A+ | A+ | A+ | B+ |
+| 10 | 603236.SHG | Quectel Wireless Solutions C | Technology | mid | 5,049 | Strong Buy | B+ | B+ | B | A | A+ |
+| 11 | 601728.SHG | China Telecom Corp Ltd | Communication Services | large | 95,189 | Strong Buy | A+ | B+ | B+ | A | B+ |
+| 12 | 600267.SHG | Zhejiang Hisun Pharmaceutica | Healthcare | mid | 2,225 | Strong Buy | A+ | C+ | A- | A+ | A |
+| 13 | 601900.SHG | Southern Publishing&Media Co | Communication Services | mid | 2,102 | Strong Buy | A+ | B+ | A+ | A+ | C+ |
+| 14 | 600018.SHG | Shanghai International Port  | Industrials | large | 20,777 | Strong Buy | A- | B- | B+ | A+ | A+ |
+| 15 | 603369.SHG | Jiangsu King's Luck Brewery  | Consumer Defensive | mid | 6,012 | Strong Buy | B+ | B | A- | A- | A+ |
+| 16 | 605189.SHG | Wuhu Fuchun Dye and Weave Co | Consumer Cyclical | small | 556 | Strong Buy | A+ | A+ | B+ | A+ | C+ |
+| 17 | 600754.SHG | Shanghai Jin Jiang Internati | Consumer Cyclical | mid | 3,573 | Strong Buy | B+ | B+ | B | A- | A |
+| 18 | 600801.SHG | Huaxin Cement Co Ltd A | Basic Materials | mid | 8,421 | Strong Buy | B+ | B | B+ | A+ | B+ |
+| 19 | 603345.SHG | Fujian Anjoy Foods Co Ltd | Consumer Defensive | mid | 4,612 | Strong Buy | A | A | B | A- | B |
+| 20 | 600639.SHG | Shanghai Jinqiao Export Proc | Real Estate | small | 1,518 | Strong Buy | A- | A+ | A+ | A | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 601225.SHG | Shaanxi Coal Industry Co Ltd | cyclical | 42,661 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 2 | 601216.SHG | Inner Mongolia Junzheng Ener | cyclical | 5,936 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 3 | 600085.SHG | Beijing Tongrentang Co Ltd | general | 5,087 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 4 | 601001.SHG | Jinneng Holding Shanxi Coal  | cyclical | 3,895 | 9.00 | 1.00 | 10.00 |  |  |
-| 5 | 600285.SHG | Henan Lingrui Pharmaceutical | general | 2,224 | 9.00 | 1.00 | 10.00 |  |  |
-| 6 | 603587.SHG | Dazzle Fashion Co Ltd | general | 1,134 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 7 | 603519.SHG | Jiangsu Liba Enterprise Join | cyclical | 529 | 9.00 | 1.00 | 10.00 |  |  |
-| 8 | 603886.SHG | Ganso Co Ltd | general | 489 | 8.97 | 1.00 | 9.97 |  |  |
-| 9 | 603444.SHG | G-bits Network Technology Xi | general | 3,628 | 8.96 | 1.00 | 9.96 |  |  |
-| 10 | 600750.SHG | Jiangzhong Pharmaceutical Co | general | 2,178 | 8.97 | 0.98 | 9.95 |  |  |
-| 11 | 600449.SHG | Ningxia Building Materials G | cyclical | 735 | 8.95 | 1.00 | 9.95 |  |  |
-| 12 | 600299.SHG | Bluestar Adisseo Co | cyclical | 3,946 | 8.93 | 1.00 | 9.93 |  |  |
-| 13 | 600211.SHG | Tibet Rhodiola Pharmaceutica | general | 1,818 | 8.91 | 1.00 | 9.91 |  |  |
-| 14 | 600582.SHG | Tian Di Science & Technology | cyclical | 3,456 | 8.90 | 1.00 | 9.90 |  |  |
-| 15 | 601699.SHG | Shanxi LuAn Environmental En | cyclical | 5,664 | 8.89 | 1.00 | 9.89 |  | 是 |
-| 16 | 600557.SHG | Jiangsu Kanion Pharmaceutica | general | 973 | 8.88 | 1.00 | 9.88 | 是 |  |
-| 17 | 603365.SHG | Shanghai Shuixing Home Texti | general | 670 | 8.88 | 1.00 | 9.88 | 是 |  |
-| 18 | 601019.SHG | Shandong Publishing & Media | general | 2,343 | 8.85 | 1.00 | 9.85 |  |  |
-| 19 | 600389.SHG | Nantong Jiangshan Agrochemic | cyclical | 933 | 8.83 | 1.00 | 9.83 |  |  |
-| 20 | 601088.SHG | China Shenhua Energy Co | cyclical | 163,740 | 8.82 | 1.00 | 9.82 |  | 是 |
+| 1 | 601225.SHG | Shaanxi Coal Industry Co Ltd | cyclical | 42,598 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 2 | 601216.SHG | Inner Mongolia Junzheng Ener | cyclical | 6,309 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 3 | 600085.SHG | Beijing Tongrentang Co Ltd | general | 5,119 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 4 | 601001.SHG | Jinneng Holding Shanxi Coal  | cyclical | 4,172 | 9.00 | 1.00 | 10.00 |  |  |
+| 5 | 603587.SHG | Dazzle Fashion Co Ltd | general | 1,108 | 9.00 | 1.00 | 10.00 |  |  |
+| 6 | 603519.SHG | Jiangsu Liba Enterprise Join | cyclical | 525 | 9.00 | 1.00 | 10.00 |  |  |
+| 7 | 600285.SHG | Henan Lingrui Pharmaceutical | general | 2,249 | 9.00 | 0.99 | 9.99 |  |  |
+| 8 | 603886.SHG | Ganso Co Ltd | general | 480 | 8.97 | 1.00 | 9.97 |  |  |
+| 9 | 603444.SHG | G-bits Network Technology Xi | general | 3,515 | 8.96 | 1.00 | 9.96 |  |  |
+| 10 | 600750.SHG | Jiangzhong Pharmaceutical Co | general | 2,177 | 8.97 | 0.98 | 9.95 |  |  |
+| 11 | 600449.SHG | Ningxia Building Materials G | cyclical | 741 | 8.95 | 1.00 | 9.95 |  |  |
+| 12 | 600299.SHG | Bluestar Adisseo Co | cyclical | 3,810 | 8.93 | 1.00 | 9.93 |  |  |
+| 13 | 600211.SHG | Tibet Rhodiola Pharmaceutica | general | 1,776 | 8.91 | 1.00 | 9.91 |  |  |
+| 14 | 600582.SHG | Tian Di Science & Technology | cyclical | 3,317 | 8.90 | 1.00 | 9.90 |  |  |
+| 15 | 601699.SHG | Shanxi LuAn Environmental En | cyclical | 5,764 | 8.89 | 1.00 | 9.89 |  | 是 |
+| 16 | 600557.SHG | Jiangsu Kanion Pharmaceutica | general | 953 | 8.88 | 1.00 | 9.88 |  |  |
+| 17 | 603365.SHG | Shanghai Shuixing Home Texti | general | 655 | 8.88 | 1.00 | 9.88 | 是 |  |
+| 18 | 601019.SHG | Shandong Publishing & Media | general | 2,252 | 8.85 | 1.00 | 9.85 |  |  |
+| 19 | 600389.SHG | Nantong Jiangshan Agrochemic | cyclical | 965 | 8.83 | 1.00 | 9.83 |  |  |
+| 20 | 601088.SHG | China Shenhua Energy Co | cyclical | 165,056 | 8.82 | 1.00 | 9.82 |  | 是 |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
@@ -229,10 +229,10 @@ Storage 中 2499 个代码(EODHD 普通股,含退市),通过股票池规则 2455
 | 景气度 小盘 $300m-$2bn AP 仿制 (12 个月) | 600486.SHG 603606.SHG 603629.SHG 688766.SHG 688025.SHG | 60% | +1.9% | -0.7% | -0.2% | -2.7% |
 | 景气度 中盘 $2bn-$10bn Strong Buy 等权 | 600648.SHG 601216.SHG 600211.SHG 600801.SHG 603444.SHG | 22% | +10.0% | +7.8% | +12.4% | +10.1% |
 | 景气度 中盘 $2bn-$10bn 前 20 名 | 600648.SHG 601216.SHG 603444.SHG 600295.SHG 688411.SHG | 23% | +10.9% | +8.2% | +13.3% | +10.5% |
-| 景气度 中盘 $2bn-$10bn AP 仿制 (12 个月) | 600066.SHG 601216.SHG 600176.SHG 600801.SHG 600183.SHG | 28% | +8.5% | +6.2% | +10.9% | +8.6% |
+| 景气度 中盘 $2bn-$10bn AP 仿制 (12 个月) | 600066.SHG 601216.SHG 600176.SHG 600801.SHG 600183.SHG | 28% | +8.5% | +6.2% | +10.9% | +8.5% |
 | 景气度 大盘 >$10bn Strong Buy 等权 | 600519.SHG 601633.SHG 601012.SHG 601919.SHG 600585.SHG | 52% | +7.7% | +1.7% | +7.3% | +1.4% |
 | 景气度 大盘 >$10bn 前 20 名 | 601919.SHG 601668.SHG 603288.SHG 603260.SHG 603993.SHG | 40% | +4.5% | +2.8% | +4.1% | +2.5% |
-| 景气度 大盘 >$10bn AP 仿制 (12 个月) | 601633.SHG 601012.SHG 601919.SHG 600519.SHG 601166.SHG | 127% | +2.0% | -3.0% | +1.7% | -3.3% |
+| 景气度 大盘 >$10bn AP 仿制 (12 个月) | 601633.SHG 601012.SHG 601919.SHG 600519.SHG 601166.SHG | 126% | +2.0% | -3.0% | +1.7% | -3.3% |
 | 景气度 AP 池 (>= $500m) Strong Buy 等权 | 600648.SHG 601012.SHG 601633.SHG 600633.SHG 600211.SHG | 13% | +8.4% | +7.1% | +8.0% | +6.7% |
 | 景气度 AP 池 (>= $500m) 前 20 名 | 601012.SHG 601216.SHG 600183.SHG 600801.SHG 603444.SHG | 27% | +7.4% | +6.2% | +7.0% | +5.7% |
 | 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | 601012.SHG 601216.SHG 603929.SHG 600176.SHG 600486.SHG | 27% | +8.3% | +5.3% | +7.9% | +4.9% |

@@ -1,6 +1,6 @@
 # Philippines (PSE)(PSE):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange PSE`,运行日期 2026-12-15,代码版本 `388131c`。价格 1994-06-27 至 2026-12-11;实时评级日 2026-12-11。基准 First Metro Philippine Equity ETF (FMETF.PSE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange PSE`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1994-06-27 至 2026-12-18;实时评级日 2026-12-18。基准 First Metro Philippine Equity ETF (FMETF.PSE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -26,7 +26,7 @@ Storage 中 399 个代码(EODHD 普通股,含退市),通过股票池规则 267 �
 | universe | no yearly income statement | 97 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 32 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 3 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 258 | 29884 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 258 | 29883 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 8 | 267 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 9 | 1036 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 2 | 61 |
@@ -35,7 +35,7 @@ Storage 中 399 个代码(EODHD 普通股,含退市),通过股票池规则 267 �
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 223 | 5451 |
-| panel | close < $0.05 | 151 | 11076 |
+| panel | close < $0.05 | 151 | 11075 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 10 | 139 |
 | panel | R6 market cap inconsistent with price history and volume | 12 | 62 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
@@ -166,49 +166,48 @@ Storage 中 399 个代码(EODHD 普通股,含退市),通过股票池规则 267 �
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-11,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | SM.PSE | SM Investments Corp | Consumer Defensive | large | 11,655 | Buy | C+ | C+ | B | B | C+ |
-| 2 | BDO.PSE | BDO Unibank Inc | Financial Services | large | 10,021 | Hold | C+ | C+ | C+ | B+ | C+ |
-| 3 | AC.PSE | Ayala Corp | Real Estate | mid | 4,906 | Hold | C+ | C+ | C | A- | C+ |
-| 4 | AEV.PSE | Aboitiz Equity Ventures Inc | Utilities | mid | 2,905 | Hold | C+ | B | D+ | A- | C+ |
-| 5 | SMPH.PSE | SM Prime Holdings Inc | Real Estate | mid | 7,254 | Hold | C+ | B- | A- | C- | C+ |
-| 6 | URC.PSE | Universal Robina Corp | Consumer Defensive | mid | 2,100 | Hold | C+ | C | C+ | A- | C+ |
-| 7 | BPI.PSE | Bank of the Philippine Islan | Financial Services | mid | 7,848 | Hold | C+ | C+ | C+ | B- | C+ |
-| 8 | MER.PSE | Manila Electric Co | Utilities | mid | 7,710 | Hold | C+ | B | B- | D | C+ |
-| 9 | MBT.PSE | Metropolitan Bank & Trust Co | Financial Services | mid | 4,299 | Hold | C+ | C+ | C- | B- | C+ |
-| 10 | ALI.PSE | Ayala Land Inc | Real Estate | mid | 2,988 | Hold | C+ | C+ | B- | C- | C+ |
-| 11 | TEL.PSE | PLDT Inc | Technology | mid | 3,137 | Hold | C+ | F | A | D | C+ |
-| 12 | GLO.PSE | Globe Telecom Inc | Technology | mid | 2,755 | Sell | C+ | F | B+ | D | C+ |
-| 13 | IMI.PSE | Integrated Micro-Electronics | Technology | micro | 241 | Sell | C+ | F | F | A | C+ |
-| 14 | WEB.PSE | PhilWeb Corp | Consumer Cyclical | micro | 225 | Sell | C+ | D+ | F | B | C+ |
+| 1 | SM.PSE | SM Investments Corp | Consumer Defensive | large | 12,119 | Buy | C+ | C+ | B | B+ | C+ |
+| 2 | SMPH.PSE | SM Prime Holdings Inc | Real Estate | mid | 7,417 | Buy | C+ | B- | A- | C- | C+ |
+| 3 | BPI.PSE | Bank of the Philippine Islan | Financial Services | mid | 8,243 | Hold | C+ | C+ | C+ | B | C+ |
+| 4 | BDO.PSE | BDO Unibank Inc | Financial Services | large | 10,093 | Hold | C+ | C+ | C+ | B- | C+ |
+| 5 | AC.PSE | Ayala Corp | Real Estate | mid | 4,711 | Hold | C+ | C+ | C | B | C+ |
+| 6 | URC.PSE | Universal Robina Corp | Consumer Defensive | mid | 2,026 | Hold | C+ | C | C+ | B+ | C+ |
+| 7 | MBT.PSE | Metropolitan Bank & Trust Co | Financial Services | mid | 4,371 | Hold | C+ | C+ | C- | B- | C+ |
+| 8 | MER.PSE | Manila Electric Co | Utilities | mid | 7,385 | Hold | C+ | B | B- | D | C+ |
+| 9 | ALI.PSE | Ayala Land Inc | Real Estate | mid | 3,102 | Hold | C+ | C+ | B- | C- | C+ |
+| 10 | TEL.PSE | PLDT Inc | Technology | mid | 3,083 | Hold | C+ | F | A | D | C+ |
+| 11 | IMI.PSE | Integrated Micro-Electronics | Technology | micro | 249 | Sell | C+ | F | F | A+ | C+ |
+| 12 | GLO.PSE | Globe Telecom Inc | Technology | mid | 2,711 | Sell | C+ | F | B+ | D- | C+ |
+| 13 | WEB.PSE | PhilWeb Corp | Consumer Cyclical | micro | 237 | Sell | C+ | D+ | F | B- | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | PSE.PSE | Philippine Stock Exchange In | general | 256 | 8.98 | 1.00 | 9.98 |  |  |
-| 2 | RFM.PSE | RFM Corp | general | 273 | 8.78 | 1.00 | 9.78 |  |  |
-| 3 | SM.PSE | SM Investments Corp | general | 11,655 | 8.77 | 1.00 | 9.77 | 是 | 是 |
-| 4 | GSMI.PSE | Ginebra San Miguel Inc | general | 922 | 8.31 | 1.00 | 9.31 |  | 是 |
-| 5 | DMC.PSE | DMCI Holdings Inc | general | 1,275 | 8.17 | 1.00 | 9.17 | 是 | 是 |
-| 6 | PGOLD.PSE | Puregold Price Club Inc | general | 1,826 | 8.16 | 1.00 | 9.16 | 是 | 是 |
-| 7 | SCC.PSE | Semirara Mining Corp | general | 607 | 8.06 | 1.00 | 9.06 |  |  |
-| 8 | FPH.PSE | First Philippine Holdings Co | general | 526 | 7.99 | 1.00 | 8.99 |  |  |
-| 9 | RLC.PSE | Robinsons Land Corp | general | 1,156 | 7.97 | 1.00 | 8.97 | 是 | 是 |
-| 10 | WLCON.PSE | Wilcon Depot Inc | general | 295 | 7.93 | 1.00 | 8.93 |  |  |
-| 11 | LPZ.PSE | Lopez Holdings Corp | general | 286 | 7.52 | 0.94 | 8.46 |  |  |
-| 12 | AGI.PSE | Alliance Global Group Inc | general | 1,162 | 7.41 | 1.00 | 8.41 |  | 是 |
-| 13 | LTG.PSE | LT Group Inc | general | 2,596 | 8.34 | 0.00 | 8.34 | 是 |  |
-| 14 | AP.PSE | Aboitiz Power Corp | general | 4,783 | 7.27 | 1.00 | 8.27 | 是 | 是 |
-| 15 | COSCO.PSE | Cosco Capital Inc | general | 751 | 8.21 | 0.00 | 8.21 |  |  |
-| 16 | SMPH.PSE | SM Prime Holdings Inc | general | 7,254 | 7.27 | 0.73 | 8.00 | 是 | 是 |
-| 17 | AEV.PSE | Aboitiz Equity Ventures Inc | general | 2,905 | 6.76 | 1.00 | 7.76 |  |  |
-| 18 | CNPF.PSE | Century Pacific Food Inc | general | 1,621 | 7.46 | 0.29 | 7.75 | 是 |  |
-| 19 | PPC.PSE | Pryce Corp | general | 440 | 7.10 | 0.57 | 7.67 |  |  |
-| 20 | SEVN.PSE | Philippine Seven Corp | general | 803 | 6.56 | 1.00 | 7.56 |  |  |
+| 1 | PSE.PSE | Philippine Stock Exchange In | general | 249 | 8.98 | 1.00 | 9.98 |  |  |
+| 2 | RFM.PSE | RFM Corp | general | 271 | 8.78 | 1.00 | 9.78 |  |  |
+| 3 | SM.PSE | SM Investments Corp | general | 12,119 | 8.77 | 1.00 | 9.77 | 是 | 是 |
+| 4 | GSMI.PSE | Ginebra San Miguel Inc | general | 826 | 8.31 | 1.00 | 9.31 |  | 是 |
+| 5 | DMC.PSE | DMCI Holdings Inc | general | 1,160 | 8.17 | 1.00 | 9.17 | 是 | 是 |
+| 6 | PGOLD.PSE | Puregold Price Club Inc | general | 1,837 | 8.16 | 1.00 | 9.16 | 是 | 是 |
+| 7 | SCC.PSE | Semirara Mining Corp | general | 557 | 8.06 | 1.00 | 9.06 |  |  |
+| 8 | FPH.PSE | First Philippine Holdings Co | general | 500 | 7.99 | 1.00 | 8.99 |  |  |
+| 9 | RLC.PSE | Robinsons Land Corp | general | 1,154 | 7.97 | 1.00 | 8.97 | 是 | 是 |
+| 10 | WLCON.PSE | Wilcon Depot Inc | general | 303 | 7.93 | 1.00 | 8.93 |  |  |
+| 11 | LPZ.PSE | Lopez Holdings Corp | general | 273 | 7.52 | 1.00 | 8.52 |  |  |
+| 12 | AGI.PSE | Alliance Global Group Inc | general | 1,155 | 7.41 | 1.00 | 8.41 |  | 是 |
+| 13 | LTG.PSE | LT Group Inc | general | 2,502 | 8.34 | 0.00 | 8.34 | 是 |  |
+| 14 | AP.PSE | Aboitiz Power Corp | general | 5,014 | 7.27 | 1.00 | 8.27 | 是 | 是 |
+| 15 | COSCO.PSE | Cosco Capital Inc | general | 761 | 8.21 | 0.00 | 8.21 |  |  |
+| 16 | SMPH.PSE | SM Prime Holdings Inc | general | 7,417 | 7.27 | 0.70 | 7.97 | 是 | 是 |
+| 17 | AEV.PSE | Aboitiz Equity Ventures Inc | general | 3,080 | 6.76 | 1.00 | 7.76 |  |  |
+| 18 | CNPF.PSE | Century Pacific Food Inc | general | 1,658 | 7.46 | 0.29 | 7.75 | 是 |  |
+| 19 | PPC.PSE | Pryce Corp | general | 446 | 7.10 | 0.56 | 7.66 |  |  |
+| 20 | SEVN.PSE | Philippine Seven Corp | general | 800 | 6.56 | 1.00 | 7.56 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

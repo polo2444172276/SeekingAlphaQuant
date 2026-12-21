@@ -1,7 +1,7 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
 universe,no yearly income statement,1873,,,
 universe,kept,111,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",111,12509.0,8877.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",111,12509.0,8824.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",2,58.0,55.0,PIAB.KAR PIAA.KAR
 panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",0,0.0,0.0,
 panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,1,35.0,35.0,MARI.KAR
@@ -10,7 +10,7 @@ panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likel
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
 panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
 panel,no market cap (no share count),104,1191.0,0.0,
-panel,close < $0.05,23,776.0,386.0,KEL.KAR PTC.KAR PIAA.KAR AHCL.KAR PIAB.KAR BOP.KAR FCCL.KAR FFL.KAR SILK.KAR DCR.KAR
+panel,close < $0.05,23,777.0,387.0,KEL.KAR PTC.KAR PIAA.KAR AHCL.KAR PIAB.KAR BOP.KAR FCCL.KAR FFL.KAR SILK.KAR DCR.KAR
 panel,market cap not within 1%-100x total assets or > $10tn,2,66.0,13.0,NBP.KAR
 panel,R6 market cap inconsistent with price history and volume,7,54.0,51.0,SYS.KAR KAPCO.KAR BOP.KAR MARI.KAR PICT.KAR AHCL.KAR
 panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,
