@@ -39,3 +39,27 @@ The sample is 122 lots, 2022-07 to 2026-11-13, where the sector price files end.
 - Shorting a 54-name basket and rebalancing it daily is costly. A sector ETF (XLK, XLI, ...) as the short leg,
   reset weekly or monthly, would be the realistic version.
 - Each extra 1 % of yearly costs comes straight off a +12 % alpha. Weigh this against SPY's Sharpe of 1.13 over a strong 2022–26 market.
+
+## After funding cost, and SPY + pairs (`scripts/alpha_picks_pairs_funding.py`, chart `alpha_picks_pairs_funded.png`)
+- **What "1:1" means:** dollars, not shares. Each $1 long in the pick is matched by a $1 short, split equally across the peer basket.
+  - Beta hedge: the short is $h per $1 long.
+  - Buy-and-hold: the 1:1 holds only at entry, then the two legs drift apart.
+  - Daily rebalanced: the short is reset to $1 (or $h) of the current long value every day.
+- **Funding:** all capital is borrowed at the 13-week T-bill rate (^IRX, previous close; average 4.3 %, 20.8 % compounded over the sample).
+
+| net of funding | ann. | vol | Sharpe | max DD |
+|---|---|---|---|---|
+| AP long-only | +33.9 % | 31 % | **1.09** | −36 % |
+| SPY | +13.4 % | 16 % | 0.86 | −19 % |
+| L/S daily rebal 1:1 | +10.2 % | 14 % | 0.75 | −18 % |
+| L/S beta hedge | +7.6 % | 13.5 % | 0.61 | −16 % |
+| L/S beta hedge, short proceeds earn T-bill − 0.5 % | +12.1 % | 13.5 % | 0.91 | −15 % |
+| SPY + 0.5x L/S | +17.7 % | 19 % | 0.96 | −23 % |
+| SPY + 1x L/S | +21.5 % | 23 % | 0.96 | −26 % |
+
+- **Combining SPY with the pair only lifts the Sharpe from 0.86 to 0.96.**
+  - The pair's Sharpe after funding is only 0.61, and its correlation with SPY is +0.19.
+  - Even the in-sample best mix (look-ahead) reaches only 0.97.
+  - Without APP, CLS, SMCI and POWL, adding the pair *lowers* the Sharpe (0.82 at 0.5x, 0.73 at 1x).
+- **Long-only AP has the highest funded Sharpe (1.09).** Its edge comes together with beta (1.41 to SPY).
+  Hedging the beta removes the market premium but not the picks' idiosyncratic risk.
