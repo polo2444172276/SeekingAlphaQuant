@@ -63,3 +63,47 @@ The sample is 122 lots, 2022-07 to 2026-11-13, where the sector price files end.
   - Without APP, CLS, SMCI and POWL, adding the pair *lowers* the Sharpe (0.82 at 0.5x, 0.73 at 1x).
 - **Long-only AP has the highest funded Sharpe (1.09).** Its edge comes together with beta (1.41 to SPY).
   Hedging the beta removes the market premium but not the picks' idiosyncratic risk.
+
+## All SA picks: Annual Top 10 + H2 Top 10 + Alpha Picks (`--book all`)
+- **Sample:** 212 lots (50 Annual Top 10, 40 H2 Top 10, 122 Alpha Picks), 2022-01-21 to 2026-11-13.
+  Top 10 names are held until the next annual list is published, then exited the next day. The rules are the same as above.
+- **Charts:** `alpha_picks_pairs_pnl_all.png` (gross) and `alpha_picks_pairs_funded_all.png` (net of T-bill funding).
+  Combinations are in `alpha_picks_pairs_combo_all.csv`.
+- **SPY over the same days:** +13.0 %/yr, vol 17 %, Sharpe 0.79, max drawdown −22 %. This sample includes the 2022 bear market.
+
+| gross (no funding) | ann. | vol | Sharpe | max DD | beta to SPY |
+|---|---|---|---|---|---|
+| buy-and-hold pair 1:1 | +22.7 % | 35 % | 0.77 | −51 % | 0.77 |
+| daily rebal 1:1 | +13.0 % | 14 % | 0.92 | −18 % | 0.30 |
+| **daily rebal, beta hedge** | **+11.1 %** | 13.5 % | 0.85 | −16 % | 0.20 |
+| same, 12-month hold | +9.2 % | 15 % | 0.67 | −23 % | 0.21 |
+| same, without APP / CLS / SMCI / POWL | +5.1 % | 12 % | 0.47 | −15 % | 0.19 |
+| Top 10 lists only, beta hedge | +14.6 % | 20 % | 0.79 | −24 % | 0.27 |
+
+- **Beta-hedged pair:**
+  - Alpha after SPY beta is +8.6 %/yr with a t-statistic of 1.45, so it is not significant.
+  - By year: 2022 −3 %, 2023 +25 %, 2024 +22 %, 2025 +15 %, 2026 −4 %.
+- **Per-lot hedged pair return by list:**
+
+  | list | mean | median | lots beating their peers |
+  |---|---|---|---|
+  | Alpha Picks | +0.46 | 0.00 | 49 % |
+  | Annual Top 10 | +0.25 | +0.06 | 54 % |
+  | **H2 Top 10** | −0.07 | −0.16 | **33 %** |
+
+  The H2 lists lose to their own peers, which matches the negative specific return in `attribution_12m.md`.
+- **Net of funding** (average T-bill 4.0 %):
+
+  | strategy | Sharpe |
+  |---|---|
+  | All SA long-only | **0.91** |
+  | SPY | 0.56 |
+  | L/S beta hedge | 0.55 |
+  | L/S beta hedge, short proceeds earn T-bill − 0.5 % | 0.84 |
+  | SPY + 0.5x L/S | 0.66 |
+  | SPY + 1x L/S | 0.70 |
+  | SPY + 1x L/S, without APP / CLS / SMCI / POWL | 0.48 |
+
+  - The in-sample best fixed mix (look-ahead upper bound) reaches 0.70.
+  - A risk-parity mix using trailing 63-day vols only reaches 0.87.
+    This is better than any fixed mix, because it cuts the L/S weight when its vol spikes. It is one specification, not tuned.

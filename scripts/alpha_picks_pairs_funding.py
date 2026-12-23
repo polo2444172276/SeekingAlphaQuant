@@ -13,6 +13,7 @@ only (it uses the whole sample, i.e. look-ahead).
 Reads data/steve_cress/alpha_picks_pairs_daily_sa.csv, _lots_sa.csv, alpha_picks_vs_spmo_daily.csv;
 writes alpha_picks_pairs_funded.png and alpha_picks_pairs_combo.csv.
 """
+import argparse
 import os
 import sys
 
@@ -37,8 +38,16 @@ def stats(r):
 
 
 def main():
-    pr = pd.read_csv(os.path.join(D, "alpha_picks_pairs_daily_sa.csv"), index_col=0, parse_dates=True)
-    nav = pd.read_csv(os.path.join(D, "alpha_picks_vs_spmo_daily.csv"), index_col=0, parse_dates=True)
+    ap_ = argparse.ArgumentParser()
+    ap_.add_argument("--book", choices=["ap", "all"], default="ap")
+    ap_.add_argument("--ex", help="daily file of a PAIRS_EXCLUDE run, for a robustness line")
+    A = ap_.parse_args()
+    PRE = "" if A.book == "ap" else f"{A.book}_"
+    SUF = "" if A.book == "ap" else f"_{A.book}"
+    NAVF, NAVC, LONG = {"ap": ("alpha_picks_vs_spmo_daily.csv", "AlphaPicks", "AP"),
+                        "all": ("sa_picks_vs_spmo_daily.csv", "AllSA", "All SA")}[A.book]
+    pr = pd.read_csv(os.path.join(D, f"alpha_picks_pairs_daily_{PRE}sa.csv"), index_col=0, parse_dates=True)
+    nav = pd.read_csv(os.path.join(D, NAVF), index_col=0, parse_dates=True)
     idx = pr["beta_rebal"].dropna().index
     sid = db.security_ids("US")["^IRX"]
     irx = pd.Series({pd.Timestamp(r["date"]): r["close"] for r in db.select(
@@ -47,12 +56,12 @@ def main():
     gap = pd.Series(idx, index=idx).diff().dt.days.fillna(1)
     rf = rate * gap / 365                                                           # daily funding cost
 
-    lots = pd.read_csv(os.path.join(D, "alpha_picks_pairs_lots_sa.csv"))
+    lots = pd.read_csv(os.path.join(D, f"alpha_picks_pairs_lots_{PRE}sa.csv"))
     hbar = lots["hedge_beta"].mean()          # average short size per dollar long, for the rebate line
-    ap = nav["AlphaPicks"].pct_change().reindex(idx).fillna(0)
+    ap = nav[NAVC].pct_change().reindex(idx).fillna(0)
     spy = nav["SPY"].pct_change().reindex(idx).fillna(0)
     ex = {  # returns net of funding
-        "AP long-only": ap - rf,
+        f"{LONG} long-only": ap - rf,
         "SPY": spy - rf,
         "L/S daily rebal 1:1": pr["dollar_rebal"].reindex(idx) - rf,
         "L/S beta hedge": pr["beta_rebal"].reindex(idx) - rf,
@@ -75,6 +84,10 @@ def main():
     rp = (w_s * sp + (1 - w_s) * ls).dropna()
     lev = (sp.std() / rp.std())               # scale to SPY's vol (constant, in-sample scale; Sharpe unaffected)
     combos["risk parity (trailing vols), scaled to SPY vol"] = rp * lev
+    if A.ex:
+        exl = pd.read_csv(A.ex, index_col=0, parse_dates=True)["beta_rebal"].reindex(idx).fillna(0) - rf
+        for k in (0.5, 1.0):
+            combos[f"SPY + {k:g}x L/S without APP/CLS/SMCI/POWL"] = sp + k * exl
     for k, r in combos.items():
         rows.append(dict(name=k, **stats(r.dropna())))
     out = pd.DataFrame(rows)
@@ -83,11 +96,11 @@ def main():
     smax = np.sqrt(s1 ** 2 + (s2 - rho * s1) ** 2 / (1 - rho ** 2))
     print(out.round(3).to_string(index=False))
     print(f"corr(SPY, L/S) {rho:+.2f}; in-sample max Sharpe (look-ahead upper bound) {smax:.2f}")
-    out.to_csv(os.path.join(D, "alpha_picks_pairs_combo.csv"), index=False, float_format="%.4f")
+    out.to_csv(os.path.join(D, f"alpha_picks_pairs_combo{SUF}.csv"), index=False, float_format="%.4f")
 
     # chart: two panels, same log scale
     fig, axes = plt.subplots(1, 2, figsize=(13, 5.6), dpi=200, sharey=True)
-    p1 = [("AP long-only", "#257de0", 2.2), ("SPY", "#8a8a8a", 2.0), ("L/S daily rebal 1:1", "#00b894", 1.6),
+    p1 = [(f"{LONG} long-only", "#257de0", 2.2), ("SPY", "#8a8a8a", 2.0), ("L/S daily rebal 1:1", "#00b894", 1.6),
           ("L/S beta hedge", "#6a4ce2", 2.0), ("L/S beta hedge + short rebate", "#ee7fac", 1.6)]
     p2 = [("SPY", "#8a8a8a", 2.0), ("L/S beta hedge", "#6a4ce2", 1.6), ("SPY + 0.5x L/S", "#f47230", 1.8),
           ("SPY + 1x L/S", "#00b894", 2.0)]
@@ -113,10 +126,10 @@ def main():
         ax.set_title(title, loc="left", fontsize=11, color="#111111")
         ax.legend(loc="upper left", frameon=False, fontsize=7.8, labelcolor="#222222")
     axes[0].set_ylabel("Growth of $1, net of funding (log scale)", color="#333333", fontsize=9)
-    fig.suptitle(f"Alpha Picks pairs after funding cost, {idx[0]:%Y-%m} to {idx[-1]:%Y-%m-%d}  "
+    fig.suptitle(f"{LONG if A.book == 'all' else 'Alpha Picks'} pairs after funding cost, {idx[0]:%Y-%m} to {idx[-1]:%Y-%m-%d}  "
                  f"(13-week T-bill, avg {rate.mean():.1%}; no trading costs)", x=0.01, ha="left", fontsize=12)
     fig.tight_layout()
-    p = os.path.join(D, "alpha_picks_pairs_funded.png")
+    p = os.path.join(D, f"alpha_picks_pairs_funded{SUF}.png")
     fig.savefig(p)
     print(p)
 

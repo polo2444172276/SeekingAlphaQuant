@@ -15,7 +15,8 @@ Costs, borrow fees and interest on short proceeds are ignored.
 Per lot (notional 1): pair P&L_t = (L_t - 1) - h * (S_t - 1), L = pick value, S = basket value.
 Portfolio: each open lot gets capital 1; daily return = sum of daily P&L / number of open lots.
 
-Writes data/steve_cress/alpha_picks_pairs_lots.csv and _daily.csv (per variant).
+--book ap|top10|all: Alpha Picks, Annual + H2 Top 10 (held until the next annual list), or both.
+Writes data/steve_cress/alpha_picks_pairs_lots_<tag>.csv and _daily_<tag>.csv (tag = [book_]hold).
 """
 import argparse
 import io
@@ -55,11 +56,30 @@ def stats(r, name):
                 max_drawdown=(eq / eq.cummax() - 1).min(), total=eq.iloc[-1] - 1)
 
 
-def run(hold, same_day, sp, secs, members, spy):
+def top10_lots():
+    """Annual / H2 Top 10 names: picked = publication date, closed = the next annual list's publication
+    date (the book rolls into the new list), so entry and exit are the closes of the following days."""
+    p = db.select("picks", {"source": "in.(Annual Top 10,H2 Top 10)",
+                            "select": "source,list_id,published_date,symbol"})
+    annual = sorted({r["published_date"] for r in p if r["source"] == "Annual Top 10"})
+    out = []
+    for r in p:
+        nxt = [a for a in annual if a > r["published_date"]]
+        out.append({"ticker": r["symbol"], "picked": r["published_date"], "closed": nxt[0] if nxt else None,
+                    "w": 1.0, "book": r["source"]})
+    return out
+
+
+def book_lots(book):
+    ap_ = [dict(l, book="Alpha Picks") for l in aps.lots()]
+    return {"ap": ap_, "top10": top10_lots(), "all": top10_lots() + ap_}[book]
+
+
+def run(hold, same_day, sp, secs, members, spy, book="ap"):
     sym2sec = {r["symbol"]: r for r in secs.values()}
     end_all = sp.index[-1]
     excl = set(filter(None, os.environ.get("PAIRS_EXCLUDE", "").split(",")))   # robustness only
-    lots = [l for l in aps.lots() if l["ticker"] not in excl]
+    lots = [l for l in book_lots(book) if l["ticker"] not in excl]
     rows, pnl_cols, reb_cols, reb_w = [], {}, {}, {}
     for k, l in enumerate(lots):
         meta = sym2sec.get(l["ticker"])
@@ -121,7 +141,7 @@ def run(hold, same_day, sp, secs, members, spy):
             reb_cols[(k, hname + "_rebal")] = rr
             reb_w[k] = w
         spy_r = spy.reindex(days).ffill()
-        rows.append(dict(ticker=l["ticker"], picked=l["picked"], closed=l["closed"], weight=w, entry=entry.date(),
+        rows.append(dict(book=l["book"], ticker=l["ticker"], picked=l["picked"], closed=l["closed"], weight=w, entry=entry.date(),
                          exit=days[-1].date(), level=level, n_peers=len(peers), hedge_beta=h, beta_obs=nobs,
                          long=Lv.iloc[-1] - 1, peers=Sv.iloc[-1] - 1, spy=spy_r.iloc[-1] / spy_r.iloc[0] - 1,
                          pair_dollar=(Lv.iloc[-1] - 1) - (Sv.iloc[-1] - 1),
@@ -150,6 +170,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hold", choices=["sa", "12m"], default="sa")
     ap.add_argument("--same-day", action="store_true")
+    ap.add_argument("--book", choices=["ap", "top10", "all"], default="ap",
+                    help="ap = Alpha Picks, top10 = Annual + H2 Top 10, all = both")
     a = ap.parse_args()
 
     secs = {r["id"]: r for r in db.select("securities", {"market": "eq.US", "select": "id,symbol,sector,industry"})}
@@ -161,13 +183,17 @@ def main():
     sp = sp500_prices()
     spy = db_series(db.security_ids("US")["SPY"])
 
-    lots_df, daily = run(a.hold, a.same_day, sp, secs, by_id, spy)
+    lots_df, daily = run(a.hold, a.same_day, sp, secs, by_id, spy, a.book)
     tag = f"{a.hold}{'_sameday' if a.same_day else ''}"
+    if a.book != "ap":
+        tag = f"{a.book}_{tag}"
+    tag += os.environ.get("PAIRS_TAG", "")
     lots_df = lots_df.sort_values(["picked", "ticker", "closed"], na_position="last")
     lots_df.to_csv(os.path.join(OUT, f"alpha_picks_pairs_lots_{tag}.csv"), index=False, float_format="%.4f")
     dd = pd.DataFrame(daily)
     dd["spy"] = spy.pct_change(fill_method=None).reindex(dd.index)
     dd.to_csv(os.path.join(OUT, f"alpha_picks_pairs_daily_{tag}.csv"), float_format="%.6f")
+    print(lots_df.groupby("book").size().to_dict())
     print(f"variant {tag}: {len(lots_df)} lots, {dd.index[0].date()} -> {dd.index[-1].date()}")
     print(lots_df["level"].value_counts().to_dict(), "median peers", int(lots_df["n_peers"].median()),
           "median hedge beta", round(lots_df["hedge_beta"].median(), 2))
