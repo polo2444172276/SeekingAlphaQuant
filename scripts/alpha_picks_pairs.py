@@ -163,6 +163,7 @@ def main():
 
     lots_df, daily = run(a.hold, a.same_day, sp, secs, by_id, spy)
     tag = f"{a.hold}{'_sameday' if a.same_day else ''}"
+    lots_df = lots_df.sort_values(["picked", "ticker", "closed"], na_position="last")
     lots_df.to_csv(os.path.join(OUT, f"alpha_picks_pairs_lots_{tag}.csv"), index=False, float_format="%.4f")
     dd = pd.DataFrame(daily)
     dd["spy"] = spy.pct_change(fill_method=None).reindex(dd.index)

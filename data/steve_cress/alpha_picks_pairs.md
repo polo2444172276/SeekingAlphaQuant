@@ -1,6 +1,6 @@
 # Long each Alpha Pick, short its S&P 500 peers
 
-Script: `scripts/alpha_picks_pairs.py` (`--hold sa|12m`, `--same-day`).
+Script: `scripts/alpha_picks_pairs.py` (`--hold sa|12m`, `--same-day`); chart: `scripts/alpha_picks_pairs_plot.py` -> `alpha_picks_pairs_pnl.png`.
 Outputs: `alpha_picks_pairs_lots_{sa,12m}.csv` (one row per lot) and `alpha_picks_pairs_daily_{sa,12m}.csv`.
 The sample is 122 lots, 2022-07 to 2026-11-13, where the sector price files end.
 
