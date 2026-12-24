@@ -105,5 +105,36 @@ The sample is 122 lots, 2022-07 to 2026-11-13, where the sector price files end.
   | SPY + 1x L/S, without APP / CLS / SMCI / POWL | 0.48 |
 
   - The in-sample best fixed mix (look-ahead upper bound) reaches 0.70.
-  - A risk-parity mix using trailing 63-day vols only reaches 0.87.
-    This is better than any fixed mix, because it cuts the L/S weight when its vol spikes. It is one specification, not tuned.
+  - A risk-parity mix using trailing 63-day vols showed 0.87. That number is **not** a like-for-like win; see the next section.
+
+## Correction: the risk-parity "0.87" (`scripts/alpha_picks_pairs_riskparity.py`, all SA picks)
+- **The 0.87 vs 0.70 gap came mostly from different days.**
+  - The risk-parity mix needs 63 days of history, so its first weight is on 2022-04-22.
+  - The fixed mixes started on 2022-01-21, and Jan–Apr 2022 was a bad stretch for SPY.
+- **On the same days the gap almost disappears:**
+
+  | mix | Sharpe |
+  |---|---|
+  | risk parity (63-day vols) | 0.87 |
+  | 50/50 | 0.82 |
+  | best fixed weight, chosen in-sample | 0.83 |
+  | static mix at risk parity's average weight (46 % SPY) | 0.82 |
+
+  - Timing therefore adds about +0.05.
+  - Block bootstrap (21-day blocks) of the gap to the best fixed mix: +0.04, 90 % interval [−0.12, +0.17]. It is ≤ 0 in 38 % of draws, so it is not significant.
+- **Window sensitivity:** risk parity minus the static mix at its average weight.
+
+  | window (days) | All SA picks | Alpha Picks only |
+  |---|---|---|
+  | 21 | +0.05 | −0.09 |
+  | 42 | +0.01 | −0.08 |
+  | 63 | +0.05 | −0.05 |
+  | 126 | +0.02 | −0.01 |
+  | 252 | +0.05 | +0.04 |
+
+  There is no robust timing gain.
+- **Where the small gain comes from:**
+  - Vol-managing the L/S leg alone lifts its Sharpe from 0.69 to 0.82, but vol-managing SPY alone lowers it from 0.62 to 0.53.
+  - In 2026 the L/S vol rose (17 % vs SPY 14 %), so risk parity moved toward SPY (55 %). Its 2026 Sharpe was 0.17, against −0.02 for the best fixed mix.
+  - In 2022 it held 72 % L/S, but its Sharpe (−0.33) matched the best fixed mix (−0.32).
+- **The main source of diversification is the roughly 50/50 weight, not the timing.** That weight follows from the two legs having similar vols.
