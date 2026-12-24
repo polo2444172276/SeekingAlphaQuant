@@ -20,6 +20,7 @@ text = db.download("docs/seekingalpha/webinars/2026-11-03_alpha_picks_first_pick
 |---|---|---|---|
 | FNF, BAC, LYG, CI, BNTX, CVX, XOM, QCOM, AMD, F | Steven Cress Top 10 for 2022 (2022-01-19) | `docs/seekingalpha/articles/2022-01-19_top_stocks_for_2022/` (screenshots + `text.md`) | [TOP10_2022.md](TOP10_2022.md) |
 | ASC, VLO, ENGIY, PDD, MNSO, MOD, JXN, VRNA, HDSN, SMCI | Steven Cress Top 10 for 2023 (2023-01-05) | `docs/seekingalpha/articles/2023-01-05_top_10_stocks_for_2023/` (screenshots + `text.md`) | [TOP10_2023.md](TOP10_2023.md) |
+| RELY | Alpha Picks 2026-12-15 | `docs/seekingalpha/articles/2026-12-15_rely_sending_home_bigger_profits/` (19 screenshots + `text.md`) | [RELY.md](RELY.md) (thesis, SA factor grades, and how our replica differs) |
 | MU | Alpha Picks 2026-11-02 (second pick; first pick 2025-10-15) | `docs/seekingalpha/webinars/2026-11-03_alpha_picks_first_pick_MU.txt` | [MU.md](MU.md) |
 
 ## What is missing

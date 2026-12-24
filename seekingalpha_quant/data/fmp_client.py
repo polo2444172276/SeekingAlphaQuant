@@ -78,13 +78,20 @@ class FMPClient:
                 "FMP requests, or pre-populate the .cache/ dir with fixtures."
             )
 
-        params["apikey"] = self.api_key
+        # Cloud sessions: the network proxy injects the real key as the `apikey`
+        # header, and a key in the query string would override it. Set
+        # FMP_API_KEY=proxy-injected there; the placeholder is sent as a header.
+        headers = {}
+        if self.api_key == "proxy-injected":
+            headers["apikey"] = self.api_key
+        else:
+            params["apikey"] = self.api_key
         url = f"{self.base_url}{path}"
 
         last_error = None
         for attempt in range(max_retries):
             self._throttle()
-            response = self.session.get(url, params=params, timeout=30)
+            response = self.session.get(url, params=params, headers=headers, timeout=30)
             if response.status_code == 429:
                 last_error = RuntimeError(f"FMP rate limited (attempt {attempt + 1})")
                 # A short exponential backoff isn't enough to clear a
