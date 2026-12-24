@@ -1,0 +1,199 @@
+src,list,ticker,picked,sector,mcap_bn,bucket,sp500_pct
+Top10,2023H2,AAL,2023-07-25,Industrials,11.0415,large 10-200B,0.1835
+Top10,2023H2,ACLS,2023-07-25,Information Technology,5.7238,mid 2-10B,0.0777
+AlphaPicks,AP,ACLS,2023-04-17,Information Technology,4.1847,mid 2-10B,0.0494
+Top10,2025,AGX,2025-01-10,Industrials,2.1168,mid 2-10B,0.0217
+AlphaPicks,AP,AGX,2024-10-15,Industrials,1.5404,small 0.3-2B,0.0166
+Top10,2026,ALL,2026-01-06,,53.3249,large 10-200B,
+AlphaPicks,AP,ALL,2025-01-02,Financials,50.9544,large 10-200B,0.6683
+Top10,2022,AMD,2022-01-19,Information Technology,183.7785,large 10-200B,0.9274
+Top10,2026,AMD,2026-01-06,,360.5815,mega >=200B,
+AlphaPicks,AP,AMPH,2023-07-03,Health Care,2.7988,mid 2-10B,0.0248
+AlphaPicks,AP,AMR,2022-07-01,Materials,2.2106,mid 2-10B,0.0114
+Top10,2026H2,AMZN,2026-07-14,,2670.2061,mega >=200B,
+AlphaPicks,AP,AMZN,2026-10-01,,2690.0725,mega >=200B,
+Top10,2024,ANF,2024-01-02,Consumer Discretionary,4.4603,mid 2-10B,0.0530
+Top10,2024H2,ANF,2024-06-20,Consumer Discretionary,9.4949,mid 2-10B,0.1429
+AlphaPicks,AP,ANF,2023-10-02,Consumer Discretionary,2.8469,mid 2-10B,0.0298
+Top10,2024,APP,2024-01-02,Communication Services,13.4349,large 10-200B,0.2417
+AlphaPicks,AP,APP,2023-11-15,Communication Services,14.4295,large 10-200B,0.2968
+AlphaPicks,AP,ARCH,2022-07-01,Energy,2.9824,mid 2-10B,0.0244
+AlphaPicks,AP,ARQT,2025-03-17,Health Care,1.8427,small 0.3-2B,0.0217
+Top10,2023,ASC,2023-01-05,Energy,0.5367,small 0.3-2B,0.0016
+AlphaPicks,AP,ASC,2023-03-01,Energy,0.7391,small 0.3-2B,0.0033
+Top10,2026,ATI,2026-01-06,,16.2944,large 10-200B,
+Top10,2026,B,2026-01-06,,76.6145,large 10-200B,
+AlphaPicks,AP,B,2026-01-02,,72.8690,large 10-200B,
+Top10,2022,BAC,2022-01-19,Financials,376.4084,mega >=200B,0.9774
+AlphaPicks,AP,BAC,2026-08-17,,461.2776,mega >=200B,
+Top10,2025H2,BCS,2025-06-17,Financials,62.9903,large 10-200B,0.7191
+Top10,2025H2,BKTI,2025-06-17,Information Technology,0.1583,micro <0.3B,0.0084
+AlphaPicks,AP,BLBD,2024-05-15,Industrials,1.6237,small 0.3-2B,0.0116
+Top10,2022,BNTX,2022-01-19,Health Care,43.9570,large 10-200B,0.6823
+AlphaPicks,AP,BRK-B,2024-07-01,Financials,1516.0052,mega >=200B,0.9900
+AlphaPicks,AP,BTSG,2026-07-15,,14.2623,large 10-200B,
+AlphaPicks,AP,BXC,2022-07-15,Industrials,0.6561,small 0.3-2B,0.0033
+AlphaPicks,AP,CAAP,2023-05-01,Industrials,1.7201,small 0.3-2B,0.0148
+AlphaPicks,AP,CAH,2024-03-01,Health Care,27.2111,large 10-200B,0.4950
+Top10,2023H2,CCL,2023-07-25,Consumer Discretionary,22.5446,large 10-200B,0.4364
+AlphaPicks,AP,CCL,2024-11-01,Consumer Discretionary,28.6000,large 10-200B,0.4876
+AlphaPicks,AP,CDE,2025-09-15,Materials,9.8661,mid 2-10B,0.1532
+Top10,2022,CI,2022-01-19,Health Care,76.4305,large 10-200B,0.8161
+Top10,2026,CIEN,2026-01-06,,32.7130,large 10-200B,
+Top10,2024,CLS,2024-01-02,Information Technology,3.4931,mid 2-10B,0.0298
+Top10,2025,CLS,2025-01-10,Information Technology,11.8763,large 10-200B,0.1867
+Top10,2026,CLS,2026-01-06,,33.6933,large 10-200B,
+AlphaPicks,AP,CLS,2023-10-16,Information Technology,3.0911,mid 2-10B,0.0397
+AlphaPicks,AP,CLS,2024-11-15,Information Technology,9.3598,mid 2-10B,0.1343
+AlphaPicks,AP,CMCSA,2023-12-01,Communication Services,156.5110,large 10-200B,0.9221
+AlphaPicks,AP,CNC,2026-08-03,,30.7254,large 10-200B,
+Top10,2026,COHR,2026-01-06,,28.9790,large 10-200B,
+AlphaPicks,AP,COP,2022-07-01,Energy,113.6899,large 10-200B,0.8990
+Top10,2025,CRDO,2025-01-10,Information Technology,12.2796,large 10-200B,0.1933
+Top10,2025H2,CRDO,2025-06-17,Information Technology,13.6115,large 10-200B,0.2258
+Top10,2026H2,CRDO,2026-07-14,,43.7477,large 10-200B,
+AlphaPicks,AP,CRDO,2025-02-03,Information Technology,11.7751,large 10-200B,0.1817
+AlphaPicks,AP,CRDO,2026-05-01,,32.1367,large 10-200B,
+AlphaPicks,AP,CRM,2023-06-15,Information Technology,204.1650,mega >=200B,0.9455
+AlphaPicks,AP,CSTM,2026-04-01,,3.3280,mid 2-10B,
+AlphaPicks,AP,CVSA,2024-07-15,Consumer Discretionary,2.7809,mid 2-10B,0.0282
+Top10,2022,CVX,2022-01-19,Energy,250.4367,mega >=200B,0.9645
+AlphaPicks,AP,CVX,2022-09-01,Energy,305.4095,mega >=200B,0.9723
+Top10,2023H2,DAL,2023-07-25,Industrials,30.3397,large 10-200B,0.5322
+Top10,2026H2,DAVE,2026-07-14,,5.2337,mid 2-10B,
+AlphaPicks,AP,DINO,2022-12-01,Energy,12.4343,large 10-200B,0.2188
+Top10,2025,DXPE,2025-01-10,Industrials,1.3304,small 0.3-2B,0.0150
+AlphaPicks,AP,DXPE,2025-07-15,Industrials,1.4474,small 0.3-2B,0.0167
+AlphaPicks,AP,DY,2026-02-02,,10.5874,large 10-200B,
+Top10,2025,EAT,2025-01-10,Consumer Discretionary,6.1947,mid 2-10B,0.0817
+Top10,2025H2,EAT,2025-06-17,Consumer Discretionary,8.0661,mid 2-10B,0.1304
+AlphaPicks,AP,EAT,2024-04-01,Consumer Discretionary,2.2207,mid 2-10B,0.0165
+AlphaPicks,AP,EAT,2025-04-15,Consumer Discretionary,6.5700,mid 2-10B,0.1167
+Top10,2023,ENGIY,2023-01-05,Utilities,34.0600,large 10-200B,0.6129
+Top10,2023H2,EXTR,2023-07-25,Information Technology,3.4810,mid 2-10B,0.0347
+AlphaPicks,AP,EZPW,2025-04-01,Financials,0.8705,small 0.3-2B,0.0117
+Top10,2025H2,FINV,2025-06-17,Financials,2.2964,mid 2-10B,0.0301
+AlphaPicks,AP,FN,2026-03-02,,19.5385,large 10-200B,
+Top10,2022,FNF,2022-01-19,Financials,14.6429,large 10-200B,0.2419
+Top10,2024,GCT,2024-01-02,Consumer Discretionary,0.7461,small 0.3-2B,0.0083
+Top10,2024H2,GCT,2024-06-20,Consumer Discretionary,1.2471,small 0.3-2B,0.0116
+AlphaPicks,AP,GCT,2024-04-15,Consumer Discretionary,1.3111,small 0.3-2B,0.0099
+Top10,2025H2,GFI,2025-06-17,Materials,22.2145,large 10-200B,0.3863
+Top10,2024H2,GM,2024-06-20,Consumer Discretionary,53.8918,large 10-200B,0.7193
+AlphaPicks,AP,GM,2024-05-01,Consumer Discretionary,50.5861,large 10-200B,0.7015
+AlphaPicks,AP,GM,2026-02-17,,74.5485,large 10-200B,
+Top10,2023H2,GOOGL,2023-07-25,Communication Services,1528.9689,mega >=200B,0.9934
+AlphaPicks,AP,GOOGL,2023-09-01,Communication Services,1713.1548,mega >=200B,0.9934
+Top10,2023H2,GRBK,2023-07-25,Consumer Discretionary,2.5003,mid 2-10B,0.0215
+AlphaPicks,AP,GRBK,2023-07-17,Consumer Discretionary,2.5239,mid 2-10B,0.0215
+AlphaPicks,AP,HAPN,2024-12-16,Financials,1.8678,small 0.3-2B,0.0200
+Top10,2023,HDSN,2023-01-05,Materials,0.4444,small 0.3-2B,0.0016
+AlphaPicks,AP,HLIT,2022-11-01,Information Technology,1.6530,small 0.3-2B,0.0066
+Top10,2024H2,HTGC,2024-06-20,Financials,3.1458,mid 2-10B,0.0332
+AlphaPicks,AP,ICHR,2026-07-01,,3.8857,mid 2-10B,
+Top10,2026,INCY,2026-01-06,,20.2911,large 10-200B,
+AlphaPicks,AP,INCY,2025-11-03,Health Care,18.4568,large 10-200B,0.3104
+Top10,2025,INTA,2025-01-10,Information Technology,5.0602,mid 2-10B,0.0600
+AlphaPicks,AP,INTC,2026-09-15,,496.0578,mega >=200B,
+Top10,2024,ISNPY,2024-01-02,Financials,59.8030,large 10-200B,0.7632
+AlphaPicks,AP,ITRN,2025-02-18,Information Technology,0.7078,small 0.3-2B,0.0100
+Top10,2023,JXN,2023-01-05,Financials,2.9067,mid 2-10B,0.0231
+AlphaPicks,AP,JXN,2023-02-01,Financials,3.6397,mid 2-10B,0.0264
+Top10,2024H2,KEX,2024-06-20,Industrials,6.8997,mid 2-10B,0.0963
+AlphaPicks,AP,KGC,2025-09-02,Materials,25.3987,large 10-200B,0.4218
+Top10,2026H2,LITE,2026-07-14,,54.9227,large 10-200B,
+AlphaPicks,AP,LITE,2026-03-16,,44.5087,large 10-200B,
+Top10,2024,LPG,2024-01-02,Energy,1.7702,small 0.3-2B,0.0116
+Top10,2025,LRN,2025-01-10,Consumer Discretionary,4.6980,mid 2-10B,0.0567
+AlphaPicks,AP,LRN,2025-06-02,Consumer Discretionary,6.5160,mid 2-10B,0.1037
+AlphaPicks,AP,LTHM,2022-09-15,Materials,7.3395,mid 2-10B,0.1026
+Top10,2022,LYG,2022-01-19,Financials,53.2054,large 10-200B,0.7419
+Top10,2023H2,META,2023-07-25,Communication Services,751.1874,mega >=200B,0.9884
+Top10,2024,META,2024-01-02,Communication Services,908.2614,mega >=200B,0.9901
+AlphaPicks,AP,META,2023-08-15,Communication Services,788.7454,mega >=200B,0.9884
+AlphaPicks,AP,MFC,2023-11-01,Financials,32.7496,large 10-200B,0.5937
+AlphaPicks,AP,MFC,2025-05-01,Financials,52.3602,large 10-200B,0.6900
+Top10,2023H2,MHO,2023-07-25,Consumer Discretionary,2.5972,mid 2-10B,0.0215
+Top10,2024,MHO,2024-01-02,Consumer Discretionary,3.8249,mid 2-10B,0.0430
+AlphaPicks,AP,MHO,2022-10-03,Consumer Discretionary,0.9940,small 0.3-2B,0.0049
+AlphaPicks,AP,MHO,2023-12-15,Consumer Discretionary,3.4342,mid 2-10B,0.0282
+Top10,2023,MNSO,2023-01-05,Consumer Discretionary,3.6737,mid 2-10B,0.0313
+Top10,2023,MOD,2023-01-05,Industrials,1.0498,small 0.3-2B,0.0066
+Top10,2024,MOD,2024-01-02,Industrials,3.1223,mid 2-10B,0.0248
+AlphaPicks,AP,MOD,2022-12-15,Industrials,1.0800,small 0.3-2B,0.0049
+AlphaPicks,AP,MOD,2024-01-02,Industrials,3.1223,mid 2-10B,0.0248
+AlphaPicks,AP,MPC,2023-01-03,Energy,54.1213,large 10-200B,0.7644
+AlphaPicks,AP,MPC,2026-10-15,,141.1117,large 10-200B,
+Top10,2026,MU,2026-01-06,,351.1687,mega >=200B,
+AlphaPicks,AP,MU,2025-10-15,Information Technology,210.4425,mega >=200B,0.9259
+AlphaPicks,AP,MU,2026-11-02,,999.7562,mega >=200B,
+AlphaPicks,AP,MXL,2026-05-15,,7.7767,mid 2-10B,
+AlphaPicks,AP,NEM,2026-01-15,,123.8528,large 10-200B,
+AlphaPicks,AP,NEXA,2026-04-15,,1.5813,small 0.3-2B,
+Top10,2025H2,NGD,2025-06-17,Materials,3.8373,mid 2-10B,0.0569
+AlphaPicks,AP,NUE,2022-07-01,Materials,27.4829,large 10-200B,0.5619
+AlphaPicks,AP,OKTA,2024-02-15,Information Technology,14.6699,large 10-200B,0.2786
+Top10,2025,OPFI,2025-01-10,Financials,0.1947,micro <0.3B,0.0067
+Top10,2026H2,PACS,2026-07-14,,6.7966,mid 2-10B,
+AlphaPicks,AP,PARR,2025-11-17,Energy,2.2293,mid 2-10B,0.0403
+AlphaPicks,AP,PBF,2026-09-01,,8.6396,mid 2-10B,
+Top10,2023,PDD,2023-01-05,Consumer Discretionary,120.2611,large 10-200B,0.8946
+Top10,2024H2,PDD,2024-06-20,Consumer Discretionary,199.4657,large 10-200B,0.9385
+AlphaPicks,AP,PEP,2024-01-16,Consumer Staples,229.9963,mega >=200B,0.9519
+AlphaPicks,AP,PERI,2023-03-15,Communication Services,1.6183,small 0.3-2B,0.0099
+AlphaPicks,AP,POWL,2023-05-15,Industrials,0.6402,small 0.3-2B,0.0066
+AlphaPicks,AP,POWL,2024-10-01,Industrials,2.6722,mid 2-10B,0.0282
+AlphaPicks,AP,PPC,2024-09-16,Consumer Staples,9.5727,mid 2-10B,0.1379
+Top10,2025H2,PSIX,2025-06-17,Industrials,1.2317,small 0.3-2B,0.0151
+Top10,2025H2,PUK,2025-06-17,Financials,31.9602,large 10-200B,0.5184
+Top10,2025,PYPL,2025-01-10,Financials,86.7088,large 10-200B,0.8133
+AlphaPicks,AP,PYPL,2025-01-15,Financials,85.9595,large 10-200B,0.8167
+Top10,2022,QCOM,2022-01-19,Information Technology,201.2175,mega >=200B,0.9306
+AlphaPicks,AP,QTWO,2024-12-02,Information Technology,6.3365,mid 2-10B,0.0782
+AlphaPicks,AP,RCL,2024-03-15,Consumer Discretionary,33.0785,large 10-200B,0.5415
+AlphaPicks,AP,RGA,2024-08-01,Financials,14.8446,large 10-200B,0.2442
+Top10,2024,RYCEY,2024-01-02,Industrials,31.8151,large 10-200B,0.5447
+Top10,2026H2,SEZL,2026-07-14,,5.4107,mid 2-10B,
+AlphaPicks,AP,SFM,2024-06-17,Consumer Staples,7.5928,mid 2-10B,0.1113
+Top10,2024H2,SILV,2024-06-20,Materials,1.1844,small 0.3-2B,0.0116
+AlphaPicks,AP,SKYW,2024-06-03,Industrials,3.0002,mid 2-10B,0.0316
+Top10,2023,SMCI,2023-01-05,Information Technology,4.3849,mid 2-10B,0.0428
+Top10,2024H2,SMCI,2024-06-20,Information Technology,54.5106,large 10-200B,0.7209
+AlphaPicks,AP,SMCI,2022-11-15,Information Technology,4.3538,mid 2-10B,0.0378
+Top10,2026H2,SNDK,2026-07-14,,244.4040,mega >=200B,
+AlphaPicks,AP,SNDK,2026-06-01,,249.1591,mega >=200B,
+AlphaPicks,AP,SNEX,2026-06-15,,6.6653,mid 2-10B,
+Top10,2024H2,SPXC,2024-06-20,Materials,6.4592,mid 2-10B,0.0864
+AlphaPicks,AP,SSRM,2025-06-16,Materials,2.5773,mid 2-10B,0.0334
+Top10,2023H2,STRL,2023-07-25,Industrials,1.7636,small 0.3-2B,0.0116
+Top10,2026H2,STRL,2026-07-14,,20.2315,large 10-200B,
+AlphaPicks,AP,STRL,2023-08-01,Industrials,1.8477,small 0.3-2B,0.0116
+AlphaPicks,AP,STRL,2025-08-01,Industrials,8.2969,mid 2-10B,0.1292
+AlphaPicks,AP,SU,2022-08-01,Energy,45.7855,large 10-200B,0.7150
+AlphaPicks,AP,SYF,2024-09-03,Financials,19.7170,large 10-200B,0.3555
+AlphaPicks,AP,TA,2022-08-15,Consumer Discretionary,0.7767,small 0.3-2B,0.0033
+Top10,2024H2,TCOM,2024-06-20,Consumer Discretionary,32.7601,large 10-200B,0.5382
+AlphaPicks,AP,TEX,2023-01-17,Industrials,3.2523,mid 2-10B,0.0231
+AlphaPicks,AP,TGLS,2023-04-03,Industrials,2.0004,mid 2-10B,0.0148
+AlphaPicks,AP,TIGO,2025-12-15,Communication Services,8.7360,mid 2-10B,0.1284
+AlphaPicks,AP,TMUS,2023-09-15,Communication Services,167.6416,large 10-200B,0.9338
+Top10,2026H2,TTMI,2026-07-14,,14.1565,large 10-200B,
+AlphaPicks,AP,TTMI,2025-10-01,Information Technology,5.9530,mid 2-10B,0.0859
+AlphaPicks,AP,TWLO,2024-02-01,Information Technology,12.7310,large 10-200B,0.2289
+AlphaPicks,AP,UBER,2023-06-01,Industrials,76.8770,large 10-200B,0.8416
+AlphaPicks,AP,UNFI,2025-05-15,Consumer Staples,1.7216,small 0.3-2B,0.0200
+Top10,2025,URBN,2025-01-10,Consumer Discretionary,5.2691,mid 2-10B,0.0633
+AlphaPicks,AP,URI,2023-02-15,Industrials,31.6965,large 10-200B,0.5592
+Top10,2026H2,VICR,2026-07-14,,11.4657,large 10-200B,
+Top10,2025H2,VISN,2025-06-17,Information Technology,1.2410,small 0.3-2B,0.0151
+AlphaPicks,AP,VISN,2025-08-15,Information Technology,3.3380,mid 2-10B,0.0503
+Top10,2023,VLO,2023-01-05,Energy,44.1398,large 10-200B,0.7117
+AlphaPicks,AP,VLO,2022-07-01,Energy,41.4492,large 10-200B,0.7117
+Top10,2023,VRNA,2023-01-05,Health Care,1.9506,small 0.3-2B,0.0082
+AlphaPicks,AP,W,2025-12-01,Consumer Discretionary,14.4040,large 10-200B,0.2353
+AlphaPicks,AP,WFC,2025-03-03,Financials,256.9209,mega >=200B,0.9517
+Top10,2026,WLDN,2026-01-06,,1.6176,small 0.3-2B,
+AlphaPicks,AP,WLDN,2025-07-01,Industrials,0.9029,small 0.3-2B,0.0134
+Top10,2022,XOM,2022-01-19,Energy,311.7593,mega >=200B,0.9726
+AlphaPicks,AP,XOM,2022-10-17,Energy,404.8936,mega >=200B,0.9869
+AlphaPicks,AP,ZETA,2024-08-15,Information Technology,4.9391,mid 2-10B,0.0615
