@@ -39,7 +39,7 @@
    - 3M 61.8 vs ours 61.5, and 1Y −30.5 vs −30.6: these match.
    - 6M 8.8 vs 13.2 and 9M 16.0 vs 29.0: these do not. APP is very volatile, so the choice of start date (calendar months vs a trading-day count) moves the numbers a lot. The window definition needs checking.
    - SA's momentum grade B equals the average of its 4 metric grades (A+, B, B, C-). This is the first case where the factor grade is not more extreme than the metric average.
-4. **Revisions grade vs "% diff to sector":**
+4. **Revisions grade vs "% diff to sector"** (later contradicted by F, see F.md):
    - FY1 revisions: 26 up, 0 down (100 % up) against a sector median of 49.9 % up, which is +101 % → A-.
    - Across the stocks so far: KO +257 % → A+, APP +101 % → A-, NVDA +10 % → B.
    - The grade is monotone in the % difference to the sector median of the up-share. Our proxy should be rebuilt on this.
