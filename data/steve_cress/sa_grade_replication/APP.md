@@ -1,19 +1,32 @@
-# APP: SA quant grades vs our replica (2026-12-24), partial
+# APP: SA quant grades vs our replica (2026-12-24)
 
 - Screenshots: `docs/seekingalpha/articles/2026-12-24_quant_grades_APP/`.
-- Received so far: Profitability, Momentum, Revisions and the TTM growth-rates box.
-- **Missing:** the ratings summary (quant score and the 5 grades), the Valuation table and the Growth grade table.
+- Storage file numbers follow upload order, not scroll order: IMG_7389–7393 (summary, valuation, growth) are files 17–21. Go by the IMG number.
+- SA: Quant **Hold 3.43**. SA Analysts Buy 4.21, Wall Street Strong Buy 4.50.
 - SA sector: **Communication Services** (GICS). FMP files APP under Technology.
 
 | factor | SA | ours, FMP Technology (89 peers) | ours, GICS Comm Services (24 S&P peers) |
 |---|---|---|---|
-| Valuation | ? | C- (re-ranked D) | D (re-ranked D-) |
-| Growth | ? | A | A |
-| Profitability | A+ | A+ | A+ |
-| Momentum | B | B- (re-ranked B) | A- (re-ranked A) |
-| Revisions | A- | – | – |
+| Valuation | **D-** (C, C+) | C- (re-ranked D) | D (re-ranked D-) |
+| Growth | A (A, A) | A | A |
+| Profitability | A+ (A+, A+) | A+ | A+ |
+| Momentum | B (D-, C-) | B- (re-ranked B) | A- (re-ranked A) |
+| Revisions | A- (C+, C+) | – | – |
 
 ## Findings
+
+0. **Two headline results:**
+   - **Valuation:** with the GICS sector, our re-ranked valuation grade is **D-, exactly SA's grade**. With the FMP sector we get C-.
+     SA's metric grades: P/E F/D-/D-/D, PEG C/B-, EV/Sales F/F, EV/EBITDA D-/F, EV/EBIT D/D+, P/S, P/B and P/CF all F.
+   - **Overall rating:** with grades D-/A/A+/B/A-, SA again gives a Hold (3.43). All three stocks so far fit the "one weak factor caps the rating" pattern:
+
+     | stock | weak factor | score |
+     |---|---|---|
+     | NVDA | momentum D+ | 3.48 |
+     | KO | valuation F | 3.47 |
+     | APP | valuation D- | 3.43 |
+
+     In every case the other four grades are B or better, yet the rating is Hold.
 
 1. **The sector label matters most for valuation.**
    - Moving APP from Technology to Communication Services pulls its P/E grade from C to D- and its PEG from C+ to D+, because Comm Services multiples are lower.
