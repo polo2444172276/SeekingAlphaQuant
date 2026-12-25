@@ -52,3 +52,14 @@
    - The 6M and 9M windows differ again, as for APP and F, so SA's window edges are not the same as ours.
    - SA's IT sector medians: −13.7 %, −16.8 %, +3.0 %, −0.9 %.
 7. **Valuation and profitability are also not a simple metric average** for HPE: the factor is below the metric average for valuation and growth, and above it for profitability. A fitted weighted model, or a separate re-rank of the composite, is needed.
+
+## Dividend scorecards (IMG_7478–7495; not part of the quant rating)
+
+- Grades: Div Yield B+, Div Safety B, Div Growth D-, Consistency C-.
+  - Consistency: 4 years of growth C+ (sector median 2.9); 11 years of payments C- (sector median 13).
+- **Dividend growth D- while its metrics are mostly B/A-**:
+  - 1Y TTM 9.6 % B, DPS growth FWD 11.3 % B+, FY1–FY3 B-, 3Y B-, 5Y C-, 10Y A-, revenue FWD B+, EPS FWD A-, FCF/share FWD A.
+  - The clearest case yet that a factor grade is not an average of the visible metric grades.
+  - Ford's dividend growth was also D- with D metrics. Hidden inputs (90-day coefficient of variation, degree of operating leverage, log price, return on net tangible assets) are listed with "–" for HPE's values. Missing inputs may also be scored as worst.
+- Dividend safety again reuses profitability and leverage items (net margin, ROE, CFO, debt ratios, pension status −$74M D+) plus CAPM alpha 1.35 % A and active institutional ownership 72 % B.
+- Dividend yield: SA uses forward FCF yield (8.47 % A-) and FY1 operating earnings yield (13.6 % A). These forward yields would also be good inputs for our valuation factor.
