@@ -42,3 +42,21 @@ Sector sizes: ranked 27 of 475 means SA's Consumer Discretionary universe has 47
    - Ford: 14 up / 2 down = 87.5 % up vs a 33.7 % sector median, +160 % → **B+**. APP's +101 % got A-.
    - So the gap to the sector median is not enough. The number of revisions (APP 26, F 16) or the down-share probably also counts.
    - This replaces the "monotone" claim in APP.md.
+
+## Dividend grades and revision details (second batch, IMG_7427–7445)
+
+SA's dividend grades are not part of the quant rating. These are the dividend scorecards; they help mainly as extra definitions.
+
+- **Revisions, decoded**:
+  - Up share 87.5 % = 5-year average 54.0 % × 1.62; down share 12.5 % = 46.0 % × (1 − 0.728).
+  - Sector medians: up 33.7 %, down 66.3 %; the two add to 100 %.
+  - So SA compares the up/down split with both the sector and the stock's own 5-year average. The grade probably blends the two. Ford's own history is unusually high at 54 % up, which could explain B+ rather than A.
+- **EPS estimates**: FY2026 1.88 (fwd P/E 6.77), FY2027 1.85.
+  - The payout box shows "non-GAAP EPS (FWD) $0.40" next to a 35.3 % payout, which is internally inconsistent: 0.60 / 0.35 implies 1.70.
+  - So SA's own data has display errors; don't fit to every number.
+- **Dividend safety F**:
+  - Mixes payout ratios (C to B-) with balance-sheet and profitability items: interest coverage D-, debt/equity 447 % D-, net margin D, ROE D-, CFO A+, pension funded status −$4.4B F.
+  - It also uses odd features: log of the unadjusted price, 60-month CAPM alpha, active institutional ownership.
+  - Cash per share is graded C+ here but B under profitability, for the same 3.51. The grading population or binning differs per scorecard.
+- **Dividend growth D-** also uses technical features (90-day coefficient of variation, degree of operating leverage 43.6 → A+, log price). This looks like model-selected features rather than a hand-built score.
+- **Consistency D+**: 0 consecutive years of growth (F, sector median 2.8) and 13 years of payments (C, sector median 12.8).
