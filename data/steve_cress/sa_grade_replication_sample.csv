@@ -1,0 +1,11 @@
+ticker,gics_sector,in_sp500,aspect_tested,our_grades_2026-12-24 (V/G/P/M/R; overall)
+NVDA,Information Technology,Y,anchor: mega-cap growth with clean data; calibrates grade cutoffs,C+/A/A/D/C+; Buy
+KO,Consumer Staples,Y,mature defensive compounder: expensive but highly profitable,D/B+/A-/B+/B-; Hold
+APP,Communication Services,Y,sector classification: FMP says Technology; GICS says Communication Services,(ranked vs Technology today)
+F,Consumer Discretionary,Y,negative trailing EPS: how SA handles NM metrics and forward estimates,(P/E < 0)
+HPE,Information Technology,Y,profit inflection: trailing EPS growth x73 makes our PEG ~0; SA grades known from the 2026-12-01 pick (V A; G B+; P A; M A; R A+),(PEG artifact)
+MU,Information Technology,Y,EPS revisions: heavy estimate upgrades; our upgrade-count proxy gives D,B+/A/A/B/D; Buy
+JPM,Financials,Y,bank: gross/EBITDA margins do not apply; financial-sector metric set,C+/B-/B-/C+/B-; Hold
+PLD,Real Estate,Y,REIT: P/E is not meaningful; FFO-based valuation,C-/B-/B+/C/B+; Buy
+XOM,Energy,Y,commodity cyclical: earnings swing with oil prices,C+/C/C/B-/B+; Hold
+ICHR,Information Technology,N,universe: small cap outside the S&P 500 (SA ranks ~5000 names; ours only the S&P 500),(not in our universe)
