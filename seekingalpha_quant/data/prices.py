@@ -9,7 +9,7 @@ from seekingalpha_quant import config
 from seekingalpha_quant.data.fmp_client import SymbolNotEntitled
 
 
-def fetch_price_history(client, ticker, lookback_days=380):
+def fetch_price_history(client, ticker, lookback_days=380, adjusted=True):
     """Fetch daily adjusted close history covering the trailing `lookback_days`.
 
     Uses dividend-adjusted close (both split- and dividend-adjusted), not
@@ -21,11 +21,11 @@ def fetch_price_history(client, ticker, lookback_days=380):
     Returns an empty DataFrame if FMP 402s the symbol under the current plan.
     """
     start = (dt.date.today() - dt.timedelta(days=lookback_days)).isoformat()
+    # adjusted=False: split-adjusted only ("full" endpoint, column `close`) --
+    # SA's momentum is price return, without dividends.
+    path = "/stable/historical-price-eod/dividend-adjusted" if adjusted else "/stable/historical-price-eod/full"
     try:
-        rows = client.get(
-            "/stable/historical-price-eod/dividend-adjusted",
-            {"symbol": ticker, "from": start},
-        )
+        rows = client.get(path, {"symbol": ticker, "from": start})
     except SymbolNotEntitled as exc:
         print(f"[skip] {ticker}: {exc}", file=sys.stderr)
         return pd.DataFrame()
@@ -52,6 +52,21 @@ def _return_since(df, close_col, days_ago):
     if not start_price:
         return None
     return end_price / start_price - 1
+
+
+def _return_months(df, close_col, months):
+    """Price return since the same calendar day `months` months ago (last
+    close on or before it), the way SA's 3M/6M/9M/1Y figures are anchored."""
+    if df.empty:
+        return None
+    target = df.index.max() - pd.DateOffset(months=months)
+    past = df[df.index <= target]
+    if past.empty:
+        return None
+    start_price = past[close_col].iloc[-1]
+    if not start_price:
+        return None
+    return df[close_col].iloc[-1] / start_price - 1
 
 
 def _return_ytd(df, close_col):
@@ -97,7 +112,13 @@ def compute_momentum_row(client, ticker):
         "return_12m": _return_since(df, close_col, 365),
         "return_ytd": _return_ytd(df, close_col),
         "avg_dollar_volume": _avg_dollar_volume(df, close_col),
+        **_price_returns(client, ticker),
     }
+
+
+def _price_returns(client, ticker):
+    df = fetch_price_history(client, ticker, adjusted=False)
+    return {f"price_return_{m}m": _return_months(df, "close", m) for m in (3, 6, 9, 12)}
 
 
 def build_momentum_panel(client, tickers):

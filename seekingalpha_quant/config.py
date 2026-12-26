@@ -59,13 +59,12 @@ PROFITABILITY_METRICS = {
     "cash_per_share": {"higher_is_better": True},
 }
 
+# SA: price return (no dividends) over 3M / 6M / 9M / 1Y, calendar-month anchored.
 MOMENTUM_METRICS = {
-    "return_1m": {"higher_is_better": True},
-    "return_3m": {"higher_is_better": True},
-    "return_6m": {"higher_is_better": True},
-    "return_9m": {"higher_is_better": True},
-    "return_ytd": {"higher_is_better": True},
-    "return_12m": {"higher_is_better": True},
+    "price_return_3m": {"higher_is_better": True},
+    "price_return_6m": {"higher_is_better": True},
+    "price_return_9m": {"higher_is_better": True},
+    "price_return_12m": {"higher_is_better": True},
 }
 
 # SA grades revisions by the FY1 up-revision share (last 90 days) within
