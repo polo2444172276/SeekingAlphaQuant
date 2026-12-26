@@ -141,7 +141,7 @@ SECTOR_METRIC_EXCLUDE = {
 
 # Re-rank each factor's averaged metric percentiles within sector before
 # grading (see factors/base.py).
-RERANK_FACTOR_SCORES = False
+RERANK_FACTOR_SCORES = True
 
 # Percentile (0-100, inclusive lower bound) -> letter grade, highest first.
 GRADE_CUTOFFS = [
