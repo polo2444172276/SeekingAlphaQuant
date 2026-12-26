@@ -28,6 +28,9 @@ def compute_factor_score(df, metrics, sector_col="sector"):
       positive_only     values <= 0 are "NM" (not meaningful, e.g. a
                         negative P/E) and left out, as SA does
       weight            relative weight in the factor (default 1)
+      sectors           only graded for these sectors (e.g. P/FFO for REITs)
+    config.SECTOR_METRIC_EXCLUDE drops metrics that SA shows as "-" for a
+    sector (e.g. EV multiples and margins for banks).
     Averages the metric percentiles present for a given row (weighted) and
     ignores missing ones, rather than requiring every metric to be populated.
     """
@@ -38,6 +41,11 @@ def compute_factor_score(df, metrics, sector_col="sector"):
         values = pd.to_numeric(df[column], errors="coerce")
         if spec.get("positive_only"):
             values = values.where(values > 0)
+        if spec.get("sectors"):
+            values = values.where(df[sector_col].isin(spec["sectors"]))
+        excluded = [sec for sec, cols in config.SECTOR_METRIC_EXCLUDE.items() if column in cols]
+        if excluded:
+            values = values.where(~df[sector_col].isin(excluded))
         pcts[column] = sector_percentile(
             values, df[sector_col], higher_is_better=spec["higher_is_better"]
         )

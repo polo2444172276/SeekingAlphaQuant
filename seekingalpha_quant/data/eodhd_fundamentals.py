@@ -173,6 +173,7 @@ def derive_metrics(symbol, data, as_of):
         "revenue_ttm": rev,
         "ebitda_ttm": ebitda,
         "ebit_ttm": ebit,
+        "ffo_ttm": ni + dep if ni is not None and dep is not None else None,
         "cfo_ttm": cfo,
         "net_income_ttm": ni,
         "eps_ttm_eodhd": eps_ttm,
@@ -232,6 +233,7 @@ def add_valuation_metrics(df):
     df["ps_ttm"] = div("market_cap", "revenue_ttm")
     df["ps_fwd"] = div("market_cap", "fy1_revenue_est")
     df["pcf_ttm"] = div("market_cap", "cfo_ttm")
+    df["p_ffo_ttm"] = div("market_cap", "ffo_ttm")  # FFO ~ net income + D&A
     df["dividend_yield"] = df["dividend_yield"].where(df["dividend_yield"] > 0)
     return df
 

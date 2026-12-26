@@ -36,6 +36,7 @@ VALUATION_METRICS = {
     "pb_ratio": _LOW,
     "pcf_ttm": _LOW,
     "dividend_yield": {"higher_is_better": True},
+    "p_ffo_ttm": {"higher_is_better": False, "positive_only": True, "sectors": ["Real Estate"]},
     "valuation_vs_5y": {"higher_is_better": False, "weight": 4},
 }
 
@@ -125,6 +126,17 @@ FACTOR_WEIGHTS = {
     "momentum": 1 / 6,
     "eps_revisions": 1 / 6,
     "sector_specific": 1 / 6,
+}
+
+# Metrics SA shows as "-" (not applicable) for a whole sector.
+SECTOR_METRIC_EXCLUDE = {
+    "Financials": [
+        "ev_sales_ttm", "ev_sales_fwd", "ev_ebitda_ttm", "ev_ebit_ttm",
+        "gross_margin_ttm", "ebit_margin_ttm", "ebitda_margin_ttm", "fcf_margin_ttm",
+        "rotc_ttm", "capex_to_sales", "asset_turnover", "ebitda_growth_ttm", "ebit_growth_ttm",
+    ],
+    # REITs are valued on FFO, not earnings (p_ffo_ttm below).
+    "Real Estate": ["pe_nongaap_ttm", "pe_nongaap_fwd", "pe_gaap_ttm", "peg_ratio"],
 }
 
 # Re-rank each factor's averaged metric percentiles within sector before
