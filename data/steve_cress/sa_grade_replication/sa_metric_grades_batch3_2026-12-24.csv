@@ -419,3 +419,162 @@ DE,growth,Working Capital Growth (YoY),C-,-3.73,7.78,5.20
 DE,growth,CAPEX Growth (YoY),C-,-9.46,5.85,12.49
 DE,growth,Dividend Per Share Growth (FWD),C-,4.65,6.99,11.48
 DE,growth,1 Year Dividend Growth Rate (TTM),D-,0.00,6.03,15.28
+DOW,valuation,P/E Non-GAAP (TTM),-,,14.61,14.97
+DOW,valuation,P/E Non-GAAP (FWD),B+,10.19,14.52,23.12
+DOW,valuation,P/E GAAP (TTM),-,,16.49,
+DOW,valuation,P/E GAAP (FWD),B-,13.56,14.87,
+DOW,valuation,PEG GAAP (TTM),-,,0.21,
+DOW,valuation,PEG Non-GAAP (FWD),-,,1.01,
+DOW,valuation,EV / Sales (TTM),A-,0.82,1.66,0.98
+DOW,valuation,EV / Sales (FWD),A,0.79,1.68,0.99
+DOW,valuation,EV / EBITDA (TTM),B-,7.73,8.47,8.61
+DOW,valuation,EV / EBITDA (FWD),B+,5.65,7.39,7.78
+DOW,valuation,EV / EBIT (TTM),C-,19.09,13.39,18.93
+DOW,valuation,EV / EBIT (FWD),B-,10.12,11.55,25.09
+DOW,valuation,Price / Sales (TTM),A-,0.44,1.50,0.67
+DOW,valuation,Price / Sales (FWD),A,0.43,1.48,0.67
+DOW,valuation,Price / Book (TTM),B+,1.17,1.74,1.74
+DOW,valuation,Price / Book (FWD),B,1.16,1.66,1.75
+DOW,valuation,Price / Cash Flow (TTM),A,4.14,8.31,8.20
+DOW,valuation,Price / Cash Flow (FWD),A,4.10,8.43,6.88
+DOW,valuation,Dividend Yield (TTM),A,5.37,2.19,6.06
+SPG,valuation,P/E Non-GAAP (TTM),C-,37.72,29.40,
+SPG,valuation,P/E Non-GAAP (FWD),C,36.33,31.95,
+SPG,valuation,EV / EBITDA (TTM),C-,19.31,16.41,
+SPG,valuation,EV / EBIT (TTM),C+,31.12,31.17,
+SPG,valuation,Price / Sales (TTM),D-,10.15,4.54,
+SPG,valuation,Price / Book (TTM),F,17.83,1.51,
+SPG,valuation,Price / Cash Flow (TTM),D+,16.75,13.49,
+SPG,valuation,Price / Rental Revenue (TTM),D,10.91,6.49,
+SPG,valuation,Dividend Yield (TTM),C-,4.02,4.49,
+SPG,valuation,Total Debt/Equity (TTM),F,540.11,96.81,
+SPG,valuation,4 Year Average Dividend Yield,B-,5.07,4.72,
+SPG,valuation,Dividend Yield (FWD),C,4.11,4.57,
+SPG,valuation,Dividend Yield (FY2),C,4.20,4.56,
+SPG,valuation,Net Long Debt/Assets (TTM),D-,66.09,40.68,
+SPG,valuation,P / AFFO (TTM),D+,18.23,14.90,
+SPG,valuation,P / AFFO (FWD),D+,19.23,15.70,
+SPG,valuation,P / FFO (TTM),D,18.05,13.78,
+SPG,valuation,P / FFO (FWD),D,17.53,13.66,
+SPG,valuation,Total Debt/Capital (TTM),F,84.38,49.74,
+SPG,growth,AFFO Growth (3Y Hist. CAGR),C-,0.23,2.40,
+SPG,growth,AFFO Growth (5Y Hist. CAGR),B-,4.87,4.46,
+SPG,growth,AFFO Growth (FWD),C,0.91,2.22,
+SPG,growth,AFFO Growth (YoY),D,-5.35,2.73,
+SPG,growth,CAPEX Growth (YoY),B-,5.86,3.11,
+SPG,growth,Operating Cash Flow Growth (YoY),B-,7.12,4.64,
+SPG,growth,Operating Cash Flow Growth (FWD),B,9.72,7.39,
+SPG,growth,EPS Diluted Growth (YoY),A-,102.22,15.99,
+SPG,growth,Dividend Growth Rate (TTM),B+,5.26,1.20,
+SPG,growth,Dividend Growth Rate 10Y (CAGR),B,3.39,0.92,
+SPG,growth,Dividend Growth Rate 3Y (CAGR),B+,6.50,2.29,
+SPG,growth,Dividend Growth Rate 5Y (CAGR),B-,4.71,3.09,
+SPG,growth,Consecutive Years of Dividend Growth,B+,5,2,
+SPG,growth,Dividend Per Share Growth FY1-FY3 (CAGR),B+,3.08,1.87,
+SPG,growth,Dividend Per Share Growth (FWD),B+,5.09,2.91,
+SPG,growth,EBIT Growth (FWD),D+,2.92,9.26,
+SPG,growth,EBITDA Growth (3Y Hist. CAGR),B+,9.83,4.68,
+SPG,growth,EBITDA Growth (5Y Hist. CAGR),C+,8.28,7.74,
+SPG,growth,EBITDA Growth (FWD),B,8.14,5.93,
+SPG,growth,EBITDA Growth (YoY),A-,16.21,7.22,
+SPG,growth,EPS Diluted Growth (FWD),C-,-1.41,4.39,
+SPG,growth,EPS GAAP Growth (YoY),-,95.18,10.51,
+SPG,growth,EPS GAAP Growth (FWD),-,-1.41,4.42,
+SPG,growth,EPS FWD Long Term Growth (3-5Y CAGR),D-,-2.65,5.34,
+SPG,growth,Free Cash Flow Per Share Growth Rate (FWD),D-,-23.53,5.20,
+SPG,growth,FFO Growth (3Y Hist. CAGR),C+,1.08,1.97,
+SPG,growth,FFO Growth (5Y Hist. CAGR),B,6.26,4.58,
+SPG,growth,FFO Growth (FWD),C,2.02,2.72,
+SPG,growth,FFO Growth (YoY),D+,-5.00,2.08,
+SPG,growth,Levered FCF Growth (YoY),B,39.83,15.62,
+SPG,growth,EBIT Growth (YoY),C,5.16,7.55,
+SPG,growth,Revenue Growth (FWD),B+,9.18,4.42,
+SPG,growth,Revenue Growth (YoY),A-,16.22,7.24,
+SPG,growth,Revenue Growth (3Y Hist. CAGR),B,8.95,4.92,
+SPG,growth,Revenue Growth (5Y Hist. CAGR),C+,7.77,8.05,
+SPG,growth,ROE Growth (FWD),D+,-3.96,2.77,
+SPG,growth,ROE Growth (YoY),B+,51.84,13.12,
+SPG,growth,Total Operating Revenue Growth (3Y Hist. CAGR),C,2.04,3.59,
+SPG,growth,Total Operating Revenue Growth (5Y Hist. CAGR),C,6.69,8.74,
+SPG,growth,Total Operating Revenue Growth Rate (YoY),D,-8.48,4.98,
+SPG,growth,Working Capital Growth (YoY),-,,-4.41,
+DUK,valuation,P/E Non-GAAP (TTM),B-,18.85,19.06,18.95
+DUK,valuation,P/E Non-GAAP (FWD),C,19.10,18.11,18.30
+DUK,valuation,P/E GAAP (TTM),B-,18.93,19.81,19.87
+DUK,valuation,P/E GAAP (FWD),C+,19.04,19.11,18.30
+DUK,valuation,PEG GAAP (TTM),D+,2.55,1.25,
+DUK,valuation,PEG Non-GAAP (FWD),D,2.94,2.28,2.98
+DUK,valuation,EV / Sales (TTM),D+,5.91,4.69,5.78
+DUK,valuation,EV / Sales (FWD),D+,5.82,4.53,5.66
+DUK,valuation,EV / EBITDA (TTM),B-,11.76,12.52,12.31
+DUK,valuation,EV / EBITDA (FWD),C+,11.69,11.91,12.12
+DUK,valuation,EV / EBIT (TTM),C,21.28,20.20,23.07
+DUK,valuation,EV / EBIT (FWD),C,20.66,19.01,21.32
+DUK,valuation,Price / Sales (TTM),C,3.01,2.60,2.89
+DUK,valuation,Price / Sales (FWD),C,2.97,2.61,2.84
+DUK,valuation,Price / Book (TTM),C+,1.85,1.90,1.73
+DUK,valuation,Price / Book (FWD),C+,1.81,1.83,1.63
+DUK,valuation,Price / Cash Flow (TTM),B-,8.72,9.29,9.11
+DUK,valuation,Price / Cash Flow (FWD),B,7.73,8.54,7.78
+DUK,valuation,Dividend Yield (TTM),C+,3.33,3.25,3.79
+DUK,growth,Revenue Growth (YoY),C,6.82,7.92,7.03
+DUK,growth,Revenue Growth (FWD),C-,5.34,6.75,4.34
+DUK,growth,EBITDA Growth (YoY),C-,4.89,9.27,7.52
+DUK,growth,EBITDA Growth (FWD),C,8.10,9.62,10.69
+DUK,growth,EBIT Growth (YoY),C,7.67,10.33,8.70
+DUK,growth,EBIT Growth (FWD),C-,9.19,11.11,11.93
+DUK,growth,EPS Diluted Growth (YoY),C+,7.42,8.81,26.23
+DUK,growth,EPS Diluted Growth (FWD),C+,6.75,6.77,5.52
+DUK,growth,EPS GAAP Growth (YoY),B,10.51,4.06,
+DUK,growth,EPS GAAP Growth (FWD),C+,7.85,7.66,
+DUK,growth,EPS FWD Long Term Growth (3-5Y CAGR),D+,6.49,8.28,6.17
+DUK,growth,Levered FCF Growth (YoY),-,,-11.12,
+DUK,growth,Free Cash Flow Per Share Growth Rate (FWD),-,,-7.98,
+DUK,growth,Operating Cash Flow Growth (YoY),C,-4.17,4.59,10.90
+DUK,growth,Operating Cash Flow Growth (FWD),D,2.36,10.12,9.90
+DUK,growth,ROE Growth (YoY),C+,1.96,2.55,29.88
+DUK,growth,ROE Growth (FWD),B,2.84,1.05,7.34
+DUK,growth,Working Capital Growth (YoY),-,,26.07,
+DUK,growth,CAPEX Growth (YoY),B+,28.83,13.27,9.28
+DUK,growth,Dividend Per Share Growth (FWD),D+,2.81,4.96,2.82
+DUK,growth,1 Year Dividend Growth Rate (TTM),D+,1.90,4.74,1.63
+SMCI,valuation,P/E Non-GAAP (TTM),A+,5.49,20.95,20.19
+SMCI,valuation,P/E Non-GAAP (FWD),A+,4.23,19.39,16.05
+SMCI,valuation,P/E GAAP (TTM),A+,5.84,26.95,22.78
+SMCI,valuation,P/E GAAP (FWD),A+,4.43,25.90,17.95
+SMCI,valuation,PEG GAAP (TTM),A+,0.02,0.53,
+SMCI,valuation,PEG Non-GAAP (FWD),A+,0.19,1.06,
+SMCI,valuation,EV / Sales (TTM),A+,0.46,3.31,1.49
+SMCI,valuation,EV / Sales (FWD),A+,0.32,3.06,1.10
+SMCI,valuation,EV / EBITDA (TTM),A+,5.45,16.24,18.70
+SMCI,valuation,EV / EBITDA (FWD),A+,3.17,12.80,12.11
+SMCI,valuation,EV / EBIT (TTM),A+,5.52,21.33,19.76
+SMCI,valuation,EV / EBIT (FWD),A+,3.19,15.80,12.65
+SMCI,valuation,Price / Sales (TTM),A,0.32,3.24,1.41
+SMCI,valuation,Price / Sales (FWD),A+,0.24,3.08,1.08
+SMCI,valuation,Price / Book (TTM),B+,1.54,3.20,4.66
+SMCI,valuation,Price / Book (FWD),A,1.10,4.18,
+SMCI,valuation,Price / Cash Flow (TTM),-,,17.15,
+SMCI,valuation,Price / Cash Flow (FWD),-,,17.84,
+SMCI,valuation,Dividend Yield (TTM),-,,1.17,
+SMCI,growth,Revenue Growth (YoY),A+,156.46,14.66,59.65
+SMCI,growth,Revenue Growth (FWD),A,58.13,12.96,43.49
+SMCI,growth,EBITDA Growth (YoY),A+,369.07,22.75,88.40
+SMCI,growth,EBITDA Growth (FWD),A,70.98,20.05,51.73
+SMCI,growth,EBIT Growth (YoY),A+,385.41,27.11,100.05
+SMCI,growth,EBIT Growth (FWD),A,73.67,22.97,48.60
+SMCI,growth,EPS Diluted Growth (YoY),A,277.20,26.78,88.68
+SMCI,growth,EPS Diluted Growth (FWD),A-,50.33,19.86,42.07
+SMCI,growth,EPS GAAP Growth (YoY),A-,94.05,18.02,
+SMCI,growth,EPS GAAP Growth (FWD),A-,56.83,20.17,
+SMCI,growth,EPS FWD Long Term Growth (3-5Y CAGR),C+,22.79,20.57,30.12
+SMCI,growth,Levered FCF Growth (YoY),-,,10.80,
+SMCI,growth,Free Cash Flow Per Share Growth Rate (FWD),B-,20.45,17.55,33.30
+SMCI,growth,Operating Cash Flow Growth (YoY),-,,17.77,
+SMCI,growth,Operating Cash Flow Growth (FWD),C+,20.82,19.06,
+SMCI,growth,ROE Growth (YoY),A,153.14,13.03,36.46
+SMCI,growth,ROE Growth (FWD),C,5.34,8.68,
+SMCI,growth,Working Capital Growth (YoY),A-,116.83,13.26,91.52
+SMCI,growth,CAPEX Growth (YoY),B,48.73,19.15,43.18
+SMCI,growth,Dividend Per Share Growth (FWD),-,,6.46,
+SMCI,growth,1 Year Dividend Growth Rate (TTM),-,,6.26,
