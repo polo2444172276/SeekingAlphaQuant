@@ -54,6 +54,7 @@ def main():
     eodhd_df = eodhd_fundamentals.build_panel(fundamentals_df["ticker"])
     fundamentals_df = fundamentals_df.rename(columns={"sector": "fmp_sector"}).merge(eodhd_df, on="ticker", how="left")
     fundamentals_df["sector"] = fundamentals_df["gics_sector"].fillna(fundamentals_df["fmp_sector"])
+    fundamentals_df = eodhd_fundamentals.add_valuation_metrics(fundamentals_df)
 
     print(f"Fetching price history for momentum...", file=sys.stderr)
     momentum_df = build_momentum_panel(client, tickers)

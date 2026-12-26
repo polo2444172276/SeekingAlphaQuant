@@ -214,3 +214,23 @@ def build_panel(symbols, as_of=None):
     as_of = as_of or config.SNAPSHOT_AS_OF or dt.date.today().isoformat()
     data = fetch_many(list(symbols))
     return pd.DataFrame([derive_metrics(s, data.get(s) or {}, as_of) for s in symbols])
+
+
+def add_valuation_metrics(df):
+    """SA's valuation multiples, from FMP price / market cap / EV and the
+    EODHD TTM statements and FY1 estimates (needs both merged into df)."""
+    def div(a, b):
+        a, b = df[a], df[b]
+        return (a / b).where(b != 0)
+    df["pe_nongaap_ttm"] = div("price", "eps_ttm_eodhd")
+    df["pe_nongaap_fwd"] = div("price", "fy1_eps_est")
+    df["pe_gaap_ttm"] = div("market_cap", "net_income_ttm")
+    df["ev_sales_ttm"] = div("enterprise_value", "revenue_ttm")
+    df["ev_sales_fwd"] = div("enterprise_value", "fy1_revenue_est")
+    df["ev_ebitda_ttm"] = div("enterprise_value", "ebitda_ttm")
+    df["ev_ebit_ttm"] = div("enterprise_value", "ebit_ttm")
+    df["ps_ttm"] = div("market_cap", "revenue_ttm")
+    df["ps_fwd"] = div("market_cap", "fy1_revenue_est")
+    df["pcf_ttm"] = div("market_cap", "cfo_ttm")
+    df["dividend_yield"] = df["dividend_yield"].where(df["dividend_yield"] > 0)
+    return df

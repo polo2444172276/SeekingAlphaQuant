@@ -41,6 +41,10 @@ def fetch_ticker_row(client, ticker):
     return {
         "ticker": ticker,
         "sector": profile.get("sector"),
+        "price": profile.get("price"),
+        "market_cap": key_metrics.get("marketCap") or profile.get("marketCap"),
+        "enterprise_value": key_metrics.get("enterpriseValueTTM"),
+        "dividend_yield": ratios.get("dividendYieldTTM"),
         # Valuation
         "pe_ratio": ratios.get("priceToEarningsRatioTTM"),
         "pb_ratio": ratios.get("priceToBookRatioTTM"),

@@ -20,14 +20,22 @@ CACHE_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), ".cache")
 # --- Metrics per factor -----------------------------------------------
 # higher_is_better=False means the raw metric is inverted before ranking
 # (e.g. a lower P/E is a better valuation score).
+# SA's valuation set (TTM and forward). Non-positive multiples are NM.
+_LOW = {"higher_is_better": False, "positive_only": True}
 VALUATION_METRICS = {
-    "pe_ratio": {"higher_is_better": False, "positive_only": True},
-    "pb_ratio": {"higher_is_better": False, "positive_only": True},
-    "ps_ratio": {"higher_is_better": False, "positive_only": True},
-    "pcf_ratio": {"higher_is_better": False, "positive_only": True},
-    "peg_ratio": {"higher_is_better": False, "positive_only": True},
-    "ev_to_sales": {"higher_is_better": False, "positive_only": True},
-    "ev_to_ebitda": {"higher_is_better": False, "positive_only": True},
+    "pe_nongaap_ttm": _LOW,
+    "pe_nongaap_fwd": _LOW,
+    "pe_gaap_ttm": _LOW,
+    "peg_ratio": _LOW,
+    "ev_sales_ttm": _LOW,
+    "ev_sales_fwd": _LOW,
+    "ev_ebitda_ttm": _LOW,
+    "ev_ebit_ttm": _LOW,
+    "ps_ttm": _LOW,
+    "ps_fwd": _LOW,
+    "pb_ratio": _LOW,
+    "pcf_ttm": _LOW,
+    "dividend_yield": {"higher_is_better": True},
 }
 
 # SA's growth set: TTM year-over-year and forward (FY1 estimate vs last FY).
