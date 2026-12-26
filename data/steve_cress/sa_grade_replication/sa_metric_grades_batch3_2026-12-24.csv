@@ -318,16 +318,104 @@ C,valuation,Price / Book (FWD),B+,0.96,1.20,0.69
 C,valuation,Price / Cash Flow (TTM),F,42.41,7.86,
 C,valuation,Price / Cash Flow (FWD),-,,12.10,
 C,valuation,Dividend Yield (TTM),C-,2.26,3.20,3.31
-C,growth,Revenue Growth (YoY),C+,11.11,10.13,
-C,growth,Revenue Growth (FWD),C,7.33,8.36,
+C,growth,Revenue Growth (YoY),C+,11.11,10.13,3.81
+C,growth,Revenue Growth (FWD),C,7.33,8.36,3.27
 C,growth,EBITDA Growth (YoY),-,,13.45,
 C,growth,EBITDA Growth (FWD),-,,11.34,
 C,growth,EBIT Growth (YoY),-,,10.49,
-C,growth,EBIT Growth (FWD),B-,15.81,12.77,
-C,growth,EPS Diluted Growth (YoY),A-,43.54,16.34,
-C,growth,EPS Diluted Growth (FWD),A,29.68,13.17,
+C,growth,EBIT Growth (FWD),B-,15.81,12.77,5.87
+C,growth,EPS Diluted Growth (YoY),A-,43.54,16.34,14.18
+C,growth,EPS Diluted Growth (FWD),A,29.68,13.17,12.41
 C,growth,EPS GAAP Growth (YoY),C+,17.68,16.07,
 C,growth,EPS GAAP Growth (FWD),A,29.68,13.91,
-C,growth,EPS FWD Long Term Growth (3-5Y CAGR),A+,24.64,10.76,
+C,growth,EPS FWD Long Term Growth (3-5Y CAGR),A+,24.64,10.76,12.36
 C,growth,Levered FCF Growth (YoY),-,,11.60,
 C,growth,Free Cash Flow Per Share Growth Rate (FWD),-,,9.41,
+C,growth,Operating Cash Flow Growth (YoY),-,,9.94,
+C,growth,Operating Cash Flow Growth (FWD),-,,8.97,
+C,growth,ROE Growth (YoY),A-,33.71,7.88,7.25
+C,growth,ROE Growth (FWD),A,22.35,3.96,6.00
+C,growth,Working Capital Growth (YoY),-,,-3.93,
+C,growth,CAPEX Growth (YoY),-,,10.56,
+C,growth,Dividend Per Share Growth (FWD),B,8.67,5.42,4.41
+C,growth,1 Year Dividend Growth Rate (TTM),B-,8.33,6.37,2.93
+UBER,valuation,P/E Non-GAAP (TTM),C+,19.77,20.51,24.76
+UBER,valuation,P/E Non-GAAP (FWD),B-,18.26,19.55,29.10
+UBER,valuation,P/E GAAP (TTM),D,36.81,23.91,
+UBER,valuation,P/E GAAP (FWD),C,24.11,22.19,
+UBER,valuation,PEG GAAP (TTM),-,,1.06,
+UBER,valuation,PEG Non-GAAP (FWD),A+,0.61,1.49,
+UBER,valuation,EV / Sales (TTM),C,2.32,2.13,3.26
+UBER,valuation,EV / Sales (FWD),C,2.27,2.06,2.90
+UBER,valuation,EV / EBITDA (TTM),C-,16.76,13.57,69.35
+UBER,valuation,EV / EBITDA (FWD),C+,11.47,11.81,25.23
+UBER,valuation,EV / EBIT (TTM),C+,18.66,18.23,82.58
+UBER,valuation,EV / EBIT (FWD),C+,16.86,16.32,
+UBER,valuation,Price / Sales (TTM),C,2.24,1.79,3.13
+UBER,valuation,Price / Sales (FWD),C,2.18,1.73,2.81
+UBER,valuation,Price / Book (TTM),D+,4.55,2.90,8.59
+UBER,valuation,Price / Book (FWD),C-,4.13,3.01,7.35
+UBER,valuation,Price / Cash Flow (TTM),B-,11.73,13.99,48.66
+UBER,valuation,Price / Cash Flow (FWD),B-,13.55,15.49,30.54
+UBER,valuation,Dividend Yield (TTM),-,,1.48,
+UBER,growth,Revenue Growth (YoY),B,13.94,8.56,37.89
+UBER,growth,Revenue Growth (FWD),B+,15.03,7.29,26.27
+UBER,growth,EBITDA Growth (YoY),A,48.01,10.06,
+UBER,growth,EBITDA Growth (FWD),A,28.96,8.79,46.27
+UBER,growth,EBIT Growth (YoY),A,54.22,10.99,
+UBER,growth,EBIT Growth (FWD),A+,56.76,10.25,76.25
+UBER,growth,EPS Diluted Growth (YoY),F,-78.51,12.51,
+UBER,growth,EPS Diluted Growth (FWD),D-,-1.38,11.65,30.33
+UBER,growth,EPS GAAP Growth (YoY),C,3.73,8.99,
+UBER,growth,EPS GAAP Growth (FWD),D-,-1.38,12.93,
+UBER,growth,EPS FWD Long Term Growth (3-5Y CAGR),A,29.98,12.85,37.34
+UBER,growth,Levered FCF Growth (YoY),B-,9.22,5.18,
+UBER,growth,Free Cash Flow Per Share Growth Rate (FWD),B+,22.82,11.46,80.05
+UBER,growth,Operating Cash Flow Growth (YoY),B,19.73,11.65,
+UBER,growth,Operating Cash Flow Growth (FWD),A-,21.96,9.06,66.95
+UBER,growth,ROE Growth (YoY),F,-83.10,3.63,
+UBER,growth,ROE Growth (FWD),F,-26.23,2.02,
+UBER,growth,Working Capital Growth (YoY),A-,66.65,7.78,
+UBER,growth,CAPEX Growth (YoY),C,2.95,5.85,-4.36
+UBER,growth,Dividend Per Share Growth (FWD),-,,6.99,
+UBER,growth,1 Year Dividend Growth Rate (TTM),-,,6.03,
+DE,valuation,P/E Non-GAAP (TTM),D-,35.70,20.51,20.55
+DE,valuation,P/E Non-GAAP (FWD),D-,32.88,19.55,20.84
+DE,valuation,P/E GAAP (TTM),D,35.72,23.91,20.49
+DE,valuation,P/E GAAP (FWD),D,32.65,22.19,20.82
+DE,valuation,PEG GAAP (TTM),-,,1.06,
+DE,valuation,PEG Non-GAAP (FWD),D+,1.96,1.49,
+DE,valuation,EV / Sales (TTM),D,4.82,2.13,4.93
+DE,valuation,EV / Sales (FWD),D-,5.22,2.06,5.78
+DE,valuation,EV / EBITDA (TTM),D-,27.72,13.57,22.87
+DE,valuation,EV / EBITDA (FWD),F,28.40,11.81,27.22
+DE,valuation,EV / EBIT (TTM),D-,37.26,18.23,27.28
+DE,valuation,EV / EBIT (FWD),D-,34.15,16.32,31.26
+DE,valuation,Price / Sales (TTM),D,3.63,1.79,2.56
+DE,valuation,Price / Sales (FWD),D,3.93,1.73,2.86
+DE,valuation,Price / Book (TTM),D,6.12,2.90,5.53
+DE,valuation,Price / Book (FWD),D,5.70,3.01,5.61
+DE,valuation,Price / Cash Flow (TTM),D-,28.92,13.99,18.37
+DE,valuation,Price / Cash Flow (FWD),D-,27.89,15.49,18.37
+DE,valuation,Dividend Yield (TTM),C-,1.01,1.48,1.23
+DE,growth,Revenue Growth (YoY),C-,4.43,8.56,4.84
+DE,growth,Revenue Growth (FWD),C+,7.33,7.29,3.46
+DE,growth,EBITDA Growth (YoY),D,-3.84,10.06,8.71
+DE,growth,EBITDA Growth (FWD),B-,11.16,8.79,4.32
+DE,growth,EBIT Growth (YoY),D,-6.81,10.99,8.15
+DE,growth,EBIT Growth (FWD),B-,12.34,10.25,5.05
+DE,growth,EPS Diluted Growth (YoY),D+,-2.97,12.51,12.24
+DE,growth,EPS Diluted Growth (FWD),B-,12.69,11.65,9.00
+DE,growth,EPS GAAP Growth (YoY),C-,-2.97,8.99,
+DE,growth,EPS GAAP Growth (FWD),C+,12.69,12.93,
+DE,growth,EPS FWD Long Term Growth (3-5Y CAGR),B+,16.78,12.85,10.66
+DE,growth,Levered FCF Growth (YoY),D+,-19.19,5.18,
+DE,growth,Free Cash Flow Per Share Growth Rate (FWD),C-,5.83,11.46,1.31
+DE,growth,Operating Cash Flow Growth (YoY),D,-19.86,11.65,5.90
+DE,growth,Operating Cash Flow Growth (FWD),C-,4.88,9.06,6.99
+DE,growth,ROE Growth (YoY),D+,-12.44,3.63,-5.81
+DE,growth,ROE Growth (FWD),B,5.82,2.02,-4.95
+DE,growth,Working Capital Growth (YoY),C-,-3.73,7.78,5.20
+DE,growth,CAPEX Growth (YoY),C-,-9.46,5.85,12.49
+DE,growth,Dividend Per Share Growth (FWD),C-,4.65,6.99,11.48
+DE,growth,1 Year Dividend Growth Rate (TTM),D-,0.00,6.03,15.28
