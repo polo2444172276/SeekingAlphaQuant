@@ -1,0 +1,9 @@
+ticker,sa_sector,quant_score,valuation,growth,profitability,momentum,eps_revisions
+AAPL,Information Technology,3.45,F,F,A+,B+,D+
+MSFT,Information Technology,3.48,D-,C-,A+,B,B-
+PLTR,Information Technology,3.47,F,A,A+,A-,B-
+INTC,Information Technology,3.28,C+,A,A+,C+,D+
+SOUN,Information Technology,1.39,C+,C,D+,D-,C-
+GOOGL,Communication Services,3.37,F,B+,A+,C,D+
+META,Communication Services,3.43,F,B-,A+,B+,C-
+AMZN,Consumer Discretionary,4.90,D,A,A+,A-,C+
