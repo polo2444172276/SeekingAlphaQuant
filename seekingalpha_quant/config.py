@@ -68,11 +68,12 @@ MOMENTUM_METRICS = {
     "return_12m": {"higher_is_better": True},
 }
 
-# Proxy metrics — see plan/README for why this is not a true point-in-time
-# consensus-estimate revision, only an analyst upgrade/downgrade proxy.
+# SA grades revisions by the FY1 up-revision share (last 90 days) within
+# sector. EODHD has up/down counts for 30 days only, so the 90-day change in
+# the FY1 consensus EPS is added to cover SA's window.
 EPS_REVISIONS_METRICS = {
-    "net_upgrades_1m": {"higher_is_better": True},
-    "net_upgrades_3m": {"higher_is_better": True},
+    "fy1_up_share": {"higher_is_better": True},
+    "fy1_eps_trend_90d": {"higher_is_better": True},
 }
 
 # One metric per sector, each only populated for the sector(s) it applies

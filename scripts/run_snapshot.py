@@ -61,7 +61,7 @@ def main():
 
     print(f"Fetching analyst grade changes for EPS revisions proxy...", file=sys.stderr)
     eps_df = build_eps_revisions_panel(client, tickers)
-    eps_df = eps_df.merge(fundamentals_df[["ticker", "sector"]], on="ticker", how="left")
+    eps_df = eps_df.merge(fundamentals_df, on="ticker", how="left")
 
     print("Fetching sector-specific fundamentals...", file=sys.stderr)
     sector_df = build_sector_specific_panel(client, fundamentals_df["ticker"], fundamentals_df["fmp_sector"])
@@ -94,7 +94,8 @@ def main():
     raw_panels = fundamentals_df.merge(
         momentum_df.drop(columns=["sector"], errors="ignore"), on="ticker", how="outer"
     ).merge(
-        eps_df.drop(columns=["sector"], errors="ignore"), on="ticker", how="outer"
+        eps_df[["ticker"] + [c for c in eps_df.columns if c not in fundamentals_df.columns]],
+        on="ticker", how="outer"
     ).merge(
         sector_df.drop(columns=["sector", "fmp_sector", "revenue_growth_yoy", "net_margin"], errors="ignore"),
         on="ticker", how="outer",
