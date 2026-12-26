@@ -23,6 +23,7 @@
 | 12 | re-tuned on wide universe: CFO weight 20, own-history weight 2 | 3.80 | 12 / 33 | 4.8 | 4.8 | 1.3 | 1.8 | 6.3 |
 | 13 | revisions on the 90-day FY1 EPS trend only | **3.36** | 12 / 31 | 4.8 | 4.8 | 1.3 | 1.8 | 4.1 |
 | 14 | sector_specific weight 0 (14); 1–5 quant score with weak-factor cap (7) | 3.36 | – | – | – | – | – | – |
+| 15 | own-history weight 1 (equal; only the CFO weight stays fitted) | **3.54** | 11 / 30 | 5.7 | 4.8 | 1.3 | 1.8 | 4.1 |
 
 ## Notes
 

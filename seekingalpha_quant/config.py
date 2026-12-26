@@ -37,7 +37,7 @@ VALUATION_METRICS = {
     "pcf_ttm": _LOW,
     "dividend_yield": {"higher_is_better": True},
     "p_ffo_ttm": {"higher_is_better": False, "positive_only": True, "sectors": ["Real Estate"]},
-    "valuation_vs_5y": {"higher_is_better": False, "weight": 2},
+    "valuation_vs_5y": {"higher_is_better": False, "weight": 1},
 }
 
 # SA's growth set: TTM year-over-year and forward (FY1 estimate vs last FY).
