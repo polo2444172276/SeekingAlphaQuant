@@ -1,0 +1,7 @@
+ticker,sa_sector,quant_score,valuation,growth,profitability,momentum,eps_revisions
+AVGO,Information Technology,4.93,C,A,A+,B+,C+
+CRM,Information Technology,4.41,C,C-,A+,C-,B
+PFE,Health Care,3.43,A-,F,A+,B,B
+NKE,Consumer Discretionary,2.83,C-,F,B+,D+,F
+GM,Consumer Discretionary,4.59,B,A-,A+,B+,C+
+PG,Consumer Staples,3.35,F,D+,A+,A-,B-
