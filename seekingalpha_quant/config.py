@@ -30,14 +30,17 @@ VALUATION_METRICS = {
     "ev_to_ebitda": {"higher_is_better": False, "positive_only": True},
 }
 
+# SA's growth set: TTM year-over-year and forward (FY1 estimate vs last FY).
+# EBITDA = EBIT + D&A from the statements (FMP's EBITDA field is unreliable).
+# A growth rate off a non-positive base is NM and left out.
 GROWTH_METRICS = {
-    "revenue_growth_yoy": {"higher_is_better": True},
-    "revenue_growth_3y": {"higher_is_better": True},
-    "revenue_growth_5y": {"higher_is_better": True},
-    "eps_growth_yoy": {"higher_is_better": True},
-    "eps_growth_3y": {"higher_is_better": True},
-    "eps_growth_5y": {"higher_is_better": True},
-    "ebitda_growth_yoy": {"higher_is_better": True},
+    "revenue_growth_ttm": {"higher_is_better": True},
+    "revenue_growth_fwd": {"higher_is_better": True},
+    "ebitda_growth_ttm": {"higher_is_better": True},
+    "ebit_growth_ttm": {"higher_is_better": True},
+    "eps_growth_ttm": {"higher_is_better": True},
+    "eps_growth_fwd": {"higher_is_better": True},
+    "cfo_growth_ttm": {"higher_is_better": True},
 }
 
 # SA's profitability set (TTM, from EODHD quarterly statements). SA's
