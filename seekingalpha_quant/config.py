@@ -21,13 +21,13 @@ CACHE_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), ".cache")
 # higher_is_better=False means the raw metric is inverted before ranking
 # (e.g. a lower P/E is a better valuation score).
 VALUATION_METRICS = {
-    "pe_ratio": {"higher_is_better": False},
-    "pb_ratio": {"higher_is_better": False},
-    "ps_ratio": {"higher_is_better": False},
-    "pcf_ratio": {"higher_is_better": False},
-    "peg_ratio": {"higher_is_better": False},
-    "ev_to_sales": {"higher_is_better": False},
-    "ev_to_ebitda": {"higher_is_better": False},
+    "pe_ratio": {"higher_is_better": False, "positive_only": True},
+    "pb_ratio": {"higher_is_better": False, "positive_only": True},
+    "ps_ratio": {"higher_is_better": False, "positive_only": True},
+    "pcf_ratio": {"higher_is_better": False, "positive_only": True},
+    "peg_ratio": {"higher_is_better": False, "positive_only": True},
+    "ev_to_sales": {"higher_is_better": False, "positive_only": True},
+    "ev_to_ebitda": {"higher_is_better": False, "positive_only": True},
 }
 
 GROWTH_METRICS = {

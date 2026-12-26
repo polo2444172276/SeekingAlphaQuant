@@ -20,19 +20,29 @@ def sector_percentile(series, sector, higher_is_better=True):
 def compute_factor_score(df, metrics, sector_col="sector"):
     """Combine a set of raw metric columns into one 0-100 factor score.
 
-    `metrics` is a {column_name: {"higher_is_better": bool}} mapping, e.g.
-    seekingalpha_quant.config.VALUATION_METRICS. Equal-weights the metric
-    percentiles present for a given row and ignores missing ones, rather
-    than requiring every metric to be populated.
+    `metrics` is a {column_name: spec} mapping, e.g.
+    seekingalpha_quant.config.VALUATION_METRICS. spec keys:
+      higher_is_better  bool
+      positive_only     values <= 0 are "NM" (not meaningful, e.g. a
+                        negative P/E) and left out, as SA does
+      weight            relative weight in the factor (default 1)
+    Averages the metric percentiles present for a given row (weighted) and
+    ignores missing ones, rather than requiring every metric to be populated.
     """
-    percentile_cols = []
+    pcts, weights = {}, {}
     for column, spec in metrics.items():
-        pct_col = f"_pct_{column}"
-        df[pct_col] = sector_percentile(
-            df[column], df[sector_col], higher_is_better=spec["higher_is_better"]
+        if column not in df:
+            continue
+        values = pd.to_numeric(df[column], errors="coerce")
+        if spec.get("positive_only"):
+            values = values.where(values > 0)
+        pcts[column] = sector_percentile(
+            values, df[sector_col], higher_is_better=spec["higher_is_better"]
         )
-        percentile_cols.append(pct_col)
+        weights[column] = spec.get("weight", 1.0)
 
-    score = df[percentile_cols].mean(axis=1, skipna=True)
-    df = df.drop(columns=percentile_cols)
+    pct = pd.DataFrame(pcts, index=df.index)
+    w = pd.Series(weights)
+    present = pct.notna().mul(w, axis=1)
+    score = pct.fillna(0).mul(w, axis=1).sum(axis=1) / present.sum(axis=1).replace(0, float("nan"))
     return score
