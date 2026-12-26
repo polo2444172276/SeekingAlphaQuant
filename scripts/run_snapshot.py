@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from seekingalpha_quant.data.fmp_client import FMPClient
 from seekingalpha_quant.data.universe import TICKERS
 from seekingalpha_quant.data.fundamentals import build_fundamentals_panel
-from seekingalpha_quant.data.prices import build_momentum_panel
+from seekingalpha_quant.data.prices import build_momentum_panel, fetch_price_history
 from seekingalpha_quant.data.estimates import build_eps_revisions_panel
 from seekingalpha_quant.data.sector_specific import build_sector_specific_panel
 from seekingalpha_quant.data import eodhd_fundamentals
@@ -55,6 +55,12 @@ def main():
     fundamentals_df = fundamentals_df.rename(columns={"sector": "fmp_sector"}).merge(eodhd_df, on="ticker", how="left")
     fundamentals_df["sector"] = fundamentals_df["gics_sector"].fillna(fundamentals_df["fmp_sector"])
     fundamentals_df = eodhd_fundamentals.add_valuation_metrics(fundamentals_df)
+    print("Fetching 5-year prices for own-history valuation...", file=sys.stderr)
+    closes = {}
+    for t in fundamentals_df["ticker"]:
+        hist = fetch_price_history(client, t, lookback_days=5 * 366 + 120, adjusted=False)
+        closes[t] = hist["close"] if not hist.empty else None
+    fundamentals_df = eodhd_fundamentals.add_history_metrics(fundamentals_df, closes)
 
     print(f"Fetching price history for momentum...", file=sys.stderr)
     momentum_df = build_momentum_panel(client, tickers)

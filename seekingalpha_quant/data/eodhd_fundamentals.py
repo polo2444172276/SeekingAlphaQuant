@@ -2,8 +2,8 @@
 
 FMP has no estimate-revision counts, no GICS sector and no forward
 revenue/EBITDA estimates; EODHD's fundamentals endpoint has all three. One
-call per ticker (filtered to the sections used here), trimmed to the last
-12 quarters and cached on disk per day like the FMP client
+call per ticker (filtered to the sections used here), trimmed to the last 28
+quarters (7 years) and cached on disk per day like the FMP client
 (FMP_CACHE_DATE pins the day). In cloud sessions the proxy injects the key.
 """
 
@@ -25,7 +25,7 @@ SECTIONS = ",".join([
     "Financials::Income_Statement::quarterly", "Financials::Cash_Flow::quarterly",
     "Financials::Balance_Sheet::quarterly",
 ])
-KEEP_QUARTERS = 12
+KEEP_QUARTERS = 28
 
 
 def _cache_path(symbol):
@@ -234,3 +234,72 @@ def add_valuation_metrics(df):
     df["pcf_ttm"] = div("market_cap", "cfo_ttm")
     df["dividend_yield"] = df["dividend_yield"].where(df["dividend_yield"] > 0)
     return df
+
+
+HISTORY_PAIRS = {  # current multiple column -> (numerator, denominator) in history
+    "pe_gaap_ttm": ("mcap", "ni"),
+    "ps_ttm": ("mcap", "rev"),
+    "pb_ratio": ("mcap", "equity"),
+    "pcf_ttm": ("mcap", "cfo"),
+    "ev_sales_ttm": ("ev", "rev"),
+    "ev_ebitda_ttm": ("ev", "ebitda"),
+    "ev_ebit_ttm": ("ev", "ebit"),
+}
+
+
+def five_year_averages(data, close, market_cap_now, as_of, years=5):
+    """Average of each multiple at the last 4*years quarter ends (TTM figures,
+    price at the quarter end). Market cap is scaled from today's by the
+    split-adjusted price (share-count changes are ignored)."""
+    import pandas as pd
+    if close is None or close.empty or not market_cap_now:
+        return {}
+    inc = _quarters(data, "Income_Statement", as_of)
+    cf = _quarters(data, "Cash_Flow", as_of)
+    bs = {r["date"]: r for r in _quarters(data, "Balance_Sheet", as_of)}
+    cf_by_date = {r["date"]: i for i, r in enumerate(cf)}
+    p_now = close.iloc[-1]
+    vals = {k: [] for k in HISTORY_PAIRS}
+    for i in range(min(4 * years, max(len(inc) - 3, 0))):
+        q = inc[i]["date"]
+        past = close[close.index <= pd.Timestamp(q)]
+        if past.empty or q not in cf_by_date or q not in bs:
+            continue
+        j = cf_by_date[q]
+        b = bs[q]
+        mcap = market_cap_now * past.iloc[-1] / p_now
+        debt = _num(b.get("shortLongTermDebtTotal")) or 0.0
+        cash = _num(b.get("cashAndShortTermInvestments")) or _num(b.get("cash")) or 0.0
+        ebit, dep = _ttm(inc, "ebit", i), _ttm(cf, "depreciation", j)
+        x = {
+            "mcap": mcap, "ev": mcap + debt - cash,
+            "ni": _ttm(inc, "netIncome", i), "rev": _ttm(inc, "totalRevenue", i),
+            "equity": _num(b.get("totalStockholderEquity")),
+            "cfo": _ttm(cf, "totalCashFromOperatingActivities", j),
+            "ebit": ebit, "ebitda": ebit + dep if ebit is not None and dep is not None else None,
+        }
+        for k, (n, d) in HISTORY_PAIRS.items():
+            if x[n] and x[d] and x[n] > 0 and x[d] > 0:
+                vals[k].append(x[n] / x[d])
+    return {f"{k}_5y_avg": sum(v) / len(v) for k, v in vals.items() if len(v) >= 8}
+
+
+def add_history_metrics(df, closes, as_of=None):
+    """Adds <multiple>_5y_avg columns and valuation_vs_5y: the median, over
+    the multiples, of current / own 5-year average - 1 (SA shows every
+    valuation metric against the stock's own 5Y average)."""
+    import pandas as pd
+    as_of = as_of or config.SNAPSHOT_AS_OF or dt.date.today().isoformat()
+    data = fetch_many(list(df["ticker"]))
+    rows = []
+    for _, r in df.iterrows():
+        avgs = five_year_averages(data.get(r.ticker) or {}, closes.get(r.ticker), r.market_cap, as_of)
+        rel = []
+        for k in HISTORY_PAIRS:
+            cur, avg = r.get(k), avgs.get(f"{k}_5y_avg")
+            if avg and cur == cur and cur is not None and cur > 0:
+                rel.append(cur / avg - 1)
+        avgs["valuation_vs_5y"] = float(pd.Series(rel).median()) if rel else None
+        avgs["ticker"] = r.ticker
+        rows.append(avgs)
+    return df.merge(pd.DataFrame(rows), on="ticker", how="left")
