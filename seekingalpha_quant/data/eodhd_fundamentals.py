@@ -80,6 +80,12 @@ def fetch_many(symbols, workers=8):
 
 # --- Derived metrics ----------------------------------------------------
 
+def _section(data, key):
+    """A dict section of the EODHD payload ({} when missing or malformed)."""
+    v = data.get(key) if isinstance(data, dict) else None
+    return v if isinstance(v, dict) else {}
+
+
 def _num(x):
     try:
         v = float(x)
@@ -90,11 +96,13 @@ def _num(x):
 
 def _quarters(data, section, as_of):
     """Quarterly rows filed on or before as_of, newest first."""
-    rows = (data.get(f"Financials::{section}::quarterly") or {}).values()
+    rows = _section(data, f"Financials::{section}::quarterly").values()
     out = []
     for r in rows:
+        if not isinstance(r, dict) or not r.get("date"):
+            continue
         filed = r.get("filing_date") or r.get("date")
-        if filed and filed <= as_of:
+        if filed <= as_of:
             out.append(r)
     return sorted(out, key=lambda r: r["date"], reverse=True)
 
@@ -121,19 +129,20 @@ def _ratio(a, b):
 
 
 def _trend(data, period):
-    for r in (data.get("Earnings::Trend") or {}).values():
-        if r.get("period") == period:
+    for r in _section(data, "Earnings::Trend").values():
+        if isinstance(r, dict) and r.get("period") == period:
             return r
     return {}
 
 
 def derive_metrics(symbol, data, as_of):
+    data = data if isinstance(data, dict) else {}
     inc = _quarters(data, "Income_Statement", as_of)
     cf = _quarters(data, "Cash_Flow", as_of)
     bs = _quarters(data, "Balance_Sheet", as_of)
     hist = sorted(
-        (r for r in (data.get("Earnings::History") or {}).values()
-         if r.get("reportDate") and r["reportDate"] <= as_of and _num(r.get("epsActual")) is not None),
+        (r for r in _section(data, "Earnings::History").values()
+         if isinstance(r, dict) and r.get("reportDate") and r["reportDate"] <= as_of and _num(r.get("epsActual")) is not None),
         key=lambda r: r["reportDate"], reverse=True,
     )
 
@@ -158,7 +167,7 @@ def derive_metrics(symbol, data, as_of):
     equity = _num(last_bs.get("totalStockholderEquity"))
     debt = _num(last_bs.get("shortLongTermDebtTotal")) or 0.0
     cash = _num(last_bs.get("cashAndShortTermInvestments")) or _num(last_bs.get("cash"))
-    shares = _num((data.get("SharesStats") or {}).get("SharesOutstanding"))
+    shares = _num(_section(data, "SharesStats").get("SharesOutstanding"))
 
     fy1, fy2 = _trend(data, "0y"), _trend(data, "+1y")
     up = _num(fy1.get("epsRevisionsUpLast30days")) or 0.0
@@ -254,7 +263,8 @@ def five_year_averages(data, close, market_cap_now, as_of, years=5):
     price at the quarter end). Market cap is scaled from today's by the
     split-adjusted price (share-count changes are ignored)."""
     import pandas as pd
-    if close is None or close.empty or not market_cap_now:
+    data = data if isinstance(data, dict) else {}
+    if close is None or close.empty or not market_cap_now or market_cap_now != market_cap_now:
         return {}
     inc = _quarters(data, "Income_Statement", as_of)
     cf = _quarters(data, "Cash_Flow", as_of)
