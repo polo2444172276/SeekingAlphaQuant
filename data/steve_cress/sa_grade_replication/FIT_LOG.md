@@ -56,3 +56,21 @@
 | MU momentum | B | A | SA weights 9M / 1Y more for MU but not for ICHR; unexplained |
 | NVDA valuation | C+ | B+ | own history (−61 %) underweighted? |
 | KO / PLD revisions | B+ / A- | A+ / B- | no 90-day up/down counts; PLD needs FFO revisions |
+
+## Out-of-sample test: batch 2 (30 stocks, SA cards of 2026-12-24)
+
+Model frozen at step 16 (no re-tuning). Truth: `sa_grades_batch2_2026-12-24.csv`;
+screenshots in Storage `docs/seekingalpha/articles/2026-12-24_quant_grades_batch2/` (60 images).
+
+| set | MSE | exact | ±1 | val | growth | prof | mom | rev | score MAE |
+|---|---|---|---|---|---|---|---|---|---|
+| in-sample (10 stocks) | 3.20 | 17/50 | 30/50 | 6.3 | 3.7 | 1.3 | 0.6 | 4.1 | 0.36 |
+| out-of-sample (30 stocks) | 5.05 | 38/150 | 91/150 | 8.4 | 10.2 | 3.3 | 0.8 | 2.6 | 0.45 |
+
+Mean signed error (ours − SA), out of sample: valuation +1.5, growth +0.7, profitability −0.7,
+momentum −0.1, revisions +0.1. Valuation is too lenient (in-sample it was −0.5): SA hands out F
+to most expensive large caps (AAPL, GOOGL, META, LLY, LIN, COST, WMT, TSLA, BLK, EQIX).
+
+Largest misses: BA growth (SA A+, ours D+: growth off a negative/low base, which we set to NM),
+CRSP profitability (SA B-, ours F), SOFI valuation (SA A-, ours D+), AAPL/PGR/UNH/SOUN growth
+(SA F/F/D/C, ours C+ to A-), TSLA growth (SA A-, ours C), VST revisions.

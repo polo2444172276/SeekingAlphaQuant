@@ -7,3 +7,25 @@ SOUN,Information Technology,1.39,C+,C,D+,D-,C-
 GOOGL,Communication Services,3.37,F,B+,A+,C,D+
 META,Communication Services,3.43,F,B-,A+,B+,C-
 AMZN,Consumer Discretionary,4.90,D,A,A+,A-,C+
+TSLA,Consumer Discretionary,3.33,F,A-,A+,B-,C+
+CVNA,Consumer Discretionary,3.26,D-,A,B+,A,B
+WMT,Consumer Staples,3.45,F,C,A+,B,B+
+COST,Consumer Staples,3.40,F,C+,A+,B+,B+
+OXY,Energy,4.73,C-,B-,A,B-,B+
+SLB,Energy,3.05,D-,D-,B+,B-,D
+WFC,Financials,4.56,D+,B,A+,C+,C+
+PGR,Financials,3.36,C,F,A+,A-,B
+BLK,Financials,3.36,F,A-,A-,A-,B
+SOFI,Financials,3.22,A-,A+,F,D-,B+
+LLY,Health Care,3.36,F,A,A+,A-,D
+UNH,Health Care,3.47,C+,D,A+,B,A-
+CRSP,Health Care,2.74,D,B-,B-,C,C-
+CAT,Industrials,3.00,D-,B-,A+,D+,C-
+BA,Industrials,3.11,D-,A+,A-,D+,D
+RKLB,Industrials,2.06,F,A-,D-,D+,D+
+LIN,Materials,3.30,F,D,A+,A-,A-
+NEM,Materials,3.69,C-,C+,A+,A-,C+
+O,Real Estate,3.90,B-,A-,A,C+,C+
+EQIX,Real Estate,3.20,F,A-,A,B+,A-
+NEE,Utilities,3.19,D-,B,B,C+,C
+VST,Utilities,3.10,D+,A,A+,C-,C+
