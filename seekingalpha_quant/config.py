@@ -37,7 +37,7 @@ VALUATION_METRICS = {
     "pcf_ttm": _LOW,
     "dividend_yield": {"higher_is_better": True},
     "p_ffo_ttm": {"higher_is_better": False, "positive_only": True, "sectors": ["Real Estate"]},
-    "valuation_vs_5y": {"higher_is_better": False, "weight": 4},
+    "valuation_vs_5y": {"higher_is_better": False, "weight": 2},
 }
 
 # SA's growth set: TTM year-over-year and forward (FY1 estimate vs last FY).
@@ -68,7 +68,7 @@ PROFITABILITY_METRICS = {
     "roa_ttm": {"higher_is_better": True},
     "capex_to_sales": {"higher_is_better": False},
     "asset_turnover": {"higher_is_better": True},
-    "cfo_ttm": {"higher_is_better": True, "weight": 10},
+    "cfo_ttm": {"higher_is_better": True, "weight": 20},
     "cash_per_share": {"higher_is_better": True},
 }
 
@@ -81,10 +81,10 @@ MOMENTUM_METRICS = {
 }
 
 # SA grades revisions by the FY1 up-revision share (last 90 days) within
-# sector. EODHD has up/down counts for 30 days only, so the 90-day change in
-# the FY1 consensus EPS is added to cover SA's window.
+# sector. EODHD has up/down counts for 30 days only, and that 30-day share
+# fit SA worse (on both universes) than the 90-day change in the FY1
+# consensus EPS, which covers SA's window -- so only the latter is used.
 EPS_REVISIONS_METRICS = {
-    "fy1_up_share": {"higher_is_better": True},
     "fy1_eps_trend_90d": {"higher_is_better": True},
 }
 
@@ -115,17 +115,18 @@ FACTOR_METRICS = {
 }
 
 # --- Combining factors into an overall rating ---------------------------
-# Equal-weighted across all six -- sector_specific is missing (None) for
-# roughly a third of sectors, but combine_factors() already renormalizes
-# over whichever factors are present per ticker, same as any other
-# missing-data case.
+# SA has five factors; the sector-specific score is kept as a column for
+# reference but carries no weight (it inflated e.g. PLD's overall score).
+# combine_factors() renormalizes over whichever factors are present.
+# scoring.combine.sa_quant_score gives the SA-style 1-5 score with its
+# weak-factor cap.
 FACTOR_WEIGHTS = {
-    "valuation": 1 / 6,
-    "growth": 1 / 6,
-    "profitability": 1 / 6,
-    "momentum": 1 / 6,
-    "eps_revisions": 1 / 6,
-    "sector_specific": 1 / 6,
+    "valuation": 1 / 5,
+    "growth": 1 / 5,
+    "profitability": 1 / 5,
+    "momentum": 1 / 5,
+    "eps_revisions": 1 / 5,
+    "sector_specific": 0.0,
 }
 
 # Metrics SA shows as "-" (not applicable) for a whole sector.

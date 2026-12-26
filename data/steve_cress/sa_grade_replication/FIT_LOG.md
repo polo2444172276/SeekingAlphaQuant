@@ -1,11 +1,50 @@
 # Replica vs SA grades: fit log
 
-- **Loss**: MSE, in grade notches (A+ = 12 … F = 0), over the 5 factor grades × 10 stocks (`sa_grades_2026-12-24.csv`).
+- **Loss**: MSE in grade notches (A+ = 12 … F = 0), over the 5 factor grades × 10 stocks (`sa_grades_2026-12-24.csv`).
   - Run: `python scripts/sa_grade_fit.py <snapshot.csv> --detail`.
-- **Snapshot**: as of 2026-12-24 (`FMP_CACHE_DATE=2026-12-24 SNAPSHOT_AS_OF=2026-12-24`).
-  - Universe: S&P 500 plus RELY / rivals / ICHR, 507 names.
+- **Snapshot**: as of 2026-12-24, rescored from cache with `FMP_CACHE_DATE=2026-12-24 SNAPSHOT_AS_OF=2026-12-24`.
+  - Command: `python scripts/run_snapshot.py --wide-universe --tickers …`.
+  - Core: S&P 500 plus RELY / rivals / ICHR, 507 names. Steps 13+ add about 3,700 EODHD peers, about 4,200 in total; SA uses 4,305.
 
-| step | change | MSE | exact / ±1 | val | gro | prof | mom | rev |
+| step | change (code-change item) | MSE | exact / ±1 | val | gro | prof | mom | rev |
 |---|---|---|---|---|---|---|---|---|
-| 0 | baseline (FMP sectors) | 13.24 | 8 / 20 | 9.6 | 15.6 | 28.2 | 2.2 | 10.6 |
-| 1 | GICS sectors (EODHD) | 12.76 | 11 / 21 | 8.7 | 15.7 | 26.9 | 2.3 | 10.2 |
+| 0 | baseline: FMP sectors, S&P 500 | 13.24 | 8 / 20 | 9.6 | 15.6 | 28.2 | 2.2 | 10.6 |
+| 1 | GICS sectors via EODHD (8) | 12.76 | 11 / 21 | 8.7 | 15.7 | 26.9 | 2.3 | 10.2 |
+| 2 | NM / non-positive multiples left out (10) | 12.76 | 10 / 22 | 8.7 | 15.7 | 26.9 | 2.3 | 10.2 |
+| 3 | SA profitability set (TTM), CFO-$ weight 10 (11) | 9.40 | 9 / 20 | 8.7 | 15.7 | 10.1 | 2.3 | 10.2 |
+| 4 | revisions: FY1 up-share + 90-day FY1 EPS trend (6) | 8.38 | 10 / 22 | 8.7 | 15.7 | 10.1 | 2.3 | 5.1 |
+| 5 | momentum: price return, 3/6/9/12M calendar (2) | 8.66 | 8 / 22 | 8.7 | 15.7 | 10.1 | 3.7 | 5.1 |
+| 6 | growth: TTM YoY + FWD, EBITDA = EBIT + D&A (3, 4) | 6.40 | 6 / 20 | 8.7 | 4.4 | 10.1 | 3.7 | 5.1 |
+| 7 | valuation: SA set, TTM + FWD multiples (5) | 6.44 | 7 / 19 | 8.9 | 4.4 | 10.1 | 3.7 | 5.1 |
+| 8 | valuation vs own 5Y average, weight 4 (13) | 6.12 | 6 / 21 | 7.3 | 4.4 | 10.1 | 3.7 | 5.1 |
+| 9 | sector sets: banks drop EV / margins, REITs on P/FFO (12) | 5.98 | 6 / 21 | 7.3 | 4.4 | 9.4 | 3.7 | 5.1 |
+| 10 | re-rank factor score within sector (1) | 5.32 | 9 / 29 | 4.9 | 4.6 | 7.7 | 3.5 | 5.9 |
+| 11 | wide universe, about 4,200 stocks (9) | 4.14 | 10 / 32 | 5.1 | 4.8 | 2.7 | 1.8 | 6.3 |
+| 12 | re-tuned on wide universe: CFO weight 20, own-history weight 2 | 3.80 | 12 / 33 | 4.8 | 4.8 | 1.3 | 1.8 | 6.3 |
+| 13 | revisions on the 90-day FY1 EPS trend only | **3.36** | 12 / 31 | 4.8 | 4.8 | 1.3 | 1.8 | 4.1 |
+| 14 | sector_specific weight 0 (14); 1–5 quant score with weak-factor cap (7) | 3.36 | – | – | – | – | – | – |
+
+## Notes
+
+- **Step 5** made the metric values exact: XOM and ICHR price returns match SA to 0.01 %.
+  - The loss rose only because the averaged percentiles bunch near 50. Re-ranking in step 10 fixed that.
+- **Step 10**, re-ranking, hurt before the growth and valuation metrics were fixed (9.40 vs 8.66), and helped after (5.32 vs 5.98).
+- **Overfitting**:
+  - Fitted on these same 50 cells: CFO weight, own-history weight, the revisions metric choice and the re-rank switch.
+  - Everything else follows what SA's pages show.
+  - A fair test needs new stocks (out of sample).
+- **1–5 quant score** MAE vs SA is 0.35. The misses come from factor-grade misses:
+  - XOM growth B+ vs SA C;
+  - F profitability B+ vs SA A+;
+  - NVDA momentum C- vs SA D+ (with D+ the cap would bind and give 3.49 vs SA 3.48).
+
+## Largest remaining errors (step 13)
+
+| stock / factor | ours | SA | likely cause |
+|---|---|---|---|
+| ICHR valuation | B- | A+ | GAAP P/E 303 and EV/EBITDA 20 drag; SA probably weights forward multiples / own history more |
+| XOM growth | B+ | C | EODHD TTM revenue +19 % vs FY growth −4.5 %: different periods |
+| F growth / profitability | C- / B+ | B- / A+ | Ford Credit makes statement data noisy |
+| MU momentum | B | A | SA weights 9M / 1Y more for MU but not for ICHR; unexplained |
+| NVDA valuation | C+ | B+ | own history (−61 %) underweighted? |
+| KO / PLD revisions | B+ / A- | A+ / B- | no 90-day up/down counts; PLD needs FFO revisions |
