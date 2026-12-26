@@ -11,6 +11,8 @@ import datetime as dt
 import os
 import sys
 
+import pandas as pd
+
 from dotenv import load_dotenv
 
 # Must run before importing seekingalpha_quant.config, which reads
@@ -36,6 +38,8 @@ from seekingalpha_quant.config import FACTOR_METRICS, SNAPSHOT_AS_OF
 def main():
     parser = argparse.ArgumentParser(description="Run today's factor-grade snapshot.")
     parser.add_argument("--tickers", nargs="*", help="Subset of tickers (default: full universe)")
+    parser.add_argument("--wide-universe", action="store_true",
+                        help="Grade against ~4,300 US listed stocks (EODHD peers), as SA does")
     parser.add_argument("--out-dir", default=os.path.join(os.path.dirname(__file__), "..", "data", "snapshots"))
     args = parser.parse_args()
 
@@ -80,6 +84,20 @@ def main():
         sector_df.loc[is_rule40_sector, "revenue_growth_yoy"] + sector_df.loc[is_rule40_sector, "net_margin"]
     ) * 100
 
+    if args.wide_universe:
+        from seekingalpha_quant.data import wide_universe
+        print("Building wide-universe peers (EODHD)...", file=sys.stderr)
+        as_of = SNAPSHOT_AS_OF or dt.date.today().isoformat()
+        peer_f, peer_m, peer_closes = wide_universe.build_peer_panels(as_of, exclude=fundamentals_df["ticker"])
+        peer_f = eodhd_fundamentals.add_valuation_metrics(peer_f)
+        peer_f = eodhd_fundamentals.add_history_metrics(peer_f, peer_closes)
+        print(f"  {len(peer_f)} peers", file=sys.stderr)
+        fundamentals_df["is_peer"] = False
+        fundamentals_df = pd.concat([fundamentals_df, peer_f], ignore_index=True)
+        momentum_df = pd.concat([momentum_df, peer_m.merge(peer_f[["ticker", "sector"]], on="ticker")], ignore_index=True)
+        eps_df = pd.concat([eps_df, peer_f], ignore_index=True)
+        sector_df = pd.concat([sector_df, peer_f[["ticker", "sector"]]], ignore_index=True)
+
     factor_frames = {
         "valuation": valuation.compute(fundamentals_df),
         "growth": growth.compute(fundamentals_df),
@@ -97,7 +115,8 @@ def main():
     # recomputing anything.
     raw_metric_cols = [
         col for metrics in FACTOR_METRICS.values() for col in metrics
-    ] + ["return_1w"]
+    ] + ["return_1w"] + (["is_peer"] if args.wide_universe else [])
+    raw_metric_cols = list(dict.fromkeys(raw_metric_cols))
     raw_panels = fundamentals_df.merge(
         momentum_df.drop(columns=["sector"], errors="ignore"), on="ticker", how="outer"
     ).merge(

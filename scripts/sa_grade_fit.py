@@ -44,6 +44,12 @@ def main():
     print(f"MSE {mse:.2f} notches^2 (RMSE {mse ** 0.5:.2f}); exact {int((res.err == 0).sum())}/{len(res)}, "
           f"within 1 notch {int((res.err.abs() <= 1).sum())}/{len(res)}")
     print("per factor MSE: " + ", ".join(f"{f} {(g.err ** 2).mean():.1f}" for f, g in res.groupby("factor", sort=False)))
+    snap = pd.read_csv(a.snapshot).set_index("ticker")
+    if "quant_score" in snap:
+        t = pd.read_csv(a.truth).set_index("ticker")
+        q = snap.reindex(t.index)["quant_score"]
+        print(f"quant score (1-5) MAE {(q - t.quant_score).abs().mean():.2f}: "
+              + ", ".join(f"{k} {v:.2f}/{s:.2f}" for k, v, s in zip(t.index, q, t.quant_score)))
     if a.detail:
         print(res.pivot(index="ticker", columns="factor", values="ours")[FACTORS].to_string())
         print(res.pivot(index="ticker", columns="factor", values="err")[FACTORS].to_string())

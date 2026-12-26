@@ -37,8 +37,33 @@ def combine_factors(factor_frames, sector_col="sector"):
     # pd.NA's ambiguous boolean value.
     overall = weighted_sum / present_weight.replace(0, float("nan"))
 
+    merged["quant_score"] = merged.apply(sa_quant_score, axis=1)
     merged["overall_score"] = overall
     merged["overall_rating"] = merged["overall_score"].apply(
         lambda p: percentile_to_rating(p) if p == p else None
     )
     return merged
+
+
+GRADE_NOTCH = {g: i for i, g in enumerate(
+    ["F", "D-", "D", "D+", "C-", "C", "C+", "B-", "B", "B+", "A-", "A", "A+"])}
+SA_FACTORS = ("valuation", "growth", "profitability", "momentum", "eps_revisions")
+
+
+def sa_quant_score(row):
+    """SA-style 1-5 Quant score from the five factor grades.
+
+    Observed on 10 stocks (data/steve_cress/sa_grade_replication/): with no
+    factor at D+ or below, scores are 4.7-5.0, rising with the average grade;
+    a single factor at D+ or worse caps the score just under Buy (3.43-3.49)
+    however strong the rest; more weak factors pull it lower (2.97-3.26).
+    """
+    notches = [GRADE_NOTCH[row[f"{f}_grade"]] for f in SA_FACTORS
+               if isinstance(row.get(f"{f}_grade"), str)]
+    if not notches:
+        return float("nan")
+    base = min(5.0, 1.0 + 4.0 * (sum(notches) / len(notches)) / 9.5)
+    weak = sum(n <= GRADE_NOTCH["D+"] for n in notches)
+    if weak:
+        base = min(base, 3.49 - 0.25 * (weak - 1))
+    return round(base, 2)
