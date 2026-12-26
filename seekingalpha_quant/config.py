@@ -21,7 +21,7 @@ CACHE_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), ".cache")
 # higher_is_better=False means the raw metric is inverted before ranking
 # (e.g. a lower P/E is a better valuation score).
 # SA's valuation set (TTM and forward). Non-positive multiples are NM.
-_LOW = {"higher_is_better": False, "positive_only": True}
+_LOW = {"higher_is_better": False, "positive_only": True, "log": True}
 VALUATION_METRICS = {
     "pe_nongaap_ttm": _LOW,
     "pe_nongaap_fwd": _LOW,
@@ -140,6 +140,10 @@ SECTOR_METRIC_EXCLUDE = {
     "Real Estate": ["pe_nongaap_ttm", "pe_nongaap_fwd", "pe_gaap_ttm", "peg_ratio"],
 }
 
+# How each metric is scored within its sector: "percentile" (rank) or
+# "zscore" (vs sector median / std, clipped +-3, as Steven Cress describes).
+METRIC_SCORING = "zscore"  # robust (median / MAD); multiples on log scale
+
 # Re-rank each factor's averaged metric percentiles within sector before
 # grading (see factors/base.py).
 RERANK_FACTOR_SCORES = True
@@ -160,6 +164,10 @@ GRADE_CUTOFFS = [
     (5, "D-"),
     (0, "F"),
 ]
+
+# SA's 1-5 quant score -> rating (Guo & Jame, Univ. of Kentucky, citing SA):
+# Strong Sell < 1.5 <= Sell < 2.5 <= Hold < 3.5 <= Buy < 4.5 <= Strong Buy.
+QUANT_SCORE_CUTOFFS = [(4.5, "Strong Buy"), (3.5, "Buy"), (2.5, "Hold"), (1.5, "Sell"), (0, "Strong Sell")]
 
 # Percentile (0-100, inclusive lower bound) -> overall rating, highest first.
 RATING_CUTOFFS = [

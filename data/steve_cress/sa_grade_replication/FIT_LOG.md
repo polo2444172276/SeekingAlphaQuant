@@ -24,6 +24,13 @@
 | 13 | revisions on the 90-day FY1 EPS trend only | **3.36** | 12 / 31 | 4.8 | 4.8 | 1.3 | 1.8 | 4.1 |
 | 14 | sector_specific weight 0 (14); 1–5 quant score with weak-factor cap (7) | 3.36 | – | – | – | – | – | – |
 | 15 | own-history weight 1 (equal; only the CFO weight stays fitted) | **3.54** | 11 / 30 | 5.7 | 4.8 | 1.3 | 1.8 | 4.1 |
+| 16 | metrics scored as robust Z vs sector median (MAD, ±3), multiples on log scale | **3.20** | 17 / 30 | 6.3 | 3.7 | 1.3 | 0.6 | 4.1 |
+
+- **Step 16** follows Steven Cress ("Quant Q&A"): every metric is a Z score against the sector average or median, within ±3.
+  - A plain Z (std) scored 7.06: long tails dominate.
+  - Robust Z with valuation on percentiles scored 3.08 (mixed methods); one method throughout was kept.
+  - PEG weight 2 (Cress favours PEG) gave no gain (3.22).
+- **Rating bands** from Guo & Jame (Univ. of Kentucky), citing SA: Strong Buy >= 4.5, Buy >= 3.5, Hold >= 2.5, Sell >= 1.5.
 
 ## Notes
 

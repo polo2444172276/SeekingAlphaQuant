@@ -4,7 +4,7 @@ import functools
 
 import pandas as pd
 
-from seekingalpha_quant.config import FACTOR_WEIGHTS, percentile_to_rating
+from seekingalpha_quant.config import FACTOR_WEIGHTS, QUANT_SCORE_CUTOFFS, percentile_to_rating
 
 FACTORS = ("valuation", "growth", "profitability", "momentum", "eps_revisions", "sector_specific")
 
@@ -38,6 +38,8 @@ def combine_factors(factor_frames, sector_col="sector"):
     overall = weighted_sum / present_weight.replace(0, float("nan"))
 
     merged["quant_score"] = merged.apply(sa_quant_score, axis=1)
+    merged["quant_rating"] = merged["quant_score"].apply(
+        lambda q: next(r for c, r in QUANT_SCORE_CUTOFFS if q >= c) if q == q else None)
     merged["overall_score"] = overall
     merged["overall_rating"] = merged["overall_score"].apply(
         lambda p: percentile_to_rating(p) if p == p else None
