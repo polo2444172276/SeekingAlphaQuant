@@ -122,6 +122,20 @@ def _growth(now, before):
     return now / before - 1
 
 
+def _growth_abs(now, before):
+    """Growth off |base|: defined for a negative or small base (a loss that
+    shrinks counts as growth). Candidate for SA's handling, tested in the fit."""
+    if now is None or before is None or before == 0:
+        return None
+    return (now - before) / abs(before)
+
+
+def _cagr(now, before, years):
+    if now is None or before is None or now <= 0 or before <= 0:
+        return None
+    return (now / before) ** (1 / years) - 1
+
+
 def _ratio(a, b):
     if a is None or b is None or b == 0:
         return None
@@ -158,9 +172,15 @@ def derive_metrics(symbol, data, as_of):
     capex = _ttm(cf, "capitalExpenditures")
     ebitda = ebit + dep if ebit is not None and dep is not None else None
     ebitda_1y = ebit_1y + dep_1y if ebit_1y is not None and dep_1y is not None else None
-    eps = [_num(r.get("epsActual")) for r in hist[:8]]
+    eps = [_num(r.get("epsActual")) for r in hist[:16]]
     eps_ttm = sum(eps[:4]) if len(eps) >= 4 else None
     eps_ttm_1y = sum(eps[4:8]) if len(eps) >= 8 else None
+    eps_ttm_3y = sum(eps[12:16]) if len(eps) >= 16 else None
+    rev_3y, ebitda_3y = _ttm(inc, "totalRevenue", 12), None
+    ebit_3y, dep_3y = _ttm(inc, "ebit", 12), _ttm(cf, "depreciation", 12)
+    if ebit_3y is not None and dep_3y is not None:
+        ebitda_3y = ebit_3y + dep_3y
+    cfo_3y = _ttm(cf, "totalCashFromOperatingActivities", 12)
 
     last_bs = bs[0] if bs else {}
     assets = _num(last_bs.get("totalAssets"))
@@ -195,6 +215,17 @@ def derive_metrics(symbol, data, as_of):
         "ebit_growth_ttm": _growth(ebit, ebit_1y),
         "eps_growth_ttm": _growth(eps_ttm, eps_ttm_1y),
         "cfo_growth_ttm": _growth(cfo, cfo_1y),
+        # candidates: growth off |base| (defined for losses) and 3-year CAGRs
+        "ebitda_growth_ttm_abs": _growth_abs(ebitda, ebitda_1y),
+        "ebit_growth_ttm_abs": _growth_abs(ebit, ebit_1y),
+        "eps_growth_ttm_abs": _growth_abs(eps_ttm, eps_ttm_1y),
+        "cfo_growth_ttm_abs": _growth_abs(cfo, cfo_1y),
+        "eps_growth_fwd_abs": _growth_abs(_num(fy1.get("earningsEstimateAvg")), _num(fy1.get("earningsEstimateYearAgoEps"))),
+        "revenue_cagr_3y": _cagr(rev, rev_3y, 3),
+        "ebitda_cagr_3y": _cagr(ebitda, ebitda_3y, 3),
+        "ebit_cagr_3y": _cagr(ebit, ebit_3y, 3),
+        "eps_cagr_3y": _cagr(eps_ttm, eps_ttm_3y, 3),
+        "cfo_cagr_3y": _cagr(cfo, cfo_3y, 3),
         "revenue_growth_fwd": _num(fy1.get("revenueEstimateGrowth")),
         "eps_growth_fwd": _growth(_num(fy1.get("earningsEstimateAvg")), _num(fy1.get("earningsEstimateYearAgoEps"))),
         "eps_growth_fy2": _num(fy2.get("earningsEstimateGrowth")),

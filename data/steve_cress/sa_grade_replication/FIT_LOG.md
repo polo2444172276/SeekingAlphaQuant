@@ -74,3 +74,25 @@ to most expensive large caps (AAPL, GOOGL, META, LLY, LIN, COST, WMT, TSLA, BLK,
 Largest misses: BA growth (SA A+, ours D+: growth off a negative/low base, which we set to NM),
 CRSP profitability (SA B-, ours F), SOFI valuation (SA A-, ours D+), AAPL/PGR/UNH/SOUN growth
 (SA F/F/D/C, ours C+ to A-), TSLA growth (SA A-, ours C), VST revisions.
+
+## Step 17: re-tune on all 40 stocks with 5-fold cross-validation
+
+`scripts/sa_grade_cv.py SNAPSHOT.csv sa_grades_2026-12-24.csv sa_grades_batch2_2026-12-24.csv`
+re-scores the wide snapshot offline under a grid per factor (valuation 60, growth 60,
+profitability 12, momentum 3, revisions 10 settings). Per fold, the best setting per factor
+is picked on 32 training stocks and scored on the 8 held-out ones; 20 random 5-fold splits.
+
+| factor | current, all 40 | CV current | CV tuned | tuned, all 40 | chosen |
+|---|---|---|---|---|---|
+| valuation | 7.88 | 7.88 | 7.1–7.5 | 5.65 | sector percentiles, vs-own-5Y weight 2, grade shift +5 |
+| growth | 8.57 | 8.57 | 6.3–6.5 | 5.22 | growth off abs(base), forward weight 2, shift +5 |
+| profitability | 2.82 | 2.82 | 2.4 | 2.25 | CFO weight 40, shift −5 |
+| momentum | 0.72 | 0.72 | 0.85 | 0.72 | unchanged (tuning hurts in CV) |
+| revisions | 2.95 | 2.95 | 3.2–3.3 | 2.95 | unchanged (tuning hurts in CV) |
+| **total** | **4.59** | **4.59** | **4.02–4.05** | **3.36** | |
+
+The CV range comes from the split order. 3-year CAGRs did not help (rarely chosen). Expected MSE
+on new stocks ≈ 4.0 (RMSE ≈ 2.0 notches); the 3.36 on the 40 is in-sample. Momentum and revisions
+stay as they were because the CV says tuning them overfits.
+
+After the change (pipeline run): 10 original stocks MSE 3.02, 30 batch-2 stocks 3.47 (both in-sample).

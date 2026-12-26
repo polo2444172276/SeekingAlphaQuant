@@ -7,6 +7,6 @@ def compute(df, sector_col="sector"):
     out = df[["ticker", sector_col]].copy()
     out["growth_score"] = compute_factor_score(df, GROWTH_METRICS, sector_col)
     out["growth_grade"] = out["growth_score"].apply(
-        lambda p: percentile_to_grade(p) if p == p else None
+        lambda p: percentile_to_grade(p, "growth") if p == p else None
     )
     return out

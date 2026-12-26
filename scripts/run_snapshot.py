@@ -115,7 +115,8 @@ def main():
     # recomputing anything.
     raw_metric_cols = [
         col for metrics in FACTOR_METRICS.values() for col in metrics
-    ] + ["return_1w"] + (["is_peer"] if args.wide_universe else [])
+    ] + ["return_1w"] + [c for c in fundamentals_df.columns
+                          if c.endswith(("_abs", "_cagr_3y", "_growth_ttm", "_growth_fwd"))] + (["is_peer"] if args.wide_universe else [])
     raw_metric_cols = list(dict.fromkeys(raw_metric_cols))
     raw_panels = fundamentals_df.merge(
         momentum_df.drop(columns=["sector"], errors="ignore"), on="ticker", how="outer"

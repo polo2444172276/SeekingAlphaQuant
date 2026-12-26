@@ -7,6 +7,6 @@ def compute(df, sector_col="sector"):
     out = df[["ticker", sector_col]].copy()
     out["profitability_score"] = compute_factor_score(df, PROFITABILITY_METRICS, sector_col)
     out["profitability_grade"] = out["profitability_score"].apply(
-        lambda p: percentile_to_grade(p) if p == p else None
+        lambda p: percentile_to_grade(p, "profitability") if p == p else None
     )
     return out

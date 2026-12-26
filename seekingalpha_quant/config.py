@@ -37,20 +37,26 @@ VALUATION_METRICS = {
     "pcf_ttm": _LOW,
     "dividend_yield": {"higher_is_better": True},
     "p_ffo_ttm": {"higher_is_better": False, "positive_only": True, "sectors": ["Real Estate"]},
-    "valuation_vs_5y": {"higher_is_better": False, "weight": 1},
+    "valuation_vs_5y": {"higher_is_better": False, "weight": 2},
 }
+# 5-fold CV on 40 stocks (scripts/sa_grade_cv.py): valuation metrics fit SA
+# better as sector percentiles than as robust Z scores.
+for _spec in VALUATION_METRICS.values():
+    _spec["scoring"] = "percentile"
 
 # SA's growth set: TTM year-over-year and forward (FY1 estimate vs last FY).
 # EBITDA = EBIT + D&A from the statements (FMP's EBITDA field is unreliable).
-# A growth rate off a non-positive base is NM and left out.
+# Earnings/cash-flow growth is measured off |base| (a shrinking loss counts
+# as growth; BA gets A+ growth from SA): 5-fold CV on 40 stocks preferred it
+# to leaving a negative base NM, and forward growth at double weight.
 GROWTH_METRICS = {
     "revenue_growth_ttm": {"higher_is_better": True},
-    "revenue_growth_fwd": {"higher_is_better": True},
-    "ebitda_growth_ttm": {"higher_is_better": True},
-    "ebit_growth_ttm": {"higher_is_better": True},
-    "eps_growth_ttm": {"higher_is_better": True},
-    "eps_growth_fwd": {"higher_is_better": True},
-    "cfo_growth_ttm": {"higher_is_better": True},
+    "revenue_growth_fwd": {"higher_is_better": True, "weight": 2},
+    "ebitda_growth_ttm_abs": {"higher_is_better": True},
+    "ebit_growth_ttm_abs": {"higher_is_better": True},
+    "eps_growth_ttm_abs": {"higher_is_better": True},
+    "eps_growth_fwd_abs": {"higher_is_better": True, "weight": 2},
+    "cfo_growth_ttm_abs": {"higher_is_better": True},
 }
 
 # SA's profitability set (TTM, from EODHD quarterly statements). SA's
@@ -68,7 +74,7 @@ PROFITABILITY_METRICS = {
     "roa_ttm": {"higher_is_better": True},
     "capex_to_sales": {"higher_is_better": False},
     "asset_turnover": {"higher_is_better": True},
-    "cfo_ttm": {"higher_is_better": True, "weight": 20},
+    "cfo_ttm": {"higher_is_better": True, "weight": 40},
     "cash_per_share": {"higher_is_better": True},
 }
 
@@ -187,7 +193,14 @@ SMALLCAP_MAX_COVERAGE = 5          # total analyst ratings outstanding (grades-c
 SMALLCAP_MIN_DOLLAR_VOLUME = 5_000_000  # trailing-20-day average $ volume
 
 
-def percentile_to_grade(percentile):
+# Per-factor shift of the percentile before the letter cutoffs (positive =
+# stricter). SA hands out F valuation grades to most expensive large caps.
+# Chosen by 5-fold CV on 40 stocks (scripts/sa_grade_cv.py).
+FACTOR_GRADE_SHIFT = {"valuation": 5, "growth": 5, "profitability": -5}
+
+
+def percentile_to_grade(percentile, factor=None):
+    percentile = percentile - FACTOR_GRADE_SHIFT.get(factor, 0)
     for cutoff, grade in GRADE_CUTOFFS:
         if percentile >= cutoff:
             return grade
