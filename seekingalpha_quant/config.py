@@ -40,14 +40,23 @@ GROWTH_METRICS = {
     "ebitda_growth_yoy": {"higher_is_better": True},
 }
 
+# SA's profitability set (TTM, from EODHD quarterly statements). SA's
+# profitability grade tracks its cash-from-operations grade in all 10 stocks
+# checked (data/steve_cress/sa_grade_replication/): CFO in dollars is a size
+# measure and carries a heavy weight.
 PROFITABILITY_METRICS = {
-    "gross_margin": {"higher_is_better": True},
-    "operating_margin": {"higher_is_better": True},
-    "net_margin": {"higher_is_better": True},
-    "ebitda_margin": {"higher_is_better": True},
-    "roe": {"higher_is_better": True},
-    "roa": {"higher_is_better": True},
-    "roic": {"higher_is_better": True},
+    "gross_margin_ttm": {"higher_is_better": True},
+    "ebit_margin_ttm": {"higher_is_better": True},
+    "ebitda_margin_ttm": {"higher_is_better": True},
+    "net_margin_ttm": {"higher_is_better": True},
+    "fcf_margin_ttm": {"higher_is_better": True},
+    "roe_ttm": {"higher_is_better": True},
+    "rotc_ttm": {"higher_is_better": True},
+    "roa_ttm": {"higher_is_better": True},
+    "capex_to_sales": {"higher_is_better": False},
+    "asset_turnover": {"higher_is_better": True},
+    "cfo_ttm": {"higher_is_better": True, "weight": 10},
+    "cash_per_share": {"higher_is_better": True},
 }
 
 MOMENTUM_METRICS = {
