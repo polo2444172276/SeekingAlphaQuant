@@ -50,20 +50,25 @@ GRADE_NOTCH = {g: i for i, g in enumerate(
 SA_FACTORS = ("valuation", "growth", "profitability", "momentum", "eps_revisions")
 
 
+# SA's FAQ: a stock is "disqualified from anything higher than a Neutral
+# rating" with "a D+ or worse for Growth, Momentum, and EPS Revisions and a
+# D- or worse for Value and Profitability".
+CAP_AT = {"valuation": "D-", "profitability": "D-", "growth": "D+", "momentum": "D+", "eps_revisions": "D+"}
+HOLD_MAX = 3.49
+
+
 def sa_quant_score(row):
     """SA-style 1-5 Quant score from the five factor grades.
 
-    Observed on 10 stocks (data/steve_cress/sa_grade_replication/): with no
-    factor at D+ or below, scores are 4.7-5.0, rising with the average grade;
-    a single factor at D+ or worse caps the score just under Buy (3.43-3.49)
-    however strong the rest; more weak factors pull it lower (2.97-3.26).
+    Base: rises with the average grade (observed: 4.7-5.0 with no weak
+    factor). Capped at Hold by SA's documented disqualification rule above.
+    SA also uses size and risk, which this ignores.
     """
-    notches = [GRADE_NOTCH[row[f"{f}_grade"]] for f in SA_FACTORS
-               if isinstance(row.get(f"{f}_grade"), str)]
+    grades = {f: row.get(f"{f}_grade") for f in SA_FACTORS}
+    notches = [GRADE_NOTCH[g] for g in grades.values() if isinstance(g, str)]
     if not notches:
         return float("nan")
     base = min(5.0, 1.0 + 4.0 * (sum(notches) / len(notches)) / 9.5)
-    weak = sum(n <= GRADE_NOTCH["D+"] for n in notches)
-    if weak:
-        base = min(base, 3.49 - 0.25 * (weak - 1))
+    if any(isinstance(g, str) and GRADE_NOTCH[g] <= GRADE_NOTCH[CAP_AT[f]] for f, g in grades.items()):
+        base = min(base, HOLD_MAX)
     return round(base, 2)
