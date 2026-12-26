@@ -11,6 +11,10 @@ import os
 FMP_API_KEY = os.environ.get("FMP_API_KEY", "")
 FMP_BASE_URL = "https://financialmodelingprep.com"
 
+# Snapshot "as of" date (YYYY-MM-DD). Price-based metrics stop at this date's
+# close; default today. Set with SNAPSHOT_AS_OF to rescore a past day.
+SNAPSHOT_AS_OF = os.environ.get("SNAPSHOT_AS_OF") or None
+
 CACHE_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), ".cache")
 
 # --- Metrics per factor -----------------------------------------------

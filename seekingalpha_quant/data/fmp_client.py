@@ -62,7 +62,10 @@ class FMPClient:
         params = dict(params or {})
         cache_key_params = dict(params)
         if daily_cache:
-            cache_key_params["_cache_date"] = dt.date.today().isoformat()
+            # FMP_CACHE_DATE pins the cache day, so a re-run can reuse the
+            # data an earlier day's snapshot fetched (e.g. to rescore a past
+            # snapshot after a scoring change without refetching).
+            cache_key_params["_cache_date"] = os.environ.get("FMP_CACHE_DATE") or dt.date.today().isoformat()
         cache_path = self._cache_path(path, cache_key_params)
 
         if use_cache and os.path.exists(cache_path):

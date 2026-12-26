@@ -1,0 +1,11 @@
+ticker,sa_sector,quant_score,valuation,growth,profitability,momentum,eps_revisions
+NVDA,Information Technology,3.48,B+,A+,A+,D+,B
+KO,Consumer Staples,3.47,F,B+,A+,A-,A+
+APP,Information Technology,3.43,D-,A,A+,B,A-
+F,Consumer Discretionary,4.71,A-,B-,A+,B-,B+
+HPE,Information Technology,4.95,B,B+,A,A,A+
+MU,Information Technology,4.99,A,A+,A+,A,B-
+JPM,Financials,3.07,D-,C,F,B-,D+
+PLD,Real Estate,2.97,D-,B+,A,C,B-
+XOM,Energy,3.49,D,C,A+,B+,A-
+ICHR,Information Technology,3.26,A+,A+,D+,D+,A+

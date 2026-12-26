@@ -5,6 +5,7 @@ import sys
 
 import pandas as pd
 
+from seekingalpha_quant import config
 from seekingalpha_quant.data.fmp_client import SymbolNotEntitled
 
 
@@ -33,7 +34,10 @@ def fetch_price_history(client, ticker, lookback_days=380):
 
     df = pd.DataFrame(rows)
     df["date"] = pd.to_datetime(df["date"])
-    return df.set_index("date").sort_index()
+    df = df.set_index("date").sort_index()
+    if config.SNAPSHOT_AS_OF:
+        df = df[df.index <= pd.Timestamp(config.SNAPSHOT_AS_OF)]
+    return df
 
 
 def _return_since(df, close_col, days_ago):

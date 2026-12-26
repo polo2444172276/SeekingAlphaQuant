@@ -10,6 +10,7 @@ import sys
 
 import pandas as pd
 
+from seekingalpha_quant import config
 from seekingalpha_quant.data.fmp_client import SymbolNotEntitled
 
 UPGRADE_ACTIONS = {"upgrade", "initiate"}
@@ -19,7 +20,7 @@ DOWNGRADE_ACTIONS = {"downgrade"}
 def _net_upgrades(grades, days, as_of=None):
     if grades is None:
         return None
-    anchor = as_of or dt.date.today()
+    anchor = as_of or (dt.date.fromisoformat(config.SNAPSHOT_AS_OF) if config.SNAPSHOT_AS_OF else dt.date.today())
     cutoff = anchor - dt.timedelta(days=days)
     net = 0
     for row in grades:

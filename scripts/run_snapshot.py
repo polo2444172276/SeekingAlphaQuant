@@ -25,11 +25,12 @@ from seekingalpha_quant.data.fundamentals import build_fundamentals_panel
 from seekingalpha_quant.data.prices import build_momentum_panel
 from seekingalpha_quant.data.estimates import build_eps_revisions_panel
 from seekingalpha_quant.data.sector_specific import build_sector_specific_panel
+from seekingalpha_quant.data import eodhd_fundamentals
 from seekingalpha_quant.factors import (
     valuation, growth, profitability, momentum, eps_revisions, sector_specific,
 )
 from seekingalpha_quant.scoring.combine import combine_factors
-from seekingalpha_quant.config import FACTOR_METRICS
+from seekingalpha_quant.config import FACTOR_METRICS, SNAPSHOT_AS_OF
 
 
 def main():
@@ -47,6 +48,13 @@ def main():
     print(f"Fetching fundamentals for {len(tickers)} tickers...", file=sys.stderr)
     fundamentals_df = build_fundamentals_panel(client, tickers)
 
+    # SA groups by GICS sector; FMP's own sector names stay in fmp_sector
+    # (the sector-specific metrics are keyed on them).
+    print("Fetching EODHD fundamentals (GICS sector, statements, estimates)...", file=sys.stderr)
+    eodhd_df = eodhd_fundamentals.build_panel(fundamentals_df["ticker"])
+    fundamentals_df = fundamentals_df.rename(columns={"sector": "fmp_sector"}).merge(eodhd_df, on="ticker", how="left")
+    fundamentals_df["sector"] = fundamentals_df["gics_sector"].fillna(fundamentals_df["fmp_sector"])
+
     print(f"Fetching price history for momentum...", file=sys.stderr)
     momentum_df = build_momentum_panel(client, tickers)
     momentum_df = momentum_df.merge(fundamentals_df[["ticker", "sector"]], on="ticker", how="left")
@@ -56,11 +64,11 @@ def main():
     eps_df = eps_df.merge(fundamentals_df[["ticker", "sector"]], on="ticker", how="left")
 
     print("Fetching sector-specific fundamentals...", file=sys.stderr)
-    sector_df = build_sector_specific_panel(client, fundamentals_df["ticker"], fundamentals_df["sector"])
+    sector_df = build_sector_specific_panel(client, fundamentals_df["ticker"], fundamentals_df["fmp_sector"])
     sector_df = sector_df.merge(
-        fundamentals_df[["ticker", "sector", "revenue_growth_yoy", "net_margin"]], on="ticker", how="left"
+        fundamentals_df[["ticker", "sector", "fmp_sector", "revenue_growth_yoy", "net_margin"]], on="ticker", how="left"
     )
-    is_rule40_sector = sector_df["sector"].isin(["Technology", "Communication Services"])
+    is_rule40_sector = sector_df["fmp_sector"].isin(["Technology", "Communication Services"])
     sector_df.loc[is_rule40_sector, "rule_of_40"] = (
         sector_df.loc[is_rule40_sector, "revenue_growth_yoy"] + sector_df.loc[is_rule40_sector, "net_margin"]
     ) * 100
@@ -88,7 +96,7 @@ def main():
     ).merge(
         eps_df.drop(columns=["sector"], errors="ignore"), on="ticker", how="outer"
     ).merge(
-        sector_df.drop(columns=["sector", "revenue_growth_yoy", "net_margin"], errors="ignore"),
+        sector_df.drop(columns=["sector", "fmp_sector", "revenue_growth_yoy", "net_margin"], errors="ignore"),
         on="ticker", how="outer",
     )
     result = result.merge(
@@ -107,7 +115,7 @@ def main():
 
     out_dir = os.path.abspath(args.out_dir)
     os.makedirs(out_dir, exist_ok=True)
-    out_path = os.path.join(out_dir, f"{dt.date.today().isoformat()}.csv")
+    out_path = os.path.join(out_dir, f"{SNAPSHOT_AS_OF or dt.date.today().isoformat()}.csv")
     result.to_csv(out_path, index=False)
     print(f"\nSaved snapshot to {out_path}", file=sys.stderr)
 
