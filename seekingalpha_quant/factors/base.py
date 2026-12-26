@@ -2,6 +2,8 @@
 
 import pandas as pd
 
+from seekingalpha_quant import config
+
 
 def sector_percentile(series, sector, higher_is_better=True):
     """Rank each value within its sector group as a 0-100 percentile.
@@ -45,4 +47,8 @@ def compute_factor_score(df, metrics, sector_col="sector"):
     w = pd.Series(weights)
     present = pct.notna().mul(w, axis=1)
     score = pct.fillna(0).mul(w, axis=1).sum(axis=1) / present.sum(axis=1).replace(0, float("nan"))
+    if config.RERANK_FACTOR_SCORES:
+        # An average of percentiles bunches up near 50; SA's factor grades
+        # use the whole A+..F range, so rank the average again within sector.
+        score = sector_percentile(score, df[sector_col])
     return score

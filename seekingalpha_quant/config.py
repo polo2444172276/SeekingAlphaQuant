@@ -115,6 +115,10 @@ FACTOR_WEIGHTS = {
     "sector_specific": 1 / 6,
 }
 
+# Re-rank each factor's averaged metric percentiles within sector before
+# grading (see factors/base.py).
+RERANK_FACTOR_SCORES = False
+
 # Percentile (0-100, inclusive lower bound) -> letter grade, highest first.
 GRADE_CUTOFFS = [
     (97, "A+"),
