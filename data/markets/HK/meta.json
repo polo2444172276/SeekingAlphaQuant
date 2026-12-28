@@ -1,35 +1,35 @@
 {
  "exchange": "HK",
  "market": "Hong Kong",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "f45d5c245bec5637",
+ "data_fingerprint": "cab4fb4d3df83c28",
  "storage_parts": {
-  "eod": 16,
-  "fund": 31
+  "eod": 23,
+  "fund": 69
  },
  "symbols_in_storage": 4202,
  "symbols_in_universe": 3170,
  "symbols_priced_in_universe": 3170,
- "symbols_with_prices_ending_early": 425,
+ "symbols_with_prices_ending_early": 426,
  "price_date_first": "1980-01-02",
- "price_date_last": "2026-12-18",
+ "price_date_last": "2026-12-24",
  "fundamentals_fetched": [
   "2026-12-11",
-  "2026-12-21"
+  "2026-12-28"
  ],
- "panel_rows": 485430,
- "clean_panel_rows": 298354,
- "rated_rows": 259467,
+ "panel_rows": 485453,
+ "clean_panel_rows": 298842,
+ "rated_rows": 259758,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-18",
- "live_rated": 1306,
- "rated_per_month_2012": 1166.4,
- "buffett_rows": 24193,
- "buffett_scored_ok_live": 1145,
+ "live_rating_date": "2026-12-24",
+ "live_rated": 1309,
+ "rated_per_month_2012": 1168.0,
+ "buffett_rows": 24190,
+ "buffett_scored_ok_live": 1151,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 300,
  "benchmark": "2800.HK",
@@ -69,13 +69,13 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 2,
+ "eodhd_credits_this_run": 8,
  "coverage_2012": {
   "micro": {
-   "stock_months": 14513,
-   "avg_names": 80.6,
-   "valuation": 0.783,
-   "growth": 0.928,
+   "stock_months": 14560,
+   "avg_names": 80.9,
+   "valuation": 0.784,
+   "growth": 0.929,
    "profitability": 0.904,
    "momentum": 0.897,
    "revisions": 0.027,
@@ -84,48 +84,48 @@
    "r_ear": 0.329
   },
   "small": {
-   "stock_months": 26095,
-   "avg_names": 145.0,
-   "valuation": 0.856,
+   "stock_months": 26058,
+   "avg_names": 144.8,
+   "valuation": 0.857,
    "growth": 0.947,
    "profitability": 0.886,
-   "momentum": 0.947,
+   "momentum": 0.946,
    "revisions": 0.156,
    "r_sue": 0.116,
    "r_beats": 0.129,
    "r_ear": 0.403
   },
   "mid": {
-   "stock_months": 33073,
-   "avg_names": 183.7,
+   "stock_months": 33110,
+   "avg_names": 183.9,
    "valuation": 0.869,
    "growth": 0.969,
    "profitability": 0.904,
    "momentum": 0.973,
    "revisions": 0.395,
    "r_sue": 0.315,
-   "r_beats": 0.362,
-   "r_ear": 0.588
+   "r_beats": 0.361,
+   "r_ear": 0.589
   },
   "large": {
-   "stock_months": 17962,
+   "stock_months": 17964,
    "avg_names": 99.8,
    "valuation": 0.905,
    "growth": 0.974,
    "profitability": 0.922,
    "momentum": 0.974,
    "revisions": 0.656,
-   "r_sue": 0.556,
-   "r_beats": 0.626,
-   "r_ear": 0.744
+   "r_sue": 0.557,
+   "r_beats": 0.627,
+   "r_ear": 0.745
   },
   "all": {
-   "stock_months": 91643,
-   "avg_names": 509.1,
+   "stock_months": 91692,
+   "avg_names": 509.4,
    "valuation": 0.859,
    "growth": 0.957,
    "profitability": 0.903,
-   "momentum": 0.954,
+   "momentum": 0.953,
    "revisions": 0.32,
    "r_sue": 0.259,
    "r_beats": 0.293,
@@ -133,5 +133,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 123
+ "runtime_s": 175
 }

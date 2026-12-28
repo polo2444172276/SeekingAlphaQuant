@@ -1,6 +1,6 @@
 # Taiwan (TPEx)(TWO):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange TWO`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1999-08-02 至 2026-12-18;实时评级日 2026-12-18。基准 Yuanta GreTai 50 (006201.TWO)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange TWO`,运行日期 2026-12-28,代码版本 `c79fd06`。价格 1999-08-02 至 2026-12-24;实时评级日 2026-12-24。基准 Yuanta GreTai 50 (006201.TWO)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 1191 个代码(EODHD 普通股,含退市),通过股票池规则 1135 个,其中有价格 1135 个;价格序列在最新日前结束(退市/停牌)的 74 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 370.5 只,最新一期 610 只。
+Storage 中 1191 个代码(EODHD 普通股,含退市),通过股票池规则 1135 个,其中有价格 1135 个;价格序列在最新日前结束(退市/停牌)的 74 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 370.5 只,最新一期 608 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Storage 中 1191 个代码(EODHD 普通股,含退市),通过股票池规则 1135
 |---|---|---|---|---|---|---|---|---|---|
 | 微盘 $50m-$300m | 146.9 | 82% | 92% | 99% | 99% | 27% | 16% | 25% | 55% |
 | 小盘 $300m-$2bn | 53.0 | 76% | 96% | 98% | 99% | 65% | 46% | 63% | 75% |
-| 中盘 $2bn-$10bn | 7.2 | 88% | 95% | 95% | 100% | 87% | 82% | 87% | 90% |
+| 中盘 $2bn-$10bn | 7.1 | 88% | 95% | 95% | 100% | 87% | 82% | 87% | 91% |
 | 大盘 >$10bn | 1.8 | 98% | 100% | 98% | 100% | 98% | 98% | 98% | 98% |
 | 全部 (>= $50m) | 206.4 | 80% | 93% | 99% | 99% | 39% | 26% | 37% | 61% |
 
@@ -166,55 +166,55 @@ Storage 中 1191 个代码(EODHD 普通股,含退市),通过股票池规则 1135
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-24,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 5351.TWO | Etron Technology | Technology | small | 841 | Strong Buy | A+ | A+ | A+ | B+ | C+ |
-| 2 | 4973.TWO | Silicon Power Computer & Com | Technology | micro | 191 | Strong Buy | A | A- | B+ | C+ | A+ |
-| 3 | 6223.TWO | MPI Corporation | Technology | mid | 2,520 | Strong Buy | C+ | A | A+ | B | A+ |
-| 4 | 4541.TWO | Magnate Technology Co Ltd | Industrials | micro | 118 | Strong Buy | B+ | B+ | B- | B+ | A+ |
-| 5 | 3260.TWO | Adata Technology Co Ltd | Technology | mid | 3,137 | Strong Buy | A- | A | A- | B- | B |
-| 6 | 8299.TWO | Phison Electronics | Technology | large | 10,069 | Strong Buy | B+ | A | A | C+ | B+ |
-| 7 | 8383.TWO | Chen Full International Co L | Industrials | micro | 200 | Strong Buy | A- | A- | B+ | A- | C+ |
-| 8 | 3287.TWO | Kworld Computer Co Ltd | Technology | micro | 55 | Strong Buy | B+ | A- | B | A | C+ |
-| 9 | 6509.TWO | Taiwan Hopax Chemsistry MFG  | Basic Materials | micro | 248 | Strong Buy | A+ | B- | A | B+ | C+ |
-| 10 | 3498.TWO | Usun Technology Co Ltd | Industrials | micro | 289 | Strong Buy | B- | A+ | B+ | A | C+ |
-| 11 | 8091.TWO | Feedback Technology | Technology | micro | 245 | Strong Buy | B+ | B+ | B | C+ | A+ |
-| 12 | 6146.TWO | Sporton International | Industrials | small | 636 | Strong Buy | C | C+ | A+ | A- | A |
-| 13 | 1815.TWO | Fulltech Fiber Glass | Technology | small | 1,855 | Strong Buy | C | A+ | B+ | B | B+ |
-| 14 | 6690.TWO | Acer Cyber Security Inc. | Technology | small | 302 | Strong Buy | C+ | C+ | B+ | A+ | A- |
-| 15 | 6265.TWO | Kuen Chaang Uppertech | Technology | micro | 104 | Strong Buy | A+ | A+ | A+ | D+ | C+ |
-| 16 | 1785.TWO | Solar Applied Materials Tech | Basic Materials | small | 1,453 | Strong Buy | A- | A+ | A- | C | C+ |
-| 17 | 6922.TWO | Neousys Technology Inc. | Technology | micro | 203 | Strong Buy | C+ | B+ | A- | A+ | C+ |
-| 18 | 6015.TWO | Horizon Securities Co Ltd | Financial Services | micro | 166 | Strong Buy | A+ | A- | B | C+ | C+ |
-| 19 | 6651.TWO | Cystech Electronics Corp | Technology | micro | 122 | Strong Buy | B+ | B- | A | B+ | C+ |
-| 20 | 5209.TWO | CTCI Advanced Systems Inc. | Technology | micro | 179 | Strong Buy | A | C+ | B+ | A | C+ |
+| 1 | 4973.TWO | Silicon Power Computer & Com | Technology | micro | 194 | Strong Buy | A | A- | B+ | B | A+ |
+| 2 | 5351.TWO | Etron Technology | Technology | small | 825 | Strong Buy | A+ | A+ | A+ | B+ | C+ |
+| 3 | 3260.TWO | Adata Technology Co Ltd | Technology | mid | 3,343 | Strong Buy | A- | A | A- | B | B |
+| 4 | 4541.TWO | Magnate Technology Co Ltd | Industrials | micro | 115 | Strong Buy | B+ | B+ | B- | B+ | A+ |
+| 5 | 8299.TWO | Phison Electronics | Technology | large | 10,800 | Strong Buy | B+ | A | A | B- | B+ |
+| 6 | 6223.TWO | MPI Corporation | Technology | mid | 2,517 | Strong Buy | C+ | A | A+ | B | A+ |
+| 7 | 8383.TWO | Chen Full International Co L | Industrials | micro | 208 | Strong Buy | A- | A- | B+ | A | C+ |
+| 8 | 3287.TWO | Kworld Computer Co Ltd | Technology | micro | 53 | Strong Buy | B+ | A- | B | A- | C+ |
+| 9 | 8091.TWO | Feedback Technology | Technology | micro | 255 | Strong Buy | B | B+ | B | B- | A+ |
+| 10 | 6265.TWO | Kuen Chaang Uppertech | Technology | micro | 105 | Strong Buy | A+ | A+ | A+ | C- | C+ |
+| 11 | 6146.TWO | Sporton International | Industrials | small | 650 | Strong Buy | C | C+ | A+ | A | A |
+| 12 | 3498.TWO | Usun Technology Co Ltd | Industrials | micro | 257 | Strong Buy | B- | A+ | B+ | B+ | C+ |
+| 13 | 6465.TWO | ATrack Technology | Technology | micro | 73 | Strong Buy | B | A+ | A | B- | C+ |
+| 14 | 6509.TWO | Taiwan Hopax Chemsistry MFG  | Basic Materials | micro | 252 | Strong Buy | A+ | B- | A | B | C+ |
+| 15 | 1785.TWO | Solar Applied Materials Tech | Basic Materials | small | 1,430 | Strong Buy | A | A+ | A- | C | C+ |
+| 16 | 5209.TWO | CTCI Advanced Systems Inc. | Technology | micro | 183 | Strong Buy | A | C+ | B+ | A | C+ |
+| 17 | 6015.TWO | Horizon Securities Co Ltd | Financial Services | micro | 166 | Strong Buy | A+ | A- | B | C+ | C+ |
+| 18 | 6922.TWO | Neousys Technology Inc. | Technology | micro | 219 | Strong Buy | C | B+ | A- | A+ | C+ |
+| 19 | 6690.TWO | Acer Cyber Security Inc. | Technology | small | 342 | Strong Buy | C+ | C+ | B+ | A+ | A- |
+| 20 | 6150.TWO | TUL Corporation | Technology | micro | 115 | Buy | A | B+ | C | A | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 4966.TWO | Parade Technologies Ltd | general | 849 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 2 | 2640.TWO | Taiwan Taxi Co Ltd | general | 241 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 3 | 4107.TWO | Bioteque | general | 222 | 9.00 | 1.00 | 10.00 | 是 |  |
-| 4 | 6261.TWO | Youngtek Electronics | cyclical | 221 | 9.00 | 1.00 | 10.00 |  |  |
-| 5 | 8436.TWO | TCI Co Ltd | general | 308 | 8.99 | 1.00 | 9.99 | 是 |  |
-| 6 | 3093.TWO | Taiwan Kong King Co Ltd | cyclical | 152 | 9.00 | 0.99 | 9.99 |  |  |
-| 7 | 6263.TWO | Planet Technology | general | 341 | 8.97 | 0.84 | 9.81 |  |  |
-| 8 | 6104.TWO | Genesyslogic | general | 176 | 8.76 | 1.00 | 9.76 |  |  |
-| 9 | 5425.TWO | Taiwan Semiconductor Co Ltd | general | 497 | 8.70 | 1.00 | 9.70 |  |  |
-| 10 | 4506.TWO | Golden Friends | general | 586 | 8.67 | 1.00 | 9.67 | 是 |  |
-| 11 | 8446.TWO | HIM International Music | general | 129 | 8.50 | 1.00 | 9.50 |  |  |
-| 12 | 4126.TWO | Pacific Hospital Supply Co L | general | 158 | 8.46 | 1.00 | 9.46 | 是 |  |
-| 13 | 3529.TWO | eMemory Technology | general | 7,830 | 9.00 | 0.45 | 9.45 |  |  |
-| 14 | 1264.TWO | Tehmag Foods | general | 280 | 8.87 | 0.56 | 9.43 | 是 |  |
-| 15 | 6523.TWO | DR.Wu Skincare Co Ltd | general | 111 | 8.36 | 1.00 | 9.36 |  |  |
-| 16 | 5274.TWO | Aspeed Technology | general | 15,630 | 8.92 | 0.43 | 9.35 |  |  |
-| 17 | 3218.TWO | Universal Vision Biotechnolo | general | 333 | 8.33 | 1.00 | 9.33 | 是 |  |
-| 18 | 3078.TWO | Channel Well Technology Co L | general | 231 | 8.33 | 1.00 | 9.33 | 是 |  |
-| 19 | 6138.TWO | Anpec Electronics | general | 433 | 8.28 | 1.00 | 9.28 |  |  |
-| 20 | 4162.TWO | PharmaEngine | general | 237 | 8.17 | 1.00 | 9.17 | 是 |  |
+| 1 | 4966.TWO | Parade Technologies Ltd | general | 901 | 9.00 | 1.00 | 10.00 |  | 是 |
+| 2 | 2640.TWO | Taiwan Taxi Co Ltd | general | 246 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 3 | 4107.TWO | Bioteque | general | 225 | 9.00 | 1.00 | 10.00 | 是 |  |
+| 4 | 6261.TWO | Youngtek Electronics | cyclical | 218 | 9.00 | 1.00 | 10.00 |  |  |
+| 5 | 8436.TWO | TCI Co Ltd | general | 315 | 8.99 | 1.00 | 9.99 | 是 |  |
+| 6 | 3093.TWO | Taiwan Kong King Co Ltd | cyclical | 144 | 9.00 | 0.99 | 9.99 |  |  |
+| 7 | 6104.TWO | Genesyslogic | general | 178 | 8.76 | 1.00 | 9.76 |  |  |
+| 8 | 6263.TWO | Planet Technology | general | 395 | 8.97 | 0.75 | 9.72 |  |  |
+| 9 | 5425.TWO | Taiwan Semiconductor Co Ltd | general | 499 | 8.70 | 1.00 | 9.70 |  |  |
+| 10 | 4506.TWO | Golden Friends | general | 590 | 8.67 | 1.00 | 9.67 | 是 |  |
+| 11 | 8446.TWO | HIM International Music | general | 132 | 8.50 | 1.00 | 9.50 |  |  |
+| 12 | 3529.TWO | eMemory Technology | general | 8,304 | 9.00 | 0.45 | 9.45 |  |  |
+| 13 | 4126.TWO | Pacific Hospital Supply Co L | general | 160 | 8.46 | 0.99 | 9.45 | 是 |  |
+| 14 | 1264.TWO | Tehmag Foods | general | 288 | 8.87 | 0.54 | 9.41 | 是 |  |
+| 15 | 5274.TWO | Aspeed Technology | general | 12,156 | 8.92 | 0.45 | 9.37 |  |  |
+| 16 | 6523.TWO | DR.Wu Skincare Co Ltd | general | 113 | 8.36 | 1.00 | 9.36 |  |  |
+| 17 | 3218.TWO | Universal Vision Biotechnolo | general | 339 | 8.33 | 1.00 | 9.33 | 是 |  |
+| 18 | 3078.TWO | Channel Well Technology Co L | general | 237 | 8.33 | 1.00 | 9.33 | 是 |  |
+| 19 | 6138.TWO | Anpec Electronics | general | 430 | 8.28 | 1.00 | 9.28 |  |  |
+| 20 | 4162.TWO | PharmaEngine | general | 253 | 8.17 | 1.00 | 9.17 | 是 |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

@@ -1,12 +1,12 @@
 {
  "exchange": "VI",
  "market": "Vienna",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "72d5a2c550c7aea7",
+ "data_fingerprint": "5fffc89f5dc76f92",
  "storage_parts": {
-  "eod": 3,
+  "eod": 6,
   "fund": 3
  },
  "symbols_in_storage": 131,
@@ -14,18 +14,18 @@
  "symbols_priced_in_universe": 74,
  "symbols_with_prices_ending_early": 18,
  "price_date_first": "1987-01-02",
- "price_date_last": "2026-12-18",
+ "price_date_last": "2026-12-23",
  "fundamentals_fetched": [
   "2026-12-13",
   "2026-12-21"
  ],
- "panel_rows": 13514,
- "clean_panel_rows": 11034,
- "rated_rows": 9834,
+ "panel_rows": 13513,
+ "clean_panel_rows": 11033,
+ "rated_rows": 9835,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-18",
+ "live_rating_date": "2026-12-23",
  "live_rated": 43,
  "rated_per_month_2012": 40.3,
  "buffett_rows": 633,
@@ -116,5 +116,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 22
+ "runtime_s": 21
 }

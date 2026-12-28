@@ -1,12 +1,12 @@
 {
  "exchange": "ST",
  "market": "Stockholm",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "4a4f6ac47fb63cf1",
+ "data_fingerprint": "20e2371b8d07b909",
  "storage_parts": {
-  "eod": 7,
+  "eod": 11,
   "fund": 13
  },
  "symbols_in_storage": 1627,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 1144,
  "symbols_with_prices_ending_early": 355,
  "price_date_first": "1987-01-02",
- "price_date_last": "2026-12-18",
+ "price_date_last": "2026-12-23",
  "fundamentals_fetched": [
   "2026-12-13",
   "2026-12-21"
  ],
  "panel_rows": 138265,
- "clean_panel_rows": 105341,
- "rated_rows": 66120,
+ "clean_panel_rows": 105340,
+ "rated_rows": 66130,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-18",
- "live_rated": 375,
- "rated_per_month_2012": 308.0,
+ "live_rating_date": "2026-12-23",
+ "live_rated": 376,
+ "rated_per_month_2012": 308.1,
  "buffett_rows": 5370,
- "buffett_scored_ok_live": 411,
+ "buffett_scored_ok_live": 410,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 100,
  "benchmark": "XACT-SVERIGE.ST",
@@ -57,7 +57,7 @@
  "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
-   "stock_months": 5930,
+   "stock_months": 5929,
    "avg_names": 32.9,
    "valuation": 0.956,
    "growth": 0.956,
@@ -81,7 +81,7 @@
    "r_ear": 0.978
   },
   "mid": {
-   "stock_months": 8331,
+   "stock_months": 8334,
    "avg_names": 46.3,
    "valuation": 0.991,
    "growth": 0.996,
@@ -93,7 +93,7 @@
    "r_ear": 0.972
   },
   "large": {
-   "stock_months": 3446,
+   "stock_months": 3447,
    "avg_names": 19.1,
    "valuation": 0.989,
    "growth": 0.992,
@@ -105,7 +105,7 @@
    "r_ear": 0.984
   },
   "all": {
-   "stock_months": 25265,
+   "stock_months": 25268,
    "avg_names": 140.4,
    "valuation": 0.974,
    "growth": 0.978,
@@ -118,5 +118,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 53
+ "runtime_s": 55
 }

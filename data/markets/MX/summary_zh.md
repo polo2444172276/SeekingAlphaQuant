@@ -1,6 +1,6 @@
 # Mexico (BMV)(MX):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange MX`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1996-01-02 至 2026-12-18;实时评级日 2026-12-18。基准 iShares NAFTRAC (S&P/BMV IPC, NAFTRACISHRS.MX)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange MX`,运行日期 2026-12-28,代码版本 `c79fd06`。价格 1996-01-02 至 2026-12-24;实时评级日 2026-12-24。基准 iShares NAFTRAC (S&P/BMV IPC, NAFTRACISHRS.MX)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -87,10 +87,10 @@ Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 �
 | AP 池 (>= $500m) | Strong Buy 等权 | 3 | 15.4% | 12.3% | +7.4% | -0.4% | +2.6% | 0.36 | 0.77 | -39% | 4.8 |
 | AP 池 (>= $500m) | 前 20 名 | 14 | 12.7% | 11.8% | +6.9% | -0.9% | +2.7% | 0.53 | 0.90 | -34% | 1.3 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 3 | 11.6% | 10.6% | +5.7% | -2.1% | +2.4% | 0.39 | 1.13 | -49% | 1.4 |
-| AP 池 (>= $500m) | AP 仿制 (不限期) | 6 | 10.5% | 9.9% | +5.1% | -2.7% | +2.4% | 0.46 | 1.01 | -39% | 0.7 |
+| AP 池 (>= $500m) | AP 仿制 (不限期) | 6 | 10.5% | 9.9% | +5.1% | -2.8% | +2.4% | 0.46 | 1.01 | -39% | 0.7 |
 | AP 池 (>= $500m) | Strong Sell | 0 | 12.0% | 10.8% | +5.9% | -1.9% | +6.2% | 0.70 | 1.19 | -56% | 2.0 |
 | AP 池 (>= $500m) | 同组等权 | 23 | 13.1% | 12.7% | +7.8% | +0.0% | +4.3% | 0.82 | 0.92 | -33% | 0.6 |
-| AP 池 (>= $500m) | 同组市值加权 | 23 | 8.6% | 8.4% | +3.6% | -4.2% | -0.6% | -0.14 | 0.89 | -22% | 0.3 |
+| AP 池 (>= $500m) | 同组市值加权 | 23 | 8.6% | 8.4% | +3.6% | -4.3% | -0.6% | -0.14 | 0.89 | -22% | 0.3 |
 | 全部 (>= $50m) | Strong Buy 等权 | 3 | 13.7% | 10.6% | +5.7% | -2.9% | +0.2% | 0.03 | 0.82 | -41% | 4.8 |
 | 全部 (>= $50m) | 前 20 名 | 15 | 13.6% | 12.6% | +7.8% | -0.8% | +3.7% | 0.71 | 0.90 | -33% | 1.4 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 3 | 12.1% | 11.1% | +6.3% | -2.3% | +3.0% | 0.47 | 1.10 | -47% | 1.4 |
@@ -109,7 +109,7 @@ Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 �
 | 微盘 $50m-$300m | Strong Sell | 0 | -2.9% | -4.0% | -8.2% | +3.1% | -2.3% | -0.25 | 1.04 | -60% | 0.6 |
 | 微盘 $50m-$300m | 同组等权 | 0 | -5.0% | -7.1% | -11.4% | +0.0% | -6.5% | -0.53 | 1.04 | -83% | 1.2 |
 | 小盘 $300m-$2bn | Strong Buy 等权 | 4 | 17.1% | 12.8% | +8.6% | +0.9% | +6.4% | 0.57 | 0.83 | -45% | 3.8 |
-| 小盘 $300m-$2bn | 前 20 名 | 7 | 14.2% | 12.0% | +7.7% | -0.0% | +12.2% | 1.35 | 1.22 | -39% | 2.1 |
+| 小盘 $300m-$2bn | 前 20 名 | 7 | 14.2% | 12.0% | +7.7% | +0.0% | +12.2% | 1.35 | 1.22 | -39% | 2.1 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 1 | -0.9% | -2.0% | -6.3% | -14.0% | -0.8% | -0.08 | 1.13 | -54% | 1.2 |
 | 小盘 $300m-$2bn | Strong Sell | 0 | 6.4% | 5.5% | +1.2% | -6.5% | +3.5% | 0.30 | 1.42 | -48% | 0.9 |
 | 小盘 $300m-$2bn | 同组等权 | 7 | 14.2% | 12.0% | +7.7% | +0.0% | +12.2% | 1.35 | 1.22 | -39% | 2.1 |
@@ -166,55 +166,55 @@ Storage 中 628 个代码(EODHD 普通股,含退市),通过股票池规则 189 �
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-24,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | FUNO11.MX | Fibra UNO | Real Estate | mid | 6,762 | Strong Buy | C | B | A | A | A+ |
-| 2 | VESTA.MX | Corporación Inmobiliaria Ves | Real Estate | mid | 3,253 | Strong Buy | D+ | A- | A- | A- | B+ |
-| 3 | FMTY14.MX | Fibra Mty S.A.P.I. de C.V. | Real Estate | mid | 4,014 | Strong Buy | F | A+ | B | B+ | A+ |
-| 4 | MEGACPO.MX | Megacable Holdings S. A. B.  | Consumer Cyclical | mid | 2,668 | Strong Buy | B- | B | B- | B | B+ |
-| 5 | GAPB.MX | Grupo Aeroportuario del Pací | Industrials | large | 13,563 | Buy | F | B+ | A | B | A |
-| 6 | AMXB.MX | AMERICA MOVIL SAB DE CV | Communication Services | large | 74,488 | Buy | C+ | C+ | B+ | A- | B- |
-| 7 | ALPEKA.MX | ALPEK S.A.B. de C.V | Basic Materials | small | 1,436 | Buy | A+ | C+ | C- | B- | B+ |
-| 8 | PINFRA.MX | Promotora y Operadora de Inf | Industrials | mid | 5,834 | Buy | C | C+ | B+ | B | B |
-| 9 | GENTERA.MX | Gentera S.A.B. de C.V | Financial Services | mid | 2,973 | Buy | B+ | C+ | A- | C- | B |
-| 10 | VISTAA.MX | Vista Oil & Gas S.A.B. de C. | Energy | mid | 5,656 | Buy | A- | A+ | A+ | D+ | D |
-| 11 | PE&OLES.MX | Industrias Peñoles S.A.B. de | Basic Materials | large | 13,333 | Buy | A- | A | A+ | F | C- |
-| 12 | GMEXICOB.MX | Grupo México S.A.B. de C.V | Basic Materials | large | 80,472 | Buy | C | C+ | A+ | C+ | B |
-| 13 | GRUMAB.MX | Gruma S.A.B. de C.V. | Consumer Defensive | mid | 5,100 | Buy | B- | C+ | B | B- | B- |
-| 14 | BIMBOA.MX | Grupo Bimbo S.A.B. de C.V | Consumer Defensive | large | 16,386 | Hold | C | C- | C+ | A+ | A- |
-| 15 | Q.MX | Quálitas Controladora S.A.B. | Financial Services | mid | 3,805 | Hold | C- | C+ | C+ | B+ | A- |
-| 16 | KOFUBL.MX | Coca-Cola FEMSA S.A.B. de C. | Consumer Defensive | large | 23,923 | Hold | D+ | B- | B | A+ | C |
-| 17 | RA.MX | Regional S.A.B. de C.V | Financial Services | mid | 2,013 | Hold | B+ | C+ | C+ | B | C+ |
-| 18 | CHDRAUIB.MX | Grupo Comercial Chedraui S.A | Consumer Defensive | mid | 5,666 | Hold | B | C+ | C | B | C+ |
-| 19 | BBAJIOO.MX | Banco del Bajío S.A. Institu | Financial Services | mid | 3,214 | Hold | B+ | C+ | B | C | C- |
-| 20 | OMAB.MX | Grupo Aeroportuario del Cent | Industrials | mid | 4,768 | Hold | D | B- | A+ | B- | C |
+| 1 | FUNO11.MX | Fibra UNO | Real Estate | mid | 7,034 | Strong Buy | C | B | A | A+ | A+ |
+| 2 | VESTA.MX | Corporación Inmobiliaria Ves | Real Estate | mid | 3,397 | Strong Buy | D+ | A- | A- | A | B+ |
+| 3 | FMTY14.MX | Fibra Mty S.A.P.I. de C.V. | Real Estate | mid | 4,144 | Strong Buy | F | A+ | B | B+ | A+ |
+| 4 | MEGACPO.MX | Megacable Holdings S. A. B.  | Consumer Cyclical | mid | 2,787 | Buy | B- | B | B- | B | B+ |
+| 5 | ALPEKA.MX | ALPEK S.A.B. de C.V | Basic Materials | small | 1,522 | Buy | A | C+ | C- | B | B+ |
+| 6 | AMXB.MX | AMERICA MOVIL SAB DE CV | Communication Services | large | 75,917 | Buy | C+ | C+ | B+ | A- | B- |
+| 7 | GAPB.MX | Grupo Aeroportuario del Pací | Industrials | large | 13,335 | Buy | F | B+ | A | B- | A |
+| 8 | GENTERA.MX | Gentera S.A.B. de C.V | Financial Services | mid | 3,187 | Buy | B+ | C+ | A- | C | B |
+| 9 | PINFRA.MX | Promotora y Operadora de Inf | Industrials | mid | 6,162 | Buy | C- | C+ | B+ | B+ | B |
+| 10 | VISTAA.MX | Vista Oil & Gas S.A.B. de C. | Energy | mid | 5,768 | Buy | A- | A+ | A+ | D+ | D |
+| 11 | PE&OLES.MX | Industrias Peñoles S.A.B. de | Basic Materials | large | 14,121 | Buy | A- | A | A+ | F | C- |
+| 12 | GMEXICOB.MX | Grupo México S.A.B. de C.V | Basic Materials | large | 83,072 | Buy | C | C+ | A+ | B- | B |
+| 13 | GRUMAB.MX | Gruma S.A.B. de C.V. | Consumer Defensive | mid | 5,221 | Hold | B- | C+ | B | B- | B- |
+| 14 | BIMBOA.MX | Grupo Bimbo S.A.B. de C.V | Consumer Defensive | large | 16,687 | Hold | C | C- | C+ | A+ | A- |
+| 15 | RA.MX | Regional S.A.B. de C.V | Financial Services | mid | 2,079 | Hold | B | C+ | C+ | B | C+ |
+| 16 | Q.MX | Quálitas Controladora S.A.B. | Financial Services | mid | 3,964 | Hold | C- | C+ | C+ | B+ | A- |
+| 17 | KOFUBL.MX | Coca-Cola FEMSA S.A.B. de C. | Consumer Defensive | large | 23,624 | Hold | D+ | B- | B | A- | C |
+| 18 | ALSEA.MX | Alsea S.A.B. de C.V | Consumer Cyclical | mid | 2,318 | Hold | B- | B- | B+ | B+ | F |
+| 19 | CHDRAUIB.MX | Grupo Comercial Chedraui S.A | Consumer Defensive | mid | 5,314 | Hold | B | C+ | C | B- | C+ |
+| 20 | BBAJIOO.MX | Banco del Bajío S.A. Institu | Financial Services | mid | 3,289 | Hold | B+ | C+ | B | C+ | C- |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | PINFRA.MX | Promotora y Operadora de Inf | general | 5,834 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 2 | BOLSAA.MX | Bolsa Mexicana de Valores S. | general | 1,057 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 3 | HERDEZ.MX | Grupo Herdez S.A.B. de C.V | general | 844 | 8.98 | 1.00 | 9.98 |  | 是 |
-| 4 | KIMBERA.MX | Kimberly-Clark de México S.  | general | 5,505 | 8.93 | 1.00 | 9.93 | 是 | 是 |
-| 5 | AC.MX | Arca Continental S.A.B. de C | general | 20,944 | 9.00 | 0.64 | 9.64 |  | 是 |
-| 6 | GRUMAB.MX | Gruma S.A.B. de C.V. | general | 5,100 | 8.60 | 1.00 | 9.60 | 是 | 是 |
-| 7 | MEDICAB.MX | Médica Sur S.A.B. de C.V | general | 230 | 8.51 | 1.00 | 9.51 |  |  |
-| 8 | OMAB.MX | Grupo Aeroportuario del Cent | general | 4,768 | 8.53 | 0.46 | 8.99 |  |  |
-| 9 | LABB.MX | Genomma Lab Internacional S. | general | 662 | 7.89 | 1.00 | 8.89 | 是 | 是 |
-| 10 | PE&OLES.MX | Industrias Peñoles S.A.B. de | cyclical | 13,333 | 8.10 | 0.70 | 8.80 |  | 是 |
-| 11 | CHDRAUIB.MX | Grupo Comercial Chedraui S.A | general | 5,666 | 7.79 | 1.00 | 8.79 | 是 | 是 |
-| 12 | AMXB.MX | AMERICA MOVIL SAB DE CV | general | 74,488 | 8.71 | 0.00 | 8.71 |  |  |
-| 13 | KOFUBL.MX | Coca-Cola FEMSA S.A.B. de C. | general | 23,923 | 8.66 | 0.00 | 8.66 |  |  |
-| 14 | WALMEX.MX | Wal-Mart de México S.A.B. de | general | 42,643 | 8.39 | 0.00 | 8.39 |  |  |
-| 15 | GMEXICOB.MX | Grupo México S.A.B. de C.V | cyclical | 80,472 | 8.10 | 0.26 | 8.36 |  |  |
-| 16 | DANHOS13.MX | Fibra Danhos | general | 2,327 | 7.26 | 1.00 | 8.26 | 是 | 是 |
-| 17 | CEMEXCPO.MX | CEMEX S.A.B. de C.V. | cyclical | 39,345 | 7.23 | 0.97 | 8.20 |  | 是 |
-| 18 | CUERVO.MX | Becle S.A.B. de C.V | general | 2,313 | 8.00 | 0.00 | 8.00 | 是 |  |
-| 19 | GAPB.MX | Grupo Aeroportuario del Pací | general | 13,563 | 7.99 | 0.00 | 7.99 |  |  |
-| 20 | ASURB.MX | Grupo Aeroportuario del Sure | general | 8,191 | 7.84 | 0.00 | 7.84 |  |  |
+| 1 | PINFRA.MX | Promotora y Operadora de Inf | general | 6,162 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 2 | BOLSAA.MX | Bolsa Mexicana de Valores S. | general | 1,111 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 3 | HERDEZ.MX | Grupo Herdez S.A.B. de C.V | general | 837 | 8.98 | 1.00 | 9.98 |  | 是 |
+| 4 | KIMBERA.MX | Kimberly-Clark de México S.  | general | 5,508 | 8.93 | 1.00 | 9.93 | 是 | 是 |
+| 5 | GRUMAB.MX | Gruma S.A.B. de C.V. | general | 5,221 | 8.60 | 1.00 | 9.60 | 是 | 是 |
+| 6 | MEDICAB.MX | Médica Sur S.A.B. de C.V | general | 225 | 8.51 | 1.00 | 9.51 |  |  |
+| 7 | AC.MX | Arca Continental S.A.B. de C | general | 21,549 | 9.00 | 0.42 | 9.42 |  |  |
+| 8 | LABB.MX | Genomma Lab Internacional S. | general | 654 | 7.89 | 1.00 | 8.89 | 是 | 是 |
+| 9 | OMAB.MX | Grupo Aeroportuario del Cent | general | 4,815 | 8.53 | 0.35 | 8.88 |  |  |
+| 10 | PE&OLES.MX | Industrias Peñoles S.A.B. de | cyclical | 14,121 | 8.10 | 0.70 | 8.80 |  | 是 |
+| 11 | CHDRAUIB.MX | Grupo Comercial Chedraui S.A | general | 5,314 | 7.79 | 1.00 | 8.79 | 是 | 是 |
+| 12 | AMXB.MX | AMERICA MOVIL SAB DE CV | general | 75,917 | 8.71 | 0.00 | 8.71 |  |  |
+| 13 | KOFUBL.MX | Coca-Cola FEMSA S.A.B. de C. | general | 23,624 | 8.66 | 0.00 | 8.66 |  |  |
+| 14 | WALMEX.MX | Wal-Mart de México S.A.B. de | general | 43,137 | 8.39 | 0.00 | 8.39 |  |  |
+| 15 | GMEXICOB.MX | Grupo México S.A.B. de C.V | cyclical | 83,072 | 8.10 | 0.25 | 8.35 |  |  |
+| 16 | DANHOS13.MX | Fibra Danhos | general | 2,416 | 7.26 | 1.00 | 8.26 | 是 | 是 |
+| 17 | CEMEXCPO.MX | CEMEX S.A.B. de C.V. | cyclical | 39,781 | 7.23 | 0.96 | 8.19 |  | 是 |
+| 18 | CUERVO.MX | Becle S.A.B. de C.V | general | 2,347 | 8.00 | 0.00 | 8.00 | 是 |  |
+| 19 | GAPB.MX | Grupo Aeroportuario del Pací | general | 13,335 | 7.99 | 0.00 | 7.99 |  |  |
+| 20 | ASURB.MX | Grupo Aeroportuario del Sure | general | 8,168 | 7.84 | 0.00 | 7.84 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

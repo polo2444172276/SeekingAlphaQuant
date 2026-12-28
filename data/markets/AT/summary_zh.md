@@ -1,33 +1,33 @@
 # Athens(AT):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange AT`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1986-01-02 至 2026-12-18;实时评级日 2026-12-18。基准 Athens General Composite (ATG.INDX, price index; AETF.AT has no quotes 2019-07..2023-04)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange AT`,运行日期 2026-12-28,代码版本 `c79fd06`。价格 1986-01-02 至 2026-12-23;实时评级日 2026-12-23。基准 Athens General Composite (ATG.INDX, price index; AETF.AT has no quotes 2019-07..2023-04)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
 - 微盘 $50m-$300m:Strong Buy -4.1%、前 20 名 -4.3%、AP 仿制 10.7%、Strong Sell 7.6%;同组等权 -4.3%,基准 8.2%。Strong Buy 相对同组 +0.2%/年,Strong Sell 相对同组 +11.9%/年。
 - 小盘 $300m-$2bn:Strong Buy 7.0%、前 20 名 17.7%、AP 仿制 12.1%、Strong Sell -1.5%;同组等权 17.7%,基准 8.2%。Strong Buy 相对同组 -10.7%/年,Strong Sell 相对同组 -19.2%/年。
-- 中盘 $2bn-$10bn:Strong Buy 15.6%、前 20 名 11.6%、AP 仿制 12.8%、Strong Sell 6.1%;同组等权 11.6%,基准 8.2%。Strong Buy 相对同组 +4.0%/年,Strong Sell 相对同组 -5.5%/年。
+- 中盘 $2bn-$10bn:Strong Buy 15.7%、前 20 名 11.6%、AP 仿制 12.8%、Strong Sell 6.1%;同组等权 11.6%,基准 8.2%。Strong Buy 相对同组 +4.1%/年,Strong Sell 相对同组 -5.5%/年。
 - 大盘 >$10bn:Strong Buy 8.0%、前 20 名 7.4%、AP 仿制 9.6%、Strong Sell 7.1%;同组等权 7.4%,基准 8.2%。Strong Buy 相对同组 +0.5%/年,Strong Sell 相对同组 -0.3%/年。
-- 全部 (>= $50m):Strong Buy 16.4%、前 20 名 16.2%、AP 仿制 14.2%、Strong Sell -2.6%;同组等权 15.6%,基准 8.2%。Strong Buy 相对同组 +0.8%/年,Strong Sell 相对同组 -18.2%/年。
+- 全部 (>= $50m):Strong Buy 17.0%、前 20 名 16.2%、AP 仿制 14.2%、Strong Sell -2.6%;同组等权 15.6%,基准 8.2%。Strong Buy 相对同组 +1.4%/年,Strong Sell 相对同组 -18.2%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 8.0%,相对基准 -0.2%,平均 3 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 15.9%,相对基准 +7.7%,平均 4 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 14.6%,相对基准 +6.3%,平均 4 只。
-- 因子回归(Ken French Emerging 5 factors + momentum (monthly, USD; no daily set for Emerging)):35 个策略中 |t| > 2 的有 1 个,|t| > 3 的 0 个。
+- 因子回归(Ken French Emerging 5 factors + momentum (monthly, USD; no daily set for Emerging)):35 个策略中 |t| > 2 的有 0 个,|t| > 3 的 0 个。
 
 以上为自动汇总的数字,不是投资建议;读结论前请看第 7 节的数据局限。
 
 ## 1. 股票池与覆盖
 
-Storage 中 226 个代码(EODHD 普通股,含退市),通过股票池规则 187 个,其中有价格 187 个;价格序列在最新日前结束(退市/停牌)的 61 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 47.0 只,最新一期 69 只。
+Storage 中 227 个代码(EODHD 普通股,含退市),通过股票池规则 188 个,其中有价格 188 个;价格序列在最新日前结束(退市/停牌)的 61 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 47.0 只,最新一期 69 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
-| universe | kept | 187 |  |
+| universe | kept | 188 |  |
 | universe | no yearly income statement | 21 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 10 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 6 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 2 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 184 | 24156 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 184 | 24155 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 7 | 279 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 1 | 179 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 6 | 535 |
@@ -67,17 +67,17 @@ Storage 中 226 个代码(EODHD 普通股,含退市),通过股票池规则 187 �
 | 小盘 $300m-$2bn | Strong Buy 等权 | 2 | 11.8% | 7.0% | -1.3% | -10.7% | +10.4% | 0.91 | 1.26 | -71% | 4.0 |
 | 小盘 $300m-$2bn | 前 20 名 | 3 | 22.0% | 17.7% | +9.5% | +0.0% | +22.2% | 1.80 | 1.31 | -66% | 3.2 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 1 | 13.2% | 12.1% | +3.9% | -5.6% | +14.2% | 1.35 | 1.14 | -75% | 0.9 |
-| 小盘 $300m-$2bn | AP 仿制 (不限期) | 3 | 22.3% | 21.7% | +13.5% | +4.0% | +22.4% | 2.19 | 1.02 | -54% | 0.5 |
+| 小盘 $300m-$2bn | AP 仿制 (不限期) | 3 | 20.2% | 19.7% | +11.4% | +2.0% | +18.5% | 1.93 | 1.05 | -65% | 0.4 |
 | 小盘 $300m-$2bn | Strong Sell | 0 | -0.6% | -1.5% | -9.7% | -19.2% | -2.9% | -0.34 | 1.10 | -88% | 0.7 |
 | 小盘 $300m-$2bn | 同组等权 | 3 | 22.0% | 17.7% | +9.5% | +0.0% | +22.2% | 1.80 | 1.31 | -66% | 3.2 |
 | 小盘 $300m-$2bn | 同组市值加权 | 3 | 22.0% | 17.8% | +9.5% | +0.1% | +20.5% | 1.71 | 1.25 | -65% | 3.3 |
-| 中盘 $2bn-$10bn | Strong Buy 等权 | 3 | 18.0% | 15.6% | +7.4% | +4.0% | +20.5% | 1.85 | 1.15 | -55% | 3.0 |
+| 中盘 $2bn-$10bn | Strong Buy 等权 | 3 | 18.2% | 15.7% | +7.5% | +4.1% | +20.7% | 1.87 | 1.15 | -55% | 3.0 |
 | 中盘 $2bn-$10bn | 前 20 名 | 6 | 12.8% | 11.6% | +3.4% | +0.0% | +13.0% | 1.37 | 1.10 | -56% | 1.4 |
 | 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 1 | 13.4% | 12.8% | +4.6% | +1.2% | +6.6% | 0.71 | 1.13 | -76% | 0.7 |
-| 中盘 $2bn-$10bn | AP 仿制 (不限期) | 2 | 16.6% | 16.1% | +7.9% | +4.5% | +13.6% | 1.27 | 1.15 | -70% | 0.5 |
+| 中盘 $2bn-$10bn | AP 仿制 (不限期) | 2 | 14.3% | 13.8% | +5.5% | +2.1% | +9.1% | 0.94 | 1.18 | -78% | 0.5 |
 | 中盘 $2bn-$10bn | Strong Sell | 0 | 6.8% | 6.1% | -2.1% | -5.5% | +11.6% | 0.76 | 1.23 | -72% | 0.9 |
 | 中盘 $2bn-$10bn | 同组等权 | 6 | 12.8% | 11.6% | +3.4% | +0.0% | +13.0% | 1.37 | 1.10 | -56% | 1.4 |
-| 中盘 $2bn-$10bn | 同组市值加权 | 6 | 14.4% | 13.5% | +5.3% | +1.9% | +16.2% | 1.59 | 1.07 | -52% | 1.1 |
+| 中盘 $2bn-$10bn | 同组市值加权 | 6 | 14.4% | 13.5% | +5.3% | +1.9% | +16.3% | 1.59 | 1.07 | -52% | 1.1 |
 | 大盘 >$10bn | Strong Buy 等权 | 0 | 8.4% | 8.0% | -0.3% | +0.5% | +14.6% | 1.24 | 1.08 | -68% | 1.0 |
 | 大盘 >$10bn | 前 20 名 | 0 | 7.8% | 7.4% | -0.8% | +0.0% | +14.3% | 1.21 | 1.08 | -68% | 0.9 |
 | 大盘 >$10bn | AP 仿制 (12 个月) | 0 | 9.7% | 9.6% | +1.4% | +2.2% | +7.0% | 0.98 | 1.01 | -61% | 0.1 |
@@ -85,20 +85,20 @@ Storage 中 226 个代码(EODHD 普通股,含退市),通过股票池规则 187 �
 | 大盘 >$10bn | Strong Sell | 0 | 7.2% | 7.1% | -1.1% | -0.3% | +6.5% | 0.78 | 1.02 | -66% | 0.2 |
 | 大盘 >$10bn | 同组等权 | 0 | 7.8% | 7.4% | -0.8% | +0.0% | +14.3% | 1.21 | 1.08 | -68% | 0.9 |
 | 大盘 >$10bn | 同组市值加权 | 0 | 7.8% | 7.5% | -0.7% | +0.1% | +14.2% | 1.21 | 1.08 | -68% | 0.9 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 3 | 21.7% | 17.6% | +9.3% | -1.1% | +21.5% | 1.73 | 1.26 | -61% | 4.0 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 3 | 22.3% | 18.0% | +9.8% | -0.6% | +22.3% | 1.80 | 1.27 | -61% | 4.1 |
 | AP 池 (>= $500m) | 前 20 名 | 10 | 20.3% | 18.7% | +10.5% | +0.0% | +19.7% | 1.77 | 1.25 | -57% | 1.4 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 2 | 14.6% | 13.4% | +5.1% | -5.3% | +10.3% | 1.07 | 1.02 | -75% | 1.2 |
-| AP 池 (>= $500m) | AP 仿制 (不限期) | 4 | 18.8% | 18.1% | +9.9% | -0.6% | +16.5% | 1.71 | 0.96 | -54% | 0.6 |
+| AP 池 (>= $500m) | AP 仿制 (不限期) | 4 | 16.7% | 16.1% | +7.9% | -2.6% | +12.8% | 1.43 | 0.99 | -65% | 0.6 |
 | AP 池 (>= $500m) | Strong Sell | 0 | -0.8% | -1.8% | -10.0% | -20.5% | +4.2% | 0.30 | 1.23 | -87% | 1.3 |
 | AP 池 (>= $500m) | 同组等权 | 10 | 20.2% | 18.7% | +10.5% | +0.0% | +19.5% | 1.75 | 1.25 | -57% | 1.3 |
 | AP 池 (>= $500m) | 同组市值加权 | 10 | 21.1% | 20.0% | +11.8% | +1.3% | +23.5% | 1.92 | 1.23 | -57% | 1.3 |
-| 全部 (>= $50m) | Strong Buy 等权 | 4 | 21.6% | 16.4% | +8.2% | +0.8% | +20.6% | 1.81 | 1.22 | -65% | 4.2 |
+| 全部 (>= $50m) | Strong Buy 等权 | 4 | 22.3% | 17.0% | +8.8% | +1.4% | +21.6% | 1.90 | 1.23 | -62% | 4.3 |
 | 全部 (>= $50m) | 前 20 名 | 12 | 19.0% | 16.2% | +7.9% | +0.6% | +19.2% | 1.77 | 1.25 | -59% | 1.8 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 2 | 15.5% | 14.2% | +6.0% | -1.4% | +10.9% | 1.13 | 1.01 | -75% | 1.2 |
-| 全部 (>= $50m) | AP 仿制 (不限期) | 5 | 18.7% | 17.9% | +9.7% | +2.3% | +16.5% | 1.71 | 0.96 | -54% | 0.6 |
+| 全部 (>= $50m) | AP 仿制 (不限期) | 5 | 16.6% | 16.0% | +7.7% | +0.3% | +12.8% | 1.43 | 0.99 | -65% | 0.6 |
 | 全部 (>= $50m) | Strong Sell | 0 | -0.1% | -2.6% | -10.8% | -18.2% | +7.6% | 0.52 | 1.37 | -90% | 2.1 |
 | 全部 (>= $50m) | 同组等权 | 12 | 18.3% | 15.6% | +7.4% | +0.0% | +18.7% | 1.72 | 1.25 | -59% | 1.8 |
-| 全部 (>= $50m) | 同组市值加权 | 12 | 22.2% | 20.8% | +12.6% | +5.2% | +27.3% | 2.19 | 1.27 | -54% | 1.4 |
+| 全部 (>= $50m) | 同组市值加权 | 12 | 22.2% | 20.8% | +12.6% | +5.2% | +27.4% | 2.19 | 1.27 | -54% | 1.4 |
 
 ### 2018 年至今(退市股覆盖较完整的时段)
 
@@ -114,22 +114,22 @@ Storage 中 226 个代码(EODHD 普通股,含退市),通过股票池规则 187 �
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 1 | 21.6% | 20.2% | +7.4% | +4.9% | +27.0% | 2.08 | 1.40 | -45% | 1.1 |
 | 小盘 $300m-$2bn | Strong Sell | 0 | -3.0% | -4.2% | -17.0% | -19.4% | -4.1% | -0.40 | 1.22 | -82% | 1.0 |
 | 小盘 $300m-$2bn | 同组等权 | 4 | 19.7% | 15.3% | +2.5% | +0.0% | +20.3% | 1.57 | 1.19 | -51% | 3.4 |
-| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | 24.7% | 21.4% | +8.6% | +6.4% | +23.9% | 1.90 | 1.23 | -53% | 3.9 |
-| 中盘 $2bn-$10bn | 前 20 名 | 9 | 16.2% | 14.9% | +2.1% | +0.0% | +12.6% | 1.39 | 1.12 | -51% | 1.4 |
+| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | 25.0% | 21.6% | +8.8% | +6.7% | +24.3% | 1.94 | 1.24 | -53% | 4.0 |
+| 中盘 $2bn-$10bn | 前 20 名 | 9 | 16.2% | 15.0% | +2.1% | +0.0% | +12.6% | 1.39 | 1.12 | -51% | 1.4 |
 | 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 2 | 21.3% | 20.4% | +7.5% | +5.4% | +13.8% | 1.20 | 1.28 | -66% | 1.2 |
 | 中盘 $2bn-$10bn | Strong Sell | 0 | 12.8% | 11.6% | -1.2% | -3.3% | +23.3% | 0.96 | 1.41 | -62% | 1.5 |
-| 中盘 $2bn-$10bn | 同组等权 | 9 | 16.2% | 14.9% | +2.1% | +0.0% | +12.6% | 1.39 | 1.12 | -51% | 1.4 |
+| 中盘 $2bn-$10bn | 同组等权 | 9 | 16.2% | 15.0% | +2.1% | +0.0% | +12.6% | 1.39 | 1.12 | -51% | 1.4 |
 | 大盘 >$10bn | Strong Buy 等权 | 1 | 10.1% | 9.5% | -3.3% | +0.9% | +16.0% | 0.90 | 1.12 | -68% | 1.5 |
 | 大盘 >$10bn | 前 20 名 | 1 | 9.1% | 8.6% | -4.2% | +0.0% | +15.4% | 0.87 | 1.12 | -68% | 1.3 |
 | 大盘 >$10bn | AP 仿制 (12 个月) | 0 | 15.3% | 15.2% | +2.4% | +6.7% | +12.9% | 1.71 | 1.03 | -42% | 0.2 |
 | 大盘 >$10bn | Strong Sell | 0 | 7.3% | 7.2% | -5.7% | -1.4% | +4.7% | 0.52 | 0.98 | -62% | 0.2 |
 | 大盘 >$10bn | 同组等权 | 1 | 9.1% | 8.6% | -4.2% | +0.0% | +15.4% | 0.87 | 1.12 | -68% | 1.3 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 3 | 24.7% | 20.2% | +7.3% | +2.0% | +26.2% | 2.11 | 1.32 | -53% | 4.6 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 3 | 25.7% | 21.0% | +8.2% | +2.8% | +27.5% | 2.23 | 1.33 | -53% | 4.7 |
 | AP 池 (>= $500m) | 前 20 名 | 13 | 19.2% | 18.2% | +5.4% | +0.1% | +18.2% | 1.83 | 1.18 | -47% | 1.0 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 2 | 23.5% | 21.8% | +9.0% | +3.7% | +18.8% | 1.90 | 1.15 | -55% | 1.5 |
 | AP 池 (>= $500m) | Strong Sell | 0 | -2.9% | -4.3% | -17.1% | -22.4% | +8.1% | 0.38 | 1.49 | -82% | 1.8 |
-| AP 池 (>= $500m) | 同组等权 | 13 | 19.1% | 18.2% | +5.3% | +0.0% | +18.1% | 1.81 | 1.18 | -47% | 0.9 |
-| 全部 (>= $50m) | Strong Buy 等权 | 4 | 24.3% | 18.9% | +6.1% | +4.0% | +23.1% | 2.08 | 1.27 | -54% | 4.8 |
+| AP 池 (>= $500m) | 同组等权 | 13 | 19.1% | 18.2% | +5.3% | +0.0% | +18.1% | 1.82 | 1.18 | -47% | 0.9 |
+| 全部 (>= $50m) | Strong Buy 等权 | 4 | 25.5% | 19.9% | +7.1% | +5.0% | +24.7% | 2.27 | 1.28 | -53% | 4.9 |
 | 全部 (>= $50m) | 前 20 名 | 15 | 18.1% | 15.8% | +3.0% | +1.0% | +16.0% | 1.65 | 1.17 | -49% | 1.5 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 3 | 25.1% | 23.4% | +10.5% | +8.5% | +20.5% | 2.12 | 1.14 | -55% | 1.5 |
 | 全部 (>= $50m) | Strong Sell | 1 | 1.8% | -1.1% | -14.0% | -16.0% | +14.1% | 0.64 | 1.65 | -77% | 2.6 |
@@ -143,79 +143,79 @@ Storage 中 226 个代码(EODHD 普通股,含退市),通过股票池规则 187 �
 
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 3 | 8.0% | 8.2% | -0.2% | -9.5% | +6.8% | 0.98 | 0.83 | -61% | 0.30 |
-| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 4 | 15.9% | 8.2% | +7.7% | -2.8% | +19.9% | 1.91 | 1.01 | -60% | 0.41 |
-| 放宽大盘版,单只上限 5% | 4 | 14.6% | 8.2% | +6.3% | -4.2% | +18.6% | 1.84 | 0.99 | -60% | 0.43 |
-| 放宽大盘版,等权 | 4 | 14.6% | 8.2% | +6.3% | -4.2% | +18.6% | 1.84 | 0.99 | -60% | 0.43 |
-| 最大 N 家中质量≥7,市值加权 | 7 | 15.7% | 8.2% | +7.5% | -3.1% | +15.8% | 1.61 | 1.01 | -56% | 0.30 |
-| 基准:最大 N 家市值加权 | 57 | 15.8% | 8.2% | +7.5% | -3.0% | +14.3% | 1.74 | 0.95 | -41% | 0.13 |
-| 基准:最大 N 家等权 | 57 | 18.8% | 8.2% | +10.5% | +0.0% | +15.0% | 2.26 | 0.75 | -38% | 0.22 |
-| 基准:全部(≥$1 亿)等权 | 38 | 17.5% | 8.2% | +9.3% | +0.0% | +15.5% | 2.24 | 0.83 | -37% | 0.24 |
+| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 3 | 8.0% | 8.2% | -0.2% | -9.3% | +6.8% | 0.98 | 0.83 | -61% | 0.30 |
+| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 4 | 15.9% | 8.2% | +7.7% | -2.8% | +19.9% | 1.91 | 1.02 | -60% | 0.41 |
+| 放宽大盘版,单只上限 5% | 4 | 14.6% | 8.2% | +6.3% | -4.2% | +18.7% | 1.85 | 0.99 | -60% | 0.43 |
+| 放宽大盘版,等权 | 4 | 14.6% | 8.2% | +6.3% | -4.2% | +18.7% | 1.85 | 0.99 | -60% | 0.43 |
+| 最大 N 家中质量≥7,市值加权 | 7 | 15.7% | 8.2% | +7.5% | -3.0% | +15.8% | 1.61 | 1.01 | -56% | 0.30 |
+| 基准:最大 N 家市值加权 | 57 | 15.6% | 8.2% | +7.3% | -3.2% | +14.0% | 1.71 | 0.96 | -41% | 0.13 |
+| 基准:最大 N 家等权 | 57 | 18.7% | 8.2% | +10.5% | +0.0% | +14.9% | 2.25 | 0.75 | -39% | 0.22 |
+| 基准:全部(≥$1 亿)等权 | 38 | 17.4% | 8.2% | +9.1% | +0.0% | +15.2% | 2.22 | 0.83 | -37% | 0.24 |
 
 **2018-latest**
 
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 5 | 12.4% | 12.8% | -0.4% | -2.4% | +10.2% | 1.47 | 0.63 | -32% | 0.44 |
-| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 6 | 9.9% | 12.8% | -2.9% | -7.2% | +9.4% | 1.44 | 0.68 | -38% | 0.32 |
-| 放宽大盘版,单只上限 5% | 6 | 7.4% | 12.8% | -5.4% | -9.7% | +7.1% | 1.33 | 0.61 | -34% | 0.37 |
-| 放宽大盘版,等权 | 6 | 7.4% | 12.8% | -5.4% | -9.7% | +7.1% | 1.33 | 0.61 | -34% | 0.37 |
-| 最大 N 家中质量≥7,市值加权 | 9 | 9.8% | 12.8% | -3.0% | -7.3% | +5.7% | 0.98 | 0.66 | -32% | 0.16 |
+| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 5 | 12.4% | 12.8% | -0.4% | -2.4% | +10.2% | 1.48 | 0.63 | -32% | 0.44 |
+| 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 6 | 9.9% | 12.8% | -2.9% | -7.2% | +9.4% | 1.45 | 0.68 | -38% | 0.32 |
+| 放宽大盘版,单只上限 5% | 6 | 7.4% | 12.8% | -5.4% | -9.7% | +7.1% | 1.34 | 0.61 | -34% | 0.37 |
+| 放宽大盘版,等权 | 6 | 7.4% | 12.8% | -5.4% | -9.7% | +7.1% | 1.34 | 0.61 | -34% | 0.37 |
+| 最大 N 家中质量≥7,市值加权 | 9 | 9.8% | 12.8% | -3.0% | -7.3% | +5.7% | 0.99 | 0.66 | -32% | 0.16 |
 | 基准:最大 N 家市值加权 | 60 | 14.5% | 12.8% | +1.7% | -2.6% | +12.1% | 1.31 | 0.97 | -41% | 0.14 |
 | 基准:最大 N 家等权 | 60 | 17.1% | 12.8% | +4.3% | +0.0% | +13.8% | 2.31 | 0.75 | -37% | 0.21 |
 | 基准:全部(≥$1 亿)等权 | 49 | 14.9% | 12.8% | +2.0% | +0.0% | +12.6% | 1.98 | 0.81 | -37% | 0.22 |
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-23,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ELPE.AT | Hellenic Petroleum S.A | Energy | mid | 5,636 | Strong Buy | A+ | A+ | A- | A | A+ |
-| 2 | MOH.AT | Motor Oil (Hellas) Corinth R | Energy | mid | 6,167 | Strong Buy | A+ | A | B | B+ | B |
-| 3 | BELA.AT | Jumbo S.A. | Consumer Cyclical | mid | 3,905 | Strong Buy | B+ | B+ | A+ | A- | C+ |
-| 4 | HTO.AT | Hellenic Telecommunications  | Communication Services | mid | 8,419 | Buy | B- | C | A+ | B+ | B+ |
-| 5 | KRI.AT | Kri-Kri Milk Industry S.A | Consumer Defensive | small | 1,492 | Buy | D | A+ | B+ | A+ | C+ |
-| 6 | OPTIMA.AT | Optima bank SA | Unknown | mid | 3,665 | Buy | D+ | B | A | A+ | B- |
-| 7 | AIA.AT | ATHENS INTERNATIONAL AIRPORT | Unknown | mid | 3,947 | Buy | C- | B+ | A+ | B | C+ |
-| 8 | EUROB.AT | Eurobank Ergasias Services a | Financial Services | large | 20,232 | Buy | C | C- | B | A | A- |
-| 9 | BOCHGR.AT | BOCHGR | Unknown | mid | 4,771 | Buy | A- | C | C+ | B+ | C+ |
-| 10 | ALPHA.AT | Alpha Bank S.A. | Financial Services | large | 10,076 | Hold | B- | B | B+ | B- | C- |
-| 11 | TPEIR.AT | Piraeus Financial Holdings S | Financial Services | large | 12,191 | Hold | A | C- | B+ | B | D+ |
-| 12 | ETE.AT | National Bank of Greece S.A | Financial Services | large | 14,871 | Hold | B | D+ | B | B | C+ |
-| 13 | PROF.AT | Profile Systems & Software S | Technology | micro | 246 | Hold | F | B | B | B+ | C+ |
-| 14 | ELHA.AT | Elvalhalcor Hellenic Copper  | Industrials | small | 1,212 | Hold | A+ | B- | C | D- | C+ |
-| 15 | BYLOT.AT | Ballys Intralot S.A. | Unknown | small | 1,827 | Hold | C- | A- | C | D+ | C+ |
-| 16 | PPC.AT | Public Power Corporation S.A | Utilities | large | 12,179 | Hold | A- | D | C+ | B- | D- |
-| 17 | GEKTERNA.AT | GEK TERNA Holdings Real Esta | Industrials | mid | 4,309 | Hold | D+ | B- | D+ | B- | C+ |
-| 18 | CREDIA.AT | CrediaBank S.A. | Financial Services | small | 1,828 | Hold | C+ | C+ | C+ | F | C |
-| 19 | ADMIE.AT | Admie Holding S.A | Utilities | small | 1,747 | Hold | D | F | C- | A- | C+ |
-| 20 | DIMAND.AT | Dimand S.A. | Real Estate | micro | 268 | Hold | D | C- | D+ | B+ | C+ |
+| 1 | ELPE.AT | Hellenic Petroleum S.A | Energy | mid | 5,405 | Strong Buy | A+ | A+ | A- | A | A+ |
+| 2 | MOH.AT | Motor Oil (Hellas) Corinth R | Energy | mid | 5,954 | Strong Buy | A+ | A | B | B+ | B |
+| 3 | BELA.AT | Jumbo S.A. | Consumer Cyclical | mid | 4,011 | Strong Buy | B+ | B+ | A+ | A | C+ |
+| 4 | HTO.AT | Hellenic Telecommunications  | Communication Services | mid | 8,609 | Buy | B- | C | A+ | A- | B+ |
+| 5 | KRI.AT | Kri-Kri Milk Industry S.A | Consumer Defensive | small | 1,385 | Buy | D+ | A+ | B+ | A+ | C+ |
+| 6 | OPTIMA.AT | Optima bank SA | Unknown | mid | 3,281 | Buy | C- | B | A | A+ | B- |
+| 7 | AIA.AT | ATHENS INTERNATIONAL AIRPORT | Unknown | mid | 4,037 | Buy | C- | B+ | A+ | B+ | C+ |
+| 8 | EUROB.AT | Eurobank Ergasias Services a | Financial Services | large | 19,901 | Buy | C | C- | B | A | A- |
+| 9 | BOCHGR.AT | BOCHGR | Unknown | mid | 4,802 | Buy | B+ | C | C+ | A- | C+ |
+| 10 | ALPHA.AT | Alpha Bank S.A. | Financial Services | mid | 9,995 | Hold | B- | B | B+ | B- | C- |
+| 11 | TPEIR.AT | Piraeus Financial Holdings S | Financial Services | large | 11,897 | Hold | A | C- | B+ | B | D+ |
+| 12 | ETE.AT | National Bank of Greece S.A | Financial Services | large | 14,565 | Hold | B | D+ | B | B- | C+ |
+| 13 | PROF.AT | Profile Systems & Software S | Technology | micro | 253 | Hold | F | B | B | B | C+ |
+| 14 | ELHA.AT | Elvalhalcor Hellenic Copper  | Industrials | small | 1,211 | Hold | A+ | B- | C | D- | C+ |
+| 15 | BYLOT.AT | Ballys Intralot S.A. | Unknown | small | 1,894 | Hold | D+ | A- | C | D+ | C+ |
+| 16 | PPC.AT | Public Power Corporation S.A | Utilities | large | 11,971 | Hold | A- | D | C+ | B- | D- |
+| 17 | GEKTERNA.AT | GEK TERNA Holdings Real Esta | Industrials | mid | 4,390 | Hold | D+ | B- | D+ | B | C+ |
+| 18 | CREDIA.AT | CrediaBank S.A. | Financial Services | small | 1,875 | Hold | C+ | C+ | C+ | D- | C |
+| 19 | DIMAND.AT | Dimand S.A. | Real Estate | micro | 280 | Hold | D | C- | D+ | B+ | C+ |
+| 20 | INTRK.AT | Intracom Holdings S.A. | Technology | micro | 253 | Sell | C- | C+ | D | C- | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | BELA.AT | Jumbo S.A. | general | 3,905 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 2 | EXAE.AT | Hellenic Exchanges - Athens  | general | 690 | 8.86 | 0.77 | 9.63 | 是 | 是 |
-| 3 | HTO.AT | Hellenic Telecommunications  | cyclical | 8,419 | 9.00 | 0.60 | 9.60 | 是 | 是 |
-| 4 | SAR.AT | Gr. Sarantis S.A. | general | 819 | 8.24 | 0.91 | 9.15 | 是 | 是 |
-| 5 | PLAKR.AT | Plastika Kritis S.A. | general | 448 | 8.13 | 1.00 | 9.13 |  | 是 |
-| 6 | INLIF.AT | Interlife General Insurance  | general | 146 | 7.97 | 1.00 | 8.97 |  | 是 |
-| 7 | OLTH.AT | Thessaloniki Port Authority  | cyclical | 412 | 8.10 | 0.74 | 8.84 |  | 是 |
-| 8 | PLAT.AT | Thrace Plastics Holding and  | cyclical | 240 | 8.00 | 0.42 | 8.42 | 是 |  |
-| 9 | PPA.AT | Piraeus Port Authority S.A | cyclical | 1,170 | 8.10 | 0.19 | 8.29 | 是 |  |
-| 10 | QUEST.AT | Quest Holdings S.A | cyclical | 836 | 7.40 | 0.30 | 7.70 | 是 |  |
-| 11 | KRI.AT | Kri-Kri Milk Industry S.A | general | 1,492 | 6.84 | 0.30 | 7.14 |  |  |
-| 12 | PROF.AT | Profile Systems & Software S | general | 246 | 7.11 | 0.00 | 7.11 | 是 |  |
-| 13 | DAIOS.AT | Daios Plastics S.A. | general | 111 | 5.84 | 1.00 | 6.84 |  |  |
-| 14 | ETE.AT | National Bank of Greece S.A | general | 14,871 | 6.14 | 0.63 | 6.77 |  |  |
-| 15 | MOH.AT | Motor Oil (Hellas) Corinth R | cyclical | 6,167 | 6.36 | 0.34 | 6.70 |  |  |
-| 16 | EUROB.AT | Eurobank Ergasias Services a | general | 20,232 | 5.43 | 1.00 | 6.43 |  |  |
-| 17 | OPTIMA.AT | Optima bank SA | cyclical | 3,665 | 6.30 | 0.00 | 6.30 |  |  |
-| 18 | MODA.AT | N. Varveris-Moda Bagno S.A | cyclical | 111 | 6.30 | 0.00 | 6.30 |  |  |
-| 19 | FOYRK.AT | Fourlis Holdings S.A. | general | 203 | 5.43 | 0.67 | 6.10 |  |  |
-| 20 | AIA.AT | ATHENS INTERNATIONAL AIRPORT | cyclical | 3,947 | 5.40 | 0.30 | 5.70 |  |  |
+| 1 | BELA.AT | Jumbo S.A. | general | 4,011 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 2 | EXAE.AT | Hellenic Exchanges - Athens  | general | 703 | 8.86 | 0.74 | 9.60 | 是 | 是 |
+| 3 | HTO.AT | Hellenic Telecommunications  | cyclical | 8,609 | 9.00 | 0.55 | 9.55 | 是 | 是 |
+| 4 | SAR.AT | Gr. Sarantis S.A. | general | 815 | 8.24 | 0.90 | 9.14 | 是 | 是 |
+| 5 | PLAKR.AT | Plastika Kritis S.A. | general | 433 | 8.13 | 1.00 | 9.13 |  | 是 |
+| 6 | INLIF.AT | Interlife General Insurance  | general | 151 | 7.97 | 1.00 | 8.97 |  | 是 |
+| 7 | OLTH.AT | Thessaloniki Port Authority  | cyclical | 409 | 8.10 | 0.72 | 8.82 |  | 是 |
+| 8 | PLAT.AT | Thrace Plastics Holding and  | cyclical | 235 | 8.00 | 0.42 | 8.42 | 是 |  |
+| 9 | PPA.AT | Piraeus Port Authority S.A | cyclical | 1,145 | 8.10 | 0.20 | 8.30 | 是 |  |
+| 10 | QUEST.AT | Quest Holdings S.A | cyclical | 845 | 7.40 | 0.30 | 7.70 | 是 |  |
+| 11 | KRI.AT | Kri-Kri Milk Industry S.A | general | 1,385 | 6.84 | 0.29 | 7.13 |  |  |
+| 12 | PROF.AT | Profile Systems & Software S | general | 253 | 7.11 | 0.00 | 7.11 | 是 |  |
+| 13 | DAIOS.AT | Daios Plastics S.A. | general | 110 | 5.84 | 1.00 | 6.84 |  |  |
+| 14 | ETE.AT | National Bank of Greece S.A | general | 14,565 | 6.14 | 0.63 | 6.77 |  |  |
+| 15 | MOH.AT | Motor Oil (Hellas) Corinth R | cyclical | 5,954 | 6.36 | 0.35 | 6.71 |  |  |
+| 16 | EUROB.AT | Eurobank Ergasias Services a | general | 19,901 | 5.43 | 1.00 | 6.43 |  |  |
+| 17 | OPTIMA.AT | Optima bank SA | cyclical | 3,281 | 6.30 | 0.00 | 6.30 |  |  |
+| 18 | MODA.AT | N. Varveris-Moda Bagno S.A | cyclical | 100 | 6.30 | 0.00 | 6.30 |  |  |
+| 19 | FOYRK.AT | Fourlis Holdings S.A. | general | 206 | 5.43 | 0.66 | 6.09 |  |  |
+| 20 | AIA.AT | ATHENS INTERNATIONAL AIRPORT | cyclical | 4,037 | 5.40 | 0.30 | 5.70 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
@@ -227,20 +227,20 @@ Storage 中 226 个代码(EODHD 普通股,含退市),通过股票池规则 187 �
 | 景气度 小盘 $300m-$2bn Strong Buy 等权 | BELA.AT HTO.AT MOH.AT OPTIMA.AT ETE.AT | 165% | -1.3% | -5.1% | -10.7% | -14.6% |
 | 景气度 小盘 $300m-$2bn 前 20 名 | HTO.AT PPC.AT BELA.AT MOH.AT EUROB.AT | 91% | +9.5% | -2.1% | +0.0% | -11.5% |
 | 景气度 小盘 $300m-$2bn AP 仿制 (12 个月) | ETE.AT OPTIMA.AT MYTIL.AT BELA.AT MOH.AT | 148% | +3.9% | -6.3% | -5.6% | -15.8% |
-| 景气度 中盘 $2bn-$10bn Strong Buy 等权 | HTO.AT ETE.AT MOH.AT ELPE.AT OPAP.AT | 88% | +7.4% | -4.7% | +4.0% | -8.1% |
+| 景气度 中盘 $2bn-$10bn Strong Buy 等权 | HTO.AT ETE.AT MOH.AT ELPE.AT OPAP.AT | 89% | +7.5% | -4.7% | +4.1% | -8.1% |
 | 景气度 中盘 $2bn-$10bn 前 20 名 | HTO.AT TPEIR.AT OPAP.AT ETE.AT MYTIL.AT | 130% | +3.4% | -7.4% | +0.0% | -10.8% |
 | 景气度 中盘 $2bn-$10bn AP 仿制 (12 个月) | TPEIR.AT ETE.AT ELPE.AT EUROB.AT BOCHGR.AT | 97% | +4.6% | -1.2% | +1.2% | -4.6% |
 | 景气度 大盘 >$10bn Strong Buy 等权 | TPEIR.AT ETE.AT EUROB.AT PPC.AT ALPHA.AT | 100% | -0.3% | +0.0% | +0.5% | +0.8% |
 | 景气度 大盘 >$10bn 前 20 名 | TPEIR.AT EUROB.AT ETE.AT PPC.AT ALPHA.AT | 100% | -0.8% | +0.0% | +0.0% | +0.8% |
 | 景气度 大盘 >$10bn AP 仿制 (12 个月) | EUROB.AT ETE.AT | 100% | +1.4% | +0.0% | +2.2% | +0.8% |
-| 景气度 AP 池 (>= $500m) Strong Buy 等权 | HTO.AT BELA.AT MOH.AT ELPE.AT ETE.AT | 87% | +9.3% | +0.9% | -1.1% | -9.6% |
+| 景气度 AP 池 (>= $500m) Strong Buy 等权 | HTO.AT BELA.AT MOH.AT ETE.AT ELPE.AT | 88% | +9.8% | +0.9% | -0.6% | -9.6% |
 | 景气度 AP 池 (>= $500m) 前 20 名 | HTO.AT MOH.AT BELA.AT EUROB.AT TPEIR.AT | 88% | +10.5% | -1.8% | +0.0% | -12.3% |
 | 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | MYTIL.AT TPEIR.AT ETE.AT OPTIMA.AT BELA.AT | 107% | +5.1% | -2.7% | -5.3% | -13.1% |
-| 景气度 全部 (>= $50m) Strong Buy 等权 | BELA.AT HTO.AT PLAT.AT TPEIR.AT ETE.AT | 78% | +8.2% | -1.3% | +0.8% | -8.6% |
+| 景气度 全部 (>= $50m) Strong Buy 等权 | BELA.AT HTO.AT PLAT.AT TPEIR.AT ETE.AT | 76% | +8.8% | -0.8% | +1.4% | -8.2% |
 | 景气度 全部 (>= $50m) 前 20 名 | HTO.AT PPC.AT BELA.AT TPEIR.AT GEKTERNA.AT | 77% | +7.9% | +0.4% | +0.6% | -6.9% |
 | 景气度 全部 (>= $50m) AP 仿制 (12 个月) | MYTIL.AT TPEIR.AT OPTIMA.AT BELA.AT PLAT.AT | 90% | +6.0% | -2.8% | -1.4% | -10.2% |
-| 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | BELA.AT MOH.AT HTO.AT SAR.AT PPA.AT |  | -0.2% | -2.5% | -9.5% | -11.7% |
-| 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | HTO.AT BELA.AT EXAE.AT EYDAP.AT ETE.AT | 113% | +7.7% | -6.9% | -2.8% | -17.4% |
+| 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | BELA.AT MOH.AT HTO.AT SAR.AT PPA.AT |  | -0.2% | -2.5% | -9.3% | -11.6% |
+| 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | HTO.AT BELA.AT EXAE.AT EYDAP.AT ETE.AT | 113% | +7.7% | -6.9% | -2.8% | -17.3% |
 | 巴菲特 放宽大盘版,单只上限 5% | HTO.AT BELA.AT EXAE.AT EYDAP.AT MOH.AT | 147% | +6.3% | -6.6% | -4.2% | -17.1% |
 
 ## 6. 多重检验

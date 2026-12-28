@@ -1,6 +1,6 @@
 # Vienna(VI):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange VI`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1987-01-02 至 2026-12-18;实时评级日 2026-12-18。基准 iShares ATX (EXXX.XETRA)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange VI`,运行日期 2026-12-28,代码版本 `c79fd06`。价格 1987-01-02 至 2026-12-23;实时评级日 2026-12-23。基准 iShares ATX (EXXX.XETRA)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -26,7 +26,7 @@ Storage 中 131 个代码(EODHD 普通股,含退市),通过股票池规则 74 �
 | universe | no yearly income statement | 31 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 24 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 2 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 72 | 12116 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 72 | 12115 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 10 | 553 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 0 | 0 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 2 | 33 |
@@ -148,7 +148,7 @@ Storage 中 131 个代码(EODHD 普通股,含退市),通过股票池规则 74 �
 | 放宽大盘版,等权 | 4 | 6.0% | 10.5% | -4.5% | -5.3% | -2.0% | -0.51 | 0.64 | -63% | 0.45 |
 | 最大 N 家中质量≥7,市值加权 | 6 | 8.1% | 10.5% | -2.4% | -3.2% | +0.9% | 0.23 | 0.57 | -42% | 0.28 |
 | 基准:最大 N 家市值加权 | 40 | 11.5% | 10.5% | +1.1% | +0.3% | +1.5% | 0.68 | 0.88 | -36% | 0.05 |
-| 基准:最大 N 家等权 | 40 | 11.3% | 10.5% | +0.8% | +0.0% | +1.7% | 0.96 | 0.70 | -32% | 0.15 |
+| 基准:最大 N 家等权 | 40 | 11.3% | 10.5% | +0.8% | +0.0% | +1.7% | 0.94 | 0.70 | -32% | 0.15 |
 | 基准:全部(≥$1 亿)等权 | 39 | 11.4% | 10.5% | +0.9% | +0.0% | +1.6% | 0.89 | 0.70 | -30% | 0.15 |
 
 **2018-latest**
@@ -161,59 +161,59 @@ Storage 中 131 个代码(EODHD 普通股,含退市),通过股票池规则 74 �
 | 放宽大盘版,等权 | 5 | 4.4% | 9.9% | -5.5% | -3.9% | +0.7% | 0.13 | 0.65 | -57% | 0.45 |
 | 最大 N 家中质量≥7,市值加权 | 7 | 7.4% | 9.9% | -2.5% | -0.9% | +5.4% | 0.90 | 0.55 | -42% | 0.39 |
 | 基准:最大 N 家市值加权 | 40 | 11.4% | 9.9% | +1.5% | +3.0% | +2.7% | 0.80 | 0.87 | -36% | 0.06 |
-| 基准:最大 N 家等权 | 40 | 8.3% | 9.9% | -1.6% | +0.0% | +0.5% | 0.20 | 0.73 | -32% | 0.18 |
+| 基准:最大 N 家等权 | 40 | 8.3% | 9.9% | -1.6% | +0.0% | +0.6% | 0.21 | 0.73 | -32% | 0.18 |
 | 基准:全部(≥$1 亿)等权 | 41 | 8.7% | 9.9% | -1.2% | +0.0% | +1.0% | 0.38 | 0.71 | -30% | 0.18 |
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-23,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | OMV.VI | OMV Aktiengesellschaft | Energy | large | 23,519 | Strong Buy | A | B | A+ | B | A+ |
-| 2 | RBI.VI | Raiffeisen Bank Internationa | Financial Services | large | 20,696 | Strong Buy | A+ | A+ | B | B+ | A- |
-| 3 | STR.VI | Strabag SE | Industrials | large | 13,941 | Strong Buy | B | B+ | A | A- | C+ |
-| 4 | UQA.VI | UNIQA Insurance Group AG | Financial Services | mid | 7,186 | Buy | B+ | B+ | B- | A+ | C+ |
-| 5 | VIG.VI | Vienna Insurance Group AG | Financial Services | large | 11,614 | Buy | B+ | B- | B- | A | C+ |
-| 6 | DOC.VI | DO & CO Aktiengesellschaft | Industrials | mid | 2,873 | Buy | C- | B | B+ | A- | C+ |
-| 7 | POS.VI | PORR AG | Industrials | small | 1,547 | Hold | A- | B | C+ | B- | C+ |
-| 8 | BG.VI | BAWAG Group AG | Financial Services | large | 12,322 | Hold | C+ | A- | B+ | C+ | C+ |
-| 9 | ANDR.VI | Andritz AG | Industrials | mid | 8,850 | Hold | C- | C- | A- | B+ | B+ |
-| 10 | PAL.VI | Palfinger AG | Industrials | small | 1,053 | Hold | B+ | B- | B | D- | C+ |
-| 11 | VER.VI | VERBUND AG | Utilities | large | 24,866 | Hold | D- | F | A- | B | B |
-| 12 | EVN.VI | EVN AG | Utilities | mid | 5,220 | Hold | B- | D+ | B- | C- | C+ |
-| 13 | CAI.VI | CA Immobilien Anlagen AG | Real Estate | small | 1,888 | Hold | C | C | B | D | C+ |
-| 14 | EBS.VI | Erste Group Bank AG | Financial Services | large | 43,304 | Hold | B- | B | D- | C- | C- |
-| 15 | VOE.VI | Voestalpine AG | Basic Materials | mid | 6,031 | Hold | A- | C- | C | F | D+ |
-| 16 | ATS.VI | AT & S Austria Technologie & | Technology | mid | 4,621 | Hold | F | C+ | C- | C+ | C+ |
-| 17 | MMK.VI | Mayr-Melnhof Karton AG | Consumer Cyclical | small | 1,380 | Sell | C+ | F | D | D | C+ |
-| 18 | LNZ.VI | Lenzing Aktiengesellschaft | Consumer Cyclical | small | 612 | Sell | B- | D | F | F | C+ |
-| 19 | WIE.VI | Wienerberger AG | Basic Materials | small | 1,690 | Strong Sell | C+ | D+ | C | F | D- |
+| 1 | OMV.VI | OMV Aktiengesellschaft | Energy | large | 24,199 | Strong Buy | A | B | A+ | B+ | A+ |
+| 2 | RBI.VI | Raiffeisen Bank Internationa | Financial Services | large | 21,650 | Strong Buy | A+ | A+ | B | B+ | A- |
+| 3 | STR.VI | Strabag SE | Industrials | large | 14,099 | Strong Buy | B | B+ | A | A- | C+ |
+| 4 | UQA.VI | UNIQA Insurance Group AG | Financial Services | mid | 7,341 | Buy | B+ | B+ | B- | A+ | C+ |
+| 5 | VIG.VI | Vienna Insurance Group AG | Financial Services | large | 11,916 | Buy | B+ | B- | B- | A | C+ |
+| 6 | DOC.VI | DO & CO Aktiengesellschaft | Industrials | mid | 2,849 | Hold | C- | B | B+ | B+ | C |
+| 7 | BG.VI | BAWAG Group AG | Financial Services | large | 12,463 | Hold | C+ | A- | B+ | C | B- |
+| 8 | POS.VI | PORR AG | Industrials | small | 1,570 | Hold | A- | B | C+ | B- | C+ |
+| 9 | ANDR.VI | Andritz AG | Industrials | mid | 8,987 | Hold | C- | C- | A- | B+ | B+ |
+| 10 | PAL.VI | Palfinger AG | Industrials | small | 1,115 | Hold | B+ | B- | B | D- | C+ |
+| 11 | VER.VI | VERBUND AG | Utilities | large | 24,961 | Hold | D- | F | A- | B | B |
+| 12 | EVN.VI | EVN AG | Utilities | mid | 5,339 | Hold | B- | D+ | B- | C+ | C+ |
+| 13 | CAI.VI | CA Immobilien Anlagen AG | Real Estate | small | 1,809 | Hold | C | C | B | D | C+ |
+| 14 | EBS.VI | Erste Group Bank AG | Financial Services | large | 43,575 | Hold | B- | B | D- | C- | C- |
+| 15 | VOE.VI | Voestalpine AG | Basic Materials | mid | 6,377 | Hold | A- | C- | C | F | D+ |
+| 16 | ATS.VI | AT & S Austria Technologie & | Technology | mid | 4,216 | Hold | F | C+ | C- | C+ | C+ |
+| 17 | MMK.VI | Mayr-Melnhof Karton AG | Consumer Cyclical | small | 1,473 | Sell | C+ | F | D | D | C+ |
+| 18 | WIE.VI | Wienerberger AG | Basic Materials | small | 1,697 | Sell | C+ | D+ | C | F | D- |
+| 19 | LNZ.VI | Lenzing Aktiengesellschaft | Consumer Cyclical | small | 605 | Strong Sell | B- | D | F | F | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | TKA.VI | Telekom Austria AG | general | 6,168 | 8.77 | 1.00 | 9.77 | 是 | 是 |
-| 2 | OMV.VI | OMV Aktiengesellschaft | cyclical | 23,519 | 8.15 | 0.97 | 9.12 |  | 是 |
-| 3 | SEM.VI | Semperit Aktiengesellschaft  | cyclical | 324 | 8.07 | 1.00 | 9.07 | 是 | 是 |
-| 4 | VER.VI | VERBUND AG | general | 24,866 | 8.02 | 1.00 | 9.02 | 是 | 是 |
-| 5 | FQT.VI | Frequentis AG | general | 1,119 | 8.11 | 0.43 | 8.54 |  |  |
-| 6 | ANDR.VI | Andritz AG | general | 8,850 | 7.36 | 1.00 | 8.36 | 是 | 是 |
-| 7 | BHD.VI | Burgenland Holding Aktienges | general | 273 | 7.59 | 0.63 | 8.22 |  | 是 |
-| 8 | STR.VI | Strabag SE | cyclical | 13,941 | 7.20 | 0.82 | 8.02 | 是 | 是 |
-| 9 | POS.VI | PORR AG | cyclical | 1,547 | 6.99 | 0.73 | 7.72 |  |  |
-| 10 | MMK.VI | Mayr-Melnhof Karton AG | general | 1,380 | 6.54 | 1.00 | 7.54 |  |  |
-| 11 | WIE.VI | Wienerberger AG | cyclical | 1,690 | 6.42 | 1.00 | 7.42 |  |  |
-| 12 | POST.VI | Oesterr. Post AG | general | 2,301 | 7.33 | 0.00 | 7.33 | 是 |  |
-| 13 | VOE.VI | Voestalpine AG | cyclical | 6,031 | 6.04 | 1.00 | 7.04 |  |  |
-| 14 | RHIM.VI | RHI Magnesita NV | general | 1,473 | 6.64 | 0.40 | 7.04 |  |  |
-| 15 | PAL.VI | Palfinger AG | cyclical | 1,053 | 6.39 | 0.30 | 6.69 |  |  |
-| 16 | FKA.VI | Frauenthal Holding AG | cyclical | 178 | 5.25 | 1.00 | 6.25 |  |  |
+| 1 | TKA.VI | Telekom Austria AG | general | 6,452 | 8.77 | 1.00 | 9.77 | 是 | 是 |
+| 2 | OMV.VI | OMV Aktiengesellschaft | cyclical | 24,199 | 8.15 | 0.97 | 9.12 |  | 是 |
+| 3 | SEM.VI | Semperit Aktiengesellschaft  | cyclical | 334 | 8.07 | 1.00 | 9.07 | 是 | 是 |
+| 4 | VER.VI | VERBUND AG | general | 24,961 | 8.02 | 1.00 | 9.02 | 是 | 是 |
+| 5 | FQT.VI | Frequentis AG | general | 1,149 | 8.11 | 0.41 | 8.52 |  |  |
+| 6 | ANDR.VI | Andritz AG | general | 8,987 | 7.36 | 1.00 | 8.36 | 是 | 是 |
+| 7 | BHD.VI | Burgenland Holding Aktienges | general | 266 | 7.59 | 0.64 | 8.23 |  | 是 |
+| 8 | STR.VI | Strabag SE | cyclical | 14,099 | 7.20 | 0.82 | 8.02 | 是 | 是 |
+| 9 | POS.VI | PORR AG | cyclical | 1,570 | 6.99 | 0.69 | 7.68 |  |  |
+| 10 | MMK.VI | Mayr-Melnhof Karton AG | general | 1,473 | 6.54 | 1.00 | 7.54 |  |  |
+| 11 | WIE.VI | Wienerberger AG | cyclical | 1,697 | 6.42 | 1.00 | 7.42 |  |  |
+| 12 | POST.VI | Oesterr. Post AG | general | 2,351 | 7.33 | 0.00 | 7.33 | 是 |  |
+| 13 | VOE.VI | Voestalpine AG | cyclical | 6,377 | 6.04 | 1.00 | 7.04 |  |  |
+| 14 | RHIM.VI | RHI Magnesita NV | general | 1,461 | 6.64 | 0.39 | 7.03 |  |  |
+| 15 | PAL.VI | Palfinger AG | cyclical | 1,115 | 6.39 | 0.30 | 6.69 |  |  |
+| 16 | FKA.VI | Frauenthal Holding AG | cyclical | 183 | 5.25 | 1.00 | 6.25 |  |  |
 | 17 | ZAG.VI | Zumtobel Group AG | cyclical | 167 | 4.93 | 1.00 | 5.93 |  |  |
-| 18 | EVN.VI | EVN AG | general | 5,220 | 5.72 | 0.00 | 5.72 |  |  |
-| 19 | AMAG.VI | AMAG Austria Metall AG | cyclical | 1,290 | 5.41 | 0.30 | 5.71 |  |  |
-| 20 | ATS.VI | AT & S Austria Technologie & | cyclical | 4,621 | 5.27 | 0.30 | 5.57 |  |  |
+| 18 | EVN.VI | EVN AG | general | 5,339 | 5.72 | 0.00 | 5.72 |  |  |
+| 19 | AMAG.VI | AMAG Austria Metall AG | cyclical | 1,295 | 5.41 | 0.30 | 5.71 |  |  |
+| 20 | ATS.VI | AT & S Austria Technologie & | cyclical | 4,216 | 5.27 | 0.30 | 5.57 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

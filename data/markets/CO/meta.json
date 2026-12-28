@@ -1,35 +1,35 @@
 {
  "exchange": "CO",
  "market": "Copenhagen",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "77f458ef87503fd7",
+ "data_fingerprint": "d505738827a131a1",
  "storage_parts": {
-  "eod": 6,
-  "fund": 8
+  "eod": 10,
+  "fund": 9
  },
- "symbols_in_storage": 729,
+ "symbols_in_storage": 730,
  "symbols_in_universe": 231,
  "symbols_priced_in_universe": 231,
  "symbols_with_prices_ending_early": 95,
  "price_date_first": "1985-01-02",
- "price_date_last": "2026-12-18",
+ "price_date_last": "2026-12-23",
  "fundamentals_fetched": [
   "2026-12-13",
-  "2026-12-19"
+  "2026-12-23"
  ],
  "panel_rows": 37808,
- "clean_panel_rows": 28814,
- "rated_rows": 19245,
+ "clean_panel_rows": 28813,
+ "rated_rows": 19244,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-18",
- "live_rated": 83,
+ "live_rating_date": "2026-12-23",
+ "live_rated": 82,
  "rated_per_month_2012": 79.4,
  "buffett_rows": 1809,
- "buffett_scored_ok_live": 103,
+ "buffett_scored_ok_live": 102,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 50,
  "benchmark": "SPIC25KL.CO",
@@ -53,7 +53,7 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 4,
+ "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
    "stock_months": 572,
@@ -117,5 +117,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 31
+ "runtime_s": 29
 }

@@ -1,12 +1,12 @@
 {
  "exchange": "SW",
  "market": "Switzerland (SIX)",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "768c9de5c7a120ad",
+ "data_fingerprint": "4f005a4fea47d93a",
  "storage_parts": {
-  "eod": 4,
+  "eod": 8,
   "fund": 4
  },
  "symbols_in_storage": 398,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 292,
  "symbols_with_prices_ending_early": 89,
  "price_date_first": "1987-01-05",
- "price_date_last": "2026-12-18",
+ "price_date_last": "2026-12-23",
  "fundamentals_fetched": [
   "2026-12-13",
   "2026-12-17"
  ],
  "panel_rows": 54820,
- "clean_panel_rows": 45363,
- "rated_rows": 42641,
+ "clean_panel_rows": 45361,
+ "rated_rows": 42639,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-18",
- "live_rated": 175,
+ "live_rating_date": "2026-12-23",
+ "live_rated": 173,
  "rated_per_month_2012": 172.3,
  "buffett_rows": 2755,
- "buffett_scored_ok_live": 164,
+ "buffett_scored_ok_live": 162,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 100,
  "benchmark": "CSSMI.SW",
@@ -54,10 +54,10 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 3,
+ "eodhd_credits_this_run": 4,
  "coverage_2012": {
   "micro": {
-   "stock_months": 1001,
+   "stock_months": 1000,
    "avg_names": 5.6,
    "valuation": 0.631,
    "growth": 0.905,
@@ -66,7 +66,7 @@
    "revisions": 0.212,
    "r_sue": 0.148,
    "r_beats": 0.186,
-   "r_ear": 0.628
+   "r_ear": 0.629
   },
   "small": {
    "stock_months": 3941,
@@ -105,18 +105,18 @@
    "r_ear": 0.854
   },
   "all": {
-   "stock_months": 16350,
+   "stock_months": 16349,
    "avg_names": 90.8,
    "valuation": 0.763,
-   "growth": 0.949,
+   "growth": 0.948,
    "profitability": 0.852,
    "momentum": 0.988,
    "revisions": 0.477,
    "r_sue": 0.365,
-   "r_beats": 0.449,
+   "r_beats": 0.45,
    "r_ear": 0.739
   }
  },
  "n_variants": 35,
- "runtime_s": 36
+ "runtime_s": 39
 }

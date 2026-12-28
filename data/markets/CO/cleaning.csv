@@ -1,5 +1,5 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
-universe,no yearly income statement,484,,,
+universe,no yearly income statement,485,,,
 universe,kept,231,,,
 universe,not a primary listing (foreign issuer / secondary line),12,,,
 universe,preferred / warrant / right / depositary receipt / note,1,,,
@@ -15,5 +15,5 @@ panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
 panel,no market cap (no share count),60,3455.0,0.0,
 panel,close < $0.05,19,516.0,5.0,BIF.CO
 panel,market cap not within 1%-100x total assets or > $10tn,10,76.0,11.0,DANSKE.CO SPENN.CO WATURU.CO VJBA.CO
-panel,R6 market cap inconsistent with price history and volume,29,520.0,144.0,OSSR.CO NTG.CO SALB.CO PARKST-A.CO NORDIC.CO STRINV.CO DANT.CO STRAP.CO BIF.CO ASTK.CO
+panel,R6 market cap inconsistent with price history and volume,29,521.0,145.0,OSSR.CO NTG.CO SALB.CO PARKST-A.CO NORDIC.CO STRINV.CO DANT.CO STRAP.CO BIF.CO ASTK.CO
 panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

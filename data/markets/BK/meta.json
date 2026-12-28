@@ -1,31 +1,31 @@
 {
  "exchange": "BK",
  "market": "Thailand (SET)",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "7b0ed4403dc9e9ac",
+ "data_fingerprint": "fa9f8d44ec96802c",
  "storage_parts": {
-  "eod": 9,
-  "fund": 16
+  "eod": 20,
+  "fund": 18
  },
- "symbols_in_storage": 2269,
- "symbols_in_universe": 1589,
- "symbols_priced_in_universe": 1589,
- "symbols_with_prices_ending_early": 758,
+ "symbols_in_storage": 2275,
+ "symbols_in_universe": 1594,
+ "symbols_priced_in_universe": 1594,
+ "symbols_with_prices_ending_early": 759,
  "price_date_first": "1983-08-26",
- "price_date_last": "2026-12-18",
+ "price_date_last": "2026-12-25",
  "fundamentals_fetched": [
   "2026-12-14",
-  "2026-12-14"
+  "2026-12-25"
  ],
- "panel_rows": 194260,
- "clean_panel_rows": 113588,
+ "panel_rows": 194268,
+ "clean_panel_rows": 113596,
  "rated_rows": 80624,
  "rating_months": 230,
  "first_rating_month": "2007-09",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-18",
+ "live_rating_date": "2026-12-25",
  "live_rated": 348,
  "rated_per_month_2012": 376.5,
  "buffett_rows": 8831,
@@ -54,7 +54,7 @@
  "eodhd_credits_this_run": 2,
  "coverage_2012": {
   "micro": {
-   "stock_months": 12493,
+   "stock_months": 12491,
    "avg_names": 69.4,
    "valuation": 0.897,
    "growth": 0.974,
@@ -66,7 +66,7 @@
    "r_ear": 0.938
   },
   "small": {
-   "stock_months": 10364,
+   "stock_months": 10365,
    "avg_names": 57.6,
    "valuation": 0.972,
    "growth": 0.983,
@@ -90,7 +90,7 @@
    "r_ear": 0.919
   },
   "large": {
-   "stock_months": 1753,
+   "stock_months": 1754,
    "avg_names": 9.7,
    "valuation": 1.0,
    "growth": 1.0,
@@ -115,5 +115,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 62
+ "runtime_s": 70
 }

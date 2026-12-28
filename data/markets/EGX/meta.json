@@ -3,10 +3,10 @@
  "market": "EGX",
  "status": "skipped",
  "reason": "only 0 common stocks with statements after the universe rules (minimum 50)",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "c6673645889aa7d6",
+ "data_fingerprint": "f1c13dd15be3993a",
  "symbols_in_storage": 312,
  "symbols_in_universe": 0
 }

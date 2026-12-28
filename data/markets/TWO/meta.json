@@ -1,12 +1,12 @@
 {
  "exchange": "TWO",
  "market": "Taiwan (TPEx)",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "5e88b4df73c9ae8e",
+ "data_fingerprint": "2fb4fa5d20c46012",
  "storage_parts": {
-  "eod": 6,
+  "eod": 11,
   "fund": 9
  },
  "symbols_in_storage": 1191,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 1135,
  "symbols_with_prices_ending_early": 74,
  "price_date_first": "1999-08-02",
- "price_date_last": "2026-12-18",
+ "price_date_last": "2026-12-24",
  "fundamentals_fetched": [
   "2026-12-15",
   "2026-12-15"
  ],
  "panel_rows": 116717,
  "clean_panel_rows": 106153,
- "rated_rows": 69179,
+ "rated_rows": 69177,
  "rating_months": 247,
  "first_rating_month": "2006-04",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-18",
- "live_rated": 610,
+ "live_rating_date": "2026-12-24",
+ "live_rated": 608,
  "rated_per_month_2012": 370.5,
  "buffett_rows": 2212,
- "buffett_scored_ok_live": 296,
+ "buffett_scored_ok_live": 297,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 50,
  "benchmark": "006201.TWO",
@@ -65,7 +65,7 @@
    "r_ear": 0.551
   },
   "small": {
-   "stock_months": 9534,
+   "stock_months": 9531,
    "avg_names": 53.0,
    "valuation": 0.76,
    "growth": 0.956,
@@ -77,16 +77,16 @@
    "r_ear": 0.747
   },
   "mid": {
-   "stock_months": 1118,
-   "avg_names": 7.2,
-   "valuation": 0.876,
+   "stock_months": 1115,
+   "avg_names": 7.1,
+   "valuation": 0.875,
    "growth": 0.954,
    "profitability": 0.954,
    "momentum": 0.995,
    "revisions": 0.874,
-   "r_sue": 0.818,
+   "r_sue": 0.819,
    "r_beats": 0.868,
-   "r_ear": 0.905
+   "r_ear": 0.906
   },
   "large": {
    "stock_months": 54,
@@ -101,7 +101,7 @@
    "r_ear": 0.981
   },
   "all": {
-   "stock_months": 37154,
+   "stock_months": 37148,
    "avg_names": 206.4,
    "valuation": 0.803,
    "growth": 0.933,
@@ -114,5 +114,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 42
+ "runtime_s": 50
 }

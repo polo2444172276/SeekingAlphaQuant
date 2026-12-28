@@ -1,6 +1,6 @@
 # Warsaw(WAR):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange WAR`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1995-01-03 至 2026-12-18;实时评级日 2026-12-18。基准 Beta ETF WIG20TR (ETFBW20TR.WAR; WIG before 2019-01)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange WAR`,运行日期 2026-12-28,代码版本 `c79fd06`。价格 1995-01-03 至 2026-12-23;实时评级日 2026-12-23。基准 Beta ETF WIG20TR (ETFBW20TR.WAR; WIG before 2019-01)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 1009 个代码(EODHD 普通股,含退市),通过股票池规则 720 个,其中有价格 720 个;价格序列在最新日前结束(退市/停牌)的 166 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 154.3 只,最新一期 175 只。
+Storage 中 1009 个代码(EODHD 普通股,含退市),通过股票池规则 720 个,其中有价格 720 个;价格序列在最新日前结束(退市/停牌)的 166 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 154.3 只,最新一期 177 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -26,7 +26,7 @@ Storage 中 1009 个代码(EODHD 普通股,含退市),通过股票池规则 720 
 | universe | no yearly income statement | 256 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 28 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 5 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 715 | 90855 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 715 | 90854 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 32 | 2026 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 1 | 116 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 8 | 921 |
@@ -35,9 +35,9 @@ Storage 中 1009 个代码(EODHD 普通股,含退市),通过股票池规则 720 
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 198 | 8015 |
-| panel | close < $0.05 | 86 | 1573 |
+| panel | close < $0.05 | 87 | 1575 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 76 | 764 |
-| panel | R6 market cap inconsistent with price history and volume | 74 | 1187 |
+| panel | R6 market cap inconsistent with price history and volume | 74 | 1188 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
@@ -57,12 +57,12 @@ Storage 中 1009 个代码(EODHD 普通股,含退市),通过股票池规则 720 
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 微盘 $50m-$300m | Strong Buy 等权 | 4 | 25.0% | 12.8% | +4.7% | +8.3% | +8.1% | 0.53 | 0.84 | -52% | 5.3 |
-| 微盘 $50m-$300m | 前 20 名 | 7 | 12.4% | 4.5% | -3.7% | +0.0% | +4.7% | 0.43 | 0.82 | -51% | 3.8 |
+| 微盘 $50m-$300m | 前 20 名 | 7 | 12.4% | 4.5% | -3.6% | +0.0% | +4.7% | 0.43 | 0.82 | -51% | 3.8 |
 | 微盘 $50m-$300m | AP 仿制 (12 个月) | 1 | 24.5% | 22.8% | +14.6% | +18.3% | +14.9% | 1.19 | 0.70 | -68% | 0.8 |
 | 微盘 $50m-$300m | AP 仿制 (不限期) | 2 | 18.3% | 17.0% | +8.9% | +12.5% | +8.3% | 0.82 | 0.61 | -40% | 0.7 |
 | 微盘 $50m-$300m | Strong Sell | 0 | -12.6% | -15.8% | -24.0% | -20.3% | -9.1% | -0.71 | 1.12 | -97% | 1.9 |
-| 微盘 $50m-$300m | 同组等权 | 7 | 12.4% | 4.5% | -3.7% | +0.0% | +4.7% | 0.43 | 0.82 | -51% | 3.8 |
-| 微盘 $50m-$300m | 同组市值加权 | 7 | 15.3% | 7.2% | -1.0% | +2.7% | +8.1% | 0.77 | 0.80 | -42% | 3.9 |
+| 微盘 $50m-$300m | 同组等权 | 7 | 12.4% | 4.5% | -3.6% | +0.0% | +4.7% | 0.43 | 0.82 | -51% | 3.8 |
+| 微盘 $50m-$300m | 同组市值加权 | 7 | 15.3% | 7.2% | -1.0% | +2.7% | +8.2% | 0.77 | 0.80 | -42% | 3.9 |
 | 小盘 $300m-$2bn | Strong Buy 等权 | 5 | 11.8% | 7.8% | -0.3% | +4.9% | +5.7% | 0.59 | 0.83 | -64% | 3.7 |
 | 小盘 $300m-$2bn | 前 20 名 | 8 | 5.3% | 2.9% | -5.3% | +0.0% | -1.6% | -0.21 | 1.05 | -68% | 2.4 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 1 | 0.2% | -0.9% | -9.0% | -3.7% | +4.2% | 0.42 | 0.87 | -87% | 1.0 |
@@ -92,7 +92,7 @@ Storage 中 1009 个代码(EODHD 普通股,含退市),通过股票池规则 720 
 | AP 池 (>= $500m) | 同组等权 | 24 | 8.5% | 7.8% | -0.4% | +0.0% | +2.8% | 0.46 | 1.02 | -47% | 0.8 |
 | AP 池 (>= $500m) | 同组市值加权 | 24 | 7.1% | 6.9% | -1.3% | -0.9% | +3.2% | 0.49 | 1.03 | -46% | 0.3 |
 | 全部 (>= $50m) | Strong Buy 等权 | 4 | 20.2% | 14.9% | +6.7% | +8.6% | +8.2% | 0.83 | 0.77 | -37% | 4.9 |
-| 全部 (>= $50m) | 前 20 名 | 20 | 14.9% | 12.4% | +4.2% | +6.0% | +6.0% | 0.81 | 0.93 | -36% | 2.1 |
+| 全部 (>= $50m) | 前 20 名 | 20 | 14.9% | 12.4% | +4.2% | +6.0% | +6.0% | 0.82 | 0.93 | -36% | 2.1 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 4 | 15.8% | 14.1% | +6.0% | +7.8% | +10.0% | 1.01 | 0.64 | -29% | 1.7 |
 | 全部 (>= $50m) | AP 仿制 (不限期) | 9 | 13.2% | 12.4% | +4.3% | +6.1% | +10.3% | 1.39 | 0.78 | -25% | 0.7 |
 | 全部 (>= $50m) | Strong Sell | 1 | -0.9% | -5.6% | -13.8% | -12.0% | -6.0% | -0.51 | 1.15 | -92% | 3.5 |
@@ -166,62 +166,62 @@ Storage 中 1009 个代码(EODHD 普通股,含退市),通过股票池规则 720 
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-23,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | BFT.WAR | Benefit Systems SA | Consumer Cyclical | mid | 5,560 | Strong Buy | C | A+ | A+ | A+ | B+ |
-| 2 | LPP.WAR | LPP S.A. | Consumer Cyclical | large | 14,278 | Strong Buy | D+ | B+ | A+ | A | A+ |
-| 3 | WAS.WAR | Wasko S.A. | Communication Services | micro | 296 | Strong Buy | B- | A+ | B+ | A+ | C+ |
-| 4 | ASB.WAR | ASBISc Enterprises PLC | Technology | mid | 2,173 | Strong Buy | A | A+ | C+ | A- | C+ |
-| 5 | KGH.WAR | KGHM Polska Miedz S.A. | Basic Materials | large | 11,217 | Strong Buy | A+ | A | A- | D | B+ |
-| 6 | DIG.WAR | Digital Network S.A. | Communication Services | small | 345 | Strong Buy | C+ | A+ | A+ | B+ | C+ |
-| 7 | XTB.WAR | X Trade Brokers Dom Maklersk | Financial Services | mid | 3,202 | Strong Buy | B+ | A | A+ | B- | C- |
-| 8 | APR.WAR | Auto Partner SA | Consumer Cyclical | small | 962 | Buy | B | B+ | B+ | B+ | C+ |
-| 9 | ZAB.WAR | Zabka Group S.A. | Consumer Defensive | mid | 7,564 | Buy | C | B+ | B- | A | B+ |
-| 10 | SNT.WAR | Synektik S.A. | Healthcare | small | 684 | Buy | C+ | A- | A+ | B | C+ |
-| 11 | CDR.WAR | CD PROJEKT SA | Communication Services | mid | 7,179 | Buy | C+ | D | A | A | A |
-| 12 | PGE.WAR | PGE Polska Grupa Energetyczn | Utilities | mid | 8,837 | Buy | C+ | B+ | B | A+ | C+ |
-| 13 | PCO.WAR | Pepco Group B.V. | Consumer Defensive | mid | 7,040 | Buy | C | C+ | A | A+ | C+ |
-| 14 | PKO.WAR | Powszechna Kasa Oszczednosci | Financial Services | large | 31,225 | Buy | C | C | B+ | B- | A+ |
-| 15 | GPW.WAR | Gielda Papierow Wartosciowyc | Financial Services | small | 979 | Buy | D | B+ | A | A- | C+ |
-| 16 | LWB.WAR | Lubelski Wegiel Bogdanka S.A | Energy | micro | 222 | Hold | A- | B | C- | B+ | C+ |
-| 17 | MIL.WAR | Bank Millennium S.A. | Financial Services | mid | 5,920 | Hold | C+ | B+ | B | B | C+ |
-| 18 | ACT.WAR | Action S.A. | Technology | micro | 191 | Hold | C+ | B+ | C- | A+ | C+ |
-| 19 | BDX.WAR | Budimex S.A. | Industrials | mid | 4,660 | Hold | D | B+ | B+ | A- | C+ |
-| 20 | PKN.WAR | Polski Koncern Naftowy ORLEN | Energy | large | 34,537 | Hold | A+ | B+ | B | C | D |
+| 1 | LPP.WAR | LPP S.A. | Consumer Cyclical | large | 14,542 | Strong Buy | C- | B+ | A+ | A | A+ |
+| 2 | WAS.WAR | Wasko S.A. | Communication Services | micro | 266 | Strong Buy | B | A+ | B+ | A+ | C+ |
+| 3 | BFT.WAR | Benefit Systems SA | Consumer Cyclical | mid | 5,619 | Strong Buy | C- | A+ | A+ | A+ | B+ |
+| 4 | ASB.WAR | ASBISc Enterprises PLC | Technology | mid | 2,116 | Strong Buy | A | A+ | B- | B+ | C+ |
+| 5 | DIG.WAR | Digital Network S.A. | Communication Services | small | 345 | Strong Buy | C+ | A+ | A+ | B+ | C+ |
+| 6 | KGH.WAR | KGHM Polska Miedz S.A. | Basic Materials | large | 11,395 | Strong Buy | A+ | A | A- | D- | B+ |
+| 7 | XTB.WAR | X Trade Brokers Dom Maklersk | Financial Services | mid | 3,369 | Strong Buy | B+ | A | A+ | B | C- |
+| 8 | APR.WAR | Auto Partner SA | Consumer Cyclical | small | 978 | Buy | B | B+ | B+ | B+ | C+ |
+| 9 | ZAB.WAR | Zabka Group S.A. | Consumer Defensive | mid | 7,570 | Buy | C | B+ | B- | A- | B+ |
+| 10 | SNT.WAR | Synektik S.A. | Healthcare | small | 694 | Buy | C+ | B+ | A+ | B | C+ |
+| 11 | CDR.WAR | CD PROJEKT SA | Communication Services | mid | 7,493 | Buy | C+ | D | A | A | A |
+| 12 | PGE.WAR | PGE Polska Grupa Energetyczn | Utilities | mid | 8,964 | Buy | C+ | B+ | B | A+ | C+ |
+| 13 | PCO.WAR | Pepco Group B.V. | Consumer Defensive | mid | 6,690 | Buy | C+ | C+ | A | A | C+ |
+| 14 | GPW.WAR | Gielda Papierow Wartosciowyc | Financial Services | small | 1,008 | Buy | D | B+ | A | A | C+ |
+| 15 | PKO.WAR | Powszechna Kasa Oszczednosci | Financial Services | large | 31,595 | Buy | C | C | B+ | B- | A+ |
+| 16 | LWB.WAR | Lubelski Wegiel Bogdanka S.A | Energy | micro | 241 | Hold | A- | B | C- | A- | C+ |
+| 17 | MIL.WAR | Bank Millennium S.A. | Financial Services | mid | 6,094 | Hold | C+ | B+ | B | B | C+ |
+| 18 | BDX.WAR | Budimex S.A. | Industrials | mid | 4,823 | Hold | D | B+ | B+ | A- | C+ |
+| 19 | PKN.WAR | Polski Koncern Naftowy ORLEN | Energy | large | 34,907 | Hold | A+ | B+ | B | C | D |
+| 20 | ACT.WAR | Action S.A. | Technology | micro | 188 | Hold | C+ | B+ | C- | A+ | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | AMB.WAR | Ambra SA | general | 104 | 9.00 | 1.00 | 10.00 |  |  |
-| 2 | PCR.WAR | PCC Rokita SA | cyclical | 293 | 8.99 | 1.00 | 9.99 |  |  |
-| 3 | TXT.WAR | Text S.A. | general | 267 | 8.91 | 1.00 | 9.91 | 是 |  |
-| 4 | ABS.WAR | Asseco Business Solutions S. | general | 660 | 9.00 | 0.83 | 9.83 |  | 是 |
-| 5 | SKA.WAR | Fabryka Farb i Lakierów ŚNIE | general | 262 | 8.80 | 1.00 | 9.80 |  |  |
-| 6 | OBL.WAR | Orzel Bialy S.A. | cyclical | 160 | 8.91 | 0.82 | 9.73 |  |  |
-| 7 | VOT.WAR | Votum SA | cyclical | 116 | 9.00 | 0.70 | 9.70 | 是 |  |
-| 8 | WWL.WAR | WAWEL SA | general | 236 | 8.45 | 1.00 | 9.45 |  |  |
-| 9 | TOR.WAR | Torpol SA | cyclical | 328 | 8.38 | 1.00 | 9.38 | 是 |  |
-| 10 | XTB.WAR | X Trade Brokers Dom Maklersk | general | 3,202 | 8.34 | 1.00 | 9.34 |  | 是 |
-| 11 | ASE.WAR | Asseco South Eastern Europe  | general | 876 | 8.21 | 1.00 | 9.21 |  | 是 |
-| 12 | ACP.WAR | Asseco Poland S.A. | general | 4,774 | 8.10 | 1.00 | 9.10 | 是 | 是 |
-| 13 | TEN.WAR | TEN SQUARE GAMES SA | general | 140 | 8.09 | 1.00 | 9.09 | 是 |  |
-| 14 | LBW.WAR | LUBAWA SA | cyclical | 349 | 9.00 | 0.01 | 9.01 |  |  |
-| 15 | STP.WAR | Stalprodukt SA | cyclical | 282 | 7.70 | 1.00 | 8.70 |  |  |
-| 16 | CDR.WAR | CD PROJEKT SA | general | 7,179 | 8.52 | 0.10 | 8.62 |  |  |
-| 17 | PLW.WAR | PLAYWAY SA | general | 394 | 7.59 | 1.00 | 8.59 | 是 | 是 |
-| 18 | TOA.WAR | Toya SA | general | 230 | 8.13 | 0.44 | 8.57 | 是 |  |
-| 19 | BDX.WAR | Budimex S.A. | general | 4,660 | 7.61 | 0.87 | 8.48 | 是 | 是 |
-| 20 | VOX.WAR | Voxel S.A. | general | 377 | 7.81 | 0.64 | 8.45 | 是 | 是 |
+| 1 | AMB.WAR | Ambra SA | general | 105 | 9.00 | 1.00 | 10.00 |  |  |
+| 2 | PCR.WAR | PCC Rokita SA | cyclical | 291 | 8.99 | 1.00 | 9.99 |  |  |
+| 3 | TXT.WAR | Text S.A. | general | 263 | 8.91 | 1.00 | 9.91 | 是 |  |
+| 4 | ABS.WAR | Asseco Business Solutions S. | general | 677 | 9.00 | 0.82 | 9.82 |  | 是 |
+| 5 | SKA.WAR | Fabryka Farb i Lakierów ŚNIE | general | 259 | 8.80 | 1.00 | 9.80 |  |  |
+| 6 | OBL.WAR | Orzel Bialy S.A. | cyclical | 160 | 8.91 | 0.86 | 9.77 |  |  |
+| 7 | VOT.WAR | Votum SA | cyclical | 121 | 9.00 | 0.70 | 9.70 | 是 |  |
+| 8 | WWL.WAR | WAWEL SA | general | 238 | 8.45 | 1.00 | 9.45 |  |  |
+| 9 | TOR.WAR | Torpol SA | cyclical | 342 | 8.38 | 1.00 | 9.38 | 是 |  |
+| 10 | XTB.WAR | X Trade Brokers Dom Maklersk | general | 3,369 | 8.34 | 1.00 | 9.34 |  | 是 |
+| 11 | ASE.WAR | Asseco South Eastern Europe  | general | 953 | 8.21 | 1.00 | 9.21 |  | 是 |
+| 12 | ACP.WAR | Asseco Poland S.A. | general | 5,069 | 8.10 | 1.00 | 9.10 | 是 | 是 |
+| 13 | TEN.WAR | TEN SQUARE GAMES SA | general | 147 | 8.09 | 1.00 | 9.09 | 是 |  |
+| 14 | LBW.WAR | LUBAWA SA | cyclical | 366 | 9.00 | 0.00 | 9.00 |  |  |
+| 15 | STP.WAR | Stalprodukt SA | cyclical | 283 | 7.70 | 1.00 | 8.70 |  |  |
+| 16 | CDR.WAR | CD PROJEKT SA | general | 7,493 | 8.52 | 0.14 | 8.66 |  |  |
+| 17 | PLW.WAR | PLAYWAY SA | general | 412 | 7.59 | 1.00 | 8.59 | 是 | 是 |
+| 18 | TOA.WAR | Toya SA | general | 234 | 8.13 | 0.46 | 8.59 | 是 |  |
+| 19 | BDX.WAR | Budimex S.A. | general | 4,823 | 7.61 | 0.84 | 8.45 | 是 | 是 |
+| 20 | VOX.WAR | Voxel S.A. | general | 393 | 7.81 | 0.63 | 8.44 | 是 | 是 |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
 | 组合 | 贡献最大的 5 只 | 占超额 | 超额 vs 基准 | 去掉后 | 超额 vs 同组 | 去掉后 |
 |---|---|---|---|---|---|---|
 | 景气度 微盘 $50m-$300m Strong Buy 等权 | LBW.WAR 11B.WAR BMC.WAR ASB.WAR RBW.WAR | 83% | +4.7% | -18.2% | +8.3% | -14.5% |
-| 景气度 微盘 $50m-$300m 前 20 名 | 11B.WAR GPW.WAR CDR.WAR MRC.WAR ASB.WAR | 137% | -3.7% | -20.1% | +0.0% | -16.5% |
+| 景气度 微盘 $50m-$300m 前 20 名 | 11B.WAR GPW.WAR CDR.WAR MRC.WAR ASB.WAR | 137% | -3.6% | -20.1% | +0.0% | -16.5% |
 | 景气度 微盘 $50m-$300m AP 仿制 (12 个月) | TEN.WAR LBW.WAR ASB.WAR RBW.WAR 11B.WAR | 97% | +14.6% | -2.7% | +18.3% | +1.0% |
 | 景气度 小盘 $300m-$2bn Strong Buy 等权 | ASB.WAR CDR.WAR TEN.WAR XTB.WAR CPS.WAR | 252% | -0.3% | -18.7% | +4.9% | -13.4% |
 | 景气度 小盘 $300m-$2bn 前 20 名 | XTB.WAR ASB.WAR CDR.WAR ACP.WAR CCC.WAR |  | -5.3% | -10.8% | +0.0% | -5.6% |

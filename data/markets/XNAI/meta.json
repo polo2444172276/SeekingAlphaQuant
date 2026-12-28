@@ -3,10 +3,10 @@
  "market": "XNAI",
  "status": "skipped",
  "reason": "only 0 common stocks with statements after the universe rules (minimum 50)",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "6addaab09f6338cf",
+ "data_fingerprint": "9dcc3486f0037ba3",
  "symbols_in_storage": 77,
  "symbols_in_universe": 0
 }

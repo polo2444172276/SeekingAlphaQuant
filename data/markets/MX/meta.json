@@ -1,23 +1,23 @@
 {
  "exchange": "MX",
  "market": "Mexico (BMV)",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "5c038ba3fc0822bd",
+ "data_fingerprint": "7de351a6df358148",
  "storage_parts": {
-  "eod": 5,
-  "fund": 9
+  "eod": 11,
+  "fund": 10
  },
  "symbols_in_storage": 628,
  "symbols_in_universe": 189,
  "symbols_priced_in_universe": 189,
  "symbols_with_prices_ending_early": 66,
  "price_date_first": "1996-01-02",
- "price_date_last": "2026-12-18",
+ "price_date_last": "2026-12-24",
  "fundamentals_fetched": [
   "2026-12-15",
-  "2026-12-21"
+  "2026-12-25"
  ],
  "panel_rows": 30282,
  "clean_panel_rows": 11803,
@@ -25,7 +25,7 @@
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-18",
+ "live_rating_date": "2026-12-24",
  "live_rated": 75,
  "rated_per_month_2012": 61.0,
  "buffett_rows": 1026,
@@ -118,5 +118,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 24
+ "runtime_s": 25
 }

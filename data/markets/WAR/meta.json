@@ -1,12 +1,12 @@
 {
  "exchange": "WAR",
  "market": "Warsaw",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-28",
+ "git_sha": "c79fd06",
  "script": "scripts/market_models.py",
- "data_fingerprint": "011f31ed2d458b22",
+ "data_fingerprint": "417d96624cf985f1",
  "storage_parts": {
-  "eod": 7,
+  "eod": 12,
   "fund": 7
  },
  "symbols_in_storage": 1009,
@@ -14,19 +14,19 @@
  "symbols_priced_in_universe": 720,
  "symbols_with_prices_ending_early": 166,
  "price_date_first": "1995-01-03",
- "price_date_last": "2026-12-18",
+ "price_date_last": "2026-12-23",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-14"
  ],
- "panel_rows": 94896,
- "clean_panel_rows": 79316,
- "rated_rows": 33228,
+ "panel_rows": 94895,
+ "clean_panel_rows": 79312,
+ "rated_rows": 33230,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-18",
- "live_rated": 175,
+ "live_rating_date": "2026-12-23",
+ "live_rated": 177,
  "rated_per_month_2012": 154.3,
  "buffett_rows": 3074,
  "buffett_scored_ok_live": 345,
@@ -50,7 +50,7 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 4,
+ "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
    "stock_months": 1327,
@@ -65,7 +65,7 @@
    "r_ear": 0.925
   },
   "small": {
-   "stock_months": 1493,
+   "stock_months": 1494,
    "avg_names": 8.3,
    "valuation": 0.995,
    "growth": 0.982,
@@ -101,7 +101,7 @@
    "r_ear": 0.989
   },
   "all": {
-   "stock_months": 5906,
+   "stock_months": 5907,
    "avg_names": 32.8,
    "valuation": 0.987,
    "growth": 0.982,
@@ -114,5 +114,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 34
+ "runtime_s": 35
 }

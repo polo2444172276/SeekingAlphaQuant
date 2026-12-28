@@ -14,5 +14,5 @@ panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
 panel,no market cap (no share count),40,1688.0,0.0,
 panel,close < $0.05,11,171.0,21.0,MBTN.SW RLF.SW ZUBN.SW
 panel,market cap not within 1%-100x total assets or > $10tn,11,191.0,150.0,CSGN.SW SNBN.SW BCGE.SW MMTX.SW CURN.SW
-panel,R6 market cap inconsistent with price history and volume,40,790.0,569.0,MBTN.SW OERL.SW DOKA.SW PARG.SW STLN.SW BBN.SW MTG.SW MOZN.SW AMS.SW SANN.SW
+panel,R6 market cap inconsistent with price history and volume,41,792.0,571.0,MBTN.SW OERL.SW DOKA.SW PARG.SW STLN.SW BBN.SW MTG.SW MOZN.SW AMS.SW SANN.SW
 panel,"second share class (same CIK and month, less traded)",1,231.0,231.0,SCHN.SW

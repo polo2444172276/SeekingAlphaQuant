@@ -1,7 +1,7 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
 universe,no yearly income statement,1056,,,
 universe,kept,348,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",347,32876.0,12301.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",347,32876.0,12297.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",0,0.0,0.0,
 panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",1,82.0,59.0,DHC.VN
 panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,1,19.0,12.0,VND.VN

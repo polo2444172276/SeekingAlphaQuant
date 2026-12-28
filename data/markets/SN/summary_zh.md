@@ -1,6 +1,6 @@
 # Santiago(SN):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange SN`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1993-09-27 至 2026-12-18;实时评级日 2026-12-18。基准 It Now IPSA ETF (CFMITNIPSA.SN)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange SN`,运行日期 2026-12-28,代码版本 `c79fd06`。价格 1993-09-27 至 2026-12-24;实时评级日 2026-12-24。基准 It Now IPSA ETF (CFMITNIPSA.SN)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 258 个代码(EODHD 普通股,含退市),通过股票池规则 163 个,其中有价格 163 个;价格序列在最新日前结束(退市/停牌)的 69 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 38.9 只,最新一期 58 只。
+Storage 中 258 个代码(EODHD 普通股,含退市),通过股票池规则 163 个,其中有价格 163 个;价格序列在最新日前结束(退市/停牌)的 69 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 38.9 只,最新一期 57 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -27,12 +27,12 @@ Storage 中 258 个代码(EODHD 普通股,含退市),通过股票池规则 163 �
 | universe | not a primary listing (foreign issuer / secondary line) | 25 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 3 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 1 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 154 | 13306 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 154 | 13305 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 7 | 451 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 0 | 0 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 1 | 65 |
 | panel | market cap > $1.5tn (no listing here is that large) | 0 | 0 |
-| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 34 | 956 |
+| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 34 | 957 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 109 | 3289 |
@@ -167,55 +167,55 @@ Storage 中 258 个代码(EODHD 普通股,含退市),通过股票池规则 163 �
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-24,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ENELAM.SN | Enel Américas S.A | Utilities | mid | 8,305 | Strong Buy | A+ | B | B | C+ | A+ |
-| 2 | FALABELLA.SN | Falabella | Consumer Cyclical | large | 15,807 | Strong Buy | B- | B+ | B+ | B | A |
-| 3 | ECL.SN | Engie Energia Chile SA | Utilities | mid | 2,188 | Buy | B+ | C+ | B+ | A | B |
-| 4 | CENCOMALLS.SN | Cencosud Shopping SA | Real Estate | mid | 3,493 | Buy | C+ | B+ | A- | D+ | A+ |
-| 5 | SQM-B.SN | Sociedad Química y Minera de | Basic Materials | large | 13,644 | Buy | A- | A+ | A+ | F | C+ |
-| 6 | ANDINA-B.SN | Embotelladora Andina S.A | Consumer Defensive | mid | 4,501 | Buy | D+ | B+ | A | B+ | B |
-| 7 | ENELCHILE.SN | Enel Chile S.A | Utilities | mid | 5,713 | Buy | A- | A- | B | B | D |
-| 8 | ENTEL.SN | Empresa Nacional de Telecomu | Communication Services | small | 1,735 | Hold | B+ | B- | C+ | A+ | F |
-| 9 | COPEC.SN | Empresas Copec S.A. | Industrials | mid | 8,062 | Hold | A | C | C- | B- | B+ |
-| 10 | COLBUN.SN | Colbun | Utilities | mid | 2,590 | Hold | C+ | C- | B- | B | B+ |
-| 11 | QUINENCO.SN | Quinenco | Energy | mid | 7,857 | Hold | C | B | C+ | B+ | C+ |
-| 12 | BSANTANDER.SN | Banco Santander Chile | Financial Services | large | 14,415 | Hold | D | B | B- | B- | A- |
-| 13 | AGUAS-A.SN | Aguas Andinas S.A | Utilities | small | 1,955 | Hold | C+ | B- | B+ | C | B- |
-| 14 | ITAUCL.SN | Banco Itau Chile | Financial Services | mid | 5,005 | Hold | B | C+ | C | A- | D+ |
-| 15 | PARAUCO.SN | Parq Arauco | Real Estate | mid | 3,360 | Hold | F | C+ | B+ | C | B |
-| 16 | MALLPLAZA.SN | Plaza S.A | Real Estate | mid | 6,955 | Hold | B- | C+ | A | D+ | D- |
-| 17 | BCI.SN | Banco de Credito e Inversion | Financial Services | large | 12,805 | Hold | C | D+ | B | C+ | C |
-| 18 | CCU.SN | Compania Cervecerias Unidas  | Consumer Defensive | small | 1,746 | Hold | C | C | C | C- | C |
-| 19 | CENCOSUD.SN | Cencosud | Consumer Cyclical | mid | 4,406 | Hold | B- | C+ | D+ | F | C+ |
-| 20 | CMPC.SN | Empresas CMPC | Basic Materials | mid | 2,252 | Sell | C | C+ | D- | D+ | C |
+| 1 | ENELAM.SN | Enel Américas S.A | Utilities | mid | 8,204 | Strong Buy | A+ | B | B | C+ | A+ |
+| 2 | FALABELLA.SN | Falabella | Consumer Cyclical | large | 15,626 | Strong Buy | B- | B+ | B+ | B | A |
+| 3 | ECL.SN | Engie Energia Chile SA | Utilities | mid | 2,051 | Buy | B+ | C+ | B+ | A | B |
+| 4 | CENCOMALLS.SN | Cencosud Shopping SA | Real Estate | mid | 3,698 | Buy | C+ | B+ | A- | C | A+ |
+| 5 | ENELCHILE.SN | Enel Chile S.A | Utilities | mid | 5,726 | Buy | A- | A- | B+ | B+ | D |
+| 6 | SQM-B.SN | Sociedad Química y Minera de | Basic Materials | large | 13,937 | Buy | B+ | A+ | A+ | F | C+ |
+| 7 | ANDINA-B.SN | Embotelladora Andina S.A | Consumer Defensive | mid | 4,471 | Buy | D | B+ | A | B+ | B |
+| 8 | ENTEL.SN | Empresa Nacional de Telecomu | Communication Services | small | 1,771 | Hold | B+ | B- | C+ | A+ | F |
+| 9 | COLBUN.SN | Colbun | Utilities | mid | 2,591 | Hold | C+ | C- | B- | B+ | B+ |
+| 10 | BSANTANDER.SN | Banco Santander Chile | Financial Services | large | 14,560 | Hold | D | B | B- | B | A- |
+| 11 | QUINENCO.SN | Quinenco | Energy | mid | 7,692 | Hold | C | B | C+ | B | C+ |
+| 12 | COPEC.SN | Empresas Copec S.A. | Industrials | mid | 7,965 | Hold | A | C | C- | C+ | B+ |
+| 13 | AGUAS-A.SN | Aguas Andinas S.A | Utilities | small | 1,887 | Hold | C+ | B- | B+ | C- | B- |
+| 14 | ILC.SN | Inversiones la Construccion  | Financial Services | mid | 2,510 | Hold | C- | A- | D | A | C+ |
+| 15 | ITAUCL.SN | Banco Itau Chile | Financial Services | mid | 5,116 | Hold | B | C+ | C | A- | D+ |
+| 16 | PARAUCO.SN | Parq Arauco | Real Estate | mid | 3,459 | Hold | F | C+ | B+ | C+ | B |
+| 17 | MALLPLAZA.SN | Plaza S.A | Real Estate | mid | 7,107 | Hold | B- | C+ | A | C- | D- |
+| 18 | BCI.SN | Banco de Credito e Inversion | Financial Services | large | 12,881 | Hold | C | D+ | B | C+ | C |
+| 19 | CCU.SN | Compania Cervecerias Unidas  | Consumer Defensive | small | 1,735 | Hold | C | C | C+ | C- | C |
+| 20 | CENCOSUD.SN | Cencosud | Consumer Cyclical | mid | 4,231 | Hold | B- | C+ | D+ | F | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | HABITAT.SN | A.F.P. Habitat | general | 1,264 | 9.00 | 1.00 | 10.00 |  | 是 |
-| 2 | EMBONOR-B.SN | Coca-Cola Embonor S.A | general | 895 | 8.67 | 0.74 | 9.41 |  | 是 |
-| 3 | FORUS.SN | Forus S.A | general | 368 | 8.37 | 1.00 | 9.37 |  | 是 |
-| 4 | FALABELLA.SN | Falabella | general | 15,807 | 8.05 | 0.92 | 8.97 | 是 | 是 |
-| 5 | ANDINA-B.SN | Embotelladora Andina S.A | general | 4,501 | 8.54 | 0.22 | 8.76 | 是 |  |
-| 6 | SOQUICOM.SN | Soquicom | cyclical | 106 | 7.70 | 1.00 | 8.70 |  |  |
-| 7 | SONDA.SN | Sonda S.A | general | 213 | 7.41 | 1.00 | 8.41 |  |  |
-| 8 | CAP.SN | CAP S.A | cyclical | 486 | 7.29 | 1.00 | 8.29 | 是 | 是 |
-| 9 | CENCOSUD.SN | Cencosud | general | 4,406 | 7.10 | 1.00 | 8.10 | 是 | 是 |
-| 10 | IAM.SN | Inversiones Aguas Metropolit | general | 886 | 7.49 | 0.52 | 8.01 | 是 | 是 |
-| 11 | ZOFRI.SN | Zona Franca de Iquique S.A | general | 216 | 8.00 | 0.01 | 8.01 |  |  |
-| 12 | AGUAS-A.SN | Aguas Andinas S.A | general | 1,955 | 7.52 | 0.16 | 7.68 | 是 |  |
-| 13 | INGEVEC.SN | Ingevec | general | 237 | 6.63 | 1.00 | 7.63 |  |  |
-| 14 | OXIQUIM.SN | Oxiquim S.A | cyclical | 396 | 7.20 | 0.42 | 7.62 |  |  |
-| 15 | PARAUCO.SN | Parq Arauco | general | 3,360 | 6.91 | 0.69 | 7.60 |  |  |
-| 16 | ENELCHILE.SN | Enel Chile S.A | general | 5,713 | 6.45 | 1.00 | 7.45 |  |  |
-| 17 | CCU.SN | Compania Cervecerias Unidas  | general | 1,746 | 7.40 | 0.00 | 7.40 | 是 |  |
-| 18 | BESALCO.SN | Besalco Sa | general | 692 | 6.60 | 0.25 | 6.85 |  |  |
-| 19 | CONCHATORO.SN | Vina Concha To | general | 648 | 6.71 | 0.00 | 6.71 |  |  |
-| 20 | WATTS.SN | Watts SA | general | 184 | 5.89 | 0.72 | 6.61 |  |  |
+| 1 | EMBONOR-B.SN | Coca-Cola Embonor S.A | general | 901 | 8.67 | 0.73 | 9.40 |  | 是 |
+| 2 | FORUS.SN | Forus S.A | general | 363 | 8.37 | 1.00 | 9.37 |  | 是 |
+| 3 | FALABELLA.SN | Falabella | general | 15,626 | 8.05 | 0.94 | 8.99 | 是 | 是 |
+| 4 | ANDINA-B.SN | Embotelladora Andina S.A | general | 4,471 | 8.54 | 0.22 | 8.76 | 是 |  |
+| 5 | SOQUICOM.SN | Soquicom | cyclical | 105 | 7.70 | 1.00 | 8.70 |  |  |
+| 6 | SONDA.SN | Sonda S.A | general | 216 | 7.41 | 1.00 | 8.41 |  |  |
+| 7 | CAP.SN | CAP S.A | cyclical | 467 | 7.29 | 1.00 | 8.29 | 是 | 是 |
+| 8 | CENCOSUD.SN | Cencosud | general | 4,231 | 7.10 | 1.00 | 8.10 | 是 | 是 |
+| 9 | ZOFRI.SN | Zona Franca de Iquique S.A | general | 211 | 8.00 | 0.06 | 8.06 |  |  |
+| 10 | IAM.SN | Inversiones Aguas Metropolit | general | 877 | 7.49 | 0.52 | 8.01 | 是 | 是 |
+| 11 | AGUAS-A.SN | Aguas Andinas S.A | general | 1,887 | 7.52 | 0.18 | 7.70 | 是 |  |
+| 12 | INGEVEC.SN | Ingevec | general | 234 | 6.63 | 1.00 | 7.63 |  |  |
+| 13 | OXIQUIM.SN | Oxiquim S.A | cyclical | 396 | 7.20 | 0.42 | 7.62 |  |  |
+| 14 | PARAUCO.SN | Parq Arauco | general | 3,459 | 6.91 | 0.67 | 7.58 |  |  |
+| 15 | ENELCHILE.SN | Enel Chile S.A | general | 5,726 | 6.45 | 1.00 | 7.45 |  |  |
+| 16 | CCU.SN | Compania Cervecerias Unidas  | general | 1,735 | 7.40 | 0.00 | 7.40 | 是 |  |
+| 17 | BESALCO.SN | Besalco Sa | general | 688 | 6.60 | 0.26 | 6.86 |  |  |
+| 18 | CONCHATORO.SN | Vina Concha To | general | 641 | 6.71 | 0.00 | 6.71 |  |  |
+| 19 | VENTANAS.SN | Puerto Ventana | cyclical | 282 | 6.30 | 0.30 | 6.60 |  |  |
+| 20 | WATTS.SN | Watts SA | general | 188 | 5.89 | 0.70 | 6.59 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
