@@ -1,6 +1,6 @@
 # Johannesburg(JSE):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange JSE`,运行日期 2026-12-21,代码版本 `77bb1b3`。价格 1988-04-07 至 2026-12-18;实时评级日 2026-12-18。基准 Satrix 40 (STX40.JSE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange JSE`,运行日期 2026-12-30,代码版本 `a0f0dd9`。价格 1988-04-07 至 2026-12-28;实时评级日 2026-12-28。基准 Satrix 40 (STX40.JSE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -27,7 +27,7 @@ Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 �
 | universe | fund / investment trust / VCT / ETF / SPAC | 36 |  |
 | universe | no yearly income statement | 28 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 1 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 294 | 48340 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 294 | 48338 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 22 | 1298 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 8 | 871 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 9 | 908 |
@@ -35,11 +35,11 @@ Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 �
 | panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 29 | 592 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
-| panel | no market cap (no share count) | 84 | 3341 |
-| panel | close < $0.05 | 82 | 4360 |
+| panel | no market cap (no share count) | 84 | 3340 |
+| panel | close < $0.05 | 82 | 4361 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 24 | 530 |
 | panel | R6 market cap inconsistent with price history and volume | 36 | 327 |
-| panel | second share class (same CIK and month, less traded) | 8 | 1085 |
+| panel | second share class (same CIK and month, less traded) | 8 | 1084 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
 
@@ -167,55 +167,55 @@ Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 �
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-18,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-28,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | MTN.JSE | MTN Group Ltd | Communication Services | large | 23,232 | Strong Buy | B- | A | A | B+ | C+ |
-| 2 | ANG.JSE | AngloGold Ashanti Ltd | Basic Materials | large | 38,087 | Strong Buy | C- | B+ | A+ | B- | A+ |
-| 3 | VOD.JSE | Vodacom Group Ltd | Communication Services | large | 21,838 | Strong Buy | C- | B+ | A+ | A | C+ |
-| 4 | QLT.JSE | Quilter PLC | Financial Services | mid | 3,319 | Strong Buy | A | A+ | C- | B | C+ |
-| 5 | SOL.JSE | Sasol Ltd | Basic Materials | mid | 6,767 | Strong Buy | A+ | C+ | B- | B+ | C+ |
-| 6 | GND.JSE | Grindrod | Industrials | small | 1,118 | Buy | C- | A | B+ | A- | C+ |
-| 7 | SRE.JSE | Sirius Real Estate Ltd | Real Estate | small | 1,978 | Buy | C | A- | A | B | C+ |
-| 8 | GFI.JSE | Gold Fields Ltd | Basic Materials | large | 32,490 | Buy | C- | B+ | A+ | B | C+ |
-| 9 | SNT.JSE | Santam | Financial Services | mid | 3,116 | Buy | C | B+ | B- | A- | C+ |
-| 10 | ADH.JSE | Advtech | Consumer Defensive | small | 1,867 | Buy | F | B+ | A+ | A | C+ |
-| 11 | IMP.JSE | Impala Platinum Holdings Ltd | Basic Materials | mid | 9,267 | Buy | B+ | A+ | B | C- | C+ |
-| 12 | TKG.JSE | Telkom | Communication Services | mid | 2,110 | Buy | B- | C | B+ | A | C+ |
-| 13 | OMN.JSE | Omnia Holdings Limited | Industrials | small | 1,144 | Buy | C+ | B | B- | A- | C+ |
-| 14 | PAN.JSE | Pan African Resources PLC | Basic Materials | mid | 2,414 | Buy | B- | A+ | A- | D+ | C+ |
-| 15 | HAR.JSE | Harmony Gold Mining Co. Ltd. | Basic Materials | mid | 8,857 | Buy | B | B | A | C | C+ |
-| 16 | CPI.JSE | Capitec Bank Holdings Ltd | Financial Services | large | 29,548 | Buy | D- | A- | A+ | B- | C+ |
-| 17 | NTC.JSE | Netcare | Healthcare | small | 1,230 | Hold | C+ | B- | B | B+ | C+ |
-| 18 | SBK.JSE | Standard Bank Group Ltd | Financial Services | large | 26,087 | Hold | A- | A- | B- | D+ | C+ |
-| 19 | FTB.JSE | Fairvest Limited | Real Estate | small | 873 | Hold | F | A+ | A | C+ | C+ |
-| 20 | DSY.JSE | Discovery Holdings Ltd | Financial Services | large | 11,468 | Hold | C | B- | B | A- | C+ |
+| 1 | MTN.JSE | MTN Group Ltd | Communication Services | large | 23,402 | Strong Buy | B- | A | A | B | C+ |
+| 2 | ANG.JSE | AngloGold Ashanti Ltd | Basic Materials | large | 38,469 | Strong Buy | C- | B+ | A+ | C+ | A+ |
+| 3 | QLT.JSE | Quilter PLC | Financial Services | mid | 3,380 | Strong Buy | A | A+ | C- | B+ | C+ |
+| 4 | VOD.JSE | Vodacom Group Ltd | Communication Services | large | 21,978 | Strong Buy | D+ | B+ | A+ | A | C+ |
+| 5 | SOL.JSE | Sasol Ltd | Basic Materials | mid | 6,849 | Strong Buy | A+ | C+ | B- | B+ | C+ |
+| 6 | GND.JSE | Grindrod | Industrials | small | 1,161 | Buy | C- | A | B+ | A | C+ |
+| 7 | SRE.JSE | Sirius Real Estate Ltd | Real Estate | mid | 2,006 | Buy | C | A- | A | B | C+ |
+| 8 | SNT.JSE | Santam | Financial Services | mid | 3,112 | Buy | C | B+ | B- | A | C+ |
+| 9 | ADH.JSE | Advtech | Consumer Defensive | small | 1,901 | Buy | F | B+ | A+ | A+ | C+ |
+| 10 | IMP.JSE | Impala Platinum Holdings Ltd | Basic Materials | mid | 9,393 | Buy | B+ | A+ | B | C- | C+ |
+| 11 | GFI.JSE | Gold Fields Ltd | Basic Materials | large | 32,753 | Buy | D+ | B+ | A+ | B+ | C+ |
+| 12 | TKG.JSE | Telkom | Communication Services | mid | 2,117 | Buy | B- | C | B+ | A | C+ |
+| 13 | OMN.JSE | Omnia Holdings Limited | Industrials | small | 1,126 | Buy | C+ | B | B- | A- | C+ |
+| 14 | HAR.JSE | Harmony Gold Mining Co. Ltd. | Basic Materials | mid | 8,890 | Buy | B | B | A | C | C+ |
+| 15 | PAN.JSE | Pan African Resources PLC | Basic Materials | mid | 2,498 | Buy | B- | A+ | A- | D+ | C+ |
+| 16 | CPI.JSE | Capitec Bank Holdings Ltd | Financial Services | large | 30,114 | Buy | D- | A- | A+ | B- | C+ |
+| 17 | DSY.JSE | Discovery Holdings Ltd | Financial Services | large | 11,511 | Hold | C | B- | B | A- | C+ |
+| 18 | SBK.JSE | Standard Bank Group Ltd | Financial Services | large | 26,753 | Hold | A- | A- | B- | C- | C+ |
+| 19 | NPH.JSE | Northam Platinum Holdings Lt | Basic Materials | mid | 5,790 | Hold | C+ | A | B | C+ | C+ |
+| 20 | NTC.JSE | Netcare | Healthcare | small | 1,272 | Hold | C | B- | B | B+ | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | KIO.JSE | Kumba Iron Ore Ltd | cyclical | 3,664 | 8.99 | 1.00 | 9.99 | 是 | 是 |
-| 2 | HDC.JSE | Hudaco | general | 284 | 8.94 | 1.00 | 9.94 |  | 是 |
-| 3 | MRP.JSE | Mr Price Group Ltd | general | 2,401 | 8.93 | 1.00 | 9.93 | 是 | 是 |
-| 4 | AVI.JSE | Avi Ltd | general | 1,646 | 8.81 | 1.00 | 9.81 | 是 | 是 |
-| 5 | EXX.JSE | Exxaro Resources Ltd | cyclical | 2,555 | 9.00 | 0.62 | 9.62 | 是 | 是 |
-| 6 | CLS.JSE | Clicks | general | 2,821 | 8.54 | 1.00 | 9.54 |  | 是 |
-| 7 | FTH.JSE | Frontier Transport Holdings  | general | 103 | 8.04 | 1.00 | 9.04 |  |  |
-| 8 | CMH.JSE | Combined Motor Holdings Limi | general | 140 | 8.00 | 1.00 | 9.00 |  |  |
-| 9 | TRU.JSE | Truworths International Ltd | general | 969 | 7.70 | 1.00 | 8.70 | 是 | 是 |
-| 10 | VAL.JSE | Valterra Platinum Limited | cyclical | 17,068 | 8.07 | 0.60 | 8.67 |  | 是 |
-| 11 | CSB.JSE | Cashbil | general | 129 | 7.61 | 1.00 | 8.61 |  |  |
-| 12 | NY1.JSE | Ninety One Ltd | general | 1,816 | 7.50 | 1.00 | 8.50 | 是 | 是 |
-| 13 | JSE.JSE | JSE Limited | general | 686 | 7.50 | 1.00 | 8.50 | 是 | 是 |
-| 14 | ACS.JSE | Acsion Ltd | general | 380 | 7.26 | 1.00 | 8.26 |  | 是 |
-| 15 | WBO.JSE | Wilson Bayly Holmes  Ovcon L | cyclical | 433 | 7.61 | 0.64 | 8.25 | 是 | 是 |
-| 16 | THA.JSE | Tharisa plc | cyclical | 354 | 7.20 | 1.00 | 8.20 |  | 是 |
-| 17 | VOD.JSE | Vodacom Group Ltd | general | 21,838 | 7.73 | 0.45 | 8.18 |  |  |
-| 18 | SSW.JSE | Sibanye Stillwater Ltd | cyclical | 6,218 | 8.06 | 0.10 | 8.16 |  |  |
-| 19 | ANG.JSE | AngloGold Ashanti Ltd | cyclical | 38,087 | 8.10 | 0.00 | 8.10 |  |  |
-| 20 | OMN.JSE | Omnia Holdings Limited | general | 1,144 | 7.03 | 1.00 | 8.03 | 是 | 是 |
+| 1 | KIO.JSE | Kumba Iron Ore Ltd | cyclical | 3,692 | 8.99 | 1.00 | 9.99 | 是 | 是 |
+| 2 | HDC.JSE | Hudaco | general | 297 | 8.94 | 1.00 | 9.94 |  | 是 |
+| 3 | MRP.JSE | Mr Price Group Ltd | general | 2,431 | 8.93 | 1.00 | 9.93 | 是 | 是 |
+| 4 | AVI.JSE | Avi Ltd | general | 1,656 | 8.81 | 1.00 | 9.81 | 是 | 是 |
+| 5 | EXX.JSE | Exxaro Resources Ltd | cyclical | 2,612 | 9.00 | 0.60 | 9.60 | 是 | 是 |
+| 6 | CLS.JSE | Clicks | general | 2,868 | 8.54 | 0.97 | 9.51 |  | 是 |
+| 7 | FTH.JSE | Frontier Transport Holdings  | general | 106 | 8.04 | 1.00 | 9.04 |  |  |
+| 8 | CMH.JSE | Combined Motor Holdings Limi | general | 138 | 8.00 | 1.00 | 9.00 |  |  |
+| 9 | TRU.JSE | Truworths International Ltd | general | 962 | 7.70 | 1.00 | 8.70 | 是 | 是 |
+| 10 | VAL.JSE | Valterra Platinum Limited | cyclical | 16,983 | 8.07 | 0.59 | 8.66 |  | 是 |
+| 11 | CSB.JSE | Cashbil | general | 125 | 7.61 | 1.00 | 8.61 |  |  |
+| 12 | NY1.JSE | Ninety One Ltd | general | 1,874 | 7.50 | 1.00 | 8.50 | 是 | 是 |
+| 13 | JSE.JSE | JSE Limited | general | 698 | 7.50 | 1.00 | 8.50 | 是 | 是 |
+| 14 | ACS.JSE | Acsion Ltd | general | 324 | 7.26 | 1.00 | 8.26 |  | 是 |
+| 15 | WBO.JSE | Wilson Bayly Holmes  Ovcon L | cyclical | 435 | 7.61 | 0.60 | 8.21 | 是 | 是 |
+| 16 | THA.JSE | Tharisa plc | cyclical | 353 | 7.20 | 1.00 | 8.20 |  | 是 |
+| 17 | SSW.JSE | Sibanye Stillwater Ltd | cyclical | 6,265 | 8.06 | 0.10 | 8.16 |  |  |
+| 18 | ANG.JSE | AngloGold Ashanti Ltd | cyclical | 38,469 | 8.10 | 0.00 | 8.10 |  |  |
+| 19 | VOD.JSE | Vodacom Group Ltd | general | 21,978 | 7.73 | 0.37 | 8.10 |  |  |
+| 20 | OMN.JSE | Omnia Holdings Limited | general | 1,126 | 7.03 | 1.00 | 8.03 | 是 | 是 |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

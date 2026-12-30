@@ -1,35 +1,35 @@
 {
  "exchange": "JK",
  "market": "Indonesia (IDX)",
- "run_date": "2026-12-21",
- "git_sha": "77bb1b3",
+ "run_date": "2026-12-30",
+ "git_sha": "a0f0dd9",
  "script": "scripts/market_models.py",
- "data_fingerprint": "e3949e8e24dc27cb",
+ "data_fingerprint": "1fae01d1d67287ce",
  "storage_parts": {
-  "eod": 6,
+  "eod": 12,
   "fund": 9
  },
  "symbols_in_storage": 1018,
  "symbols_in_universe": 982,
  "symbols_priced_in_universe": 982,
- "symbols_with_prices_ending_early": 67,
+ "symbols_with_prices_ending_early": 71,
  "price_date_first": "1989-09-19",
- "price_date_last": "2026-12-18",
+ "price_date_last": "2026-12-28",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-19"
  ],
- "panel_rows": 145940,
- "clean_panel_rows": 38564,
- "rated_rows": 35211,
+ "panel_rows": 145865,
+ "clean_panel_rows": 38708,
+ "rated_rows": 35235,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-18",
- "live_rated": 161,
- "rated_per_month_2012": 167.0,
- "buffett_rows": 7075,
- "buffett_scored_ok_live": 141,
+ "live_rating_date": "2026-12-28",
+ "live_rated": 157,
+ "rated_per_month_2012": 167.1,
+ "buffett_rows": 7022,
+ "buffett_scored_ok_live": 136,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 100,
  "benchmark": "JKSE.INDX",
@@ -50,16 +50,16 @@
  "eodhd_credits_this_run": 2,
  "coverage_2012": {
   "micro": {
-   "stock_months": 1389,
-   "avg_names": 7.7,
-   "valuation": 0.962,
-   "growth": 0.922,
-   "profitability": 0.955,
-   "momentum": 0.893,
-   "revisions": 0.017,
+   "stock_months": 1412,
+   "avg_names": 7.8,
+   "valuation": 0.954,
+   "growth": 0.921,
+   "profitability": 0.956,
+   "momentum": 0.892,
+   "revisions": 0.016,
    "r_sue": 0.014,
    "r_beats": 0.014,
-   "r_ear": 0.674
+   "r_ear": 0.667
   },
   "small": {
    "stock_months": 3559,
@@ -98,18 +98,18 @@
    "r_ear": 0.883
   },
   "all": {
-   "stock_months": 10369,
-   "avg_names": 57.6,
-   "valuation": 0.985,
+   "stock_months": 10392,
+   "avg_names": 57.7,
+   "valuation": 0.984,
    "growth": 0.977,
    "profitability": 0.99,
    "momentum": 0.971,
-   "revisions": 0.526,
-   "r_sue": 0.473,
-   "r_beats": 0.51,
-   "r_ear": 0.82
+   "revisions": 0.525,
+   "r_sue": 0.472,
+   "r_beats": 0.509,
+   "r_ear": 0.819
   }
  },
  "n_variants": 35,
- "runtime_s": 51
+ "runtime_s": 59
 }
