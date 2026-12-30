@@ -150,8 +150,8 @@ def eod_table(rows):
     df = pd.DataFrame(rows, columns=["symbol", "date", "open", "high", "low", "close",
                                      "adjusted_close", "volume"])
     df["date"] = pd.to_datetime(df["date"]).dt.date
-    for c in ("open", "high", "low", "close", "adjusted_close"):
-        df[c] = pd.to_numeric(df[c], errors="coerce")
+    for c in ("open", "high", "low", "close", "adjusted_close"):   # float64 always: integer-priced
+        df[c] = pd.to_numeric(df[c], errors="coerce").astype("float64")  # markets (KRW, IDR) gave int64
     df["volume"] = pd.to_numeric(df["volume"], errors="coerce").fillna(0).astype("int64")
     return pa.Table.from_pandas(df.sort_values(["symbol", "date"]), preserve_index=False)
 

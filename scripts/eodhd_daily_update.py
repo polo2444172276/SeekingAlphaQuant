@@ -38,7 +38,8 @@ State: eodhd/daily/state.json = {"exchanges": {EX: {"last": date, "mode": .., "r
 "refetch_queue": [symbols with a split / dividend still to refetch], "runs": [last 60 run reports]}. Uploaded after every step.
 
 Budget: credits left = dailyRateLimit - apiRequests (EODHD /user). The counter resets shortly after 00:13
-UTC; when the counter still shows yesterday (apiRequestsDate != today UTC) or fewer than --reserve + 500
+UTC, but only rolls over on the first billed request of the day, so when it still shows yesterday the
+script first spends 1 credit (eod AAPL.US) and reads it again; when it still shows yesterday, or fewer than --reserve + 500
 credits are left, the job exits with code 5 so the scheduler can retry later. Other exit codes: 0 ok,
 1 error.
 
@@ -274,7 +275,13 @@ def step_prices(R, ex, U, active, dstate, bstate, budget):
             random.Random(ex).sample(act, min(5, len(act)))
         budget.take(len(refs))
         rres = pmap(lambda s: eod_since(s, since), refs, R.a.workers)
-        dates = sorted({r["date"][:10] for s in refs for r in rres[s] if r.get("date")})
+        # a date counts only if most reference symbols have it (one stale or odd reference once
+        # added 2026-12-25, a US holiday)
+        cnt = {}
+        for s_ in refs:
+            for d_ in {r["date"][:10] for r in rres[s_] if r.get("date")}:
+                cnt[d_] = cnt.get(d_, 0) + 1
+        dates = sorted(d_ for d_, n_ in cnt.items() if n_ * 2 > len(refs))
         dates = [d for d in dates if parse_d(d) > last]
         if len(dates) > R.a.max_catchup:          # long gap: one call per symbol covers it
             mode = "symbol"
@@ -378,8 +385,14 @@ def main():
     t0 = time.time()
 
     u = user_info()
-    left = int(u.get("dailyRateLimit", 0)) - int(u.get("apiRequests", 0))
     fresh = str(u.get("apiRequestsDate", ""))[:10] == R.today.isoformat()
+    if not fresh and not a.dry_run:
+        # EODHD's /user counter (itself free) only rolls over to the new day on the first billed
+        # request, so a stale date would never change by waiting: spend 1 credit, then read it again.
+        bf.api("eod/AAPL.US", period="d", **{"from": (R.today - dt.timedelta(days=7)).isoformat()})
+        u = user_info()
+        fresh = str(u.get("apiRequestsDate", ""))[:10] == R.today.isoformat()
+    left = int(u.get("dailyRateLimit", 0)) - int(u.get("apiRequests", 0))
     print(f"run {R.run}: {left} credits left (counter date {u.get('apiRequestsDate')}), reserve {a.reserve}",
           flush=True)
     if not a.dry_run and (left < a.reserve + 500 or not fresh or left < 0):

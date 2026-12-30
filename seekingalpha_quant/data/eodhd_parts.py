@@ -58,6 +58,10 @@ def read_eod(eod_dir, columns, symbols=None, min_date=None):
         u = set(pc.unique(t.column("symbol")).to_pylist())
         multi |= u & seen
         seen |= u
+        for c in ("open", "high", "low", "close", "adjusted_close"):   # some parts store int64 prices
+            i = t.schema.get_field_index(c)
+            if i >= 0 and t.schema.field(c).type != pa.float64():
+                t = t.set_column(i, c, pc.cast(t.column(c), pa.float64()))
         t = t.append_column("_rank", pa.array(np.full(t.num_rows, rank, np.int32)))
         t = t.append_column("_full", pa.array(np.full(t.num_rows, not is_partial(f))))
         tabs.append(t)
