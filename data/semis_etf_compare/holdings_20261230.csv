@@ -1,0 +1,167 @@
+etf,symbol,eodhd_holding,name,weight,group,foreign
+SMH,NVDA,NVDA.US,NVIDIA Corporation,0.15373876293972083,NVDA,False
+SMH,TSM,TSM.US,Taiwan Semiconductor Manufacturing,0.08997737109211942,TSM,True
+SMH,AVGO,AVGO.US,Broadcom Inc,0.08271435048243714,AVGO,False
+SMH,AMD,AMD.US,Advanced Micro Devices Inc,0.051614082250987146,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+SMH,ASML,ASML.US,ASML Holding N.V. New York Registry Shares,0.05165402736639857,Equipment & materials,True
+SMH,MU,MU.US,Micron Technology Inc,0.04574215028550771,"Memory (MU, SK hynix, RMBS, PENG)",False
+SMH,ADI,ADI.US,Analog Devices Inc,0.044131363506542017,Analog / power / MCU,False
+SMH,TXN,TXN.US,Texas Instruments Incorporated,0.04369396449278691,Analog / power / MCU,False
+SMH,QCOM,QCOM.US,Qualcomm Incorporated,0.04377984649092148,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+SMH,INTC,INTC.US,Intel Corporation,0.04296696339229898,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+SMH,SKHY,SKHY.US,SK Hynix Inc. American Depositary Shares,0.04437902322209285,"Memory (MU, SK hynix, RMBS, PENG)",True
+SMH,KLAC,KLAC.US,KLA Corporation,0.04308679873853326,Equipment & materials,False
+SMH,LRCX,LRCX.US,Lam Research Corp,0.04270931739789529,Equipment & materials,False
+SMH,AMAT,AMAT.US,Applied Materials Inc,0.04006594938554427,Equipment & materials,False
+SMH,MRVL,MRVL.US,Marvell Technology Group Ltd,0.039224106078248486,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+SMH,SNPS,SNPS.US,Synopsys Inc,0.024365521773083782,EDA / IP,False
+SMH,CDNS,CDNS.US,Cadence Design Systems Inc,0.024206739939323367,EDA / IP,False
+SMH,NXPI,NXPI.US,NXP Semiconductors NV,0.01802922784094654,Analog / power / MCU,False
+SMH,MPWR,MPWR.US,Monolithic Power Systems Inc,0.01620173881087386,Analog / power / MCU,False
+SMH,STM,STM.US,STMicroelectronics NV ADR,0.010986903993912367,Analog / power / MCU,True
+SMH,MCHP,MCHP.US,Microchip Technology Inc,0.0104845941676137,Analog / power / MCU,False
+SMH,ARM,ARM.US,Arm Holdings plc American Depositary Shares,0.010339793124247284,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",True
+SMH,TER,TER.US,Teradyne Inc,0.009553872978527502,Equipment & materials,False
+SMH,ALAB,ALAB.US,"Astera Labs, Inc.",0.009726635602681916,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+SMH,ON,ON.US,ON Semiconductor Corporation,0.006626894646755358,Analog / power / MCU,False
+SOXX,AVGO,AVGO.US,Broadcom Inc,0.0990282515092352,AVGO,False
+SOXX,AMD,AMD.US,Advanced Micro Devices Inc,0.09183583803585803,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+SOXX,MU,MU.US,Micron Technology Inc,0.08178605372745995,"Memory (MU, SK hynix, RMBS, PENG)",False
+SOXX,INTC,INTC.US,Intel Corporation,0.07492492962625912,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+SOXX,NVDA,NVDA.US,NVIDIA Corporation,0.07062321793083526,NVDA,False
+SOXX,MRVL,MRVL.US,Marvell Technology Group Ltd,0.04405744638515823,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+SOXX,MPWR,MPWR.US,Monolithic Power Systems Inc,0.043464559612391436,Analog / power / MCU,False
+SOXX,NXPI,NXPI.US,NXP Semiconductors NV,0.04033852117676409,Analog / power / MCU,False
+SOXX,TXN,TXN.US,Texas Instruments Incorporated,0.04212627175222786,Analog / power / MCU,False
+SOXX,ADI,ADI.US,Analog Devices Inc,0.03895478203078365,Analog / power / MCU,False
+SOXX,KLAC,KLAC.US,KLA Corporation,0.03638728939641702,Equipment & materials,False
+SOXX,QCOM,QCOM.US,Qualcomm Incorporated,0.03638728939641702,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+SOXX,LRCX,LRCX.US,Lam Research Corp,0.037751837999497,Equipment & materials,False
+SOXX,AMAT,AMAT.US,Applied Materials Inc,0.0341581563342427,Equipment & materials,False
+SOXX,TSM,TSM.US,Taiwan Semiconductor Manufacturing,0.027538429062158167,TSM,True
+SOXX,SKHY,SKHY.US,SK Hynix Inc. American Depositary Shares,0.02876561377921381,"Memory (MU, SK hynix, RMBS, PENG)",True
+SOXX,MCHP,MCHP.US,Microchip Technology Inc,0.022301430907480373,Analog / power / MCU,False
+SOXX,TER,TER.US,Teradyne Inc,0.02232567159324937,Equipment & materials,False
+SOXX,ALAB,ALAB.US,"Astera Labs, Inc.",0.017595707782573168,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+SOXX,ON,ON.US,ON Semiconductor Corporation,0.016887677752403615,Analog / power / MCU,False
+SOXX,ASML,ASML.US,ASML Holding N.V. New York Registry Shares,0.015371624863267382,Equipment & materials,True
+SOXX,ENTG,ENTG.US,Entegris Inc,0.0140313169459564,Equipment & materials,False
+SOXX,CBRS,CBRS.US,Cerebras Systems Inc. Class A Common Stock,0.011443623740115608,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+SOXX,MTSI,MTSI.US,MACOM Technology Solutions Holdings Inc,0.011099203996481061,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+SOXX,CRDO,CRDO.US,Credo Technology Group Holding Ltd,0.010124526422852501,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+SOXX,TSEM,TSEM.US,Tower Semiconductor Ltd,0.009014505020347023,Foundry / packaging ex-TSM,True
+SOXX,ASX,ASX.US,ASE Industrial Holding Co Ltd ADR,0.00847312970483935,Foundry / packaging ex-TSM,True
+SOXX,STM,STM.US,STMicroelectronics NV ADR,0.0045037174101655334,Analog / power / MCU,True
+SOXX,UMC,UMC.US,United Microelectronics,0.004688552639154162,Foundry / packaging ex-TSM,True
+SOXX,ARM,ARM.US,Arm Holdings plc American Depositary Shares,0.004010823466195858,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",True
+PSI,AVGO,AVGO.US,Broadcom Inc,0.06615624165584114,AVGO,False
+PSI,AMD,AMD.US,Advanced Micro Devices Inc,0.05159952837689046,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+PSI,MU,MU.US,Micron Technology Inc,0.05219255743531433,"Memory (MU, SK hynix, RMBS, PENG)",False
+PSI,TXN,TXN.US,Texas Instruments Incorporated,0.049486424834816904,Analog / power / MCU,False
+PSI,KLAC,KLAC.US,KLA Corporation,0.0506454816285998,Equipment & materials,False
+PSI,ADI,ADI.US,Analog Devices Inc,0.046516279297685585,Analog / power / MCU,False
+PSI,LRCX,LRCX.US,Lam Research Corp,0.0428641003409167,Equipment & materials,False
+PSI,NVDA,NVDA.US,NVIDIA Corporation,0.04430917114938632,NVDA,False
+PSI,PI,PI.US,Impinj Inc,0.03562774575954222,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+PSI,ALGM,ALGM.US,Allegro Microsystems Inc,0.03031448540978508,Analog / power / MCU,False
+PSI,MCHP,MCHP.US,Microchip Technology Inc,0.03166655166103139,Analog / power / MCU,False
+PSI,MPWR,MPWR.US,Monolithic Power Systems Inc,0.030024471199088756,Analog / power / MCU,False
+PSI,POWI,POWI.US,Power Integrations Inc,0.029032422588706842,Analog / power / MCU,False
+PSI,NXPI,NXPI.US,NXP Semiconductors NV,0.028232383386785954,Analog / power / MCU,False
+PSI,SMTC,SMTC.US,Semtech Corporation,0.02705932590696944,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+PSI,SWKS,SWKS.US,Skyworks Solutions Inc,0.02857740029261434,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+PSI,ON,ON.US,ON Semiconductor Corporation,0.02711932884711351,Analog / power / MCU,False
+PSI,ENTG,ENTG.US,Entegris Inc,0.02673931022620108,Equipment & materials,False
+PSI,MTSI,MTSI.US,MACOM Technology Solutions Holdings Inc,0.026724309491165065,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+PSI,DIOD,DIOD.US,Diodes Incorporated,0.028259384709850784,Analog / power / MCU,False
+PSI,ACLS,ACLS.US,Axcelis Technologies Inc,0.026781312284301927,Equipment & materials,False
+PSI,TSEM,TSEM.TA,Tower Semiconductor Ltd,0.02677631203928993,Foundry / packaging ex-TSM,True
+PSI,TER,TER.US,Teradyne Inc,0.02529723956473867,Equipment & materials,False
+PSI,MKSI,MKSI.US,MKS Instruments Inc,0.025372243239918758,Equipment & materials,False
+PSI,COHU,COHU.US,Cohu Inc,0.02620528405891889,Equipment & materials,False
+PSI,KLIC,KLIC.US,Kulicke and Soffa Industries Inc,0.02393817297047555,Equipment & materials,False
+PSI,FORM,FORM.US,FormFactor Inc,0.024620206390113114,Equipment & materials,False
+PSI,AMKR,AMKR.US,Amkor Technology Inc,0.023603156554671177,Foundry / packaging ex-TSM,False
+PSI,AXTI,AXTI.US,AXT Inc,0.02465020786018515,Equipment & materials,False
+PSI,PLAB,PLAB.US,Photronics Inc,0.019608960839081115,Equipment & materials,False
+XSD,LSCC,LSCC.US,Lattice Semiconductor Corporation,0.03333914377001956,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,AVGO,AVGO.US,Broadcom Inc,0.03316684584978644,AVGO,False
+XSD,RMBS,RMBS.US,Rambus Inc,0.02915462176576148,"Memory (MU, SK hynix, RMBS, PENG)",False
+XSD,CBRS,CBRS.US,Cerebras Systems Inc. Class A Common Stock,0.029909306808186063,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+XSD,MCHP,MCHP.US,Microchip Technology Inc,0.027685555287984387,Analog / power / MCU,False
+XSD,AMD,AMD.US,Advanced Micro Devices Inc,0.027494113154392034,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+XSD,ALGM,ALGM.US,Allegro Microsystems Inc,0.028365678657325633,Analog / power / MCU,False
+XSD,PI,PI.US,Impinj Inc,0.02711626683809134,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,SITM,SITM.US,Sitime Corporation,0.028802972794057635,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,NVDA,NVDA.US,NVIDIA Corporation,0.026393824681324417,NVDA,False
+XSD,MPWR,MPWR.US,Monolithic Power Systems Inc,0.02783971658503507,Analog / power / MCU,False
+XSD,ON,ON.US,ON Semiconductor Corporation,0.027464893039264783,Analog / power / MCU,False
+XSD,ADI,ADI.US,Analog Devices Inc,0.027799412977962994,Analog / power / MCU,False
+XSD,MRVL,MRVL.US,Marvell Technology Group Ltd,0.026654790537116096,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+XSD,ALAB,ALAB.US,"Astera Labs, Inc.",0.026556046699789514,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+XSD,SMTC,SMTC.US,Semtech Corporation,0.02655201633908231,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+XSD,NXPI,NXPI.US,NXP Semiconductors NV,0.0257852402145361,Analog / power / MCU,False
+XSD,TXN,TXN.US,Texas Instruments Incorporated,0.026036130168559764,Analog / power / MCU,False
+XSD,FSLR,FSLR.US,First Solar Inc,0.02590312826522192,"Other (solar, quantum, display, distribution)",False
+XSD,CRUS,CRUS.US,Cirrus Logic Inc,0.02510410925501805,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,QCOM,QCOM.US,Qualcomm Incorporated,0.026120767743411117,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,SYNA,SYNA.US,Synaptics Incorporated,0.027469930990148793,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,MTSI,MTSI.US,MACOM Technology Solutions Holdings Inc,0.026463348403523743,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+XSD,MXL,MXL.US,MaxLinear Inc,0.025994818971310885,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,SWKS,SWKS.US,Skyworks Solutions Inc,0.02628903530293703,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,SLAB,SLAB.US,Silicon Laboratories Inc,0.02595955331512282,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,INTC,INTC.US,Intel Corporation,0.024930803744608133,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+XSD,IONQ,DMYI.US,dMY Technology Group Inc. III,0.02537212824204734,"Other (solar, quantum, display, distribution)",False
+XSD,OLED,OLED.US,Universal Display,0.024613412838915553,"Other (solar, quantum, display, distribution)",False
+XSD,MU,MU.US,Micron Technology Inc,0.025102094074664447,"Memory (MU, SK hynix, RMBS, PENG)",False
+XSD,CRDO,CRDO.US,Credo Technology Group Holding Ltd,0.024513661411412167,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+XSD,DIOD,DIOD.US,Diodes Incorporated,0.0234425930534718,Analog / power / MCU,False
+XSD,RGTI,RGTI.US,Rigetti Computing Inc,0.024029010536370476,"Other (solar, quantum, display, distribution)",False
+XSD,POWI,POWI.US,Power Integrations Inc,0.02249545828727807,Analog / power / MCU,False
+XSD,PENG,PENG.US,"Penguin Solutions, Inc.",0.020309995193794856,"Memory (MU, SK hynix, RMBS, PENG)",False
+XSD,NVTS,LOKB.US,Live Oak Acquisition Corp. II,0.016044865975392633,Analog / power / MCU,False
+XSD,AMBA,AMBA.US,Ambarella Inc,0.013594406665410537,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,AMBQ,AMBQ.US,"Ambiq Micro, Inc.",0.00928897383993624,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,WOLF,WOLF.US,"Wolfspeed, Inc.",0.007995228052922666,Analog / power / MCU,False
+XSD,AOSL,AOSL.US,Alpha and Omega Semiconductor Ltd,0.005798681467494637,Analog / power / MCU,False
+XSD,CEVA,CEVA.US,CEVA Inc,0.006031434798335864,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+XSD,KOPN,KOPN.US,Kopin Corporation,0.004339690891485561,"Other (solar, quantum, display, distribution)",False
+XSD,NVEC,NVEC.US,NVE Corporation,0.0034933151429720082,Analog / power / MCU,False
+XSD,INDI,INDI.US,indie Semiconductor Inc,0.0031829773685170394,Analog / power / MCU,False
+FTXL,AVGO,AVGO.US,Broadcom Inc,0.09798895291315955,AVGO,False
+FTXL,QCOM,QCOM.US,Qualcomm Incorporated,0.0915884040389979,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+FTXL,MU,MU.US,Micron Technology Inc,0.07440029034647681,"Memory (MU, SK hynix, RMBS, PENG)",False
+FTXL,NVDA,NVDA.US,NVIDIA Corporation,0.05607266616618358,NVDA,False
+FTXL,INTC,INTC.US,Intel Corporation,0.05734144049637315,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+FTXL,NXPI,NXPI.US,NXP Semiconductors NV,0.055693823674175566,Analog / power / MCU,False
+FTXL,TXN,TXN.US,Texas Instruments Incorporated,0.04872351955612785,Analog / power / MCU,False
+FTXL,AMD,AMD.US,Advanced Micro Devices Inc,0.04687305793505984,"CPU/GPU/accelerators (AMD, INTC, ARM, CBRS)",False
+FTXL,ADI,ADI.US,Analog Devices Inc,0.04675075445338795,Analog / power / MCU,False
+FTXL,ON,ON.US,ON Semiconductor Corporation,0.040941836242598395,Analog / power / MCU,False
+FTXL,KLAC,KLAC.US,KLA Corporation,0.03660652583536758,Equipment & materials,False
+FTXL,MRVL,MRVL.US,Marvell Technology Group Ltd,0.033257597979506705,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+FTXL,MCHP,MCHP.US,Microchip Technology Inc,0.032439258423279424,Analog / power / MCU,False
+FTXL,AMAT,AMAT.US,Applied Materials Inc,0.029746593151999366,Equipment & materials,False
+FTXL,ENTG,ENTG.US,Entegris Inc,0.028912344199782242,Equipment & materials,False
+FTXL,AMKR,AMKR.US,Amkor Technology Inc,0.02813576680802828,Foundry / packaging ex-TSM,False
+FTXL,LRCX,LRCX.US,Lam Research Corp,0.025813989330761313,Equipment & materials,False
+FTXL,MPWR,MPWR.US,Monolithic Power Systems Inc,0.026096381109580933,Analog / power / MCU,False
+FTXL,TER,TER.US,Teradyne Inc,0.023671192558380023,Equipment & materials,False
+FTXL,CRUS,CRUS.US,Cirrus Logic Inc,0.019899671371539085,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+FTXL,RMBS,RMBS.US,Rambus Inc,0.011680479668289095,"Memory (MU, SK hynix, RMBS, PENG)",False
+FTXL,VSH,VSH.US,Vishay Intertechnology Inc,0.01002291947359786,Analog / power / MCU,False
+FTXL,LSCC,LSCC.US,Lattice Semiconductor Corporation,0.009572484699635576,"Mobile / RF / edge (QCOM, SWKS, SLAB, ...)",False
+FTXL,DIOD,DIOD.US,Diodes Incorporated,0.006933513639821218,Analog / power / MCU,False
+FTXL,MTSI,MTSI.US,MACOM Technology Solutions Holdings Inc,0.007064766156737381,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+FTXL,ONTO,ONTO.US,Onto Innovation Inc,0.00587951615549446,Equipment & materials,False
+FTXL,COHR,COHR.US,Coherent Corp,0.005417149334539796,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+FTXL,AEIS,AEIS.US,Advanced Energy Industries Inc,0.005367432472071551,Equipment & materials,False
+FTXL,AVT,AVT.US,Avnet Inc,0.004863303486643564,"Other (solar, quantum, display, distribution)",False
+FTXL,SMTC,SMTC.US,Semtech Corporation,0.005017425760295119,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+FTXL,CRDO,CRDO.US,Credo Technology Group Holding Ltd,0.004771824459701997,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+FTXL,ALAB,ALAB.US,"Astera Labs, Inc.",0.00470719253849328,"Networking / connectivity (MRVL, ALAB, CRDO, ...)",False
+FTXL,FORM,FORM.US,FormFactor Inc,0.004143403318103402,Equipment & materials,False
+FTXL,ADEA,ADEA.US,ADEIA CORP,0.0042239446353019554,EDA / IP,False
+FTXL,AXTI,AXTI.US,AXT Inc,0.0034284748358100617,Equipment & materials,False
+FTXL,UCTT,UCTT.US,Ultra Clean Holdings Inc,0.0030446606575552236,Equipment & materials,False
+FTXL,ACMR,ACMR.US,Acm Research Inc,0.0029074421171428715,Equipment & materials,False
