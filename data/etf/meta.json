@@ -6,16 +6,16 @@
  "rankings": {
   "unlev_10y": {
    "n": 3641,
-   "median_ann_log_usd": 0.04510521611875147,
-   "share_beating_spy": 0.04861301840153804,
-   "share_beating_local": 0.25240318593792915
+   "median_ann_log_usd": 0.05232747270800332,
+   "share_beating_spy": 0.04586652018676188,
+   "share_beating_local": 0.2526778357594068
   },
   "lev_10y": {
    "n": 425
   },
   "unlev_15y": {
    "n": 1795,
-   "median_ann_log_usd": 0.04687161382361626,
+   "median_ann_log_usd": 0.05018140633670683,
    "share_beating_spy": 0.06128133704735376,
    "share_beating_local": 0.22506963788300835
   },
@@ -24,8 +24,8 @@
   },
   "unlev_20y": {
    "n": 539,
-   "median_ann_log_usd": 0.06444305333397538,
-   "share_beating_spy": 0.1391465677179963,
+   "median_ann_log_usd": 0.0677797271453278,
+   "share_beating_spy": 0.15213358070500926,
    "share_beating_local": 0.24304267161410018
   },
   "lev_20y": {
@@ -51,78 +51,81 @@
   }
  },
  "survivorship": {
-  "median_ann_log_usd_alive": 0.03599691576168935,
-  "median_ann_log_usd_dead": 0.013089578710925236,
+  "median_ann_log_usd_alive": 0.060470645540544085,
+  "median_ann_log_usd_dead": 0.023136217388402776,
   "n_alive": 12588,
   "n_dead": 3120,
   "median_years_dead": 4.643394934976044,
-  "top50_10y_dead": 6,
-  "median_10y_all": 0.04510521611875147,
-  "median_10y_survivors_only": 0.04726097012851345,
+  "top50_10y_dead": 3,
+  "median_10y_all": 0.05232747270800332,
+  "median_10y_survivors_only": 0.05701620891054729,
   "share_dead_10y": 0.12276847020049438,
   "top50_15y_dead": 1,
-  "median_15y_all": 0.04687161382361626,
-  "median_15y_survivors_only": 0.048823025099477474,
+  "median_15y_all": 0.05018140633670683,
+  "median_15y_survivors_only": 0.05179840200124076,
   "share_dead_15y": 0.055710306406685235,
   "top50_20y_dead": 0,
-  "median_20y_all": 0.06444305333397538,
-  "median_20y_survivors_only": 0.06498866062068892,
+  "median_20y_all": 0.0677797271453278,
+  "median_20y_survivors_only": 0.0687182949290414,
   "share_dead_20y": 0.03339517625231911
  },
  "category_mix": {
   "u10_top50": {
-   "tech/Nasdaq/innovation": 22,
-   "broad equity/other": 11,
-   "factor/size/style": 8,
+   "tech/Nasdaq/innovation": 30,
+   "factor/size/style": 7,
    "single country/EM": 4,
    "other sector/thematic": 3,
+   "broad equity/other": 3,
    "crypto": 1,
+   "commodity/gold/miners": 1,
    "bond": 1
   },
   "u10_all": {
-   "broad equity/other": 1552,
+   "broad equity/other": 1540,
    "bond": 567,
-   "factor/size/style": 540,
+   "factor/size/style": 541,
    "single country/EM": 307,
-   "other sector/thematic": 263,
-   "commodity/gold/miners": 226,
-   "tech/Nasdaq/innovation": 124,
+   "other sector/thematic": 269,
+   "commodity/gold/miners": 227,
+   "tech/Nasdaq/innovation": 128,
    "healthcare/biotech": 59,
    "crypto": 3
   },
   "u15_top50": {
-   "broad equity/other": 21,
-   "tech/Nasdaq/innovation": 19,
+   "tech/Nasdaq/innovation": 20,
+   "broad equity/other": 19,
    "factor/size/style": 6,
    "other sector/thematic": 3,
-   "healthcare/biotech": 1
+   "healthcare/biotech": 1,
+   "bond": 1
   },
   "u15_all": {
-   "broad equity/other": 742,
-   "factor/size/style": 263,
+   "broad equity/other": 733,
+   "factor/size/style": 264,
    "bond": 253,
-   "other sector/thematic": 163,
+   "other sector/thematic": 168,
    "single country/EM": 138,
    "commodity/gold/miners": 134,
-   "tech/Nasdaq/innovation": 66,
+   "tech/Nasdaq/innovation": 69,
    "healthcare/biotech": 34,
    "crypto": 2
   },
   "u20_top50": {
-   "tech/Nasdaq/innovation": 17,
-   "broad equity/other": 11,
-   "factor/size/style": 10,
-   "healthcare/biotech": 7,
-   "other sector/thematic": 5
+   "tech/Nasdaq/innovation": 19,
+   "factor/size/style": 9,
+   "other sector/thematic": 7,
+   "broad equity/other": 7,
+   "healthcare/biotech": 6,
+   "single country/EM": 2
   },
   "u20_all": {
-   "broad equity/other": 195,
-   "factor/size/style": 119,
-   "other sector/thematic": 75,
+   "broad equity/other": 189,
+   "factor/size/style": 120,
+   "other sector/thematic": 78,
    "bond": 39,
    "commodity/gold/miners": 32,
    "single country/EM": 31,
-   "tech/Nasdaq/innovation": 27,
+   "tech/Nasdaq/innovation": 29,
    "healthcare/biotech": 19,
    "crypto": 2
   }
@@ -138,5 +141,5 @@
   "unit_change_x100": 57
  },
  "stale_flagged": 3385,
- "fundamentals_fetched": 645
+ "fundamentals_fetched": 726
 }

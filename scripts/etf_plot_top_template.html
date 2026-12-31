@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>长期收益最高的 ETF：对数收益曲线与统计</title>
+<style>
+.viz-root{color-scheme:light;--surface-1:#fff;--page:#f9f9f9;--text-primary:#191919;--text-secondary:#666;--grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--other:#c9c9c9;--ref:#191919;--mid:#efefef;--pos:#257de0;--neg:#ec4647;--hl:#191919}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#191919;--page:#0b0b0b;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--other:#4a4a4a;--ref:#efefef;--mid:#383838;--pos:#338ced;--neg:#eb6263;--hl:#efefef}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--page:#0b0b0b;--text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--other:#4a4a4a;--ref:#efefef;--mid:#383838;--pos:#338ced;--neg:#eb6263;--hl:#efefef}
+body{margin:0}
+.viz-root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--page);color:var(--text-primary);padding:24px;min-height:100vh;box-sizing:border-box}
+h1{font-size:20px;margin:0 0 4px}.sub{color:var(--text-secondary);font-size:13px;margin:0 0 16px;line-height:1.5}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:16px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.seg{display:inline-flex;border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.seg button{background:none;border:0;padding:6px 12px;font:inherit;font-size:13px;color:var(--text-secondary);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--mid);color:var(--text-primary);font-weight:600}
+.lbl{font-size:12px;color:var(--text-secondary);margin-right:4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--text-secondary);margin:4px 0 8px}
+.legend span{display:inline-flex;align-items:center;gap:6px;cursor:default}
+.sw{width:16px;height:0;border-top:2px solid}
+svg text{fill:var(--text-secondary);font-size:11px;font-variant-numeric:tabular-nums}
+.tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12px;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;max-width:320px;z-index:9}
+.tip b{font-weight:600}.tip .m{color:var(--text-secondary)}
+table{border-collapse:collapse;width:100%;font-size:12px;font-variant-numeric:tabular-nums}
+th,td{padding:5px 6px;text-align:right;border-bottom:1px solid var(--grid);white-space:nowrap}
+th{color:var(--text-secondary);font-weight:600;cursor:pointer;position:sticky;top:0;background:var(--surface-1)}
+td.l,th.l{text-align:left}td.nm{max-width:260px;overflow:hidden;text-overflow:ellipsis}
+tr.ref td{color:var(--text-secondary);font-style:italic}
+.tw{overflow:auto;max-height:70vh}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.tag{font-size:11px;padding:1px 6px;border-radius:6px;border:1px solid var(--border)}
+.note{font-size:12px;color:var(--text-secondary);line-height:1.6}
+h2{font-size:15px;margin:0 0 8px}
+</style></head>
+<body><div class="viz-root">
+<h1>长期平均对数收益最高的普通 ETF（不含杠杆/反向）</h1>
+<p class="sub" id="sub"></p>
+<div class="card">
+ <div class="row"><span class="lbl">历史长度</span><div class="seg" id="grp"></div>
+  <span class="lbl" style="margin-left:12px">起点</span><div class="seg" id="mode"></div></div>
+ <div class="legend" id="legend"></div>
+ <div class="note" style="margin:0 0 4px">纵轴：累计对数收益 ln(净值)，括号里是对应的倍数</div><div id="chart"></div>
+ <p class="note" id="cnote"></p>
+</div>
+<div class="card"><h2>统计（各自成立日起至今，美元计）</h2><div class="tw"><table id="stats"></table></div>
+<p class="note">年化 = 复合年化收益；平均对数收益 = ln(1+年化)；累计 = 成立至今总收益；夏普 = 周超额收益（扣 BIL 短债 ETF 收益，2007-05 之前按 0）均值 ÷ 标准差 × √52；β、α = 周超额收益对 SPY 超额收益回归，α 年化，括号内为 t 值。类型由 EODHD 基金说明判断：“被动·规则型指数”指跟踪按动量、等权、基本面等规则编制的指数（smart beta）。点击表头排序。</p></div>
+<div class="card"><h2>逐年收益（美元计）</h2><div class="tw"><table id="yearly"></table></div>
+<p class="note">从本组最早成立的产品那一年开始显示。成立当年和今年（截至数据日期）不是完整年份，用斜体表示。颜色：蓝 = 正，红 = 负，越深幅度越大（±60% 封顶）。</p></div>
+<div class="tip" id="tip"></div>
+</div>
+<script>
+const D = __DATA__;
+const css = n => getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(n).trim();
+const SL = ['--s1','--s2','--s3','--s4','--s5'];
+let G = '20', M = 'own', hover = null;
+const pct = (x,d=1) => x==null||isNaN(x)?'–':(x*100).toFixed(d)+'%';
+const fmt = (x,d=2) => x==null||isNaN(x)?'–':x.toFixed(d);
+document.getElementById('sub').textContent = `数据截至 ${D.asof}（EODHD，按美元计、含分红再投资）。每组取“至少 10 / 15 / 20 年历史”排名前 20 的产品（同一产品多地上市只保留一个），参照线为 SPY 与 QQQ。`;
+function seg(id, opts, get, set){const el=document.getElementById(id);el.innerHTML='';opts.forEach(([v,t])=>{const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',get()==v);b.onclick=()=>{set(v);render()};el.appendChild(b)})}
+function render(){
+ seg('grp',[['10','至少 10 年'],['15','至少 15 年'],['20','至少 20 年']],()=>G,v=>G=v);
+ seg('mode',[['own','各自成立日'],['common',`共同起点（${G} 年前）`]],()=>M,v=>M=v);
+ chart(); stats(); yearly();
+}
+function lines(){
+ const syms = D.groups[G], out=[];
+ const start = new Date(D.asof); start.setFullYear(start.getFullYear()-(+G));
+ const all = syms.map((s,i)=>({s,i,ref:false})).concat(D.refs.map(s=>({s,i:-1,ref:true})));
+ for(const o of all){const x=D.series[o.s]; if(!x) continue; let d=x.d.map(t=>new Date(t)), v=x.v.slice();
+  if(M==='common'){const k=d.findIndex(t=>t>=start); if(k<0) continue; const b=v[k]; d=d.slice(k); v=v.slice(k).map(y=>y-b);}
+  else if(o.ref){const f=syms.map(s=>D.series[s]).filter(Boolean).map(z=>new Date(z.d[0])); const st=new Date(Math.min(...f)); const k=d.findIndex(t=>t>=st); const b=v[k]; d=d.slice(k); v=v.slice(k).map(y=>y-b);}
+  out.push({...o,d,v,name:x.name})}
+ return out;
+}
+function color(o){return o.ref?css('--ref'):(o.i<5?css(SL[o.i]):css('--other'))}
+function chart(){
+ const L=lines(), W=Math.min(document.getElementById('chart').clientWidth||900,1200), H=460, m={l:70,r:120,t:10,b:28};
+ const x0=Math.min(...L.map(o=>o.d[0])), x1=Math.max(...L.map(o=>o.d[o.d.length-1]));
+ let y0=Math.min(0,...L.map(o=>Math.min(...o.v))), y1=Math.max(...L.map(o=>Math.max(...o.v)));
+ y0=Math.floor(y0*2)/2; y1=Math.ceil(y1*2)/2;
+ const X=t=>m.l+(t-x0)/(x1-x0)*(W-m.l-m.r), Y=v=>m.t+(y1-v)/(y1-y0)*(H-m.t-m.b);
+ let s=`<svg width="${W}" height="${H}" role="img" aria-label="累计对数收益曲线">`;
+ for(let v=y0; v<=y1+1e-9; v+=0.5){s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v===0?css('--axis'):css('--grid')}"/>`;
+  s+=`<text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end">${v.toFixed(1)} (×${Math.exp(v)<10?Math.exp(v).toFixed(1):Math.round(Math.exp(v))})</text>`}
+ const ya=new Date(x0).getFullYear(), yb=new Date(x1).getFullYear(), step=yb-ya>12?2:1;
+ for(let y=ya+1;y<=yb;y+=step){const t=new Date(y,0,1); s+=`<text x="${X(t)}" y="${H-8}" text-anchor="middle">${y}</text>`}
+ const order=[...L].sort((a,b)=>(b.i>=5||b.i<0?0:1)-(a.i>=5||a.i<0?0:1)); // gray first, colored on top
+ const paint=[...L.filter(o=>!o.ref&&o.i>=5),...L.filter(o=>o.ref),...L.filter(o=>!o.ref&&o.i<5).reverse()];
+ for(const o of paint){const p=o.d.map((t,k)=>`${k?'L':'M'}${X(t).toFixed(1)},${Y(o.v[k]).toFixed(1)}`).join('');
+  const hl=hover===o.s, dim=hover&&!hl; const c=hl&&o.i>=5?css('--hl'):color(o);
+  s+=`<path d="${p}" fill="none" stroke="${c}" stroke-width="${hl?3:(o.i>=0&&o.i<5||o.ref?2:1.25)}" ${o.s==='SPY.US'?'stroke-dasharray="6 4"':''}${o.s==='QQQ.US'?'stroke-dasharray="2 3"':''} opacity="${dim?0.25:1}"/>`}
+ // end labels for top 5 and refs
+ const lab=L.filter(o=>o.ref||o.i<5).map(o=>({o,y:Y(o.v[o.v.length-1])})).sort((a,b)=>a.y-b.y);
+ for(let k=1;k<lab.length;k++) if(lab[k].y-lab[k-1].y<13) lab[k].y=lab[k-1].y+13;
+ for(const q of lab){const o=q.o; s+=`<text x="${W-m.r+6}" y="${q.y+4}" style="fill:var(--text-primary)">${o.ref?o.s.replace('.US',''):'#'+(o.i+1)+' '+o.s.split('.')[0]}</text>`}
+ s+=`<rect id="hit" x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent"/></svg>`;
+ const el=document.getElementById('chart'); el.innerHTML=s;
+ const tip=document.getElementById('tip');
+ el.querySelector('#hit').onmousemove=e=>{const r=e.currentTarget.getBoundingClientRect(); const t=x0+(e.clientX-r.left)/(r.width)*(x1-x0); const yv=y1-(e.clientY-r.top)/r.height*(y1-y0);
+  let best=null,bd=1e9; for(const o of L){let k=o.d.findIndex(d=>d>=t); if(k<0) continue; const dd=Math.abs(o.v[k]-yv); if(dd<bd){bd=dd;best={o,k}}}
+  if(!best) return; if(hover!==best.o.s){hover=best.o.s; chart(); return}
+  const o=best.o, v=o.v[best.k], st=D.series[o.s];
+  tip.style.display='block'; tip.style.left=Math.min(e.clientX+14,innerWidth-330)+'px'; tip.style.top=(e.clientY+14)+'px';
+  tip.innerHTML=`<b>${o.ref?'':'#'+(o.i+1)+' '}${o.s}</b><br>${o.name}<br><span class="m">${o.d[best.k].toISOString().slice(0,10)}</span><br>累计对数收益 <b>${v.toFixed(2)}</b>（×${Math.exp(v).toFixed(2)}）<br><span class="m">年化 ${pct(st.cagr)} · 最大回撤 ${pct(st.maxdd,0)} · ${st.mgmt||''}</span>`};
+ el.querySelector('#hit').onmouseleave=()=>{tip.style.display='none'; if(hover){hover=null; chart()}};
+ const lg=document.getElementById('legend'); lg.innerHTML='';
+ L.filter(o=>o.ref||o.i<5).forEach(o=>{lg.innerHTML+=`<span><i class="sw" style="border-top-color:${color(o)};${o.s==='SPY.US'?'border-top-style:dashed':''}${o.s==='QQQ.US'?'border-top-style:dotted':''}"></i>${o.ref?o.name:'#'+(o.i+1)+' '+o.s+' '+o.name.slice(0,34)}</span>`});
+ lg.innerHTML+=`<span><i class="sw" style="border-top-color:${css('--other')}"></i>第 6–20 名（鼠标悬停查看）</span>`;
+ document.getElementById('cnote').textContent = M==='own' ? '每条线从该 ETF 自己的成立日（数据起点）从 0 开始；SPY、QQQ 从本组最早的成立日开始。纵轴是对数刻度：每升高 0.69 代表翻一倍。' : `所有线从 ${G} 年前同一天重新从 0 开始，便于直接比较同一段时间的表现。`;
+}
+let sortKey='rank', sortDir=1;
+function rows(){const syms=D.groups[G]; return syms.map((s,i)=>({s,rank:i+1,...D.series[s]})).filter(r=>r.d).concat(D.refs.map(s=>({s,rank:null,ref:true,...D.series[s]})))}
+function stats(){
+ const cols=[['rank','#'],['s','代码','l'],['name','名称','l'],['mgmt','类型','l'],['ter','费率'],['first','起始'],['cagr','年化'],['ann_log','平均对数收益'],['cum','累计'],['vol','波动'],['maxdd','最大回撤'],['sharpe','夏普'],['beta','β'],['alpha','α（年化）']];
+ let R=rows(); const base=R.filter(r=>!r.ref), refs=R.filter(r=>r.ref);
+ base.sort((a,b)=>{const x=a[sortKey],y=b[sortKey]; return (x>y?1:x<y?-1:0)*sortDir});
+ let h='<thead><tr>'+cols.map(([k,t,c])=>`<th class="${c||''}" data-k="${k}">${t}${sortKey===k?(sortDir>0?' ▲':' ▼'):''}</th>`).join('')+'</tr></thead><tbody>';
+ for(const r of [...base,...refs]){const i=r.rank?r.rank-1:-1; const dot=r.ref?'':`<span class="dot" style="background:${i<5?css(SL[i]):css('--other')}"></span>`;
+  h+=`<tr class="${r.ref?'ref':''}"><td>${r.rank||''}</td><td class="l">${dot}${r.s}</td><td class="l nm" title="${(r.name||'').replace(/"/g,'')}">${r.name}${r.delisted?' <span class="tag">已退市 '+r.last+'</span>':''}</td><td class="l"><span class="tag">${r.mgmt||'–'}</span></td><td>${r.ter==null?'–':(r.ter*100).toFixed(2)+'%'}</td><td>${r.first}</td><td>${pct(r.cagr)}</td><td>${fmt(r.ann_log,3)}</td><td>${pct(r.cum,0)}</td><td>${pct(r.vol,0)}</td><td>${pct(r.maxdd,0)}</td><td>${fmt(r.sharpe)}</td><td>${fmt(r.beta)}</td><td>${r.alpha_t==null?'–':pct(r.alpha)+' ('+fmt(r.alpha_t,1)+')'}</td></tr>`}
+ const t=document.getElementById('stats'); t.innerHTML=h+'</tbody>';
+ t.querySelectorAll('th').forEach(th=>th.onclick=()=>{const k=th.dataset.k; if(sortKey===k) sortDir=-sortDir; else {sortKey=k; sortDir=['rank','s','name','mgmt','first','vol','maxdd','ter','beta'].includes(k)?1:-1} stats()});
+}
+function mix(a,b,t){const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)); const A=p(a),B=p(b); return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')}
+function yearly(){
+ const R=rows(); const y0=Math.min(...R.filter(r=>!r.ref).map(r=>+r.first.slice(0,4))); const yrs=[...new Set(R.flatMap(r=>Object.keys(r.yearly||{})))].map(Number).filter(y=>y>=y0).sort();
+ const asofY=+D.asof.slice(0,4);
+ let h='<thead><tr><th class="l">#</th><th class="l">代码</th>'+yrs.map(y=>`<th>${y}${y===asofY?'*':''}</th>`).join('')+'</tr></thead><tbody>';
+ const mid=css('--mid'), pos=css('--pos'), neg=css('--neg');
+ for(const r of R){h+=`<tr class="${r.ref?'ref':''}"><td class="l">${r.rank||''}</td><td class="l">${r.s}</td>`;
+  const fy=+r.first.slice(0,4);
+  for(const y of yrs){const v=(r.yearly||{})[y]; if(v==null){h+='<td></td>'; continue}
+   const t=Math.min(Math.abs(v)/0.6,1), bg=mix(mid,v>=0?pos:neg,t*0.85), part=(y===fy&&r.first_year_partial)||y===asofY;
+   h+=`<td style="background:${bg};color:${t>0.55?'#fff':'var(--text-primary)'};${part?'font-style:italic':''}">${(v*100).toFixed(0)}%</td>`}
+  h+='</tr>'}
+ document.getElementById('yearly').innerHTML=h+'</tbody>';
+}
+addEventListener('resize',()=>chart());
+render();
+</script></body></html>

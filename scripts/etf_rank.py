@@ -162,6 +162,9 @@ def series_stats(sym, g, ccy, fx, lev, log, start=None):
         adj_gap, adj_jump = np.nan, np.nan
     cum = np.concatenate([[0.0], np.cumsum(r)])
     lfx = fx_log(fx, ccy, dates)
+    ok_fx = np.where(np.isfinite(lfx))[0]
+    if len(ok_fx):                      # USD value relative to the start: subtract the starting FX level
+        lfx = lfx - lfx[ok_fx[0]]
     cum_usd = cum - lfx
     d0, d1 = dates[0], dates[-1]
     yrs = (d1 - d0).days / 365.25

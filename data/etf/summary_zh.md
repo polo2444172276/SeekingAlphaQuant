@@ -3,6 +3,9 @@
 脚本:`scripts/etf_fetch.py`(抓数据)、`scripts/etf_rank.py`(清洗 + 排名)。原始数据在 Supabase Storage `market-data`
 桶 `eodhd/etf/`(listings.parquet、eod/exchange=EX/part-*.parquet、forex.parquet、fundamentals/、stats.parquet)。
 
+> **2026-12-31 更正**：之前版本里非美元 ETF 的美元年化收益算错了（汇率起点没对齐）：英镑/欧元/瑞郎产品被高估 1–3 个百分点/年，港币/韩元/台币产品被低估。`scripts/etf_rank.py` 已修正，下面的排名表 CSV（`ranking_*.csv`）已按修正后口径重算；正文里的旧数字以 CSV 为准。
+> 前 20 名的对数收益曲线、统计表（年化、累计、最大回撤、夏普、β、α）和主动/被动标注见 `data/etf/plots/top_etf_log_pnl.html`（数据截至 2026-12-30）和 `top_etf_stats.csv`。
+
 ## 1. 口径
 
 - **平均对数收益** = 日对数收益(复权价 adjusted_close)的年化均值 = (ln P_末 − ln P_初) / 年数 = **ln(1 + CAGR)**。
