@@ -1,0 +1,2820 @@
+rebalance,symbol,weight,name
+1998-12-18,INTC.US,0.20000,Intel Corporation
+1998-12-18,TXN.US,0.15000,Texas Instruments Incorporated
+1998-12-18,TSM.US,0.05000,Taiwan Semiconductor Manufacturing
+1998-12-18,AMAT.US,0.05000,Applied Materials Inc
+1998-12-18,STM.US,0.05000,STMicroelectronics NV ADR
+1998-12-18,MU.US,0.04500,Micron Technology Inc
+1998-12-18,CDNS.US,0.04500,Cadence Design Systems Inc
+1998-12-18,MXIM.US,0.03829,Maxim Integrated Products Inc
+1998-12-18,ALTR_old.US,0.03656,Altera Corp
+1998-12-18,AMD.US,0.03023,Advanced Micro Devices Inc
+1998-12-18,ASML.US,0.02912,ASML Holding N.V. New York Registry Shares
+1998-12-18,ADI.US,0.02889,Analog Devices Inc
+1998-12-18,XLNX.US,0.02844,Xilinx Inc
+1998-12-18,LLTC.US,0.02653,Linear Technology Corp
+1998-12-18,TER.US,0.02509,Teradyne Inc
+1998-12-18,SNPS.US,0.02484,Synopsys Inc
+1998-12-18,KLAC.US,0.02158,KLA Corporation
+1998-12-18,VTSS.US,0.01949,Vitesse Semiconductor Corp
+1998-12-18,NSM_old.US,0.01888,National Semiconductor Corp
+1998-12-18,LSI1.US,0.01882,Lsi Corp
+1998-12-18,RMBS.US,0.01535,Rambus Inc
+1998-12-18,CY.US,0.01438,Cypress Semiconductor Corporation
+1998-12-18,MCHP.US,0.01386,Microchip Technology Inc
+1998-12-18,NVLS1.US,0.01278,Novellus Systems Inc
+1998-12-18,LSCC.US,0.00688,Lattice Semiconductor Corporation
+1999-03-19,INTC.US,0.20000,Intel Corporation
+1999-03-19,TXN.US,0.10608,Texas Instruments Incorporated
+1999-03-19,TSM.US,0.09392,Taiwan Semiconductor Manufacturing
+1999-03-19,AMAT.US,0.05000,Applied Materials Inc
+1999-03-19,STM.US,0.05000,STMicroelectronics NV ADR
+1999-03-19,MU.US,0.04500,Micron Technology Inc
+1999-03-19,LLTC.US,0.04500,Linear Technology Corp
+1999-03-19,MXIM.US,0.03849,Maxim Integrated Products Inc
+1999-03-19,ALTR_old.US,0.03566,Altera Corp
+1999-03-19,XLNX.US,0.03520,Xilinx Inc
+1999-03-19,ASML.US,0.03519,ASML Holding N.V. New York Registry Shares
+1999-03-19,CDNS.US,0.03465,Cadence Design Systems Inc
+1999-03-19,TER.US,0.03166,Teradyne Inc
+1999-03-19,ADI.US,0.02990,Analog Devices Inc
+1999-03-19,KLAC.US,0.02672,KLA Corporation
+1999-03-19,LSI1.US,0.02308,Lsi Corp
+1999-03-19,SNPS.US,0.02031,Synopsys Inc
+1999-03-19,VTSS.US,0.01989,Vitesse Semiconductor Corp
+1999-03-19,AMD.US,0.01546,Advanced Micro Devices Inc
+1999-03-19,NVLS1.US,0.01238,Novellus Systems Inc
+1999-03-19,MCHP.US,0.01140,Microchip Technology Inc
+1999-03-19,RMBS.US,0.01130,Rambus Inc
+1999-03-19,CY.US,0.01109,Cypress Semiconductor Corporation
+1999-03-19,NSM_old.US,0.01097,National Semiconductor Corp
+1999-03-19,LSCC.US,0.00665,Lattice Semiconductor Corporation
+1999-06-18,INTC.US,0.20000,Intel Corporation
+1999-06-18,TSM.US,0.10988,Taiwan Semiconductor Manufacturing
+1999-06-18,TXN.US,0.09012,Texas Instruments Incorporated
+1999-06-18,AMAT.US,0.05000,Applied Materials Inc
+1999-06-18,STM.US,0.05000,STMicroelectronics NV ADR
+1999-06-18,MU.US,0.04500,Micron Technology Inc
+1999-06-18,LLTC.US,0.04500,Linear Technology Corp
+1999-06-18,MXIM.US,0.03807,Maxim Integrated Products Inc
+1999-06-18,ADI.US,0.03662,Analog Devices Inc
+1999-06-18,XLNX.US,0.03596,Xilinx Inc
+1999-06-18,ALTR_old.US,0.03558,Altera Corp
+1999-06-18,ASML.US,0.03493,ASML Holding N.V. New York Registry Shares
+1999-06-18,LSI1.US,0.02983,Lsi Corp
+1999-06-18,TER.US,0.02909,Teradyne Inc
+1999-06-18,VTSS.US,0.02137,Vitesse Semiconductor Corp
+1999-06-18,KLAC.US,0.02085,KLA Corporation
+1999-06-18,CDNS.US,0.02002,Cadence Design Systems Inc
+1999-06-18,SNPS.US,0.01974,Synopsys Inc
+1999-06-18,NSM_old.US,0.01782,National Semiconductor Corp
+1999-06-18,CY.US,0.01655,Cypress Semiconductor Corporation
+1999-06-18,AMD.US,0.01304,Advanced Micro Devices Inc
+1999-06-18,NVLS1.US,0.01194,Novellus Systems Inc
+1999-06-18,MCHP.US,0.01110,Microchip Technology Inc
+1999-06-18,RMBS.US,0.01084,Rambus Inc
+1999-06-18,LSCC.US,0.00665,Lattice Semiconductor Corporation
+1999-09-17,INTC.US,0.20000,Intel Corporation
+1999-09-17,TSM.US,0.10011,Taiwan Semiconductor Manufacturing
+1999-09-17,TXN.US,0.09989,Texas Instruments Incorporated
+1999-09-17,AMAT.US,0.05000,Applied Materials Inc
+1999-09-17,STM.US,0.05000,STMicroelectronics NV ADR
+1999-09-17,MU.US,0.04500,Micron Technology Inc
+1999-09-17,LLTC.US,0.04500,Linear Technology Corp
+1999-09-17,XLNX.US,0.03936,Xilinx Inc
+1999-09-17,ADI.US,0.03580,Analog Devices Inc
+1999-09-17,ALTR_old.US,0.03534,Altera Corp
+1999-09-17,ASML.US,0.03408,ASML Holding N.V. New York Registry Shares
+1999-09-17,MXIM.US,0.03305,Maxim Integrated Products Inc
+1999-09-17,LSI1.US,0.03000,Lsi Corp
+1999-09-17,BRCM.US,0.02958,Broadcom Corp
+1999-09-17,TER.US,0.02504,Teradyne Inc
+1999-09-17,CY.US,0.02000,Cypress Semiconductor Corporation
+1999-09-17,NSM_old.US,0.01938,National Semiconductor Corp
+1999-09-17,VTSS.US,0.01880,Vitesse Semiconductor Corp
+1999-09-17,KLAC.US,0.01865,KLA Corporation
+1999-09-17,SNPS.US,0.01560,Synopsys Inc
+1999-09-17,CDNS.US,0.01523,Cadence Design Systems Inc
+1999-09-17,AMD.US,0.01144,Advanced Micro Devices Inc
+1999-09-17,MCHP.US,0.01113,Microchip Technology Inc
+1999-09-17,NVLS1.US,0.00926,Novellus Systems Inc
+1999-09-17,RMBS.US,0.00825,Rambus Inc
+1999-12-17,INTC.US,0.20000,Intel Corporation
+1999-12-17,TXN.US,0.10428,Texas Instruments Incorporated
+1999-12-17,TSM.US,0.09572,Taiwan Semiconductor Manufacturing
+1999-12-17,AMAT.US,0.05000,Applied Materials Inc
+1999-12-17,STM.US,0.05000,STMicroelectronics NV ADR
+1999-12-17,LLTC.US,0.04500,Linear Technology Corp
+1999-12-17,MU.US,0.04500,Micron Technology Inc
+1999-12-17,BRCM.US,0.04239,Broadcom Corp
+1999-12-17,ASML.US,0.04174,ASML Holding N.V. New York Registry Shares
+1999-12-17,XLNX.US,0.03770,Xilinx Inc
+1999-12-17,ADI.US,0.03572,Analog Devices Inc
+1999-12-17,MXIM.US,0.03310,Maxim Integrated Products Inc
+1999-12-17,ALTR_old.US,0.02933,Altera Corp
+1999-12-17,LSI1.US,0.02684,Lsi Corp
+1999-12-17,TER.US,0.02520,Teradyne Inc
+1999-12-17,NSM_old.US,0.02138,National Semiconductor Corp
+1999-12-17,KLAC.US,0.01940,KLA Corporation
+1999-12-17,CY.US,0.01824,Cypress Semiconductor Corporation
+1999-12-17,VTSS.US,0.01616,Vitesse Semiconductor Corp
+1999-12-17,SNPS.US,0.01419,Synopsys Inc
+1999-12-17,CDNS.US,0.01260,Cadence Design Systems Inc
+1999-12-17,AMD.US,0.01202,Advanced Micro Devices Inc
+1999-12-17,MCHP.US,0.01011,Microchip Technology Inc
+1999-12-17,NVLS1.US,0.00950,Novellus Systems Inc
+1999-12-17,RMBS.US,0.00438,Rambus Inc
+2000-03-17,INTC.US,0.20000,Intel Corporation
+2000-03-17,TXN.US,0.10552,Texas Instruments Incorporated
+2000-03-17,TSM.US,0.09448,Taiwan Semiconductor Manufacturing
+2000-03-17,AMAT.US,0.05000,Applied Materials Inc
+2000-03-17,STM.US,0.05000,STMicroelectronics NV ADR
+2000-03-17,BRCM.US,0.04427,Broadcom Corp
+2000-03-17,ADI.US,0.04216,Analog Devices Inc
+2000-03-17,PMCS.US,0.04199,PMC-Sierra Inc
+2000-03-17,MU.US,0.04084,Micron Technology Inc
+2000-03-17,LLTC.US,0.03725,Linear Technology Corp
+2000-03-17,XLNX.US,0.03534,Xilinx Inc
+2000-03-17,LSI1.US,0.03013,Lsi Corp
+2000-03-17,CNXT_old.US,0.02747,Conexant Systems Inc
+2000-03-17,ASML.US,0.02595,ASML Holding N.V. New York Registry Shares
+2000-03-17,ALTR_old.US,0.02525,Altera Corp
+2000-03-17,MXIM.US,0.02425,Maxim Integrated Products Inc
+2000-03-17,TER.US,0.02019,Teradyne Inc
+2000-03-17,NSM_old.US,0.01896,National Semiconductor Corp
+2000-03-17,CY.US,0.01669,Cypress Semiconductor Corporation
+2000-03-17,KLAC.US,0.01598,KLA Corporation
+2000-03-17,VTSS.US,0.01529,Vitesse Semiconductor Corp
+2000-03-17,RMBS.US,0.01242,Rambus Inc
+2000-03-17,AMD.US,0.01164,Advanced Micro Devices Inc
+2000-03-17,NVLS1.US,0.01012,Novellus Systems Inc
+2000-03-17,SNPS.US,0.00383,Synopsys Inc
+2000-06-16,INTC.US,0.20000,Intel Corporation
+2000-06-16,TXN.US,0.08343,Texas Instruments Incorporated
+2000-06-16,TSM.US,0.06657,Taiwan Semiconductor Manufacturing
+2000-06-16,AMAT.US,0.05000,Applied Materials Inc
+2000-06-16,LLTC.US,0.05000,Linear Technology Corp
+2000-06-16,STM.US,0.05000,STMicroelectronics NV ADR
+2000-06-16,MU.US,0.04500,Micron Technology Inc
+2000-06-16,ADI.US,0.04500,Analog Devices Inc
+2000-06-16,XLNX.US,0.04447,Xilinx Inc
+2000-06-16,PMCS.US,0.04232,PMC-Sierra Inc
+2000-06-16,BRCM.US,0.03656,Broadcom Corp
+2000-06-16,ALTR_old.US,0.03295,Altera Corp
+2000-06-16,LSI1.US,0.03059,Lsi Corp
+2000-06-16,MXIM.US,0.03009,Maxim Integrated Products Inc
+2000-06-16,TER.US,0.02805,Teradyne Inc
+2000-06-16,ASML.US,0.02704,ASML Holding N.V. New York Registry Shares
+2000-06-16,AMD.US,0.02451,Advanced Micro Devices Inc
+2000-06-16,CY.US,0.02183,Cypress Semiconductor Corporation
+2000-06-16,NSM_old.US,0.01849,National Semiconductor Corp
+2000-06-16,CNXT_old.US,0.01808,Conexant Systems Inc
+2000-06-16,KLAC.US,0.01471,KLA Corporation
+2000-06-16,VTSS.US,0.01429,Vitesse Semiconductor Corp
+2000-06-16,NVLS1.US,0.01172,Novellus Systems Inc
+2000-06-16,RMBS.US,0.00833,Rambus Inc
+2000-06-16,SNPS.US,0.00596,Synopsys Inc
+2000-09-15,INTC.US,0.20000,Intel Corporation
+2000-09-15,TXN.US,0.10304,Texas Instruments Incorporated
+2000-09-15,TSM.US,0.09696,Taiwan Semiconductor Manufacturing
+2000-09-15,LLTC.US,0.05000,Linear Technology Corp
+2000-09-15,AMAT.US,0.05000,Applied Materials Inc
+2000-09-15,STM.US,0.04500,STMicroelectronics NV ADR
+2000-09-15,MU.US,0.04500,Micron Technology Inc
+2000-09-15,AMCC.US,0.04500,Applied Micro Circuits Corp
+2000-09-15,ADI.US,0.04462,Analog Devices Inc
+2000-09-15,BRCM.US,0.04300,Broadcom Corp
+2000-09-15,PMCS.US,0.04072,PMC-Sierra Inc
+2000-09-15,XLNX.US,0.03348,Xilinx Inc
+2000-09-15,MXIM.US,0.02890,Maxim Integrated Products Inc
+2000-09-15,ALTR_old.US,0.02860,Altera Corp
+2000-09-15,ASML.US,0.02132,ASML Holding N.V. New York Registry Shares
+2000-09-15,AMD.US,0.01465,Advanced Micro Devices Inc
+2000-09-15,LSI1.US,0.01429,Lsi Corp
+2000-09-15,CY.US,0.01422,Cypress Semiconductor Corporation
+2000-09-15,VTSS.US,0.01395,Vitesse Semiconductor Corp
+2000-09-15,TER.US,0.01386,Teradyne Inc
+2000-09-15,KLAC.US,0.01146,KLA Corporation
+2000-09-15,RMBS.US,0.01093,Rambus Inc
+2000-09-15,CNXT_old.US,0.01085,Conexant Systems Inc
+2000-09-15,NVLS1.US,0.01011,Novellus Systems Inc
+2000-09-15,NSM_old.US,0.01003,National Semiconductor Corp
+2000-12-15,INTC.US,0.18319,Intel Corporation
+2000-12-15,TXN.US,0.06563,Texas Instruments Incorporated
+2000-12-15,TSM.US,0.05119,Taiwan Semiconductor Manufacturing
+2000-12-15,LLTC.US,0.05000,Linear Technology Corp
+2000-12-15,AMCC.US,0.05000,Applied Micro Circuits Corp
+2000-12-15,STM.US,0.05000,STMicroelectronics NV ADR
+2000-12-15,AMAT.US,0.05000,Applied Materials Inc
+2000-12-15,ADI.US,0.04500,Analog Devices Inc
+2000-12-15,MU.US,0.04500,Micron Technology Inc
+2000-12-15,BRCM.US,0.04500,Broadcom Corp
+2000-12-15,PMCS.US,0.04500,PMC-Sierra Inc
+2000-12-15,MXIM.US,0.04500,Maxim Integrated Products Inc
+2000-12-15,XLNX.US,0.03902,Xilinx Inc
+2000-12-15,ALTR_old.US,0.03310,Altera Corp
+2000-12-15,ASML.US,0.03073,ASML Holding N.V. New York Registry Shares
+2000-12-15,VTSS.US,0.02470,Vitesse Semiconductor Corp
+2000-12-15,CY.US,0.02039,Cypress Semiconductor Corporation
+2000-12-15,TER.US,0.02011,Teradyne Inc
+2000-12-15,LSI1.US,0.01961,Lsi Corp
+2000-12-15,CNXT_old.US,0.01919,Conexant Systems Inc
+2000-12-15,AMD.US,0.01564,Advanced Micro Devices Inc
+2000-12-15,KLAC.US,0.01524,KLA Corporation
+2000-12-15,RMBS.US,0.01432,Rambus Inc
+2000-12-15,NVLS1.US,0.01211,Novellus Systems Inc
+2000-12-15,NSM_old.US,0.01084,National Semiconductor Corp
+2001-03-16,INTC.US,0.20000,Intel Corporation
+2001-03-16,TSM.US,0.07309,Taiwan Semiconductor Manufacturing
+2001-03-16,TXN.US,0.07162,Texas Instruments Incorporated
+2001-03-16,LLTC.US,0.05529,Linear Technology Corp
+2001-03-16,AMAT.US,0.05000,Applied Materials Inc
+2001-03-16,STM.US,0.05000,STMicroelectronics NV ADR
+2001-03-16,AMCC.US,0.04500,Applied Micro Circuits Corp
+2001-03-16,MU.US,0.04500,Micron Technology Inc
+2001-03-16,ADI.US,0.04500,Analog Devices Inc
+2001-03-16,MXIM.US,0.04500,Maxim Integrated Products Inc
+2001-03-16,XLNX.US,0.04303,Xilinx Inc
+2001-03-16,ASML.US,0.03460,ASML Holding N.V. New York Registry Shares
+2001-03-16,ALTR_old.US,0.03351,Altera Corp
+2001-03-16,AMD.US,0.02618,Advanced Micro Devices Inc
+2001-03-16,KLAC.US,0.02082,KLA Corporation
+2001-03-16,TER.US,0.01933,Teradyne Inc
+2001-03-16,BRCM.US,0.01876,Broadcom Corp
+2001-03-16,NVLS1.US,0.01834,Novellus Systems Inc
+2001-03-16,VTSS.US,0.01724,Vitesse Semiconductor Corp
+2001-03-16,LSI1.US,0.01716,Lsi Corp
+2001-03-16,CY.US,0.01702,Cypress Semiconductor Corporation
+2001-03-16,PMCS.US,0.01651,PMC-Sierra Inc
+2001-03-16,RMBS.US,0.01420,Rambus Inc
+2001-03-16,NSM_old.US,0.01304,National Semiconductor Corp
+2001-03-16,CNXT_old.US,0.01027,Conexant Systems Inc
+2001-06-15,INTC.US,0.18815,Intel Corporation
+2001-06-15,AMCC.US,0.08385,Applied Micro Circuits Corp
+2001-06-15,TSM.US,0.07054,Taiwan Semiconductor Manufacturing
+2001-06-15,TXN.US,0.05746,Texas Instruments Incorporated
+2001-06-15,AMAT.US,0.05000,Applied Materials Inc
+2001-06-15,STM.US,0.05000,STMicroelectronics NV ADR
+2001-06-15,MU.US,0.04500,Micron Technology Inc
+2001-06-15,ADI.US,0.04500,Analog Devices Inc
+2001-06-15,MXIM.US,0.04500,Maxim Integrated Products Inc
+2001-06-15,XLNX.US,0.04500,Xilinx Inc
+2001-06-15,ASML.US,0.03779,ASML Holding N.V. New York Registry Shares
+2001-06-15,ALTR_old.US,0.03480,Altera Corp
+2001-06-15,AMD.US,0.03420,Advanced Micro Devices Inc
+2001-06-15,KLAC.US,0.03011,KLA Corporation
+2001-06-15,TER.US,0.02662,Teradyne Inc
+2001-06-15,NVLS1.US,0.02587,Novellus Systems Inc
+2001-06-15,LSI1.US,0.02297,Lsi Corp
+2001-06-15,CY.US,0.02211,Cypress Semiconductor Corporation
+2001-06-15,BRCM.US,0.02113,Broadcom Corp
+2001-06-15,PMCS.US,0.01913,PMC-Sierra Inc
+2001-06-15,NSM_old.US,0.01662,National Semiconductor Corp
+2001-06-15,VTSS.US,0.01309,Vitesse Semiconductor Corp
+2001-06-15,CNXT_old.US,0.00860,Conexant Systems Inc
+2001-06-15,RMBS.US,0.00433,Rambus Inc
+2001-06-15,LLTC.US,0.00263,Linear Technology Corp
+2001-09-21,INTC.US,0.20000,Intel Corporation
+2001-09-21,TSM.US,0.07530,Taiwan Semiconductor Manufacturing
+2001-09-21,AMCC.US,0.06665,Applied Micro Circuits Corp
+2001-09-21,TXN.US,0.05805,Texas Instruments Incorporated
+2001-09-21,QCOM.US,0.05000,Qualcomm Incorporated
+2001-09-21,AMAT.US,0.05000,Applied Materials Inc
+2001-09-21,STM.US,0.04500,STMicroelectronics NV ADR
+2001-09-21,MU.US,0.04500,Micron Technology Inc
+2001-09-21,ADI.US,0.04500,Analog Devices Inc
+2001-09-21,MXIM.US,0.04500,Maxim Integrated Products Inc
+2001-09-21,XLNX.US,0.04182,Xilinx Inc
+2001-09-21,ALTR_old.US,0.03527,Altera Corp
+2001-09-21,ASML.US,0.02435,ASML Holding N.V. New York Registry Shares
+2001-09-21,TMTA.US,0.02338,Transmeta Corp
+2001-09-21,KLAC.US,0.02326,KLA Corporation
+2001-09-21,LSI1.US,0.02254,Lsi Corp
+2001-09-21,NVDA.US,0.02188,NVIDIA Corporation
+2001-09-21,NSM_old.US,0.01891,National Semiconductor Corp
+2001-09-21,NVLS1.US,0.01889,Novellus Systems Inc
+2001-09-21,BRCM.US,0.01856,Broadcom Corp
+2001-09-21,CY.US,0.01852,Cypress Semiconductor Corporation
+2001-09-21,TER.US,0.01739,Teradyne Inc
+2001-09-21,PMCS.US,0.01419,PMC-Sierra Inc
+2001-09-21,AMD.US,0.01407,Advanced Micro Devices Inc
+2001-09-21,VTSS.US,0.00698,Vitesse Semiconductor Corp
+2001-12-21,INTC.US,0.20000,Intel Corporation
+2001-12-21,TSM.US,0.09133,Taiwan Semiconductor Manufacturing
+2001-12-21,AMCC.US,0.05867,Applied Micro Circuits Corp
+2001-12-21,TXN.US,0.05000,Texas Instruments Incorporated
+2001-12-21,QCOM.US,0.05000,Qualcomm Incorporated
+2001-12-21,AMAT.US,0.05000,Applied Materials Inc
+2001-12-21,STM.US,0.04500,STMicroelectronics NV ADR
+2001-12-21,MU.US,0.04500,Micron Technology Inc
+2001-12-21,MXIM.US,0.04500,Maxim Integrated Products Inc
+2001-12-21,ADI.US,0.04500,Analog Devices Inc
+2001-12-21,XLNX.US,0.04087,Xilinx Inc
+2001-12-21,NVDA.US,0.03224,NVIDIA Corporation
+2001-12-21,ALTR_old.US,0.02801,Altera Corp
+2001-12-21,ASML.US,0.02654,ASML Holding N.V. New York Registry Shares
+2001-12-21,KLAC.US,0.02587,KLA Corporation
+2001-12-21,BRCM.US,0.02354,Broadcom Corp
+2001-12-21,AMD.US,0.01851,Advanced Micro Devices Inc
+2001-12-21,NVLS1.US,0.01839,Novellus Systems Inc
+2001-12-21,LSI1.US,0.01772,Lsi Corp
+2001-12-21,CY.US,0.01770,Cypress Semiconductor Corporation
+2001-12-21,NSM_old.US,0.01749,National Semiconductor Corp
+2001-12-21,TMTA.US,0.01617,Transmeta Corp
+2001-12-21,TER.US,0.01606,Teradyne Inc
+2001-12-21,PMCS.US,0.01355,PMC-Sierra Inc
+2001-12-21,VTSS.US,0.00735,Vitesse Semiconductor Corp
+2002-03-15,INTC.US,0.20000,Intel Corporation
+2002-03-15,TSM.US,0.09793,Taiwan Semiconductor Manufacturing
+2002-03-15,TXN.US,0.05207,Texas Instruments Incorporated
+2002-03-15,AMCC.US,0.05000,Applied Micro Circuits Corp
+2002-03-15,LLTC.US,0.05000,Linear Technology Corp
+2002-03-15,AMAT.US,0.05000,Applied Materials Inc
+2002-03-15,QCOM.US,0.04500,Qualcomm Incorporated
+2002-03-15,STM.US,0.04500,STMicroelectronics NV ADR
+2002-03-15,MU.US,0.04500,Micron Technology Inc
+2002-03-15,MXIM.US,0.04463,Maxim Integrated Products Inc
+2002-03-15,ADI.US,0.04279,Analog Devices Inc
+2002-03-15,XLNX.US,0.03602,Xilinx Inc
+2002-03-15,ASML.US,0.02765,ASML Holding N.V. New York Registry Shares
+2002-03-15,KLAC.US,0.02584,KLA Corporation
+2002-03-15,NVDA.US,0.02421,NVIDIA Corporation
+2002-03-15,TMTA.US,0.02210,Transmeta Corp
+2002-03-15,ALTR_old.US,0.02171,Altera Corp
+2002-03-15,NVLS1.US,0.01786,Novellus Systems Inc
+2002-03-15,TER.US,0.01767,Teradyne Inc
+2002-03-15,BRCM.US,0.01747,Broadcom Corp
+2002-03-15,LSI1.US,0.01622,Lsi Corp
+2002-03-15,CY.US,0.01596,Cypress Semiconductor Corporation
+2002-03-15,NSM_old.US,0.01401,National Semiconductor Corp
+2002-03-15,AMD.US,0.01298,Advanced Micro Devices Inc
+2002-03-15,PMCS.US,0.00786,PMC-Sierra Inc
+2002-06-21,INTC.US,0.18362,Intel Corporation
+2002-06-21,TSM.US,0.10597,Taiwan Semiconductor Manufacturing
+2002-06-21,TXN.US,0.06041,Texas Instruments Incorporated
+2002-06-21,AMAT.US,0.05000,Applied Materials Inc
+2002-06-21,LLTC.US,0.05000,Linear Technology Corp
+2002-06-21,QCOM.US,0.05000,Qualcomm Incorporated
+2002-06-21,STM.US,0.04500,STMicroelectronics NV ADR
+2002-06-21,MXIM.US,0.04500,Maxim Integrated Products Inc
+2002-06-21,MU.US,0.04500,Micron Technology Inc
+2002-06-21,ADI.US,0.04500,Analog Devices Inc
+2002-06-21,XLNX.US,0.04042,Xilinx Inc
+2002-06-21,KLAC.US,0.03239,KLA Corporation
+2002-06-21,ASML.US,0.03065,ASML Holding N.V. New York Registry Shares
+2002-06-21,ALTR_old.US,0.02629,Altera Corp
+2002-06-21,TMTA.US,0.02485,Transmeta Corp
+2002-06-21,NSM_old.US,0.02318,National Semiconductor Corp
+2002-06-21,NVLS1.US,0.02317,Novellus Systems Inc
+2002-06-21,NVDA.US,0.02056,NVIDIA Corporation
+2002-06-21,TER.US,0.01998,Teradyne Inc
+2002-06-21,CY.US,0.01971,Cypress Semiconductor Corporation
+2002-06-21,BRCM.US,0.01508,Broadcom Corp
+2002-06-21,LSI1.US,0.01497,Lsi Corp
+2002-06-21,AMD.US,0.01368,Advanced Micro Devices Inc
+2002-06-21,PMCS.US,0.00802,PMC-Sierra Inc
+2002-06-21,AMCC.US,0.00703,Applied Micro Circuits Corp
+2002-09-20,INTC.US,0.20000,Intel Corporation
+2002-09-20,TSM.US,0.07874,Taiwan Semiconductor Manufacturing
+2002-09-20,TXN.US,0.07126,Texas Instruments Incorporated
+2002-09-20,AMAT.US,0.05000,Applied Materials Inc
+2002-09-20,QCOM.US,0.05000,Qualcomm Incorporated
+2002-09-20,STM.US,0.05000,STMicroelectronics NV ADR
+2002-09-20,MU.US,0.04500,Micron Technology Inc
+2002-09-20,ADI.US,0.04500,Analog Devices Inc
+2002-09-20,MXIM.US,0.04500,Maxim Integrated Products Inc
+2002-09-20,LLTC.US,0.04500,Linear Technology Corp
+2002-09-20,XLNX.US,0.04444,Xilinx Inc
+2002-09-20,KLAC.US,0.03422,KLA Corporation
+2002-09-20,ASML.US,0.02897,ASML Holding N.V. New York Registry Shares
+2002-09-20,ALTR_old.US,0.02856,Altera Corp
+2002-09-20,NVLS1.US,0.02433,Novellus Systems Inc
+2002-09-20,LSI1.US,0.02071,Lsi Corp
+2002-09-20,TMTA.US,0.01996,Transmeta Corp
+2002-09-20,BRCM.US,0.01973,Broadcom Corp
+2002-09-20,AMD.US,0.01894,Advanced Micro Devices Inc
+2002-09-20,CY.US,0.01814,Cypress Semiconductor Corporation
+2002-09-20,NSM_old.US,0.01714,National Semiconductor Corp
+2002-09-20,TER.US,0.01646,Teradyne Inc
+2002-09-20,NVDA.US,0.01321,NVIDIA Corporation
+2002-09-20,AMCC.US,0.00829,Applied Micro Circuits Corp
+2002-09-20,PMCS.US,0.00690,PMC-Sierra Inc
+2002-12-20,INTC.US,0.20000,Intel Corporation
+2002-12-20,TSM.US,0.08537,Taiwan Semiconductor Manufacturing
+2002-12-20,QCOM.US,0.05840,Qualcomm Incorporated
+2002-12-20,TXN.US,0.05623,Texas Instruments Incorporated
+2002-12-20,AMAT.US,0.05000,Applied Materials Inc
+2002-12-20,STM.US,0.05000,STMicroelectronics NV ADR
+2002-12-20,MXIM.US,0.04500,Maxim Integrated Products Inc
+2002-12-20,ADI.US,0.04500,Analog Devices Inc
+2002-12-20,LLTC.US,0.04500,Linear Technology Corp
+2002-12-20,MU.US,0.04500,Micron Technology Inc
+2002-12-20,XLNX.US,0.04500,Xilinx Inc
+2002-12-20,KLAC.US,0.03860,KLA Corporation
+2002-12-20,ALTR_old.US,0.02993,Altera Corp
+2002-12-20,NVLS1.US,0.02776,Novellus Systems Inc
+2002-12-20,ASML.US,0.02746,ASML Holding N.V. New York Registry Shares
+2002-12-20,TMTA.US,0.02439,Transmeta Corp
+2002-12-20,NSM_old.US,0.01972,National Semiconductor Corp
+2002-12-20,BRCM.US,0.01889,Broadcom Corp
+2002-12-20,AMD.US,0.01674,Advanced Micro Devices Inc
+2002-12-20,TER.US,0.01609,Teradyne Inc
+2002-12-20,LSI1.US,0.01524,Lsi Corp
+2002-12-20,NVDA.US,0.01496,NVIDIA Corporation
+2002-12-20,CY.US,0.01092,Cypress Semiconductor Corporation
+2002-12-20,AMCC.US,0.00778,Applied Micro Circuits Corp
+2002-12-20,PMCS.US,0.00653,PMC-Sierra Inc
+2003-03-21,INTC.US,0.20000,Intel Corporation
+2003-03-21,TSM.US,0.08116,Taiwan Semiconductor Manufacturing
+2003-03-21,QCOM.US,0.06096,Qualcomm Incorporated
+2003-03-21,TXN.US,0.05788,Texas Instruments Incorporated
+2003-03-21,AMAT.US,0.05000,Applied Materials Inc
+2003-03-21,STM.US,0.05000,STMicroelectronics NV ADR
+2003-03-21,MXIM.US,0.04500,Maxim Integrated Products Inc
+2003-03-21,ADI.US,0.04500,Analog Devices Inc
+2003-03-21,LLTC.US,0.04500,Linear Technology Corp
+2003-03-21,XLNX.US,0.04500,Xilinx Inc
+2003-03-21,KLAC.US,0.04008,KLA Corporation
+2003-03-21,ALTR_old.US,0.03681,Altera Corp
+2003-03-21,MU.US,0.03593,Micron Technology Inc
+2003-03-21,NVLS1.US,0.02980,Novellus Systems Inc
+2003-03-21,TMTA.US,0.02478,Transmeta Corp
+2003-03-21,NSM_old.US,0.02379,National Semiconductor Corp
+2003-03-21,ASML.US,0.02374,ASML Holding N.V. New York Registry Shares
+2003-03-21,BRCM.US,0.02078,Broadcom Corp
+2003-03-21,TER.US,0.01585,Teradyne Inc
+2003-03-21,NVDA.US,0.01477,NVIDIA Corporation
+2003-03-21,AMD.US,0.01454,Advanced Micro Devices Inc
+2003-03-21,CY.US,0.01266,Cypress Semiconductor Corporation
+2003-03-21,LSI1.US,0.01184,Lsi Corp
+2003-03-21,AMCC.US,0.00780,Applied Micro Circuits Corp
+2003-03-21,PMCS.US,0.00683,PMC-Sierra Inc
+2003-06-20,INTC.US,0.20000,Intel Corporation
+2003-06-20,TSM.US,0.09331,Taiwan Semiconductor Manufacturing
+2003-06-20,TXN.US,0.05669,Texas Instruments Incorporated
+2003-06-20,QCOM.US,0.05000,Qualcomm Incorporated
+2003-06-20,AMAT.US,0.05000,Applied Materials Inc
+2003-06-20,STM.US,0.05000,STMicroelectronics NV ADR
+2003-06-20,ADI.US,0.04500,Analog Devices Inc
+2003-06-20,MXIM.US,0.04500,Maxim Integrated Products Inc
+2003-06-20,LLTC.US,0.04500,Linear Technology Corp
+2003-06-20,XLNX.US,0.04500,Xilinx Inc
+2003-06-20,MU.US,0.03886,Micron Technology Inc
+2003-06-20,KLAC.US,0.03637,KLA Corporation
+2003-06-20,ALTR_old.US,0.03369,Altera Corp
+2003-06-20,NVLS1.US,0.02695,Novellus Systems Inc
+2003-06-20,BRCM.US,0.02377,Broadcom Corp
+2003-06-20,ASML.US,0.02363,ASML Holding N.V. New York Registry Shares
+2003-06-20,TMTA.US,0.02257,Transmeta Corp
+2003-06-20,NVDA.US,0.02086,NVIDIA Corporation
+2003-06-20,NSM_old.US,0.01986,National Semiconductor Corp
+2003-06-20,CY.US,0.01628,Cypress Semiconductor Corporation
+2003-06-20,TER.US,0.01553,Teradyne Inc
+2003-06-20,LSI1.US,0.01293,Lsi Corp
+2003-06-20,AMD.US,0.01066,Advanced Micro Devices Inc
+2003-06-20,PMCS.US,0.00990,PMC-Sierra Inc
+2003-06-20,AMCC.US,0.00813,Applied Micro Circuits Corp
+2003-09-19,INTC.US,0.20000,Intel Corporation
+2003-09-19,TSM.US,0.12329,Taiwan Semiconductor Manufacturing
+2003-09-19,TXN.US,0.07671,Texas Instruments Incorporated
+2003-09-19,AMAT.US,0.05000,Applied Materials Inc
+2003-09-19,QCOM.US,0.05000,Qualcomm Incorporated
+2003-09-19,STM.US,0.04500,STMicroelectronics NV ADR
+2003-09-19,ADI.US,0.04500,Analog Devices Inc
+2003-09-19,MXIM.US,0.04500,Maxim Integrated Products Inc
+2003-09-19,LLTC.US,0.04500,Linear Technology Corp
+2003-09-19,XLNX.US,0.03720,Xilinx Inc
+2003-09-19,KLAC.US,0.03138,KLA Corporation
+2003-09-19,ALTR_old.US,0.03028,Altera Corp
+2003-09-19,MU.US,0.02960,Micron Technology Inc
+2003-09-19,ASML.US,0.02682,ASML Holding N.V. New York Registry Shares
+2003-09-19,NSM_old.US,0.02159,National Semiconductor Corp
+2003-09-19,NVLS1.US,0.02085,Novellus Systems Inc
+2003-09-19,BRCM.US,0.01867,Broadcom Corp
+2003-09-19,TMTA.US,0.01852,Transmeta Corp
+2003-09-19,CY.US,0.01620,Cypress Semiconductor Corporation
+2003-09-19,LSI1.US,0.01520,Lsi Corp
+2003-09-19,AMD.US,0.01421,Advanced Micro Devices Inc
+2003-09-19,TER.US,0.01332,Teradyne Inc
+2003-09-19,NVDA.US,0.01182,NVIDIA Corporation
+2003-09-19,PMCS.US,0.00856,PMC-Sierra Inc
+2003-09-19,AMCC.US,0.00579,Applied Micro Circuits Corp
+2003-12-19,INTC.US,0.20000,Intel Corporation
+2003-12-19,TXN.US,0.09116,Texas Instruments Incorporated
+2003-12-19,TSM.US,0.08847,Taiwan Semiconductor Manufacturing
+2003-12-19,QCOM.US,0.07037,Qualcomm Incorporated
+2003-12-19,AMAT.US,0.05000,Applied Materials Inc
+2003-12-19,STM.US,0.04500,STMicroelectronics NV ADR
+2003-12-19,ADI.US,0.04500,Analog Devices Inc
+2003-12-19,MXIM.US,0.04500,Maxim Integrated Products Inc
+2003-12-19,LLTC.US,0.04325,Linear Technology Corp
+2003-12-19,XLNX.US,0.03890,Xilinx Inc
+2003-12-19,TMTA.US,0.03012,Transmeta Corp
+2003-12-19,ASML.US,0.02792,ASML Holding N.V. New York Registry Shares
+2003-12-19,ALTR_old.US,0.02774,Altera Corp
+2003-12-19,KLAC.US,0.02769,KLA Corporation
+2003-12-19,MU.US,0.02300,Micron Technology Inc
+2003-12-19,NSM_old.US,0.02273,National Semiconductor Corp
+2003-12-19,BRCM.US,0.02181,Broadcom Corp
+2003-12-19,NVLS1.US,0.01930,Novellus Systems Inc
+2003-12-19,AMD.US,0.01632,Advanced Micro Devices Inc
+2003-12-19,CY.US,0.01618,Cypress Semiconductor Corporation
+2003-12-19,TER.US,0.01378,Teradyne Inc
+2003-12-19,NVDA.US,0.01114,NVIDIA Corporation
+2003-12-19,LSI1.US,0.01007,Lsi Corp
+2003-12-19,PMCS.US,0.01001,PMC-Sierra Inc
+2003-12-19,AMCC.US,0.00506,Applied Micro Circuits Corp
+2004-03-19,INTC.US,0.20000,Intel Corporation
+2004-03-19,TXN.US,0.08779,Texas Instruments Incorporated
+2004-03-19,QCOM.US,0.08217,Qualcomm Incorporated
+2004-03-19,TSM.US,0.08004,Taiwan Semiconductor Manufacturing
+2004-03-19,AMAT.US,0.05000,Applied Materials Inc
+2004-03-19,STM.US,0.04500,STMicroelectronics NV ADR
+2004-03-19,ADI.US,0.04500,Analog Devices Inc
+2004-03-19,MXIM.US,0.04500,Maxim Integrated Products Inc
+2004-03-19,XLNX.US,0.03989,Xilinx Inc
+2004-03-19,LLTC.US,0.03834,Linear Technology Corp
+2004-03-19,TMTA.US,0.03709,Transmeta Corp
+2004-03-19,MU.US,0.02859,Micron Technology Inc
+2004-03-19,ASML.US,0.02676,ASML Holding N.V. New York Registry Shares
+2004-03-19,KLAC.US,0.02620,KLA Corporation
+2004-03-19,ALTR_old.US,0.02412,Altera Corp
+2004-03-19,BRCM.US,0.02392,Broadcom Corp
+2004-03-19,NSM_old.US,0.02157,National Semiconductor Corp
+2004-03-19,CY.US,0.01731,Cypress Semiconductor Corporation
+2004-03-19,AMD.US,0.01695,Advanced Micro Devices Inc
+2004-03-19,NVLS1.US,0.01426,Novellus Systems Inc
+2004-03-19,TER.US,0.01373,Teradyne Inc
+2004-03-19,NVDA.US,0.01114,NVIDIA Corporation
+2004-03-19,LSI1.US,0.01093,Lsi Corp
+2004-03-19,PMCS.US,0.00908,PMC-Sierra Inc
+2004-03-19,AMCC.US,0.00511,Applied Micro Circuits Corp
+2004-06-18,INTC.US,0.20000,Intel Corporation
+2004-06-18,QCOM.US,0.09882,Qualcomm Incorporated
+2004-06-18,TXN.US,0.07768,Texas Instruments Incorporated
+2004-06-18,TSM.US,0.07350,Taiwan Semiconductor Manufacturing
+2004-06-18,AMAT.US,0.05000,Applied Materials Inc
+2004-06-18,STM.US,0.04500,STMicroelectronics NV ADR
+2004-06-18,ADI.US,0.04500,Analog Devices Inc
+2004-06-18,MXIM.US,0.04500,Maxim Integrated Products Inc
+2004-06-18,LLTC.US,0.04071,Linear Technology Corp
+2004-06-18,XLNX.US,0.03988,Xilinx Inc
+2004-06-18,MU.US,0.02998,Micron Technology Inc
+2004-06-18,BRCM.US,0.02911,Broadcom Corp
+2004-06-18,ALTR_old.US,0.02788,Altera Corp
+2004-06-18,ASML.US,0.02659,ASML Holding N.V. New York Registry Shares
+2004-06-18,TMTA.US,0.02481,Transmeta Corp
+2004-06-18,NSM_old.US,0.02470,National Semiconductor Corp
+2004-06-18,KLAC.US,0.02457,KLA Corporation
+2004-06-18,AMD.US,0.02110,Advanced Micro Devices Inc
+2004-06-18,NVLS1.US,0.01500,Novellus Systems Inc
+2004-06-18,TER.US,0.01370,Teradyne Inc
+2004-06-18,CY.US,0.01356,Cypress Semiconductor Corporation
+2004-06-18,NVDA.US,0.01105,NVIDIA Corporation
+2004-06-18,LSI1.US,0.00962,Lsi Corp
+2004-06-18,PMCS.US,0.00803,PMC-Sierra Inc
+2004-06-18,AMCC.US,0.00472,Applied Micro Circuits Corp
+2004-09-17,INTC.US,0.20000,Intel Corporation
+2004-09-17,QCOM.US,0.12216,Qualcomm Incorporated
+2004-09-17,TSM.US,0.06680,Taiwan Semiconductor Manufacturing
+2004-09-17,TXN.US,0.06105,Texas Instruments Incorporated
+2004-09-17,AMAT.US,0.05000,Applied Materials Inc
+2004-09-17,STM.US,0.04500,STMicroelectronics NV ADR
+2004-09-17,ADI.US,0.04500,Analog Devices Inc
+2004-09-17,MXIM.US,0.04500,Maxim Integrated Products Inc
+2004-09-17,LLTC.US,0.04500,Linear Technology Corp
+2004-09-17,XLNX.US,0.04008,Xilinx Inc
+2004-09-17,MU.US,0.03611,Micron Technology Inc
+2004-09-17,ALTR_old.US,0.03029,Altera Corp
+2004-09-17,ASML.US,0.02998,ASML Holding N.V. New York Registry Shares
+2004-09-17,KLAC.US,0.02690,KLA Corporation
+2004-09-17,BRCM.US,0.02516,Broadcom Corp
+2004-09-17,TMTA.US,0.02320,Transmeta Corp
+2004-09-17,AMD.US,0.02094,Advanced Micro Devices Inc
+2004-09-17,NSM_old.US,0.01965,National Semiconductor Corp
+2004-09-17,NVLS1.US,0.01530,Novellus Systems Inc
+2004-09-17,TER.US,0.01248,Teradyne Inc
+2004-09-17,CY.US,0.01103,Cypress Semiconductor Corporation
+2004-09-17,NVDA.US,0.01010,NVIDIA Corporation
+2004-09-17,LSI1.US,0.00818,Lsi Corp
+2004-09-17,PMCS.US,0.00671,PMC-Sierra Inc
+2004-09-17,AMCC.US,0.00389,Applied Micro Circuits Corp
+2004-12-17,INTC.US,0.20000,Intel Corporation
+2004-12-17,QCOM.US,0.11426,Qualcomm Incorporated
+2004-12-17,TXN.US,0.06836,Texas Instruments Incorporated
+2004-12-17,TSM.US,0.06738,Taiwan Semiconductor Manufacturing
+2004-12-17,AMAT.US,0.05000,Applied Materials Inc
+2004-12-17,STM.US,0.04500,STMicroelectronics NV ADR
+2004-12-17,ADI.US,0.04500,Analog Devices Inc
+2004-12-17,MXIM.US,0.04500,Maxim Integrated Products Inc
+2004-12-17,LLTC.US,0.04500,Linear Technology Corp
+2004-12-17,XLNX.US,0.03773,Xilinx Inc
+2004-12-17,AMD.US,0.03409,Advanced Micro Devices Inc
+2004-12-17,ALTR_old.US,0.02946,Altera Corp
+2004-12-17,MU.US,0.02801,Micron Technology Inc
+2004-12-17,ASML.US,0.02790,ASML Holding N.V. New York Registry Shares
+2004-12-17,KLAC.US,0.02689,KLA Corporation
+2004-12-17,BRCM.US,0.02510,Broadcom Corp
+2004-12-17,TMTA.US,0.02177,Transmeta Corp
+2004-12-17,NSM_old.US,0.02043,National Semiconductor Corp
+2004-12-17,NVDA.US,0.01459,NVIDIA Corporation
+2004-12-17,NVLS1.US,0.01408,Novellus Systems Inc
+2004-12-17,TER.US,0.01218,Teradyne Inc
+2004-12-17,CY.US,0.00979,Cypress Semiconductor Corporation
+2004-12-17,LSI1.US,0.00726,Lsi Corp
+2004-12-17,PMCS.US,0.00717,PMC-Sierra Inc
+2004-12-17,AMCC.US,0.00355,Applied Micro Circuits Corp
+2005-03-18,INTC.US,0.20000,Intel Corporation
+2005-03-18,QCOM.US,0.10096,Qualcomm Incorporated
+2005-03-18,TXN.US,0.07557,Texas Instruments Incorporated
+2005-03-18,TSM.US,0.07347,Taiwan Semiconductor Manufacturing
+2005-03-18,AMAT.US,0.05000,Applied Materials Inc
+2005-03-18,STM.US,0.04500,STMicroelectronics NV ADR
+2005-03-18,ADI.US,0.04500,Analog Devices Inc
+2005-03-18,MXIM.US,0.04500,Maxim Integrated Products Inc
+2005-03-18,LLTC.US,0.04189,Linear Technology Corp
+2005-03-18,MRVL.US,0.03665,Marvell Technology Group Ltd
+2005-03-18,XLNX.US,0.03503,Xilinx Inc
+2005-03-18,ASML.US,0.03082,ASML Holding N.V. New York Registry Shares
+2005-03-18,KLAC.US,0.02522,KLA Corporation
+2005-03-18,ALTR_old.US,0.02465,Altera Corp
+2005-03-18,MU.US,0.02414,Micron Technology Inc
+2005-03-18,NSM_old.US,0.02309,National Semiconductor Corp
+2005-03-18,BRCM.US,0.02282,Broadcom Corp
+2005-03-18,AMD.US,0.02104,Advanced Micro Devices Inc
+2005-03-18,NVDA.US,0.01446,NVIDIA Corporation
+2005-03-18,NVLS1.US,0.01277,Novellus Systems Inc
+2005-03-18,CY.US,0.01271,Cypress Semiconductor Corporation
+2005-03-18,SNDK_old.US,0.01252,SanDisk Corp
+2005-03-18,TMTA.US,0.01182,Transmeta Corp
+2005-03-18,TER.US,0.00973,Teradyne Inc
+2005-03-18,PMCS.US,0.00563,PMC-Sierra Inc
+2005-06-17,INTC.US,0.20000,Intel Corporation
+2005-06-17,QCOM.US,0.09783,Qualcomm Incorporated
+2005-06-17,TSM.US,0.07692,Taiwan Semiconductor Manufacturing
+2005-06-17,TXN.US,0.07525,Texas Instruments Incorporated
+2005-06-17,AMAT.US,0.05000,Applied Materials Inc
+2005-06-17,ADI.US,0.04500,Analog Devices Inc
+2005-06-17,STM.US,0.04500,STMicroelectronics NV ADR
+2005-06-17,MXIM.US,0.04281,Maxim Integrated Products Inc
+2005-06-17,LLTC.US,0.04193,Linear Technology Corp
+2005-06-17,MRVL.US,0.04006,Marvell Technology Group Ltd
+2005-06-17,XLNX.US,0.03296,Xilinx Inc
+2005-06-17,ASML.US,0.02968,ASML Holding N.V. New York Registry Shares
+2005-06-17,ALTR_old.US,0.02736,Altera Corp
+2005-06-17,BRCM.US,0.02589,Broadcom Corp
+2005-06-17,MU.US,0.02535,Micron Technology Inc
+2005-06-17,KLAC.US,0.02517,KLA Corporation
+2005-06-17,NSM_old.US,0.02402,National Semiconductor Corp
+2005-06-17,AMD.US,0.02368,Advanced Micro Devices Inc
+2005-06-17,NVDA.US,0.01631,NVIDIA Corporation
+2005-06-17,SNDK_old.US,0.01295,SanDisk Corp
+2005-06-17,NVLS1.US,0.01248,Novellus Systems Inc
+2005-06-17,TMTA.US,0.00925,Transmeta Corp
+2005-06-17,TER.US,0.00878,Teradyne Inc
+2005-06-17,CY.US,0.00608,Cypress Semiconductor Corporation
+2005-06-17,PMCS.US,0.00524,PMC-Sierra Inc
+2005-09-16,INTC.US,0.20000,Intel Corporation
+2005-09-16,QCOM.US,0.10156,Qualcomm Incorporated
+2005-09-16,TXN.US,0.08261,Texas Instruments Incorporated
+2005-09-16,TSM.US,0.06583,Taiwan Semiconductor Manufacturing
+2005-09-16,AMAT.US,0.05000,Applied Materials Inc
+2005-09-16,STM.US,0.04500,STMicroelectronics NV ADR
+2005-09-16,MRVL.US,0.04283,Marvell Technology Group Ltd
+2005-09-16,ADI.US,0.04183,Analog Devices Inc
+2005-09-16,MXIM.US,0.04080,Maxim Integrated Products Inc
+2005-09-16,LLTC.US,0.03644,Linear Technology Corp
+2005-09-16,BRCM.US,0.02991,Broadcom Corp
+2005-09-16,XLNX.US,0.02916,Xilinx Inc
+2005-09-16,ASML.US,0.02779,ASML Holding N.V. New York Registry Shares
+2005-09-16,AMD.US,0.02714,Advanced Micro Devices Inc
+2005-09-16,NSM_old.US,0.02524,National Semiconductor Corp
+2005-09-16,MU.US,0.02338,Micron Technology Inc
+2005-09-16,KLAC.US,0.02329,KLA Corporation
+2005-09-16,ALTR_old.US,0.02223,Altera Corp
+2005-09-16,SNDK_old.US,0.01853,SanDisk Corp
+2005-09-16,TMTA.US,0.01814,Transmeta Corp
+2005-09-16,NVDA.US,0.01682,NVIDIA Corporation
+2005-09-16,NVLS1.US,0.01069,Novellus Systems Inc
+2005-09-16,TER.US,0.00960,Teradyne Inc
+2005-09-16,CY.US,0.00645,Cypress Semiconductor Corporation
+2005-09-16,PMCS.US,0.00471,PMC-Sierra Inc
+2005-12-16,INTC.US,0.20000,Intel Corporation
+2005-12-16,QCOM.US,0.10221,Qualcomm Incorporated
+2005-12-16,TXN.US,0.07519,Texas Instruments Incorporated
+2005-12-16,TSM.US,0.07260,Taiwan Semiconductor Manufacturing
+2005-12-16,AMAT.US,0.05000,Applied Materials Inc
+2005-12-16,MRVL.US,0.04500,Marvell Technology Group Ltd
+2005-12-16,STM.US,0.04500,STMicroelectronics NV ADR
+2005-12-16,ADI.US,0.04254,Analog Devices Inc
+2005-12-16,MXIM.US,0.03581,Maxim Integrated Products Inc
+2005-12-16,LLTC.US,0.03525,Linear Technology Corp
+2005-12-16,AMD.US,0.03359,Advanced Micro Devices Inc
+2005-12-16,BRCM.US,0.03132,Broadcom Corp
+2005-12-16,ASML.US,0.02739,ASML Holding N.V. New York Registry Shares
+2005-12-16,NSM_old.US,0.02700,National Semiconductor Corp
+2005-12-16,XLNX.US,0.02590,Xilinx Inc
+2005-12-16,MU.US,0.02520,Micron Technology Inc
+2005-12-16,KLAC.US,0.02439,KLA Corporation
+2005-12-16,SNDK_old.US,0.02228,SanDisk Corp
+2005-12-16,ALTR_old.US,0.01986,Altera Corp
+2005-12-16,NVDA.US,0.01854,NVIDIA Corporation
+2005-12-16,TMTA.US,0.01338,Transmeta Corp
+2005-12-16,NVLS1.US,0.00961,Novellus Systems Inc
+2005-12-16,TER.US,0.00852,Teradyne Inc
+2005-12-16,CY.US,0.00539,Cypress Semiconductor Corporation
+2005-12-16,PMCS.US,0.00404,PMC-Sierra Inc
+2006-03-17,INTC.US,0.17991,Intel Corporation
+2006-03-17,QCOM.US,0.12336,Qualcomm Incorporated
+2006-03-17,TXN.US,0.07512,Texas Instruments Incorporated
+2006-03-17,TSM.US,0.07161,Taiwan Semiconductor Manufacturing
+2006-03-17,AMAT.US,0.05000,Applied Materials Inc
+2006-03-17,MRVL.US,0.04500,Marvell Technology Group Ltd
+2006-03-17,AMD.US,0.04466,Advanced Micro Devices Inc
+2006-03-17,BRCM.US,0.04202,Broadcom Corp
+2006-03-17,STM.US,0.04062,STMicroelectronics NV ADR
+2006-03-17,ADI.US,0.03706,Analog Devices Inc
+2006-03-17,MXIM.US,0.03014,Maxim Integrated Products Inc
+2006-03-17,LLTC.US,0.02987,Linear Technology Corp
+2006-03-17,ASML.US,0.02826,ASML Holding N.V. New York Registry Shares
+2006-03-17,MU.US,0.02705,Micron Technology Inc
+2006-03-17,NSM_old.US,0.02434,National Semiconductor Corp
+2006-03-17,NVDA.US,0.02263,NVIDIA Corporation
+2006-03-17,XLNX.US,0.02255,Xilinx Inc
+2006-03-17,SNDK_old.US,0.02219,SanDisk Corp
+2006-03-17,KLAC.US,0.02093,KLA Corporation
+2006-03-17,ALTR_old.US,0.01843,Altera Corp
+2006-03-17,TMTA.US,0.01656,Transmeta Corp
+2006-03-17,NVLS1.US,0.00850,Novellus Systems Inc
+2006-03-17,TER.US,0.00809,Teradyne Inc
+2006-03-17,CY.US,0.00595,Cypress Semiconductor Corporation
+2006-03-17,PMCS.US,0.00515,PMC-Sierra Inc
+2006-06-16,INTC.US,0.16662,Intel Corporation
+2006-06-16,QCOM.US,0.12595,Qualcomm Incorporated
+2006-06-16,TXN.US,0.07999,Texas Instruments Incorporated
+2006-06-16,TSM.US,0.07744,Taiwan Semiconductor Manufacturing
+2006-06-16,AMAT.US,0.05000,Applied Materials Inc
+2006-06-16,BRCM.US,0.04500,Broadcom Corp
+2006-06-16,MRVL.US,0.04235,Marvell Technology Group Ltd
+2006-06-16,STM.US,0.04210,STMicroelectronics NV ADR
+2006-06-16,AMD.US,0.03897,Advanced Micro Devices Inc
+2006-06-16,ADI.US,0.03445,Analog Devices Inc
+2006-06-16,MU.US,0.03176,Micron Technology Inc
+2006-06-16,ASML.US,0.03056,ASML Holding N.V. New York Registry Shares
+2006-06-16,LLTC.US,0.02947,Linear Technology Corp
+2006-06-16,MXIM.US,0.02767,Maxim Integrated Products Inc
+2006-06-16,SNDK_old.US,0.02530,SanDisk Corp
+2006-06-16,XLNX.US,0.02390,Xilinx Inc
+2006-06-16,NSM_old.US,0.02291,National Semiconductor Corp
+2006-06-16,NVDA.US,0.02280,NVIDIA Corporation
+2006-06-16,KLAC.US,0.01888,KLA Corporation
+2006-06-16,ALTR_old.US,0.01819,Altera Corp
+2006-06-16,TMTA.US,0.01813,Transmeta Corp
+2006-06-16,TER.US,0.00828,Teradyne Inc
+2006-06-16,NVLS1.US,0.00803,Novellus Systems Inc
+2006-06-16,CY.US,0.00599,Cypress Semiconductor Corporation
+2006-06-16,PMCS.US,0.00526,PMC-Sierra Inc
+2006-09-15,INTC.US,0.18385,Intel Corporation
+2006-09-15,QCOM.US,0.10665,Qualcomm Incorporated
+2006-09-15,TXN.US,0.08016,Texas Instruments Incorporated
+2006-09-15,TSM.US,0.07934,Taiwan Semiconductor Manufacturing
+2006-09-15,AMAT.US,0.05000,Applied Materials Inc
+2006-09-15,STM.US,0.04444,STMicroelectronics NV ADR
+2006-09-15,BRCM.US,0.04254,Broadcom Corp
+2006-09-15,AMD.US,0.03483,Advanced Micro Devices Inc
+2006-09-15,MU.US,0.03455,Micron Technology Inc
+2006-09-15,ASML.US,0.03386,ASML Holding N.V. New York Registry Shares
+2006-09-15,MRVL.US,0.03244,Marvell Technology Group Ltd
+2006-09-15,ADI.US,0.03226,Analog Devices Inc
+2006-09-15,NVDA.US,0.03000,NVIDIA Corporation
+2006-09-15,LLTC.US,0.02876,Linear Technology Corp
+2006-09-15,SNDK_old.US,0.02642,SanDisk Corp
+2006-09-15,MXIM.US,0.02622,Maxim Integrated Products Inc
+2006-09-15,NSM_old.US,0.02298,National Semiconductor Corp
+2006-09-15,XLNX.US,0.02018,Xilinx Inc
+2006-09-15,ALTR_old.US,0.01968,Altera Corp
+2006-09-15,KLAC.US,0.01943,KLA Corporation
+2006-09-15,ATYT.US,0.01528,Ati Technologies Inc
+2006-09-15,TMTA.US,0.01240,Transmeta Corp
+2006-09-15,NVLS1.US,0.00941,Novellus Systems Inc
+2006-09-15,TER.US,0.00795,Teradyne Inc
+2006-09-15,CY.US,0.00640,Cypress Semiconductor Corporation
+2006-12-15,INTC.US,0.18651,Intel Corporation
+2006-12-15,QCOM.US,0.10186,Qualcomm Incorporated
+2006-12-15,TSM.US,0.09090,Taiwan Semiconductor Manufacturing
+2006-12-15,TXN.US,0.07072,Texas Instruments Incorporated
+2006-12-15,AMAT.US,0.05000,Applied Materials Inc
+2006-12-15,BRCM.US,0.04500,Broadcom Corp
+2006-12-15,STM.US,0.04500,STMicroelectronics NV ADR
+2006-12-15,NVDA.US,0.03856,NVIDIA Corporation
+2006-12-15,MRVL.US,0.03682,Marvell Technology Group Ltd
+2006-12-15,ASML.US,0.03582,ASML Holding N.V. New York Registry Shares
+2006-12-15,ADI.US,0.03395,Analog Devices Inc
+2006-12-15,MU.US,0.02924,Micron Technology Inc
+2006-12-15,AMD.US,0.02923,Advanced Micro Devices Inc
+2006-12-15,MXIM.US,0.02765,Maxim Integrated Products Inc
+2006-12-15,LLTC.US,0.02662,Linear Technology Corp
+2006-12-15,XLNX.US,0.02455,Xilinx Inc
+2006-12-15,KLAC.US,0.02323,KLA Corporation
+2006-12-15,NSM_old.US,0.02200,National Semiconductor Corp
+2006-12-15,SNDK_old.US,0.02179,SanDisk Corp
+2006-12-15,ALTR_old.US,0.02001,Altera Corp
+2006-12-15,TMTA.US,0.01243,Transmeta Corp
+2006-12-15,NVLS1.US,0.01112,Novellus Systems Inc
+2006-12-15,CY.US,0.00856,Cypress Semiconductor Corporation
+2006-12-15,TER.US,0.00841,Teradyne Inc
+2007-03-16,INTC.US,0.17946,Intel Corporation
+2007-03-16,QCOM.US,0.10699,Qualcomm Incorporated
+2007-03-16,TSM.US,0.08883,Taiwan Semiconductor Manufacturing
+2007-03-16,TXN.US,0.07473,Texas Instruments Incorporated
+2007-03-16,AMAT.US,0.05000,Applied Materials Inc
+2007-03-16,BRCM.US,0.04500,Broadcom Corp
+2007-03-16,STM.US,0.04500,STMicroelectronics NV ADR
+2007-03-16,ADI.US,0.03567,Analog Devices Inc
+2007-03-16,MRVL.US,0.03442,Marvell Technology Group Ltd
+2007-03-16,ASML.US,0.03335,ASML Holding N.V. New York Registry Shares
+2007-03-16,NVDA.US,0.03334,NVIDIA Corporation
+2007-03-16,MXIM.US,0.02884,Maxim Integrated Products Inc
+2007-03-16,LLTC.US,0.02792,Linear Technology Corp
+2007-03-16,MU.US,0.02569,Micron Technology Inc
+2007-03-16,KLAC.US,0.02423,KLA Corporation
+2007-03-16,XLNX.US,0.02368,Xilinx Inc
+2007-03-16,NSM_old.US,0.02247,National Semiconductor Corp
+2007-03-16,SNDK_old.US,0.02203,SanDisk Corp
+2007-03-16,AMD.US,0.02114,Advanced Micro Devices Inc
+2007-03-16,ALTR_old.US,0.02075,Altera Corp
+2007-03-16,LRCX.US,0.01855,Lam Research Corp
+2007-03-16,NVLS1.US,0.01155,Novellus Systems Inc
+2007-03-16,CY.US,0.00990,Cypress Semiconductor Corporation
+2007-03-16,TER.US,0.00872,Teradyne Inc
+2007-03-16,TMTA.US,0.00773,Transmeta Corp
+2007-06-15,INTC.US,0.18562,Intel Corporation
+2007-06-15,QCOM.US,0.10513,Qualcomm Incorporated
+2007-06-15,TSM.US,0.08351,Taiwan Semiconductor Manufacturing
+2007-06-15,TXN.US,0.07574,Texas Instruments Incorporated
+2007-06-15,AMAT.US,0.05000,Applied Materials Inc
+2007-06-15,STM.US,0.04500,STMicroelectronics NV ADR
+2007-06-15,BRCM.US,0.04500,Broadcom Corp
+2007-06-15,NVDA.US,0.04116,NVIDIA Corporation
+2007-06-15,ADI.US,0.03624,Analog Devices Inc
+2007-06-15,ASML.US,0.03564,ASML Holding N.V. New York Registry Shares
+2007-06-15,MXIM.US,0.02733,Maxim Integrated Products Inc
+2007-06-15,MU.US,0.02669,Micron Technology Inc
+2007-06-15,MRVL.US,0.02628,Marvell Technology Group Ltd
+2007-06-15,KLAC.US,0.02510,KLA Corporation
+2007-06-15,SNDK_old.US,0.02455,SanDisk Corp
+2007-06-15,NSM_old.US,0.02339,National Semiconductor Corp
+2007-06-15,XLNX.US,0.02331,Xilinx Inc
+2007-06-15,ALTR_old.US,0.02277,Altera Corp
+2007-06-15,LLTC.US,0.02255,Linear Technology Corp
+2007-06-15,LRCX.US,0.02134,Lam Research Corp
+2007-06-15,AMD.US,0.02122,Advanced Micro Devices Inc
+2007-06-15,NVLS1.US,0.01044,Novellus Systems Inc
+2007-06-15,CY.US,0.00951,Cypress Semiconductor Corporation
+2007-06-15,TER.US,0.00903,Teradyne Inc
+2007-06-15,TMTA.US,0.00345,Transmeta Corp
+2007-09-21,INTC.US,0.20000,Intel Corporation
+2007-09-21,QCOM.US,0.09550,Qualcomm Incorporated
+2007-09-21,TSM.US,0.07816,Taiwan Semiconductor Manufacturing
+2007-09-21,TXN.US,0.07635,Texas Instruments Incorporated
+2007-09-21,AMAT.US,0.05000,Applied Materials Inc
+2007-09-21,NVDA.US,0.04500,NVIDIA Corporation
+2007-09-21,BRCM.US,0.04500,Broadcom Corp
+2007-09-21,STM.US,0.04357,STMicroelectronics NV ADR
+2007-09-21,ASML.US,0.04344,ASML Holding N.V. New York Registry Shares
+2007-09-21,ADI.US,0.03454,Analog Devices Inc
+2007-09-21,SNDK_old.US,0.02892,SanDisk Corp
+2007-09-21,MRVL.US,0.02716,Marvell Technology Group Ltd
+2007-09-21,MXIM.US,0.02597,Maxim Integrated Products Inc
+2007-09-21,MU.US,0.02447,Micron Technology Inc
+2007-09-21,KLAC.US,0.02397,KLA Corporation
+2007-09-21,ALTR_old.US,0.02308,Altera Corp
+2007-09-21,LLTC.US,0.02173,Linear Technology Corp
+2007-09-21,XLNX.US,0.02153,Xilinx Inc
+2007-09-21,AMD.US,0.02001,Advanced Micro Devices Inc
+2007-09-21,NSM_old.US,0.01949,National Semiconductor Corp
+2007-09-21,LRCX.US,0.01877,Lam Research Corp
+2007-09-21,CY.US,0.01195,Cypress Semiconductor Corporation
+2007-09-21,NVLS1.US,0.00942,Novellus Systems Inc
+2007-09-21,TER.US,0.00763,Teradyne Inc
+2007-09-21,TMTA.US,0.00436,Transmeta Corp
+2007-12-21,INTC.US,0.20000,Intel Corporation
+2007-12-21,QCOM.US,0.10168,Qualcomm Incorporated
+2007-12-21,TSM.US,0.07802,Taiwan Semiconductor Manufacturing
+2007-12-21,TXN.US,0.07031,Texas Instruments Incorporated
+2007-12-21,AMAT.US,0.05000,Applied Materials Inc
+2007-12-21,NVDA.US,0.04500,NVIDIA Corporation
+2007-12-21,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2007-12-21,BRCM.US,0.04500,Broadcom Corp
+2007-12-21,STM.US,0.04500,STMicroelectronics NV ADR
+2007-12-21,ADI.US,0.03428,Analog Devices Inc
+2007-12-21,MRVL.US,0.02847,Marvell Technology Group Ltd
+2007-12-21,MXIM.US,0.02658,Maxim Integrated Products Inc
+2007-12-21,KLAC.US,0.02528,KLA Corporation
+2007-12-21,SNDK_old.US,0.02516,SanDisk Corp
+2007-12-21,LLTC.US,0.02285,Linear Technology Corp
+2007-12-21,MU.US,0.02194,Micron Technology Inc
+2007-12-21,ALTR_old.US,0.02133,Altera Corp
+2007-12-21,XLNX.US,0.02131,Xilinx Inc
+2007-12-21,NSM_old.US,0.02100,National Semiconductor Corp
+2007-12-21,CY.US,0.01932,Cypress Semiconductor Corporation
+2007-12-21,LRCX.US,0.01881,Lam Research Corp
+2007-12-21,AMD.US,0.01637,Advanced Micro Devices Inc
+2007-12-21,NVLS1.US,0.01005,Novellus Systems Inc
+2007-12-21,TER.US,0.00671,Teradyne Inc
+2007-12-21,TMTA.US,0.00053,Transmeta Corp
+2008-03-20,INTC.US,0.19801,Intel Corporation
+2008-03-20,QCOM.US,0.10356,Qualcomm Incorporated
+2008-03-20,TSM.US,0.08630,Taiwan Semiconductor Manufacturing
+2008-03-20,TXN.US,0.06212,Texas Instruments Incorporated
+2008-03-20,AMAT.US,0.05000,Applied Materials Inc
+2008-03-20,NVDA.US,0.04500,NVIDIA Corporation
+2008-03-20,ASML.US,0.04180,ASML Holding N.V. New York Registry Shares
+2008-03-20,STM.US,0.04134,STMicroelectronics NV ADR
+2008-03-20,BRCM.US,0.03833,Broadcom Corp
+2008-03-20,ADI.US,0.03418,Analog Devices Inc
+2008-03-20,MCHP.US,0.02760,Microchip Technology Inc
+2008-03-20,XLNX.US,0.02711,Xilinx Inc
+2008-03-20,LLTC.US,0.02676,Linear Technology Corp
+2008-03-20,MRVL.US,0.02612,Marvell Technology Group Ltd
+2008-03-20,MXIM.US,0.02278,Maxim Integrated Products Inc
+2008-03-20,KLAC.US,0.02271,KLA Corporation
+2008-03-20,ALTR_old.US,0.02201,Altera Corp
+2008-03-20,MU.US,0.02024,Micron Technology Inc
+2008-03-20,LRCX.US,0.01969,Lam Research Corp
+2008-03-20,NSM_old.US,0.01886,National Semiconductor Corp
+2008-03-20,SNDK_old.US,0.01769,SanDisk Corp
+2008-03-20,AMD.US,0.01510,Advanced Micro Devices Inc
+2008-03-20,CY.US,0.01502,Cypress Semiconductor Corporation
+2008-03-20,NVLS1.US,0.00903,Novellus Systems Inc
+2008-03-20,TER.US,0.00861,Teradyne Inc
+2008-06-20,INTC.US,0.19178,Intel Corporation
+2008-06-20,QCOM.US,0.11201,Qualcomm Incorporated
+2008-06-20,TSM.US,0.08634,Taiwan Semiconductor Manufacturing
+2008-06-20,TXN.US,0.05987,Texas Instruments Incorporated
+2008-06-20,AMAT.US,0.05000,Applied Materials Inc
+2008-06-20,BRCM.US,0.04500,Broadcom Corp
+2008-06-20,NVDA.US,0.04256,NVIDIA Corporation
+2008-06-20,ASML.US,0.04200,ASML Holding N.V. New York Registry Shares
+2008-06-20,STM.US,0.03920,STMicroelectronics NV ADR
+2008-06-20,ADI.US,0.03605,Analog Devices Inc
+2008-06-20,MRVL.US,0.03357,Marvell Technology Group Ltd
+2008-06-20,LLTC.US,0.02706,Linear Technology Corp
+2008-06-20,XLNX.US,0.02595,Xilinx Inc
+2008-06-20,MXIM.US,0.02417,Maxim Integrated Products Inc
+2008-06-20,ALTR_old.US,0.02379,Altera Corp
+2008-06-20,MCHP.US,0.02146,Microchip Technology Inc
+2008-06-20,KLAC.US,0.02108,KLA Corporation
+2008-06-20,MU.US,0.02046,Micron Technology Inc
+2008-06-20,NSM_old.US,0.01987,National Semiconductor Corp
+2008-06-20,SNDK_old.US,0.01723,SanDisk Corp
+2008-06-20,LRCX.US,0.01666,Lam Research Corp
+2008-06-20,AMD.US,0.01522,Advanced Micro Devices Inc
+2008-06-20,CY.US,0.01424,Cypress Semiconductor Corporation
+2008-06-20,NVLS1.US,0.00754,Novellus Systems Inc
+2008-06-20,TER.US,0.00689,Teradyne Inc
+2008-09-19,INTC.US,0.19423,Intel Corporation
+2008-09-19,QCOM.US,0.12839,Qualcomm Incorporated
+2008-09-19,TSM.US,0.07738,Taiwan Semiconductor Manufacturing
+2008-09-19,TXN.US,0.05000,Texas Instruments Incorporated
+2008-09-19,AMAT.US,0.05000,Applied Materials Inc
+2008-09-19,BRCM.US,0.04500,Broadcom Corp
+2008-09-19,STM.US,0.04500,STMicroelectronics NV ADR
+2008-09-19,ASML.US,0.04066,ASML Holding N.V. New York Registry Shares
+2008-09-19,ADI.US,0.03456,Analog Devices Inc
+2008-09-19,MRVL.US,0.03152,Marvell Technology Group Ltd
+2008-09-19,LLTC.US,0.02887,Linear Technology Corp
+2008-09-19,NVDA.US,0.02839,NVIDIA Corporation
+2008-09-19,XLNX.US,0.02795,Xilinx Inc
+2008-09-19,MXIM.US,0.02719,Maxim Integrated Products Inc
+2008-09-19,ALTR_old.US,0.02705,Altera Corp
+2008-09-19,MCHP.US,0.02447,Microchip Technology Inc
+2008-09-19,KLAC.US,0.02064,KLA Corporation
+2008-09-19,CY.US,0.01957,Cypress Semiconductor Corporation
+2008-09-19,NSM_old.US,0.01865,National Semiconductor Corp
+2008-09-19,LRCX.US,0.01810,Lam Research Corp
+2008-09-19,MU.US,0.01682,Micron Technology Inc
+2008-09-19,AMD.US,0.01555,Advanced Micro Devices Inc
+2008-09-19,SNDK_old.US,0.01358,SanDisk Corp
+2008-09-19,NVLS1.US,0.00949,Novellus Systems Inc
+2008-09-19,TER.US,0.00691,Teradyne Inc
+2008-12-19,INTC.US,0.18202,Intel Corporation
+2008-12-19,QCOM.US,0.12962,Qualcomm Incorporated
+2008-12-19,TSM.US,0.08836,Taiwan Semiconductor Manufacturing
+2008-12-19,TXN.US,0.05000,Texas Instruments Incorporated
+2008-12-19,AMAT.US,0.05000,Applied Materials Inc
+2008-12-19,BRCM.US,0.04500,Broadcom Corp
+2008-12-19,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2008-12-19,STM.US,0.04261,STMicroelectronics NV ADR
+2008-12-19,ADI.US,0.03831,Analog Devices Inc
+2008-12-19,LLTC.US,0.03414,Linear Technology Corp
+2008-12-19,NVDA.US,0.03393,NVIDIA Corporation
+2008-12-19,XLNX.US,0.03287,Xilinx Inc
+2008-12-19,ALTR_old.US,0.03203,Altera Corp
+2008-12-19,MRVL.US,0.02962,Marvell Technology Group Ltd
+2008-12-19,MCHP.US,0.02662,Microchip Technology Inc
+2008-12-19,MXIM.US,0.02634,Maxim Integrated Products Inc
+2008-12-19,KLAC.US,0.02059,KLA Corporation
+2008-12-19,LRCX.US,0.01975,Lam Research Corp
+2008-12-19,NSM_old.US,0.01923,National Semiconductor Corp
+2008-12-19,SNDK_old.US,0.01384,SanDisk Corp
+2008-12-19,MU.US,0.01143,Micron Technology Inc
+2008-12-19,AMD.US,0.00956,Advanced Micro Devices Inc
+2008-12-19,NVLS1.US,0.00885,Novellus Systems Inc
+2008-12-19,CY.US,0.00521,Cypress Semiconductor Corporation
+2008-12-19,TER.US,0.00506,Teradyne Inc
+2009-03-20,INTC.US,0.17187,Intel Corporation
+2009-03-20,QCOM.US,0.12902,Qualcomm Incorporated
+2009-03-20,TSM.US,0.09911,Taiwan Semiconductor Manufacturing
+2009-03-20,TXN.US,0.05000,Texas Instruments Incorporated
+2009-03-20,AMAT.US,0.05000,Applied Materials Inc
+2009-03-20,BRCM.US,0.04500,Broadcom Corp
+2009-03-20,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2009-03-20,ADI.US,0.03797,Analog Devices Inc
+2009-03-20,MRVL.US,0.03657,Marvell Technology Group Ltd
+2009-03-20,NVDA.US,0.03523,NVIDIA Corporation
+2009-03-20,XLNX.US,0.03370,Xilinx Inc
+2009-03-20,ALTR_old.US,0.03320,Altera Corp
+2009-03-20,LLTC.US,0.03300,Linear Technology Corp
+2009-03-20,STM.US,0.02557,STMicroelectronics NV ADR
+2009-03-20,MCHP.US,0.02429,Microchip Technology Inc
+2009-03-20,MXIM.US,0.02376,Maxim Integrated Products Inc
+2009-03-20,SNPS.US,0.01828,Synopsys Inc
+2009-03-20,LRCX.US,0.01763,Lam Research Corp
+2009-03-20,NSM_old.US,0.01752,National Semiconductor Corp
+2009-03-20,MU.US,0.01661,Micron Technology Inc
+2009-03-20,KLAC.US,0.01558,KLA Corporation
+2009-03-20,SNDK_old.US,0.01262,SanDisk Corp
+2009-03-20,ON.US,0.01076,ON Semiconductor Corporation
+2009-03-20,AMD.US,0.00956,Advanced Micro Devices Inc
+2009-03-20,NVLS1.US,0.00815,Novellus Systems Inc
+2009-06-19,INTC.US,0.16640,Intel Corporation
+2009-06-19,QCOM.US,0.13648,Qualcomm Incorporated
+2009-06-19,TSM.US,0.09711,Taiwan Semiconductor Manufacturing
+2009-06-19,TXN.US,0.05000,Texas Instruments Incorporated
+2009-06-19,AMAT.US,0.05000,Applied Materials Inc
+2009-06-19,BRCM.US,0.04500,Broadcom Corp
+2009-06-19,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2009-06-19,MRVL.US,0.04004,Marvell Technology Group Ltd
+2009-06-19,ADI.US,0.03682,Analog Devices Inc
+2009-06-19,STM.US,0.03525,STMicroelectronics NV ADR
+2009-06-19,NVDA.US,0.03134,NVIDIA Corporation
+2009-06-19,XLNX.US,0.02968,Xilinx Inc
+2009-06-19,LLTC.US,0.02593,Linear Technology Corp
+2009-06-19,ALTR_old.US,0.02502,Altera Corp
+2009-06-19,MXIM.US,0.02472,Maxim Integrated Products Inc
+2009-06-19,MU.US,0.02230,Micron Technology Inc
+2009-06-19,MCHP.US,0.02086,Microchip Technology Inc
+2009-06-19,KLAC.US,0.01799,KLA Corporation
+2009-06-19,NSM_old.US,0.01661,National Semiconductor Corp
+2009-06-19,LRCX.US,0.01610,Lam Research Corp
+2009-06-19,SNDK_old.US,0.01565,SanDisk Corp
+2009-06-19,AMD.US,0.01484,Advanced Micro Devices Inc
+2009-06-19,ON.US,0.01417,ON Semiconductor Corporation
+2009-06-19,SNPS.US,0.01391,Synopsys Inc
+2009-06-19,NVLS1.US,0.00877,Novellus Systems Inc
+2009-09-18,INTC.US,0.17999,Intel Corporation
+2009-09-18,QCOM.US,0.12496,Qualcomm Incorporated
+2009-09-18,TSM.US,0.09343,Taiwan Semiconductor Manufacturing
+2009-09-18,TXN.US,0.05162,Texas Instruments Incorporated
+2009-09-18,AMAT.US,0.05000,Applied Materials Inc
+2009-09-18,BRCM.US,0.04500,Broadcom Corp
+2009-09-18,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2009-09-18,MRVL.US,0.04142,Marvell Technology Group Ltd
+2009-09-18,NVDA.US,0.03551,NVIDIA Corporation
+2009-09-18,ADI.US,0.03513,Analog Devices Inc
+2009-09-18,STM.US,0.03352,STMicroelectronics NV ADR
+2009-09-18,XLNX.US,0.02651,Xilinx Inc
+2009-09-18,MU.US,0.02603,Micron Technology Inc
+2009-09-18,LLTC.US,0.02509,Linear Technology Corp
+2009-09-18,ALTR_old.US,0.02459,Altera Corp
+2009-09-18,MXIM.US,0.02428,Maxim Integrated Products Inc
+2009-09-18,MCHP.US,0.02102,Microchip Technology Inc
+2009-09-18,KLAC.US,0.01870,KLA Corporation
+2009-09-18,LRCX.US,0.01733,Lam Research Corp
+2009-09-18,SNDK_old.US,0.01563,SanDisk Corp
+2009-09-18,NSM_old.US,0.01510,National Semiconductor Corp
+2009-09-18,ON.US,0.01483,ON Semiconductor Corporation
+2009-09-18,AMD.US,0.01423,Advanced Micro Devices Inc
+2009-09-18,SNPS.US,0.01316,Synopsys Inc
+2009-09-18,NVLS1.US,0.00796,Novellus Systems Inc
+2009-12-18,INTC.US,0.18207,Intel Corporation
+2009-12-18,QCOM.US,0.12244,Qualcomm Incorporated
+2009-12-18,TSM.US,0.09209,Taiwan Semiconductor Manufacturing
+2009-12-18,TXN.US,0.05339,Texas Instruments Incorporated
+2009-12-18,AMAT.US,0.05000,Applied Materials Inc
+2009-12-18,BRCM.US,0.04500,Broadcom Corp
+2009-12-18,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2009-12-18,MRVL.US,0.04497,Marvell Technology Group Ltd
+2009-12-18,ADI.US,0.03394,Analog Devices Inc
+2009-12-18,NVDA.US,0.03258,NVIDIA Corporation
+2009-12-18,STM.US,0.02809,STMicroelectronics NV ADR
+2009-12-18,MU.US,0.02755,Micron Technology Inc
+2009-12-18,ALTR_old.US,0.02530,Altera Corp
+2009-12-18,XLNX.US,0.02525,Xilinx Inc
+2009-12-18,LLTC.US,0.02416,Linear Technology Corp
+2009-12-18,AMD.US,0.02296,Advanced Micro Devices Inc
+2009-12-18,MXIM.US,0.02244,Maxim Integrated Products Inc
+2009-12-18,MCHP.US,0.01988,Microchip Technology Inc
+2009-12-18,KLAC.US,0.01900,KLA Corporation
+2009-12-18,LRCX.US,0.01867,Lam Research Corp
+2009-12-18,SNDK_old.US,0.01711,SanDisk Corp
+2009-12-18,NSM_old.US,0.01393,National Semiconductor Corp
+2009-12-18,ON.US,0.01378,ON Semiconductor Corporation
+2009-12-18,SNPS.US,0.01153,Synopsys Inc
+2009-12-18,NVLS1.US,0.00885,Novellus Systems Inc
+2010-03-19,INTC.US,0.20000,Intel Corporation
+2010-03-19,QCOM.US,0.10936,Qualcomm Incorporated
+2010-03-19,TSM.US,0.08910,Taiwan Semiconductor Manufacturing
+2010-03-19,TXN.US,0.05154,Texas Instruments Incorporated
+2010-03-19,AMAT.US,0.05000,Applied Materials Inc
+2010-03-19,BRCM.US,0.04500,Broadcom Corp
+2010-03-19,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2010-03-19,MRVL.US,0.04500,Marvell Technology Group Ltd
+2010-03-19,NVDA.US,0.03534,NVIDIA Corporation
+2010-03-19,MU.US,0.03456,Micron Technology Inc
+2010-03-19,ADI.US,0.03208,Analog Devices Inc
+2010-03-19,STM.US,0.02858,STMicroelectronics NV ADR
+2010-03-19,XLNX.US,0.02626,Xilinx Inc
+2010-03-19,ALTR_old.US,0.02603,Altera Corp
+2010-03-19,SNDK_old.US,0.02366,SanDisk Corp
+2010-03-19,AMD.US,0.02234,Advanced Micro Devices Inc
+2010-03-19,LLTC.US,0.02204,Linear Technology Corp
+2010-03-19,MXIM.US,0.02092,Maxim Integrated Products Inc
+2010-03-19,MCHP.US,0.01793,Microchip Technology Inc
+2010-03-19,LRCX.US,0.01603,Lam Research Corp
+2010-03-19,KLAC.US,0.01473,KLA Corporation
+2010-03-19,ON.US,0.01270,ON Semiconductor Corporation
+2010-03-19,NSM_old.US,0.01234,National Semiconductor Corp
+2010-03-19,SNPS.US,0.01163,Synopsys Inc
+2010-03-19,NVLS1.US,0.00782,Novellus Systems Inc
+2010-06-18,INTC.US,0.20000,Intel Corporation
+2010-06-18,QCOM.US,0.10601,Qualcomm Incorporated
+2010-06-18,TSM.US,0.09016,Taiwan Semiconductor Manufacturing
+2010-06-18,TXN.US,0.05382,Texas Instruments Incorporated
+2010-06-18,AMAT.US,0.05000,Applied Materials Inc
+2010-06-18,BRCM.US,0.04500,Broadcom Corp
+2010-06-18,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2010-06-18,MRVL.US,0.04327,Marvell Technology Group Ltd
+2010-06-18,MU.US,0.03331,Micron Technology Inc
+2010-06-18,SNDK_old.US,0.03316,SanDisk Corp
+2010-06-18,ADI.US,0.03299,Analog Devices Inc
+2010-06-18,STM.US,0.02709,STMicroelectronics NV ADR
+2010-06-18,ALTR_old.US,0.02677,Altera Corp
+2010-06-18,XLNX.US,0.02560,Xilinx Inc
+2010-06-18,NVDA.US,0.02434,NVIDIA Corporation
+2010-06-18,LLTC.US,0.02356,Linear Technology Corp
+2010-06-18,AMD.US,0.02229,Advanced Micro Devices Inc
+2010-06-18,MXIM.US,0.01976,Maxim Integrated Products Inc
+2010-06-18,MCHP.US,0.01946,Microchip Technology Inc
+2010-06-18,LRCX.US,0.01851,Lam Research Corp
+2010-06-18,KLAC.US,0.01520,KLA Corporation
+2010-06-18,SNPS.US,0.01233,Synopsys Inc
+2010-06-18,NSM_old.US,0.01212,National Semiconductor Corp
+2010-06-18,ON.US,0.01105,ON Semiconductor Corporation
+2010-06-18,NVLS1.US,0.00919,Novellus Systems Inc
+2010-09-17,INTC.US,0.18575,Intel Corporation
+2010-09-17,QCOM.US,0.12209,Qualcomm Incorporated
+2010-09-17,TSM.US,0.08962,Taiwan Semiconductor Manufacturing
+2010-09-17,TXN.US,0.05254,Texas Instruments Incorporated
+2010-09-17,BRCM.US,0.05000,Broadcom Corp
+2010-09-17,AMAT.US,0.04500,Applied Materials Inc
+2010-09-17,MRVL.US,0.04500,Marvell Technology Group Ltd
+2010-09-17,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2010-09-17,ADI.US,0.03471,Analog Devices Inc
+2010-09-17,ALTR_old.US,0.03274,Altera Corp
+2010-09-17,SNDK_old.US,0.02989,SanDisk Corp
+2010-09-17,LLTC.US,0.02741,Linear Technology Corp
+2010-09-17,XLNX.US,0.02732,Xilinx Inc
+2010-09-17,MU.US,0.02728,Micron Technology Inc
+2010-09-17,NVDA.US,0.02402,NVIDIA Corporation
+2010-09-17,STM.US,0.02401,STMicroelectronics NV ADR
+2010-09-17,MCHP.US,0.02145,Microchip Technology Inc
+2010-09-17,MXIM.US,0.02029,Maxim Integrated Products Inc
+2010-09-17,LRCX.US,0.01842,Lam Research Corp
+2010-09-17,AMD.US,0.01628,Advanced Micro Devices Inc
+2010-09-17,KLAC.US,0.01522,KLA Corporation
+2010-09-17,SNPS.US,0.01426,Synopsys Inc
+2010-09-17,NSM_old.US,0.01215,National Semiconductor Corp
+2010-09-17,ON.US,0.01106,ON Semiconductor Corporation
+2010-09-17,NVLS1.US,0.00849,Novellus Systems Inc
+2010-12-17,INTC.US,0.18297,Intel Corporation
+2010-12-17,QCOM.US,0.11669,Qualcomm Incorporated
+2010-12-17,TSM.US,0.09090,Taiwan Semiconductor Manufacturing
+2010-12-17,TXN.US,0.05944,Texas Instruments Incorporated
+2010-12-17,BRCM.US,0.05000,Broadcom Corp
+2010-12-17,AMAT.US,0.04500,Applied Materials Inc
+2010-12-17,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2010-12-17,MRVL.US,0.04091,Marvell Technology Group Ltd
+2010-12-17,ALTR_old.US,0.03580,Altera Corp
+2010-12-17,ADI.US,0.03529,Analog Devices Inc
+2010-12-17,SNDK_old.US,0.02939,SanDisk Corp
+2010-12-17,STM.US,0.02776,STMicroelectronics NV ADR
+2010-12-17,MU.US,0.02735,Micron Technology Inc
+2010-12-17,NVDA.US,0.02609,NVIDIA Corporation
+2010-12-17,LLTC.US,0.02405,Linear Technology Corp
+2010-12-17,XLNX.US,0.02287,Xilinx Inc
+2010-12-17,MXIM.US,0.02260,Maxim Integrated Products Inc
+2010-12-17,MCHP.US,0.02087,Microchip Technology Inc
+2010-12-17,LRCX.US,0.01895,Lam Research Corp
+2010-12-17,AMD.US,0.01756,Advanced Micro Devices Inc
+2010-12-17,KLAC.US,0.01648,KLA Corporation
+2010-12-17,ON.US,0.01248,ON Semiconductor Corporation
+2010-12-17,SNPS.US,0.01211,Synopsys Inc
+2010-12-17,NSM_old.US,0.01063,National Semiconductor Corp
+2010-12-17,NVLS1.US,0.00881,Novellus Systems Inc
+2011-03-18,INTC.US,0.17116,Intel Corporation
+2011-03-18,QCOM.US,0.12841,Qualcomm Incorporated
+2011-03-18,TSM.US,0.09192,Taiwan Semiconductor Manufacturing
+2011-03-18,TXN.US,0.05852,Texas Instruments Incorporated
+2011-03-18,BRCM.US,0.05000,Broadcom Corp
+2011-03-18,AMAT.US,0.04500,Applied Materials Inc
+2011-03-18,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2011-03-18,ALTR_old.US,0.03641,Altera Corp
+2011-03-18,ADI.US,0.03367,Analog Devices Inc
+2011-03-18,STM.US,0.03281,STMicroelectronics NV ADR
+2011-03-18,NVDA.US,0.03157,NVIDIA Corporation
+2011-03-18,MRVL.US,0.03087,Marvell Technology Group Ltd
+2011-03-18,MU.US,0.03013,Micron Technology Inc
+2011-03-18,SNDK_old.US,0.02684,SanDisk Corp
+2011-03-18,XLNX.US,0.02394,Xilinx Inc
+2011-03-18,MXIM.US,0.02209,Maxim Integrated Products Inc
+2011-03-18,LLTC.US,0.02184,Linear Technology Corp
+2011-03-18,MCHP.US,0.01995,Microchip Technology Inc
+2011-03-18,LRCX.US,0.01903,Lam Research Corp
+2011-03-18,AMD.US,0.01837,Advanced Micro Devices Inc
+2011-03-18,KLAC.US,0.01832,KLA Corporation
+2011-03-18,ON.US,0.01284,ON Semiconductor Corporation
+2011-03-18,SNPS.US,0.01185,Synopsys Inc
+2011-03-18,NSM_old.US,0.00988,National Semiconductor Corp
+2011-03-18,NVLS1.US,0.00959,Novellus Systems Inc
+2011-06-17,INTC.US,0.16805,Intel Corporation
+2011-06-17,QCOM.US,0.13064,Qualcomm Incorporated
+2011-06-17,TSM.US,0.09773,Taiwan Semiconductor Manufacturing
+2011-06-17,TXN.US,0.05359,Texas Instruments Incorporated
+2011-06-17,BRCM.US,0.05000,Broadcom Corp
+2011-06-17,AMAT.US,0.04500,Applied Materials Inc
+2011-06-17,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2011-06-17,ALTR_old.US,0.04194,Altera Corp
+2011-06-17,ADI.US,0.03495,Analog Devices Inc
+2011-06-17,NVDA.US,0.03104,NVIDIA Corporation
+2011-06-17,MRVL.US,0.02924,Marvell Technology Group Ltd
+2011-06-17,STM.US,0.02779,STMicroelectronics NV ADR
+2011-06-17,XLNX.US,0.02625,Xilinx Inc
+2011-06-17,SNDK_old.US,0.02591,SanDisk Corp
+2011-06-17,MU.US,0.02589,Micron Technology Inc
+2011-06-17,MXIM.US,0.02279,Maxim Integrated Products Inc
+2011-06-17,LLTC.US,0.02174,Linear Technology Corp
+2011-06-17,MCHP.US,0.02035,Microchip Technology Inc
+2011-06-17,NSM_old.US,0.01753,National Semiconductor Corp
+2011-06-17,AMD.US,0.01710,Advanced Micro Devices Inc
+2011-06-17,LRCX.US,0.01666,Lam Research Corp
+2011-06-17,KLAC.US,0.01632,KLA Corporation
+2011-06-17,ON.US,0.01395,ON Semiconductor Corporation
+2011-06-17,SNPS.US,0.01165,Synopsys Inc
+2011-06-17,NVLS1.US,0.00889,Novellus Systems Inc
+2011-09-16,INTC.US,0.16959,Intel Corporation
+2011-09-16,QCOM.US,0.13499,Qualcomm Incorporated
+2011-09-16,TSM.US,0.09543,Taiwan Semiconductor Manufacturing
+2011-09-16,TXN.US,0.05000,Texas Instruments Incorporated
+2011-09-16,BRCM.US,0.05000,Broadcom Corp
+2011-09-16,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2011-09-16,AMAT.US,0.04500,Applied Materials Inc
+2011-09-16,ALTR_old.US,0.03975,Altera Corp
+2011-09-16,ADI.US,0.03534,Analog Devices Inc
+2011-09-16,MRVL.US,0.03094,Marvell Technology Group Ltd
+2011-09-16,NVDA.US,0.03048,NVIDIA Corporation
+2011-09-16,XLNX.US,0.02931,Xilinx Inc
+2011-09-16,SNDK_old.US,0.02726,SanDisk Corp
+2011-09-16,MXIM.US,0.02442,Maxim Integrated Products Inc
+2011-09-16,MCHP.US,0.02327,Microchip Technology Inc
+2011-09-16,LLTC.US,0.02317,Linear Technology Corp
+2011-09-16,MU.US,0.02201,Micron Technology Inc
+2011-09-16,NSM_old.US,0.02197,National Semiconductor Corp
+2011-09-16,STM.US,0.01933,STMicroelectronics NV ADR
+2011-09-16,AMD.US,0.01751,Advanced Micro Devices Inc
+2011-09-16,KLAC.US,0.01714,KLA Corporation
+2011-09-16,LRCX.US,0.01624,Lam Research Corp
+2011-09-16,SNPS.US,0.01360,Synopsys Inc
+2011-09-16,ON.US,0.01144,ON Semiconductor Corporation
+2011-09-16,NVLS1.US,0.00682,Novellus Systems Inc
+2011-12-16,INTC.US,0.18332,Intel Corporation
+2011-12-16,QCOM.US,0.12500,Qualcomm Incorporated
+2011-12-16,TSM.US,0.09168,Taiwan Semiconductor Manufacturing
+2011-12-16,TXN.US,0.05000,Texas Instruments Incorporated
+2011-12-16,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2011-12-16,BRCM.US,0.04500,Broadcom Corp
+2011-12-16,AMAT.US,0.04500,Applied Materials Inc
+2011-12-16,ALTR_old.US,0.03967,Altera Corp
+2011-12-16,ADI.US,0.03758,Analog Devices Inc
+2011-12-16,SNDK_old.US,0.03573,SanDisk Corp
+2011-12-16,NVDA.US,0.03166,NVIDIA Corporation
+2011-12-16,MRVL.US,0.03089,Marvell Technology Group Ltd
+2011-12-16,XLNX.US,0.03039,Xilinx Inc
+2011-12-16,MXIM.US,0.02624,Maxim Integrated Products Inc
+2011-12-16,LLTC.US,0.02437,Linear Technology Corp
+2011-12-16,MCHP.US,0.02390,Microchip Technology Inc
+2011-12-16,KLAC.US,0.02277,KLA Corporation
+2011-12-16,MU.US,0.02044,Micron Technology Inc
+2011-12-16,STM.US,0.01903,STMicroelectronics NV ADR
+2011-12-16,LRCX.US,0.01809,Lam Research Corp
+2011-12-16,AMD.US,0.01441,Advanced Micro Devices Inc
+2011-12-16,SNPS.US,0.01396,Synopsys Inc
+2011-12-16,ON.US,0.01250,ON Semiconductor Corporation
+2011-12-16,NVLS1.US,0.00839,Novellus Systems Inc
+2012-03-16,INTC.US,0.17442,Intel Corporation
+2012-03-16,QCOM.US,0.13336,Qualcomm Incorporated
+2012-03-16,TSM.US,0.09222,Taiwan Semiconductor Manufacturing
+2012-03-16,TXN.US,0.05000,Texas Instruments Incorporated
+2012-03-16,BRCM.US,0.05000,Broadcom Corp
+2012-03-16,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2012-03-16,AMAT.US,0.04500,Applied Materials Inc
+2012-03-16,ALTR_old.US,0.03611,Altera Corp
+2012-03-16,ADI.US,0.03519,Analog Devices Inc
+2012-03-16,SNDK_old.US,0.03076,SanDisk Corp
+2012-03-16,XLNX.US,0.02919,Xilinx Inc
+2012-03-16,MRVL.US,0.02739,Marvell Technology Group Ltd
+2012-03-16,NVDA.US,0.02739,NVIDIA Corporation
+2012-03-16,AVGO.US,0.02695,Broadcom Inc
+2012-03-16,MXIM.US,0.02485,Maxim Integrated Products Inc
+2012-03-16,MU.US,0.02394,Micron Technology Inc
+2012-03-16,LLTC.US,0.02306,Linear Technology Corp
+2012-03-16,MCHP.US,0.02186,Microchip Technology Inc
+2012-03-16,KLAC.US,0.01952,KLA Corporation
+2012-03-16,STM.US,0.01859,STMicroelectronics NV ADR
+2012-03-16,AMD.US,0.01595,Advanced Micro Devices Inc
+2012-03-16,LRCX.US,0.01467,Lam Research Corp
+2012-03-16,SNPS.US,0.01304,Synopsys Inc
+2012-03-16,ON.US,0.01192,ON Semiconductor Corporation
+2012-03-16,NVLS1.US,0.00959,Novellus Systems Inc
+2012-06-15,INTC.US,0.17627,Intel Corporation
+2012-06-15,QCOM.US,0.13257,Qualcomm Incorporated
+2012-06-15,TSM.US,0.09116,Taiwan Semiconductor Manufacturing
+2012-06-15,TXN.US,0.05000,Texas Instruments Incorporated
+2012-06-15,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2012-06-15,BRCM.US,0.04500,Broadcom Corp
+2012-06-15,AMAT.US,0.04500,Applied Materials Inc
+2012-06-15,ADI.US,0.04025,Analog Devices Inc
+2012-06-15,ALTR_old.US,0.03846,Altera Corp
+2012-06-15,XLNX.US,0.03118,Xilinx Inc
+2012-06-15,AVGO.US,0.02909,Broadcom Inc
+2012-06-15,MXIM.US,0.02744,Maxim Integrated Products Inc
+2012-06-15,NVDA.US,0.02705,NVIDIA Corporation
+2012-06-15,MRVL.US,0.02679,Marvell Technology Group Ltd
+2012-06-15,SNDK_old.US,0.02620,SanDisk Corp
+2012-06-15,LLTC.US,0.02487,Linear Technology Corp
+2012-06-15,KLAC.US,0.02247,KLA Corporation
+2012-06-15,MCHP.US,0.02165,Microchip Technology Inc
+2012-06-15,MU.US,0.01995,Micron Technology Inc
+2012-06-15,LRCX.US,0.01632,Lam Research Corp
+2012-06-15,STM.US,0.01631,STMicroelectronics NV ADR
+2012-06-15,AMD.US,0.01560,Advanced Micro Devices Inc
+2012-06-15,SNPS.US,0.01527,Synopsys Inc
+2012-06-15,ON.US,0.01112,ON Semiconductor Corporation
+2012-09-21,INTC.US,0.15660,Intel Corporation
+2012-09-21,QCOM.US,0.14258,Qualcomm Incorporated
+2012-09-21,TSM.US,0.10082,Taiwan Semiconductor Manufacturing
+2012-09-21,TXN.US,0.05000,Texas Instruments Incorporated
+2012-09-21,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2012-09-21,BRCM.US,0.04500,Broadcom Corp
+2012-09-21,AMAT.US,0.04500,Applied Materials Inc
+2012-09-21,ADI.US,0.03898,Analog Devices Inc
+2012-09-21,ALTR_old.US,0.03771,Altera Corp
+2012-09-21,XLNX.US,0.03031,Xilinx Inc
+2012-09-21,SNDK_old.US,0.02984,SanDisk Corp
+2012-09-21,AVGO.US,0.02787,Broadcom Inc
+2012-09-21,NVDA.US,0.02682,NVIDIA Corporation
+2012-09-21,MXIM.US,0.02578,Maxim Integrated Products Inc
+2012-09-21,LLTC.US,0.02455,Linear Technology Corp
+2012-09-21,KLAC.US,0.02229,KLA Corporation
+2012-09-21,MCHP.US,0.02180,Microchip Technology Inc
+2012-09-21,MU.US,0.02022,Micron Technology Inc
+2012-09-21,MRVL.US,0.01929,Marvell Technology Group Ltd
+2012-09-21,SWKS.US,0.01770,Skyworks Solutions Inc
+2012-09-21,STM.US,0.01736,STMicroelectronics NV ADR
+2012-09-21,SNPS.US,0.01609,Synopsys Inc
+2012-09-21,LRCX.US,0.01452,Lam Research Corp
+2012-09-21,ON.US,0.00958,ON Semiconductor Corporation
+2012-09-21,AMD.US,0.00929,Advanced Micro Devices Inc
+2012-12-21,QCOM.US,0.14493,Qualcomm Incorporated
+2012-12-21,INTC.US,0.13934,Intel Corporation
+2012-12-21,TSM.US,0.11573,Taiwan Semiconductor Manufacturing
+2012-12-21,TXN.US,0.05000,Texas Instruments Incorporated
+2012-12-21,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2012-12-21,BRCM.US,0.04500,Broadcom Corp
+2012-12-21,AMAT.US,0.04500,Applied Materials Inc
+2012-12-21,ADI.US,0.04156,Analog Devices Inc
+2012-12-21,ALTR_old.US,0.03430,Altera Corp
+2012-12-21,XLNX.US,0.03121,Xilinx Inc
+2012-12-21,SNDK_old.US,0.02942,SanDisk Corp
+2012-12-21,MXIM.US,0.02914,Maxim Integrated Products Inc
+2012-12-21,AVGO.US,0.02799,Broadcom Inc
+2012-12-21,LLTC.US,0.02634,Linear Technology Corp
+2012-12-21,NVDA.US,0.02527,NVIDIA Corporation
+2012-12-21,MU.US,0.02202,Micron Technology Inc
+2012-12-21,LRCX.US,0.02124,Lam Research Corp
+2012-12-21,KLAC.US,0.02082,KLA Corporation
+2012-12-21,MCHP.US,0.01992,Microchip Technology Inc
+2012-12-21,STM.US,0.01952,STMicroelectronics NV ADR
+2012-12-21,SNPS.US,0.01580,Synopsys Inc
+2012-12-21,MRVL.US,0.01536,Marvell Technology Group Ltd
+2012-12-21,SWKS.US,0.01415,Skyworks Solutions Inc
+2012-12-21,ON.US,0.01022,ON Semiconductor Corporation
+2012-12-21,AMD.US,0.00572,Advanced Micro Devices Inc
+2013-03-15,QCOM.US,0.14525,Qualcomm Incorporated
+2013-03-15,INTC.US,0.13788,Intel Corporation
+2013-03-15,TSM.US,0.11688,Taiwan Semiconductor Manufacturing
+2013-03-15,TXN.US,0.05000,Texas Instruments Incorporated
+2013-03-15,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2013-03-15,BRCM.US,0.04500,Broadcom Corp
+2013-03-15,AMAT.US,0.04500,Applied Materials Inc
+2013-03-15,ADI.US,0.04177,Analog Devices Inc
+2013-03-15,ALTR_old.US,0.03269,Altera Corp
+2013-03-15,SNDK_old.US,0.03137,SanDisk Corp
+2013-03-15,XLNX.US,0.02964,Xilinx Inc
+2013-03-15,MXIM.US,0.02776,Maxim Integrated Products Inc
+2013-03-15,LLTC.US,0.02658,Linear Technology Corp
+2013-03-15,MU.US,0.02560,Micron Technology Inc
+2013-03-15,AVGO.US,0.02543,Broadcom Inc
+2013-03-15,NVDA.US,0.02348,NVIDIA Corporation
+2013-03-15,MCHP.US,0.02195,Microchip Technology Inc
+2013-03-15,KLAC.US,0.02183,KLA Corporation
+2013-03-15,LRCX.US,0.02178,Lam Research Corp
+2013-03-15,STM.US,0.02079,STMicroelectronics NV ADR
+2013-03-15,MRVL.US,0.01613,Marvell Technology Group Ltd
+2013-03-15,SNPS.US,0.01532,Synopsys Inc
+2013-03-15,SWKS.US,0.01198,Skyworks Solutions Inc
+2013-03-15,ON.US,0.01061,ON Semiconductor Corporation
+2013-03-15,AMD.US,0.00530,Advanced Micro Devices Inc
+2013-06-21,INTC.US,0.15190,Intel Corporation
+2013-06-21,QCOM.US,0.13171,Qualcomm Incorporated
+2013-06-21,TSM.US,0.11639,Taiwan Semiconductor Manufacturing
+2013-06-21,TXN.US,0.05000,Texas Instruments Incorporated
+2013-06-21,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2013-06-21,BRCM.US,0.04500,Broadcom Corp
+2013-06-21,AMAT.US,0.04500,Applied Materials Inc
+2013-06-21,ADI.US,0.03838,Analog Devices Inc
+2013-06-21,MU.US,0.03555,Micron Technology Inc
+2013-06-21,SNDK_old.US,0.03466,SanDisk Corp
+2013-06-21,XLNX.US,0.02890,Xilinx Inc
+2013-06-21,ALTR_old.US,0.02829,Altera Corp
+2013-06-21,AVGO.US,0.02530,Broadcom Inc
+2013-06-21,NVDA.US,0.02448,NVIDIA Corporation
+2013-06-21,LLTC.US,0.02374,Linear Technology Corp
+2013-06-21,STM.US,0.02329,STMicroelectronics NV ADR
+2013-06-21,MXIM.US,0.02262,Maxim Integrated Products Inc
+2013-06-21,LRCX.US,0.02189,Lam Research Corp
+2013-06-21,MCHP.US,0.02132,Microchip Technology Inc
+2013-06-21,KLAC.US,0.02103,KLA Corporation
+2013-06-21,SNPS.US,0.01567,Synopsys Inc
+2013-06-21,MRVL.US,0.01552,Marvell Technology Group Ltd
+2013-06-21,SWKS.US,0.01121,Skyworks Solutions Inc
+2013-06-21,ON.US,0.00998,ON Semiconductor Corporation
+2013-06-21,AMD.US,0.00818,Advanced Micro Devices Inc
+2013-09-20,QCOM.US,0.14545,Qualcomm Incorporated
+2013-09-20,INTC.US,0.14096,Intel Corporation
+2013-09-20,TSM.US,0.10946,Taiwan Semiconductor Manufacturing
+2013-09-20,TXN.US,0.05412,Texas Instruments Incorporated
+2013-09-20,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2013-09-20,AMAT.US,0.04500,Applied Materials Inc
+2013-09-20,MU.US,0.04380,Micron Technology Inc
+2013-09-20,ADI.US,0.03836,Analog Devices Inc
+2013-09-20,BRCM.US,0.03735,Broadcom Corp
+2013-09-20,XLNX.US,0.03337,Xilinx Inc
+2013-09-20,SNDK_old.US,0.03233,SanDisk Corp
+2013-09-20,ALTR_old.US,0.03148,Altera Corp
+2013-09-20,AVGO.US,0.02500,Broadcom Inc
+2013-09-20,NVDA.US,0.02469,NVIDIA Corporation
+2013-09-20,LLTC.US,0.02426,Linear Technology Corp
+2013-09-20,MXIM.US,0.02210,Maxim Integrated Products Inc
+2013-09-20,LRCX.US,0.02163,Lam Research Corp
+2013-09-20,MCHP.US,0.02124,Microchip Technology Inc
+2013-09-20,KLAC.US,0.02055,KLA Corporation
+2013-09-20,STM.US,0.01926,STMicroelectronics NV ADR
+2013-09-20,MRVL.US,0.01627,Marvell Technology Group Ltd
+2013-09-20,SNPS.US,0.01489,Synopsys Inc
+2013-09-20,SWKS.US,0.01241,Skyworks Solutions Inc
+2013-09-20,ON.US,0.00871,ON Semiconductor Corporation
+2013-09-20,AMD.US,0.00729,Advanced Micro Devices Inc
+2013-12-20,QCOM.US,0.14643,Qualcomm Incorporated
+2013-12-20,INTC.US,0.14389,Intel Corporation
+2013-12-20,TSM.US,0.10473,Taiwan Semiconductor Manufacturing
+2013-12-20,TXN.US,0.05495,Texas Instruments Incorporated
+2013-12-20,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2013-12-20,MU.US,0.04500,Micron Technology Inc
+2013-12-20,AMAT.US,0.04500,Applied Materials Inc
+2013-12-20,BRCM.US,0.04025,Broadcom Corp
+2013-12-20,ADI.US,0.03819,Analog Devices Inc
+2013-12-20,SNDK_old.US,0.03519,SanDisk Corp
+2013-12-20,XLNX.US,0.03118,Xilinx Inc
+2013-12-20,AVGO.US,0.02891,Broadcom Inc
+2013-12-20,LLTC.US,0.02591,Linear Technology Corp
+2013-12-20,ALTR_old.US,0.02481,Altera Corp
+2013-12-20,MCHP.US,0.02271,Microchip Technology Inc
+2013-12-20,NVDA.US,0.02270,NVIDIA Corporation
+2013-12-20,LRCX.US,0.02185,Lam Research Corp
+2013-12-20,KLAC.US,0.02092,KLA Corporation
+2013-12-20,MXIM.US,0.02015,Maxim Integrated Products Inc
+2013-12-20,STM.US,0.01693,STMicroelectronics NV ADR
+2013-12-20,MRVL.US,0.01682,Marvell Technology Group Ltd
+2013-12-20,SNPS.US,0.01484,Synopsys Inc
+2013-12-20,SWKS.US,0.01320,Skyworks Solutions Inc
+2013-12-20,ON.US,0.00844,ON Semiconductor Corporation
+2013-12-20,AMD.US,0.00700,Advanced Micro Devices Inc
+2014-03-21,QCOM.US,0.14518,Qualcomm Incorporated
+2014-03-21,INTC.US,0.13840,Intel Corporation
+2014-03-21,TSM.US,0.11037,Taiwan Semiconductor Manufacturing
+2014-03-21,TXN.US,0.05605,Texas Instruments Incorporated
+2014-03-21,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2014-03-21,MU.US,0.04500,Micron Technology Inc
+2014-03-21,AMAT.US,0.04500,Applied Materials Inc
+2014-03-21,BRCM.US,0.03740,Broadcom Corp
+2014-03-21,ADI.US,0.03564,Analog Devices Inc
+2014-03-21,AVGO.US,0.03463,Broadcom Inc
+2014-03-21,SNDK_old.US,0.03411,SanDisk Corp
+2014-03-21,XLNX.US,0.03279,Xilinx Inc
+2014-03-21,ALTR_old.US,0.02500,Altera Corp
+2014-03-21,LLTC.US,0.02490,Linear Technology Corp
+2014-03-21,NVDA.US,0.02337,NVIDIA Corporation
+2014-03-21,MCHP.US,0.02203,Microchip Technology Inc
+2014-03-21,MXIM.US,0.02027,Maxim Integrated Products Inc
+2014-03-21,LRCX.US,0.01996,Lam Research Corp
+2014-03-21,KLAC.US,0.01981,KLA Corporation
+2014-03-21,STM.US,0.01791,STMicroelectronics NV ADR
+2014-03-21,MRVL.US,0.01757,Marvell Technology Group Ltd
+2014-03-21,SWKS.US,0.01546,Skyworks Solutions Inc
+2014-03-21,SNPS.US,0.01357,Synopsys Inc
+2014-03-21,ON.US,0.00908,ON Semiconductor Corporation
+2014-03-21,AMD.US,0.00649,Advanced Micro Devices Inc
+2014-06-20,INTC.US,0.12870,Intel Corporation
+2014-06-20,QCOM.US,0.12262,Qualcomm Incorporated
+2014-06-20,TSM.US,0.09868,Taiwan Semiconductor Manufacturing
+2014-06-20,TXN.US,0.05000,Texas Instruments Incorporated
+2014-06-20,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2014-06-20,MU.US,0.05000,Micron Technology Inc
+2014-06-20,AMAT.US,0.04500,Applied Materials Inc
+2014-06-20,BRCM.US,0.04500,Broadcom Corp
+2014-06-20,SNDK_old.US,0.04500,SanDisk Corp
+2014-06-20,AVGO.US,0.04090,Broadcom Inc
+2014-06-20,ADI.US,0.03955,Analog Devices Inc
+2014-06-20,XLNX.US,0.02950,Xilinx Inc
+2014-06-20,LLTC.US,0.02549,Linear Technology Corp
+2014-06-20,LRCX.US,0.02511,Lam Research Corp
+2014-06-20,NVDA.US,0.02504,NVIDIA Corporation
+2014-06-20,MCHP.US,0.02462,Microchip Technology Inc
+2014-06-20,ALTR_old.US,0.02432,Altera Corp
+2014-06-20,MXIM.US,0.02275,Maxim Integrated Products Inc
+2014-06-20,KLAC.US,0.02057,KLA Corporation
+2014-06-20,SWKS.US,0.02054,Skyworks Solutions Inc
+2014-06-20,STM.US,0.01928,STMicroelectronics NV ADR
+2014-06-20,MRVL.US,0.01729,Marvell Technology Group Ltd
+2014-06-20,SNPS.US,0.01373,Synopsys Inc
+2014-06-20,ON.US,0.00900,ON Semiconductor Corporation
+2014-06-20,AMD.US,0.00730,Advanced Micro Devices Inc
+2014-09-19,INTC.US,0.15000,Intel Corporation
+2014-09-19,QCOM.US,0.10881,Qualcomm Incorporated
+2014-09-19,TSM.US,0.09119,Taiwan Semiconductor Manufacturing
+2014-09-19,TXN.US,0.05000,Texas Instruments Incorporated
+2014-09-19,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2014-09-19,MU.US,0.05000,Micron Technology Inc
+2014-09-19,AMAT.US,0.04500,Applied Materials Inc
+2014-09-19,AVGO.US,0.04500,Broadcom Inc
+2014-09-19,BRCM.US,0.04500,Broadcom Corp
+2014-09-19,SNDK_old.US,0.04378,SanDisk Corp
+2014-09-19,NXPI.US,0.03684,NXP Semiconductors NV
+2014-09-19,ADI.US,0.03295,Analog Devices Inc
+2014-09-19,LRCX.US,0.02602,Lam Research Corp
+2014-09-19,XLNX.US,0.02510,Xilinx Inc
+2014-09-19,ALTR_old.US,0.02398,Altera Corp
+2014-09-19,NVDA.US,0.02332,NVIDIA Corporation
+2014-09-19,LLTC.US,0.02302,Linear Technology Corp
+2014-09-19,MCHP.US,0.02261,Microchip Technology Inc
+2014-09-19,SWKS.US,0.02257,Skyworks Solutions Inc
+2014-09-19,KLAC.US,0.02207,KLA Corporation
+2014-09-19,MXIM.US,0.01859,Maxim Integrated Products Inc
+2014-09-19,MRVL.US,0.01507,Marvell Technology Group Ltd
+2014-09-19,SNPS.US,0.01359,Synopsys Inc
+2014-09-19,ON.US,0.00898,ON Semiconductor Corporation
+2014-09-19,AMD.US,0.00650,Advanced Micro Devices Inc
+2014-12-19,INTC.US,0.15293,Intel Corporation
+2014-12-19,QCOM.US,0.10129,Qualcomm Incorporated
+2014-12-19,TSM.US,0.09578,Taiwan Semiconductor Manufacturing
+2014-12-19,TXN.US,0.05000,Texas Instruments Incorporated
+2014-12-19,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2014-12-19,MU.US,0.05000,Micron Technology Inc
+2014-12-19,AMAT.US,0.04500,Applied Materials Inc
+2014-12-19,AVGO.US,0.04500,Broadcom Inc
+2014-12-19,BRCM.US,0.04500,Broadcom Corp
+2014-12-19,SNDK_old.US,0.04262,SanDisk Corp
+2014-12-19,NXPI.US,0.03687,NXP Semiconductors NV
+2014-12-19,ADI.US,0.03531,Analog Devices Inc
+2014-12-19,LRCX.US,0.02809,Lam Research Corp
+2014-12-19,SWKS.US,0.02642,Skyworks Solutions Inc
+2014-12-19,XLNX.US,0.02548,Xilinx Inc
+2014-12-19,ALTR_old.US,0.02369,Altera Corp
+2014-12-19,NVDA.US,0.02301,NVIDIA Corporation
+2014-12-19,KLAC.US,0.02292,KLA Corporation
+2014-12-19,LLTC.US,0.02220,Linear Technology Corp
+2014-12-19,MCHP.US,0.01994,Microchip Technology Inc
+2014-12-19,MXIM.US,0.01762,Maxim Integrated Products Inc
+2014-12-19,MRVL.US,0.01478,Marvell Technology Group Ltd
+2014-12-19,SNPS.US,0.01355,Synopsys Inc
+2014-12-19,ON.US,0.00861,ON Semiconductor Corporation
+2014-12-19,AMD.US,0.00387,Advanced Micro Devices Inc
+2015-03-20,INTC.US,0.15598,Intel Corporation
+2015-03-20,TSM.US,0.11897,Taiwan Semiconductor Manufacturing
+2015-03-20,QCOM.US,0.11571,Qualcomm Incorporated
+2015-03-20,TXN.US,0.05935,Texas Instruments Incorporated
+2015-03-20,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2015-03-20,AVGO.US,0.04500,Broadcom Inc
+2015-03-20,MU.US,0.04500,Micron Technology Inc
+2015-03-20,AMAT.US,0.04500,Applied Materials Inc
+2015-03-20,BRCM.US,0.04167,Broadcom Corp
+2015-03-20,NXPI.US,0.04014,NXP Semiconductors NV
+2015-03-20,ADI.US,0.03051,Analog Devices Inc
+2015-03-20,SWKS.US,0.03021,Skyworks Solutions Inc
+2015-03-20,SNDK_old.US,0.02930,SanDisk Corp
+2015-03-20,LRCX.US,0.02338,Lam Research Corp
+2015-03-20,NVDA.US,0.02155,NVIDIA Corporation
+2015-03-20,LLTC.US,0.01944,Linear Technology Corp
+2015-03-20,ALTR_old.US,0.01894,Altera Corp
+2015-03-20,MCHP.US,0.01848,Microchip Technology Inc
+2015-03-20,XLNX.US,0.01836,Xilinx Inc
+2015-03-20,KLAC.US,0.01681,KLA Corporation
+2015-03-20,MXIM.US,0.01674,Maxim Integrated Products Inc
+2015-03-20,MRVL.US,0.01420,Marvell Technology Group Ltd
+2015-03-20,SNPS.US,0.01212,Synopsys Inc
+2015-03-20,ON.US,0.00941,ON Semiconductor Corporation
+2015-03-20,AMD.US,0.00372,Advanced Micro Devices Inc
+2015-06-19,INTC.US,0.13991,Intel Corporation
+2015-06-19,TSM.US,0.10826,Taiwan Semiconductor Manufacturing
+2015-06-19,QCOM.US,0.10040,Qualcomm Incorporated
+2015-06-19,TXN.US,0.05144,Texas Instruments Incorporated
+2015-06-19,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2015-06-19,AVGO.US,0.05000,Broadcom Inc
+2015-06-19,BRCM.US,0.04500,Broadcom Corp
+2015-06-19,MU.US,0.04500,Micron Technology Inc
+2015-06-19,AMAT.US,0.04500,Applied Materials Inc
+2015-06-19,NXPI.US,0.04471,NXP Semiconductors NV
+2015-06-19,ADI.US,0.03893,Analog Devices Inc
+2015-06-19,SWKS.US,0.03752,Skyworks Solutions Inc
+2015-06-19,ALTR_old.US,0.03009,Altera Corp
+2015-06-19,LRCX.US,0.02672,Lam Research Corp
+2015-06-19,SNDK_old.US,0.02571,SanDisk Corp
+2015-06-19,XLNX.US,0.02362,Xilinx Inc
+2015-06-19,NVDA.US,0.02176,NVIDIA Corporation
+2015-06-19,LLTC.US,0.02083,Linear Technology Corp
+2015-06-19,MCHP.US,0.01912,Microchip Technology Inc
+2015-06-19,MXIM.US,0.01797,Maxim Integrated Products Inc
+2015-06-19,KLAC.US,0.01665,KLA Corporation
+2015-06-19,SNPS.US,0.01437,Synopsys Inc
+2015-06-19,MRVL.US,0.01360,Marvell Technology Group Ltd
+2015-06-19,ON.US,0.01013,ON Semiconductor Corporation
+2015-06-19,AMD.US,0.00328,Advanced Micro Devices Inc
+2015-09-18,INTC.US,0.14907,Intel Corporation
+2015-09-18,TSM.US,0.10707,Taiwan Semiconductor Manufacturing
+2015-09-18,QCOM.US,0.09190,Qualcomm Incorporated
+2015-09-18,TXN.US,0.05197,Texas Instruments Incorporated
+2015-09-18,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2015-09-18,AVGO.US,0.05000,Broadcom Inc
+2015-09-18,BRCM.US,0.04500,Broadcom Corp
+2015-09-18,NXPI.US,0.04500,NXP Semiconductors NV
+2015-09-18,MU.US,0.04174,Micron Technology Inc
+2015-09-18,AMAT.US,0.04036,Applied Materials Inc
+2015-09-18,ADI.US,0.03753,Analog Devices Inc
+2015-09-18,SWKS.US,0.03552,Skyworks Solutions Inc
+2015-09-18,ALTR_old.US,0.03385,Altera Corp
+2015-09-18,NVDA.US,0.02656,NVIDIA Corporation
+2015-09-18,LRCX.US,0.02622,Lam Research Corp
+2015-09-18,SNDK_old.US,0.02506,SanDisk Corp
+2015-09-18,XLNX.US,0.02371,Xilinx Inc
+2015-09-18,LLTC.US,0.02081,Linear Technology Corp
+2015-09-18,MXIM.US,0.02048,Maxim Integrated Products Inc
+2015-09-18,MCHP.US,0.02023,Microchip Technology Inc
+2015-09-18,KLAC.US,0.01661,KLA Corporation
+2015-09-18,SNPS.US,0.01564,Synopsys Inc
+2015-09-18,MRVL.US,0.01145,Marvell Technology Group Ltd
+2015-09-18,ON.US,0.00939,ON Semiconductor Corporation
+2015-09-18,AMBA.US,0.00482,Ambarella Inc
+2015-12-18,INTC.US,0.16058,Intel Corporation
+2015-12-18,TSM.US,0.11152,Taiwan Semiconductor Manufacturing
+2015-12-18,QCOM.US,0.07231,Qualcomm Incorporated
+2015-12-18,TXN.US,0.05558,Texas Instruments Incorporated
+2015-12-18,AVGO.US,0.05000,Broadcom Inc
+2015-12-18,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2015-12-18,BRCM.US,0.04500,Broadcom Corp
+2015-12-18,AMAT.US,0.04500,Applied Materials Inc
+2015-12-18,NXPI.US,0.04103,NXP Semiconductors NV
+2015-12-18,NVDA.US,0.03574,NVIDIA Corporation
+2015-12-18,ADI.US,0.03542,Analog Devices Inc
+2015-12-18,ALTR_old.US,0.03344,Altera Corp
+2015-12-18,SWKS.US,0.03242,Skyworks Solutions Inc
+2015-12-18,SNDK_old.US,0.03163,SanDisk Corp
+2015-12-18,MU.US,0.03163,Micron Technology Inc
+2015-12-18,LRCX.US,0.02684,Lam Research Corp
+2015-12-18,XLNX.US,0.02502,Xilinx Inc
+2015-12-18,LLTC.US,0.02108,Linear Technology Corp
+2015-12-18,KLAC.US,0.02098,KLA Corporation
+2015-12-18,MXIM.US,0.02078,Maxim Integrated Products Inc
+2015-12-18,MCHP.US,0.01942,Microchip Technology Inc
+2015-12-18,SNPS.US,0.01414,Synopsys Inc
+2015-12-18,MRVL.US,0.00839,Marvell Technology Group Ltd
+2015-12-18,ON.US,0.00831,ON Semiconductor Corporation
+2015-12-18,AMBA.US,0.00373,Ambarella Inc
+2016-03-18,INTC.US,0.14548,Intel Corporation
+2016-03-18,TSM.US,0.12401,Taiwan Semiconductor Manufacturing
+2016-03-18,QCOM.US,0.07617,Qualcomm Incorporated
+2016-03-18,TXN.US,0.05434,Texas Instruments Incorporated
+2016-03-18,AVGO.US,0.05000,Broadcom Inc
+2016-03-18,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2016-03-18,AMAT.US,0.04500,Applied Materials Inc
+2016-03-18,NXPI.US,0.04500,NXP Semiconductors NV
+2016-03-18,NVDA.US,0.04208,NVIDIA Corporation
+2016-03-18,ADI.US,0.04059,Analog Devices Inc
+2016-03-18,SNDK_old.US,0.03829,SanDisk Corp
+2016-03-18,SWKS.US,0.03246,Skyworks Solutions Inc
+2016-03-18,LRCX.US,0.03019,Lam Research Corp
+2016-03-18,XLNX.US,0.02943,Xilinx Inc
+2016-03-18,MU.US,0.02753,Micron Technology Inc
+2016-03-18,KLAC.US,0.02492,KLA Corporation
+2016-03-18,LLTC.US,0.02486,Linear Technology Corp
+2016-03-18,MCHP.US,0.02431,Microchip Technology Inc
+2016-03-18,MXIM.US,0.02305,Maxim Integrated Products Inc
+2016-03-18,SNPS.US,0.01699,Synopsys Inc
+2016-03-18,CDNS.US,0.01604,Cadence Design Systems Inc
+2016-03-18,QRVO.US,0.01576,Qorvo Inc
+2016-03-18,MRVL.US,0.01170,Marvell Technology Group Ltd
+2016-03-18,ON.US,0.00867,ON Semiconductor Corporation
+2016-03-18,AMBA.US,0.00313,Ambarella Inc
+2016-06-17,INTC.US,0.14213,Intel Corporation
+2016-06-17,TSM.US,0.12484,Taiwan Semiconductor Manufacturing
+2016-06-17,QCOM.US,0.07524,Qualcomm Incorporated
+2016-06-17,TXN.US,0.05778,Texas Instruments Incorporated
+2016-06-17,AVGO.US,0.05000,Broadcom Inc
+2016-06-17,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2016-06-17,NXPI.US,0.04500,NXP Semiconductors NV
+2016-06-17,AMAT.US,0.04500,Applied Materials Inc
+2016-06-17,NVDA.US,0.04500,NVIDIA Corporation
+2016-06-17,ADI.US,0.04376,Analog Devices Inc
+2016-06-17,LRCX.US,0.03498,Lam Research Corp
+2016-06-17,SWKS.US,0.03180,Skyworks Solutions Inc
+2016-06-17,MU.US,0.03135,Micron Technology Inc
+2016-06-17,XLNX.US,0.03053,Xilinx Inc
+2016-06-17,LLTC.US,0.02816,Linear Technology Corp
+2016-06-17,MCHP.US,0.02775,Microchip Technology Inc
+2016-06-17,KLAC.US,0.02754,KLA Corporation
+2016-06-17,MXIM.US,0.02642,Maxim Integrated Products Inc
+2016-06-17,SNPS.US,0.01996,Synopsys Inc
+2016-06-17,CDNS.US,0.01816,Cadence Design Systems Inc
+2016-06-17,QRVO.US,0.01789,Qorvo Inc
+2016-06-17,MRVL.US,0.01246,Marvell Technology Group Ltd
+2016-06-17,ON.US,0.01002,ON Semiconductor Corporation
+2016-06-17,AMBA.US,0.00422,Ambarella Inc
+2016-09-16,INTC.US,0.14117,Intel Corporation
+2016-09-16,TSM.US,0.12306,Taiwan Semiconductor Manufacturing
+2016-09-16,QCOM.US,0.07382,Qualcomm Incorporated
+2016-09-16,TXN.US,0.05618,Texas Instruments Incorporated
+2016-09-16,AVGO.US,0.05577,Broadcom Inc
+2016-09-16,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2016-09-16,NVDA.US,0.04500,NVIDIA Corporation
+2016-09-16,AMAT.US,0.04500,Applied Materials Inc
+2016-09-16,NXPI.US,0.04500,NXP Semiconductors NV
+2016-09-16,ADI.US,0.04020,Analog Devices Inc
+2016-09-16,MU.US,0.03713,Micron Technology Inc
+2016-09-16,LRCX.US,0.03489,Lam Research Corp
+2016-09-16,LLTC.US,0.02992,Linear Technology Corp
+2016-09-16,XLNX.US,0.02987,Xilinx Inc
+2016-09-16,SWKS.US,0.02884,Skyworks Solutions Inc
+2016-09-16,MCHP.US,0.02721,Microchip Technology Inc
+2016-09-16,MXIM.US,0.02392,Maxim Integrated Products Inc
+2016-09-16,KLAC.US,0.02316,KLA Corporation
+2016-09-16,SNPS.US,0.01934,Synopsys Inc
+2016-09-16,CDNS.US,0.01602,Cadence Design Systems Inc
+2016-09-16,QRVO.US,0.01493,Qorvo Inc
+2016-09-16,MRVL.US,0.01357,Marvell Technology Group Ltd
+2016-09-16,AMD.US,0.01173,Advanced Micro Devices Inc
+2016-09-16,ON.US,0.00952,ON Semiconductor Corporation
+2016-09-16,AMBA.US,0.00476,Ambarella Inc
+2016-12-16,INTC.US,0.12031,Intel Corporation
+2016-12-16,TSM.US,0.10786,Taiwan Semiconductor Manufacturing
+2016-12-16,QCOM.US,0.07081,Qualcomm Incorporated
+2016-12-16,TXN.US,0.05102,Texas Instruments Incorporated
+2016-12-16,AVGO.US,0.05000,Broadcom Inc
+2016-12-16,NVDA.US,0.05000,NVIDIA Corporation
+2016-12-16,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2016-12-16,AMAT.US,0.04500,Applied Materials Inc
+2016-12-16,NXPI.US,0.04500,NXP Semiconductors NV
+2016-12-16,ADI.US,0.04500,Analog Devices Inc
+2016-12-16,MU.US,0.04500,Micron Technology Inc
+2016-12-16,LRCX.US,0.04120,Lam Research Corp
+2016-12-16,LLTC.US,0.03293,Linear Technology Corp
+2016-12-16,MCHP.US,0.03241,Microchip Technology Inc
+2016-12-16,XLNX.US,0.03207,Xilinx Inc
+2016-12-16,SWKS.US,0.03136,Skyworks Solutions Inc
+2016-12-16,KLAC.US,0.02673,KLA Corporation
+2016-12-16,MXIM.US,0.02444,Maxim Integrated Products Inc
+2016-12-16,SNPS.US,0.01948,Synopsys Inc
+2016-12-16,AMD.US,0.01674,Advanced Micro Devices Inc
+2016-12-16,MRVL.US,0.01612,Marvell Technology Group Ltd
+2016-12-16,CDNS.US,0.01603,Cadence Design Systems Inc
+2016-12-16,QRVO.US,0.01567,Qorvo Inc
+2016-12-16,ON.US,0.01066,ON Semiconductor Corporation
+2016-12-16,AMBA.US,0.00416,Ambarella Inc
+2017-03-17,INTC.US,0.11681,Intel Corporation
+2017-03-17,TSM.US,0.10878,Taiwan Semiconductor Manufacturing
+2017-03-17,AVGO.US,0.06212,Broadcom Inc
+2017-03-17,QCOM.US,0.05803,Qualcomm Incorporated
+2017-03-17,TXN.US,0.05426,Texas Instruments Incorporated
+2017-03-17,NVDA.US,0.05000,NVIDIA Corporation
+2017-03-17,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2017-03-17,AMAT.US,0.04500,Applied Materials Inc
+2017-03-17,NXPI.US,0.04500,NXP Semiconductors NV
+2017-03-17,MU.US,0.04500,Micron Technology Inc
+2017-03-17,ADI.US,0.04500,Analog Devices Inc
+2017-03-17,LRCX.US,0.04402,Lam Research Corp
+2017-03-17,SWKS.US,0.03689,Skyworks Solutions Inc
+2017-03-17,MCHP.US,0.03526,Microchip Technology Inc
+2017-03-17,XLNX.US,0.03251,Xilinx Inc
+2017-03-17,KLAC.US,0.02930,KLA Corporation
+2017-03-17,MXIM.US,0.02630,Maxim Integrated Products Inc
+2017-03-17,AMD.US,0.02507,Advanced Micro Devices Inc
+2017-03-17,SNPS.US,0.02243,Synopsys Inc
+2017-03-17,CDNS.US,0.01780,Cadence Design Systems Inc
+2017-03-17,QRVO.US,0.01716,Qorvo Inc
+2017-03-17,MRVL.US,0.01639,Marvell Technology Group Ltd
+2017-03-17,ON.US,0.01307,ON Semiconductor Corporation
+2017-03-17,AMBA.US,0.00380,Ambarella Inc
+2017-06-16,TSM.US,0.09846,Taiwan Semiconductor Manufacturing
+2017-06-16,INTC.US,0.09216,Intel Corporation
+2017-06-16,AVGO.US,0.05813,Broadcom Inc
+2017-06-16,NVDA.US,0.05125,NVIDIA Corporation
+2017-06-16,QCOM.US,0.05000,Qualcomm Incorporated
+2017-06-16,TXN.US,0.05000,Texas Instruments Incorporated
+2017-06-16,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2017-06-16,AMAT.US,0.05000,Applied Materials Inc
+2017-06-16,MU.US,0.04500,Micron Technology Inc
+2017-06-16,NXPI.US,0.04500,NXP Semiconductors NV
+2017-06-16,LRCX.US,0.04500,Lam Research Corp
+2017-06-16,ADI.US,0.04500,Analog Devices Inc
+2017-06-16,MCHP.US,0.04347,Microchip Technology Inc
+2017-06-16,SWKS.US,0.04314,Skyworks Solutions Inc
+2017-06-16,XLNX.US,0.03845,Xilinx Inc
+2017-06-16,KLAC.US,0.03610,KLA Corporation
+2017-06-16,MXIM.US,0.02973,Maxim Integrated Products Inc
+2017-06-16,SNPS.US,0.02474,Synopsys Inc
+2017-06-16,AMD.US,0.02448,Advanced Micro Devices Inc
+2017-06-16,QRVO.US,0.02143,Qorvo Inc
+2017-06-16,CDNS.US,0.02068,Cadence Design Systems Inc
+2017-06-16,MRVL.US,0.01932,Marvell Technology Group Ltd
+2017-06-16,ON.US,0.01457,ON Semiconductor Corporation
+2017-06-16,AMBA.US,0.00390,Ambarella Inc
+2017-09-15,TSM.US,0.11603,Taiwan Semiconductor Manufacturing
+2017-09-15,INTC.US,0.10400,Intel Corporation
+2017-09-15,AVGO.US,0.06617,Broadcom Inc
+2017-09-15,NVDA.US,0.06380,NVIDIA Corporation
+2017-09-15,TXN.US,0.05000,Texas Instruments Incorporated
+2017-09-15,QCOM.US,0.05000,Qualcomm Incorporated
+2017-09-15,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2017-09-15,AMAT.US,0.04500,Applied Materials Inc
+2017-09-15,NXPI.US,0.04500,NXP Semiconductors NV
+2017-09-15,MU.US,0.04500,Micron Technology Inc
+2017-09-15,LRCX.US,0.04500,Lam Research Corp
+2017-09-15,ADI.US,0.04500,Analog Devices Inc
+2017-09-15,MCHP.US,0.03386,Microchip Technology Inc
+2017-09-15,SWKS.US,0.03207,Skyworks Solutions Inc
+2017-09-15,XLNX.US,0.02760,Xilinx Inc
+2017-09-15,STM.US,0.02591,STMicroelectronics NV ADR
+2017-09-15,KLAC.US,0.02416,KLA Corporation
+2017-09-15,MXIM.US,0.02170,Maxim Integrated Products Inc
+2017-09-15,SNPS.US,0.02005,Synopsys Inc
+2017-09-15,AMD.US,0.01967,Advanced Micro Devices Inc
+2017-09-15,CDNS.US,0.01731,Cadence Design Systems Inc
+2017-09-15,QRVO.US,0.01510,Qorvo Inc
+2017-09-15,MRVL.US,0.01454,Marvell Technology Group Ltd
+2017-09-15,TER.US,0.01162,Teradyne Inc
+2017-09-15,ON.US,0.01142,ON Semiconductor Corporation
+2017-12-15,INTC.US,0.11198,Intel Corporation
+2017-12-15,TSM.US,0.10723,Taiwan Semiconductor Manufacturing
+2017-12-15,NVDA.US,0.06404,NVIDIA Corporation
+2017-12-15,AVGO.US,0.06278,Broadcom Inc
+2017-12-15,TXN.US,0.05228,Texas Instruments Incorporated
+2017-12-15,QCOM.US,0.05169,Qualcomm Incorporated
+2017-12-15,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2017-12-15,AMAT.US,0.04500,Applied Materials Inc
+2017-12-15,MU.US,0.04500,Micron Technology Inc
+2017-12-15,NXPI.US,0.04500,NXP Semiconductors NV
+2017-12-15,LRCX.US,0.04500,Lam Research Corp
+2017-12-15,ADI.US,0.04500,Analog Devices Inc
+2017-12-15,MCHP.US,0.03237,Microchip Technology Inc
+2017-12-15,STM.US,0.02947,STMicroelectronics NV ADR
+2017-12-15,SWKS.US,0.02745,Skyworks Solutions Inc
+2017-12-15,XLNX.US,0.02703,Xilinx Inc
+2017-12-15,KLAC.US,0.02485,KLA Corporation
+2017-12-15,MXIM.US,0.02257,Maxim Integrated Products Inc
+2017-12-15,SNPS.US,0.02101,Synopsys Inc
+2017-12-15,CDNS.US,0.01849,Cadence Design Systems Inc
+2017-12-15,MRVL.US,0.01688,Marvell Technology Group Ltd
+2017-12-15,AMD.US,0.01596,Advanced Micro Devices Inc
+2017-12-15,QRVO.US,0.01405,Qorvo Inc
+2017-12-15,ON.US,0.01259,ON Semiconductor Corporation
+2017-12-15,TER.US,0.01229,Teradyne Inc
+2018-03-16,INTC.US,0.09668,Intel Corporation
+2018-03-16,TSM.US,0.09222,Taiwan Semiconductor Manufacturing
+2018-03-16,NVDA.US,0.06110,NVIDIA Corporation
+2018-03-16,TXN.US,0.05000,Texas Instruments Incorporated
+2018-03-16,AVGO.US,0.05000,Broadcom Inc
+2018-03-16,QCOM.US,0.05000,Qualcomm Incorporated
+2018-03-16,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2018-03-16,MU.US,0.05000,Micron Technology Inc
+2018-03-16,AMAT.US,0.04500,Applied Materials Inc
+2018-03-16,NXPI.US,0.04500,NXP Semiconductors NV
+2018-03-16,ADI.US,0.04500,Analog Devices Inc
+2018-03-16,LRCX.US,0.04500,Lam Research Corp
+2018-03-16,MCHP.US,0.03615,Microchip Technology Inc
+2018-03-16,STM.US,0.03448,STMicroelectronics NV ADR
+2018-03-16,SWKS.US,0.03343,Skyworks Solutions Inc
+2018-03-16,XLNX.US,0.03035,Xilinx Inc
+2018-03-16,KLAC.US,0.02972,KLA Corporation
+2018-03-16,MXIM.US,0.02862,Maxim Integrated Products Inc
+2018-03-16,SNPS.US,0.02109,Synopsys Inc
+2018-03-16,MRVL.US,0.01938,Marvell Technology Group Ltd
+2018-03-16,AMD.US,0.01909,Advanced Micro Devices Inc
+2018-03-16,ON.US,0.01804,ON Semiconductor Corporation
+2018-03-16,CDNS.US,0.01738,Cadence Design Systems Inc
+2018-03-16,QRVO.US,0.01710,Qorvo Inc
+2018-03-16,TER.US,0.01518,Teradyne Inc
+2018-06-15,INTC.US,0.10591,Intel Corporation
+2018-06-15,TSM.US,0.07954,Taiwan Semiconductor Manufacturing
+2018-06-15,NVDA.US,0.06456,NVIDIA Corporation
+2018-06-15,TXN.US,0.05000,Texas Instruments Incorporated
+2018-06-15,AVGO.US,0.05000,Broadcom Inc
+2018-06-15,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2018-06-15,QCOM.US,0.05000,Qualcomm Incorporated
+2018-06-15,MU.US,0.05000,Micron Technology Inc
+2018-06-15,AMAT.US,0.04500,Applied Materials Inc
+2018-06-15,NXPI.US,0.04500,NXP Semiconductors NV
+2018-06-15,ADI.US,0.04500,Analog Devices Inc
+2018-06-15,LRCX.US,0.04500,Lam Research Corp
+2018-06-15,MCHP.US,0.04048,Microchip Technology Inc
+2018-06-15,STM.US,0.03620,STMicroelectronics NV ADR
+2018-06-15,SWKS.US,0.02880,Skyworks Solutions Inc
+2018-06-15,KLAC.US,0.02876,KLA Corporation
+2018-06-15,XLNX.US,0.02840,Xilinx Inc
+2018-06-15,MXIM.US,0.02736,Maxim Integrated Products Inc
+2018-06-15,AMD.US,0.02537,Advanced Micro Devices Inc
+2018-06-15,SNPS.US,0.02129,Synopsys Inc
+2018-06-15,CDNS.US,0.01936,Cadence Design Systems Inc
+2018-06-15,ON.US,0.01810,ON Semiconductor Corporation
+2018-06-15,MRVL.US,0.01752,Marvell Technology Group Ltd
+2018-06-15,QRVO.US,0.01579,Qorvo Inc
+2018-06-15,TER.US,0.01256,Teradyne Inc
+2018-09-21,TSM.US,0.11107,Taiwan Semiconductor Manufacturing
+2018-09-21,INTC.US,0.10396,Intel Corporation
+2018-09-21,NVDA.US,0.08197,NVIDIA Corporation
+2018-09-21,QCOM.US,0.05200,Qualcomm Incorporated
+2018-09-21,TXN.US,0.05080,Texas Instruments Incorporated
+2018-09-21,AVGO.US,0.05020,Broadcom Inc
+2018-09-21,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2018-09-21,MU.US,0.04500,Micron Technology Inc
+2018-09-21,AMAT.US,0.04500,Applied Materials Inc
+2018-09-21,AMD.US,0.04500,Advanced Micro Devices Inc
+2018-09-21,ADI.US,0.04500,Analog Devices Inc
+2018-09-21,NXPI.US,0.04368,NXP Semiconductors NV
+2018-09-21,LRCX.US,0.03739,Lam Research Corp
+2018-09-21,MCHP.US,0.02984,Microchip Technology Inc
+2018-09-21,XLNX.US,0.02762,Xilinx Inc
+2018-09-21,MXIM.US,0.02334,Maxim Integrated Products Inc
+2018-09-21,STM.US,0.02296,STMicroelectronics NV ADR
+2018-09-21,KLAC.US,0.02287,KLA Corporation
+2018-09-21,SNPS.US,0.02217,Synopsys Inc
+2018-09-21,SWKS.US,0.02186,Skyworks Solutions Inc
+2018-09-21,CDNS.US,0.01826,Cadence Design Systems Inc
+2018-09-21,MRVL.US,0.01461,Marvell Technology Group Ltd
+2018-09-21,QRVO.US,0.01314,Qorvo Inc
+2018-09-21,ON.US,0.01212,ON Semiconductor Corporation
+2018-09-21,TER.US,0.01013,Teradyne Inc
+2018-12-21,INTC.US,0.12410,Intel Corporation
+2018-12-21,TSM.US,0.10821,Taiwan Semiconductor Manufacturing
+2018-12-21,AVGO.US,0.06277,Broadcom Inc
+2018-12-21,TXN.US,0.05289,Texas Instruments Incorporated
+2018-12-21,NVDA.US,0.05203,NVIDIA Corporation
+2018-12-21,QCOM.US,0.05000,Qualcomm Incorporated
+2018-12-21,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2018-12-21,MU.US,0.04500,Micron Technology Inc
+2018-12-21,AMAT.US,0.04500,Applied Materials Inc
+2018-12-21,ADI.US,0.04500,Analog Devices Inc
+2018-12-21,NXPI.US,0.04221,NXP Semiconductors NV
+2018-12-21,XLNX.US,0.03772,Xilinx Inc
+2018-12-21,LRCX.US,0.03725,Lam Research Corp
+2018-12-21,AMD.US,0.03586,Advanced Micro Devices Inc
+2018-12-21,MCHP.US,0.03015,Microchip Technology Inc
+2018-12-21,MXIM.US,0.02486,Maxim Integrated Products Inc
+2018-12-21,KLAC.US,0.02376,KLA Corporation
+2018-12-21,SNPS.US,0.02229,Synopsys Inc
+2018-12-21,STM.US,0.02051,STMicroelectronics NV ADR
+2018-12-21,CDNS.US,0.02034,Cadence Design Systems Inc
+2018-12-21,SWKS.US,0.02032,Skyworks Solutions Inc
+2018-12-21,MRVL.US,0.01404,Marvell Technology Group Ltd
+2018-12-21,QRVO.US,0.01269,Qorvo Inc
+2018-12-21,ON.US,0.01266,ON Semiconductor Corporation
+2018-12-21,TER.US,0.01034,Teradyne Inc
+2019-03-15,INTC.US,0.12910,Intel Corporation
+2019-03-15,TSM.US,0.10618,Taiwan Semiconductor Manufacturing
+2019-03-15,AVGO.US,0.06059,Broadcom Inc
+2019-03-15,TXN.US,0.05398,Texas Instruments Incorporated
+2019-03-15,NVDA.US,0.05016,NVIDIA Corporation
+2019-03-15,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2019-03-15,QCOM.US,0.05000,Qualcomm Incorporated
+2019-03-15,MU.US,0.04500,Micron Technology Inc
+2019-03-15,ADI.US,0.04500,Analog Devices Inc
+2019-03-15,AMAT.US,0.04500,Applied Materials Inc
+2019-03-15,XLNX.US,0.04320,Xilinx Inc
+2019-03-15,LRCX.US,0.03815,Lam Research Corp
+2019-03-15,NXPI.US,0.03768,NXP Semiconductors NV
+2019-03-15,AMD.US,0.03362,Advanced Micro Devices Inc
+2019-03-15,MCHP.US,0.02941,Microchip Technology Inc
+2019-03-15,KLAC.US,0.02430,KLA Corporation
+2019-03-15,CDNS.US,0.02281,Cadence Design Systems Inc
+2019-03-15,SNPS.US,0.02206,Synopsys Inc
+2019-03-15,MXIM.US,0.02088,Maxim Integrated Products Inc
+2019-03-15,STM.US,0.02018,STMicroelectronics NV ADR
+2019-03-15,SWKS.US,0.02001,Skyworks Solutions Inc
+2019-03-15,MRVL.US,0.01792,Marvell Technology Group Ltd
+2019-03-15,ON.US,0.01250,ON Semiconductor Corporation
+2019-03-15,QRVO.US,0.01218,Qorvo Inc
+2019-03-15,TER.US,0.01008,Teradyne Inc
+2019-06-21,INTC.US,0.11584,Intel Corporation
+2019-06-21,TSM.US,0.11213,Taiwan Semiconductor Manufacturing
+2019-06-21,AVGO.US,0.06422,Broadcom Inc
+2019-06-21,TXN.US,0.05780,Texas Instruments Incorporated
+2019-06-21,NVDA.US,0.05000,NVIDIA Corporation
+2019-06-21,QCOM.US,0.05000,Qualcomm Incorporated
+2019-06-21,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2019-06-21,AMAT.US,0.04500,Applied Materials Inc
+2019-06-21,ADI.US,0.04500,Analog Devices Inc
+2019-06-21,MU.US,0.04500,Micron Technology Inc
+2019-06-21,AMD.US,0.04500,Advanced Micro Devices Inc
+2019-06-21,LRCX.US,0.03735,Lam Research Corp
+2019-06-21,XLNX.US,0.03635,Xilinx Inc
+2019-06-21,NXPI.US,0.03543,NXP Semiconductors NV
+2019-06-21,MCHP.US,0.02766,Microchip Technology Inc
+2019-06-21,CDNS.US,0.02560,Cadence Design Systems Inc
+2019-06-21,SNPS.US,0.02545,Synopsys Inc
+2019-06-21,KLAC.US,0.02277,KLA Corporation
+2019-06-21,MXIM.US,0.02084,Maxim Integrated Products Inc
+2019-06-21,MRVL.US,0.02082,Marvell Technology Group Ltd
+2019-06-21,STM.US,0.01932,STMicroelectronics NV ADR
+2019-06-21,SWKS.US,0.01669,Skyworks Solutions Inc
+2019-06-21,ON.US,0.01089,ON Semiconductor Corporation
+2019-06-21,TER.US,0.01058,Teradyne Inc
+2019-06-21,QRVO.US,0.01025,Qorvo Inc
+2019-09-20,INTC.US,0.11508,Intel Corporation
+2019-09-20,TSM.US,0.11053,Taiwan Semiconductor Manufacturing
+2019-09-20,AVGO.US,0.06061,Broadcom Inc
+2019-09-20,TXN.US,0.05906,Texas Instruments Incorporated
+2019-09-20,NVDA.US,0.05473,NVIDIA Corporation
+2019-09-20,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2019-09-20,QCOM.US,0.05000,Qualcomm Incorporated
+2019-09-20,MU.US,0.04500,Micron Technology Inc
+2019-09-20,AMAT.US,0.04500,Applied Materials Inc
+2019-09-20,ADI.US,0.04500,Analog Devices Inc
+2019-09-20,LRCX.US,0.04264,Lam Research Corp
+2019-09-20,AMD.US,0.03893,Advanced Micro Devices Inc
+2019-09-20,NXPI.US,0.03699,NXP Semiconductors NV
+2019-09-20,XLNX.US,0.03197,Xilinx Inc
+2019-09-20,KLAC.US,0.02877,KLA Corporation
+2019-09-20,MCHP.US,0.02858,Microchip Technology Inc
+2019-09-20,SNPS.US,0.02444,Synopsys Inc
+2019-09-20,CDNS.US,0.02170,Cadence Design Systems Inc
+2019-09-20,STM.US,0.02120,STMicroelectronics NV ADR
+2019-09-20,MRVL.US,0.02020,Marvell Technology Group Ltd
+2019-09-20,MXIM.US,0.01967,Maxim Integrated Products Inc
+2019-09-20,SWKS.US,0.01708,Skyworks Solutions Inc
+2019-09-20,TER.US,0.01216,Teradyne Inc
+2019-09-20,QRVO.US,0.01090,Qorvo Inc
+2019-09-20,ON.US,0.00978,ON Semiconductor Corporation
+2019-12-20,TSM.US,0.12451,Taiwan Semiconductor Manufacturing
+2019-12-20,INTC.US,0.10866,Intel Corporation
+2019-12-20,NVDA.US,0.05750,NVIDIA Corporation
+2019-12-20,AVGO.US,0.05740,Broadcom Inc
+2019-12-20,ASML.US,0.05145,ASML Holding N.V. New York Registry Shares
+2019-12-20,TXN.US,0.05048,Texas Instruments Incorporated
+2019-12-20,QCOM.US,0.05000,Qualcomm Incorporated
+2019-12-20,MU.US,0.04500,Micron Technology Inc
+2019-12-20,AMAT.US,0.04500,Applied Materials Inc
+2019-12-20,AMD.US,0.04500,Advanced Micro Devices Inc
+2019-12-20,ADI.US,0.04500,Analog Devices Inc
+2019-12-20,LRCX.US,0.04420,Lam Research Corp
+2019-12-20,NXPI.US,0.03666,NXP Semiconductors NV
+2019-12-20,KLAC.US,0.02850,KLA Corporation
+2019-12-20,MCHP.US,0.02702,Microchip Technology Inc
+2019-12-20,XLNX.US,0.02550,Xilinx Inc
+2019-12-20,STM.US,0.02533,STMicroelectronics NV ADR
+2019-12-20,SNPS.US,0.02175,Synopsys Inc
+2019-12-20,SWKS.US,0.02005,Skyworks Solutions Inc
+2019-12-20,CDNS.US,0.01970,Cadence Design Systems Inc
+2019-12-20,MRVL.US,0.01752,Marvell Technology Group Ltd
+2019-12-20,MXIM.US,0.01689,Maxim Integrated Products Inc
+2019-12-20,QRVO.US,0.01448,Qorvo Inc
+2019-12-20,TER.US,0.01260,Teradyne Inc
+2019-12-20,ON.US,0.00980,ON Semiconductor Corporation
+2020-03-20,TSM.US,0.12476,Taiwan Semiconductor Manufacturing
+2020-03-20,INTC.US,0.10404,Intel Corporation
+2020-03-20,NVDA.US,0.07015,NVIDIA Corporation
+2020-03-20,ASML.US,0.05105,ASML Holding N.V. New York Registry Shares
+2020-03-20,AVGO.US,0.05000,Broadcom Inc
+2020-03-20,TXN.US,0.05000,Texas Instruments Incorporated
+2020-03-20,QCOM.US,0.05000,Qualcomm Incorporated
+2020-03-20,AMD.US,0.04500,Advanced Micro Devices Inc
+2020-03-20,MU.US,0.04500,Micron Technology Inc
+2020-03-20,AMAT.US,0.04500,Applied Materials Inc
+2020-03-20,LRCX.US,0.04500,Lam Research Corp
+2020-03-20,ADI.US,0.04436,Analog Devices Inc
+2020-03-20,NXPI.US,0.03628,NXP Semiconductors NV
+2020-03-20,KLAC.US,0.02899,KLA Corporation
+2020-03-20,STM.US,0.02644,STMicroelectronics NV ADR
+2020-03-20,SNPS.US,0.02567,Synopsys Inc
+2020-03-20,MCHP.US,0.02391,Microchip Technology Inc
+2020-03-20,XLNX.US,0.02350,Xilinx Inc
+2020-03-20,CDNS.US,0.02194,Cadence Design Systems Inc
+2020-03-20,SWKS.US,0.01944,Skyworks Solutions Inc
+2020-03-20,MRVL.US,0.01855,Marvell Technology Group Ltd
+2020-03-20,MXIM.US,0.01706,Maxim Integrated Products Inc
+2020-03-20,QRVO.US,0.01334,Qorvo Inc
+2020-03-20,TER.US,0.01258,Teradyne Inc
+2020-03-20,ON.US,0.00795,ON Semiconductor Corporation
+2020-06-19,TSM.US,0.10969,Taiwan Semiconductor Manufacturing
+2020-06-19,INTC.US,0.10122,Intel Corporation
+2020-06-19,NVDA.US,0.08551,NVIDIA Corporation
+2020-06-19,ASML.US,0.05358,ASML Holding N.V. New York Registry Shares
+2020-06-19,AVGO.US,0.05000,Broadcom Inc
+2020-06-19,TXN.US,0.05000,Texas Instruments Incorporated
+2020-06-19,QCOM.US,0.05000,Qualcomm Incorporated
+2020-06-19,AMD.US,0.04500,Advanced Micro Devices Inc
+2020-06-19,MU.US,0.04500,Micron Technology Inc
+2020-06-19,AMAT.US,0.04500,Applied Materials Inc
+2020-06-19,ADI.US,0.04386,Analog Devices Inc
+2020-06-19,LRCX.US,0.04281,Lam Research Corp
+2020-06-19,NXPI.US,0.02960,NXP Semiconductors NV
+2020-06-19,KLAC.US,0.02905,KLA Corporation
+2020-06-19,SNPS.US,0.02806,Synopsys Inc
+2020-06-19,MCHP.US,0.02574,Microchip Technology Inc
+2020-06-19,CDNS.US,0.02495,Cadence Design Systems Inc
+2020-06-19,STM.US,0.02377,STMicroelectronics NV ADR
+2020-06-19,XLNX.US,0.02330,Xilinx Inc
+2020-06-19,MRVL.US,0.02272,Marvell Technology Group Ltd
+2020-06-19,SWKS.US,0.02164,Skyworks Solutions Inc
+2020-06-19,MXIM.US,0.01564,Maxim Integrated Products Inc
+2020-06-19,TER.US,0.01322,Teradyne Inc
+2020-06-19,QRVO.US,0.01297,Qorvo Inc
+2020-06-19,ON.US,0.00766,ON Semiconductor Corporation
+2020-09-18,TSM.US,0.10943,Taiwan Semiconductor Manufacturing
+2020-09-18,NVDA.US,0.08407,NVIDIA Corporation
+2020-09-18,INTC.US,0.05649,Intel Corporation
+2020-09-18,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2020-09-18,AVGO.US,0.05000,Broadcom Inc
+2020-09-18,QCOM.US,0.05000,Qualcomm Incorporated
+2020-09-18,TXN.US,0.05000,Texas Instruments Incorporated
+2020-09-18,AMD.US,0.05000,Advanced Micro Devices Inc
+2020-09-18,MU.US,0.04500,Micron Technology Inc
+2020-09-18,AMAT.US,0.04500,Applied Materials Inc
+2020-09-18,LRCX.US,0.04500,Lam Research Corp
+2020-09-18,ADI.US,0.04492,Analog Devices Inc
+2020-09-18,NXPI.US,0.03634,NXP Semiconductors NV
+2020-09-18,SNPS.US,0.03321,Synopsys Inc
+2020-09-18,CDNS.US,0.03051,Cadence Design Systems Inc
+2020-09-18,KLAC.US,0.02855,KLA Corporation
+2020-09-18,STM.US,0.02837,STMicroelectronics NV ADR
+2020-09-18,MRVL.US,0.02759,Marvell Technology Group Ltd
+2020-09-18,MCHP.US,0.02740,Microchip Technology Inc
+2020-09-18,XLNX.US,0.02587,Xilinx Inc
+2020-09-18,SWKS.US,0.02426,Skyworks Solutions Inc
+2020-09-18,MXIM.US,0.01908,Maxim Integrated Products Inc
+2020-09-18,QRVO.US,0.01501,Qorvo Inc
+2020-09-18,TER.US,0.01452,Teradyne Inc
+2020-09-18,ON.US,0.00938,ON Semiconductor Corporation
+2020-12-18,TSM.US,0.14971,Taiwan Semiconductor Manufacturing
+2020-12-18,NVDA.US,0.08951,NVIDIA Corporation
+2020-12-18,INTC.US,0.05829,Intel Corporation
+2020-12-18,ASML.US,0.05249,ASML Holding N.V. New York Registry Shares
+2020-12-18,QCOM.US,0.05000,Qualcomm Incorporated
+2020-12-18,AVGO.US,0.05000,Broadcom Inc
+2020-12-18,TXN.US,0.05000,Texas Instruments Incorporated
+2020-12-18,AMD.US,0.04500,Advanced Micro Devices Inc
+2020-12-18,AMAT.US,0.04500,Applied Materials Inc
+2020-12-18,MU.US,0.04500,Micron Technology Inc
+2020-12-18,LRCX.US,0.04500,Lam Research Corp
+2020-12-18,ADI.US,0.03843,Analog Devices Inc
+2020-12-18,NXPI.US,0.03204,NXP Semiconductors NV
+2020-12-18,KLAC.US,0.02924,KLA Corporation
+2020-12-18,MCHP.US,0.02726,Microchip Technology Inc
+2020-12-18,SNPS.US,0.02645,Synopsys Inc
+2020-12-18,XLNX.US,0.02545,Xilinx Inc
+2020-12-18,STM.US,0.02368,STMicroelectronics NV ADR
+2020-12-18,CDNS.US,0.02356,Cadence Design Systems Inc
+2020-12-18,MRVL.US,0.02070,Marvell Technology Group Ltd
+2020-12-18,SWKS.US,0.01822,Skyworks Solutions Inc
+2020-12-18,MXIM.US,0.01672,Maxim Integrated Products Inc
+2020-12-18,TER.US,0.01532,Teradyne Inc
+2020-12-18,QRVO.US,0.01358,Qorvo Inc
+2020-12-18,ON.US,0.00935,ON Semiconductor Corporation
+2021-03-19,TSM.US,0.14988,Taiwan Semiconductor Manufacturing
+2021-03-19,NVDA.US,0.07977,NVIDIA Corporation
+2021-03-19,INTC.US,0.06510,Intel Corporation
+2021-03-19,ASML.US,0.05525,ASML Holding N.V. New York Registry Shares
+2021-03-19,AVGO.US,0.05000,Broadcom Inc
+2021-03-19,TXN.US,0.05000,Texas Instruments Incorporated
+2021-03-19,QCOM.US,0.05000,Qualcomm Incorporated
+2021-03-19,AMAT.US,0.04500,Applied Materials Inc
+2021-03-19,MU.US,0.04500,Micron Technology Inc
+2021-03-19,AMD.US,0.04500,Advanced Micro Devices Inc
+2021-03-19,LRCX.US,0.04500,Lam Research Corp
+2021-03-19,ADI.US,0.03801,Analog Devices Inc
+2021-03-19,NXPI.US,0.03715,NXP Semiconductors NV
+2021-03-19,KLAC.US,0.03060,KLA Corporation
+2021-03-19,MCHP.US,0.02701,Microchip Technology Inc
+2021-03-19,SNPS.US,0.02491,Synopsys Inc
+2021-03-19,CDNS.US,0.02467,Cadence Design Systems Inc
+2021-03-19,STM.US,0.02232,STMicroelectronics NV ADR
+2021-03-19,MRVL.US,0.02045,Marvell Technology Group Ltd
+2021-03-19,XLNX.US,0.02044,Xilinx Inc
+2021-03-19,SWKS.US,0.01943,Skyworks Solutions Inc
+2021-03-19,MXIM.US,0.01634,Maxim Integrated Products Inc
+2021-03-19,TER.US,0.01412,Teradyne Inc
+2021-03-19,QRVO.US,0.01328,Qorvo Inc
+2021-03-19,ON.US,0.01125,ON Semiconductor Corporation
+2021-06-18,TSM.US,0.13626,Taiwan Semiconductor Manufacturing
+2021-06-18,NVDA.US,0.09828,NVIDIA Corporation
+2021-06-18,ASML.US,0.06309,ASML Holding N.V. New York Registry Shares
+2021-06-18,INTC.US,0.05237,Intel Corporation
+2021-06-18,AVGO.US,0.05000,Broadcom Inc
+2021-06-18,TXN.US,0.05000,Texas Instruments Incorporated
+2021-06-18,QCOM.US,0.05000,Qualcomm Incorporated
+2021-06-18,AMAT.US,0.04500,Applied Materials Inc
+2021-06-18,AMD.US,0.04500,Advanced Micro Devices Inc
+2021-06-18,LRCX.US,0.04500,Lam Research Corp
+2021-06-18,MU.US,0.04500,Micron Technology Inc
+2021-06-18,ADI.US,0.03958,Analog Devices Inc
+2021-06-18,NXPI.US,0.03565,NXP Semiconductors NV
+2021-06-18,KLAC.US,0.03108,KLA Corporation
+2021-06-18,MCHP.US,0.02725,Microchip Technology Inc
+2021-06-18,SNPS.US,0.02568,Synopsys Inc
+2021-06-18,CDNS.US,0.02236,Cadence Design Systems Inc
+2021-06-18,MRVL.US,0.02209,Marvell Technology Group Ltd
+2021-06-18,STM.US,0.02193,STMicroelectronics NV ADR
+2021-06-18,XLNX.US,0.01984,Xilinx Inc
+2021-06-18,SWKS.US,0.01792,Skyworks Solutions Inc
+2021-06-18,MXIM.US,0.01780,Maxim Integrated Products Inc
+2021-06-18,TER.US,0.01493,Teradyne Inc
+2021-06-18,QRVO.US,0.01331,Qorvo Inc
+2021-06-18,ON.US,0.01058,ON Semiconductor Corporation
+2021-09-17,TSM.US,0.12255,Taiwan Semiconductor Manufacturing
+2021-09-17,NVDA.US,0.10948,NVIDIA Corporation
+2021-09-17,ASML.US,0.06797,ASML Holding N.V. New York Registry Shares
+2021-09-17,INTC.US,0.05000,Intel Corporation
+2021-09-17,AVGO.US,0.05000,Broadcom Inc
+2021-09-17,TXN.US,0.05000,Texas Instruments Incorporated
+2021-09-17,QCOM.US,0.05000,Qualcomm Incorporated
+2021-09-17,AMD.US,0.04500,Advanced Micro Devices Inc
+2021-09-17,AMAT.US,0.04500,Applied Materials Inc
+2021-09-17,LRCX.US,0.04500,Lam Research Corp
+2021-09-17,MU.US,0.04500,Micron Technology Inc
+2021-09-17,ADI.US,0.03545,Analog Devices Inc
+2021-09-17,NXPI.US,0.03374,NXP Semiconductors NV
+2021-09-17,SNPS.US,0.03075,Synopsys Inc
+2021-09-17,KLAC.US,0.03022,KLA Corporation
+2021-09-17,CDNS.US,0.02682,Cadence Design Systems Inc
+2021-09-17,MCHP.US,0.02536,Microchip Technology Inc
+2021-09-17,MRVL.US,0.02435,Marvell Technology Group Ltd
+2021-09-17,STM.US,0.02387,STMicroelectronics NV ADR
+2021-09-17,XLNX.US,0.02220,Xilinx Inc
+2021-09-17,SWKS.US,0.01726,Skyworks Solutions Inc
+2021-09-17,MPWR.US,0.01367,Monolithic Power Systems Inc
+2021-09-17,TER.US,0.01291,Teradyne Inc
+2021-09-17,QRVO.US,0.01184,Qorvo Inc
+2021-09-17,ON.US,0.01157,ON Semiconductor Corporation
+2021-12-17,NVDA.US,0.11212,NVIDIA Corporation
+2021-12-17,TSM.US,0.08788,Taiwan Semiconductor Manufacturing
+2021-12-17,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2021-12-17,AVGO.US,0.05000,Broadcom Inc
+2021-12-17,INTC.US,0.05000,Intel Corporation
+2021-12-17,QCOM.US,0.05000,Qualcomm Incorporated
+2021-12-17,TXN.US,0.05000,Texas Instruments Incorporated
+2021-12-17,AMD.US,0.05000,Advanced Micro Devices Inc
+2021-12-17,AMAT.US,0.04500,Applied Materials Inc
+2021-12-17,LRCX.US,0.04500,Lam Research Corp
+2021-12-17,MU.US,0.04500,Micron Technology Inc
+2021-12-17,MRVL.US,0.04156,Marvell Technology Group Ltd
+2021-12-17,ADI.US,0.03840,Analog Devices Inc
+2021-12-17,KLAC.US,0.03583,KLA Corporation
+2021-12-17,NXPI.US,0.03432,NXP Semiconductors NV
+2021-12-17,SNPS.US,0.03170,Synopsys Inc
+2021-12-17,XLNX.US,0.03115,Xilinx Inc
+2021-12-17,CDNS.US,0.02842,Cadence Design Systems Inc
+2021-12-17,MCHP.US,0.02740,Microchip Technology Inc
+2021-12-17,STM.US,0.02514,STMicroelectronics NV ADR
+2021-12-17,TER.US,0.01618,Teradyne Inc
+2021-12-17,ON.US,0.01570,ON Semiconductor Corporation
+2021-12-17,SWKS.US,0.01485,Skyworks Solutions Inc
+2021-12-17,MPWR.US,0.01430,Monolithic Power Systems Inc
+2021-12-17,QRVO.US,0.01006,Qorvo Inc
+2022-03-18,NVDA.US,0.12502,NVIDIA Corporation
+2022-03-18,TSM.US,0.11650,Taiwan Semiconductor Manufacturing
+2022-03-18,AVGO.US,0.05509,Broadcom Inc
+2022-03-18,ASML.US,0.05340,ASML Holding N.V. New York Registry Shares
+2022-03-18,INTC.US,0.05000,Intel Corporation
+2022-03-18,QCOM.US,0.05000,Qualcomm Incorporated
+2022-03-18,TXN.US,0.05000,Texas Instruments Incorporated
+2022-03-18,AMD.US,0.04500,Advanced Micro Devices Inc
+2022-03-18,AMAT.US,0.04500,Applied Materials Inc
+2022-03-18,MU.US,0.04500,Micron Technology Inc
+2022-03-18,ADI.US,0.04500,Analog Devices Inc
+2022-03-18,LRCX.US,0.04500,Lam Research Corp
+2022-03-18,MRVL.US,0.03422,Marvell Technology Group Ltd
+2022-03-18,KLAC.US,0.03210,KLA Corporation
+2022-03-18,NXPI.US,0.03060,NXP Semiconductors NV
+2022-03-18,SNPS.US,0.03003,Synopsys Inc
+2022-03-18,CDNS.US,0.02605,Cadence Design Systems Inc
+2022-03-18,MCHP.US,0.02495,Microchip Technology Inc
+2022-03-18,STM.US,0.02265,STMicroelectronics NV ADR
+2022-03-18,ON.US,0.01615,ON Semiconductor Corporation
+2022-03-18,SWKS.US,0.01385,Skyworks Solutions Inc
+2022-03-18,MPWR.US,0.01252,Monolithic Power Systems Inc
+2022-03-18,TER.US,0.01235,Teradyne Inc
+2022-03-18,ENTG.US,0.01063,Entegris Inc
+2022-03-18,QRVO.US,0.00890,Qorvo Inc
+2022-06-17,TSM.US,0.10083,Taiwan Semiconductor Manufacturing
+2022-06-17,NVDA.US,0.09872,NVIDIA Corporation
+2022-06-17,AVGO.US,0.05045,Broadcom Inc
+2022-06-17,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2022-06-17,INTC.US,0.05000,Intel Corporation
+2022-06-17,QCOM.US,0.05000,Qualcomm Incorporated
+2022-06-17,TXN.US,0.05000,Texas Instruments Incorporated
+2022-06-17,AMD.US,0.05000,Advanced Micro Devices Inc
+2022-06-17,AMAT.US,0.04500,Applied Materials Inc
+2022-06-17,ADI.US,0.04500,Analog Devices Inc
+2022-06-17,MU.US,0.04500,Micron Technology Inc
+2022-06-17,LRCX.US,0.04500,Lam Research Corp
+2022-06-17,KLAC.US,0.03994,KLA Corporation
+2022-06-17,MRVL.US,0.03740,Marvell Technology Group Ltd
+2022-06-17,SNPS.US,0.03712,Synopsys Inc
+2022-06-17,NXPI.US,0.03431,NXP Semiconductors NV
+2022-06-17,CDNS.US,0.03237,Cadence Design Systems Inc
+2022-06-17,MCHP.US,0.02846,Microchip Technology Inc
+2022-06-17,STM.US,0.02719,STMicroelectronics NV ADR
+2022-06-17,ON.US,0.02094,ON Semiconductor Corporation
+2022-06-17,MPWR.US,0.01615,Monolithic Power Systems Inc
+2022-06-17,TER.US,0.01349,Teradyne Inc
+2022-06-17,SWKS.US,0.01282,Skyworks Solutions Inc
+2022-06-17,ENTG.US,0.01113,Entegris Inc
+2022-06-17,QRVO.US,0.00869,Qorvo Inc
+2022-09-16,TSM.US,0.10607,Taiwan Semiconductor Manufacturing
+2022-09-16,NVDA.US,0.08901,NVIDIA Corporation
+2022-09-16,AVGO.US,0.05493,Broadcom Inc
+2022-09-16,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2022-09-16,TXN.US,0.05000,Texas Instruments Incorporated
+2022-09-16,QCOM.US,0.05000,Qualcomm Incorporated
+2022-09-16,AMD.US,0.05000,Advanced Micro Devices Inc
+2022-09-16,INTC.US,0.05000,Intel Corporation
+2022-09-16,AMAT.US,0.04500,Applied Materials Inc
+2022-09-16,ADI.US,0.04500,Analog Devices Inc
+2022-09-16,MU.US,0.04500,Micron Technology Inc
+2022-09-16,LRCX.US,0.04500,Lam Research Corp
+2022-09-16,SNPS.US,0.04092,Synopsys Inc
+2022-09-16,KLAC.US,0.03977,KLA Corporation
+2022-09-16,CDNS.US,0.03711,Cadence Design Systems Inc
+2022-09-16,NXPI.US,0.03411,NXP Semiconductors NV
+2022-09-16,MRVL.US,0.03129,Marvell Technology Group Ltd
+2022-09-16,MCHP.US,0.02881,Microchip Technology Inc
+2022-09-16,STM.US,0.02586,STMicroelectronics NV ADR
+2022-09-16,ON.US,0.02376,ON Semiconductor Corporation
+2022-09-16,MPWR.US,0.01628,Monolithic Power Systems Inc
+2022-09-16,SWKS.US,0.01265,Skyworks Solutions Inc
+2022-09-16,TER.US,0.01148,Teradyne Inc
+2022-09-16,ENTG.US,0.01043,Entegris Inc
+2022-09-16,QRVO.US,0.00754,Qorvo Inc
+2022-12-16,TSM.US,0.09642,Taiwan Semiconductor Manufacturing
+2022-12-16,NVDA.US,0.09517,NVIDIA Corporation
+2022-12-16,ASML.US,0.05596,ASML Holding N.V. New York Registry Shares
+2022-12-16,AVGO.US,0.05245,Broadcom Inc
+2022-12-16,TXN.US,0.05000,Texas Instruments Incorporated
+2022-12-16,QCOM.US,0.05000,Qualcomm Incorporated
+2022-12-16,INTC.US,0.05000,Intel Corporation
+2022-12-16,AMD.US,0.05000,Advanced Micro Devices Inc
+2022-12-16,AMAT.US,0.04500,Applied Materials Inc
+2022-12-16,ADI.US,0.04500,Analog Devices Inc
+2022-12-16,LRCX.US,0.04500,Lam Research Corp
+2022-12-16,MU.US,0.04500,Micron Technology Inc
+2022-12-16,KLAC.US,0.04370,KLA Corporation
+2022-12-16,SNPS.US,0.03985,Synopsys Inc
+2022-12-16,CDNS.US,0.03488,Cadence Design Systems Inc
+2022-12-16,NXPI.US,0.03428,NXP Semiconductors NV
+2022-12-16,MCHP.US,0.03317,Microchip Technology Inc
+2022-12-16,STM.US,0.02815,STMicroelectronics NV ADR
+2022-12-16,MRVL.US,0.02738,Marvell Technology Group Ltd
+2022-12-16,ON.US,0.02486,ON Semiconductor Corporation
+2022-12-16,MPWR.US,0.01404,Monolithic Power Systems Inc
+2022-12-16,TER.US,0.01203,Teradyne Inc
+2022-12-16,SWKS.US,0.01170,Skyworks Solutions Inc
+2022-12-16,ENTG.US,0.00814,Entegris Inc
+2022-12-16,QRVO.US,0.00781,Qorvo Inc
+2023-03-17,NVDA.US,0.13290,NVIDIA Corporation
+2023-03-17,TSM.US,0.10360,Taiwan Semiconductor Manufacturing
+2023-03-17,AVGO.US,0.05966,Broadcom Inc
+2023-03-17,ASML.US,0.05384,ASML Holding N.V. New York Registry Shares
+2023-03-17,TXN.US,0.05000,Texas Instruments Incorporated
+2023-03-17,AMD.US,0.05000,Advanced Micro Devices Inc
+2023-03-17,QCOM.US,0.05000,Qualcomm Incorporated
+2023-03-17,INTC.US,0.04500,Intel Corporation
+2023-03-17,AMAT.US,0.04500,Applied Materials Inc
+2023-03-17,ADI.US,0.04500,Analog Devices Inc
+2023-03-17,LRCX.US,0.04128,Lam Research Corp
+2023-03-17,MU.US,0.03805,Micron Technology Inc
+2023-03-17,SNPS.US,0.03527,Synopsys Inc
+2023-03-17,KLAC.US,0.03375,KLA Corporation
+2023-03-17,CDNS.US,0.03339,Cadence Design Systems Inc
+2023-03-17,NXPI.US,0.02928,NXP Semiconductors NV
+2023-03-17,MCHP.US,0.02881,Microchip Technology Inc
+2023-03-17,STM.US,0.02861,STMicroelectronics NV ADR
+2023-03-17,ON.US,0.02284,ON Semiconductor Corporation
+2023-03-17,MRVL.US,0.02273,Marvell Technology Group Ltd
+2023-03-17,MPWR.US,0.01504,Monolithic Power Systems Inc
+2023-03-17,SWKS.US,0.01128,Skyworks Solutions Inc
+2023-03-17,TER.US,0.01048,Teradyne Inc
+2023-03-17,ENTG.US,0.00790,Entegris Inc
+2023-03-17,QRVO.US,0.00628,Qorvo Inc
+2023-06-16,NVDA.US,0.20000,NVIDIA Corporation
+2023-06-16,TSM.US,0.11406,Taiwan Semiconductor Manufacturing
+2023-06-16,AVGO.US,0.07457,Broadcom Inc
+2023-06-16,ASML.US,0.06137,ASML Holding N.V. New York Registry Shares
+2023-06-16,AMD.US,0.05000,Advanced Micro Devices Inc
+2023-06-16,TXN.US,0.04500,Texas Instruments Incorporated
+2023-06-16,INTC.US,0.04500,Intel Corporation
+2023-06-16,QCOM.US,0.04500,Qualcomm Incorporated
+2023-06-16,AMAT.US,0.04500,Applied Materials Inc
+2023-06-16,ADI.US,0.03922,Analog Devices Inc
+2023-06-16,LRCX.US,0.03517,Lam Research Corp
+2023-06-16,MU.US,0.03112,Micron Technology Inc
+2023-06-16,SNPS.US,0.02871,Synopsys Inc
+2023-06-16,KLAC.US,0.02735,KLA Corporation
+2023-06-16,CDNS.US,0.02585,Cadence Design Systems Inc
+2023-06-16,MRVL.US,0.02155,Marvell Technology Group Ltd
+2023-06-16,NXPI.US,0.02071,NXP Semiconductors NV
+2023-06-16,MCHP.US,0.01908,Microchip Technology Inc
+2023-06-16,STM.US,0.01838,STMicroelectronics NV ADR
+2023-06-16,ON.US,0.01702,ON Semiconductor Corporation
+2023-06-16,MPWR.US,0.01024,Monolithic Power Systems Inc
+2023-06-16,TER.US,0.00737,Teradyne Inc
+2023-06-16,SWKS.US,0.00714,Skyworks Solutions Inc
+2023-06-16,ENTG.US,0.00693,Entegris Inc
+2023-06-16,QRVO.US,0.00414,Qorvo Inc
+2023-09-15,NVDA.US,0.20000,NVIDIA Corporation
+2023-09-15,TSM.US,0.10746,Taiwan Semiconductor Manufacturing
+2023-09-15,AVGO.US,0.08365,Broadcom Inc
+2023-09-15,ASML.US,0.05889,ASML Holding N.V. New York Registry Shares
+2023-09-15,AMD.US,0.05000,Advanced Micro Devices Inc
+2023-09-15,INTC.US,0.04500,Intel Corporation
+2023-09-15,TXN.US,0.04500,Texas Instruments Incorporated
+2023-09-15,AMAT.US,0.04500,Applied Materials Inc
+2023-09-15,QCOM.US,0.04500,Qualcomm Incorporated
+2023-09-15,LRCX.US,0.03769,Lam Research Corp
+2023-09-15,ADI.US,0.03733,Analog Devices Inc
+2023-09-15,MU.US,0.03102,Micron Technology Inc
+2023-09-15,SNPS.US,0.02902,Synopsys Inc
+2023-09-15,KLAC.US,0.02847,KLA Corporation
+2023-09-15,CDNS.US,0.02713,Cadence Design Systems Inc
+2023-09-15,NXPI.US,0.02187,NXP Semiconductors NV
+2023-09-15,MRVL.US,0.01957,Marvell Technology Group Ltd
+2023-09-15,MCHP.US,0.01800,Microchip Technology Inc
+2023-09-15,ON.US,0.01798,ON Semiconductor Corporation
+2023-09-15,STM.US,0.01753,STMicroelectronics NV ADR
+2023-09-15,MPWR.US,0.01027,Monolithic Power Systems Inc
+2023-09-15,TER.US,0.00701,Teradyne Inc
+2023-09-15,SWKS.US,0.00684,Skyworks Solutions Inc
+2023-09-15,ENTG.US,0.00606,Entegris Inc
+2023-09-15,QRVO.US,0.00422,Qorvo Inc
+2023-12-15,NVDA.US,0.20000,NVIDIA Corporation
+2023-12-15,TSM.US,0.08521,Taiwan Semiconductor Manufacturing
+2023-12-15,AVGO.US,0.06479,Broadcom Inc
+2023-12-15,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2023-12-15,AMD.US,0.05000,Advanced Micro Devices Inc
+2023-12-15,INTC.US,0.05000,Intel Corporation
+2023-12-15,QCOM.US,0.04500,Qualcomm Incorporated
+2023-12-15,TXN.US,0.04500,Texas Instruments Incorporated
+2023-12-15,AMAT.US,0.04500,Applied Materials Inc
+2023-12-15,LRCX.US,0.04262,Lam Research Corp
+2023-12-15,ADI.US,0.04187,Analog Devices Inc
+2023-12-15,SNPS.US,0.03764,Synopsys Inc
+2023-12-15,MU.US,0.03688,Micron Technology Inc
+2023-12-15,KLAC.US,0.03338,KLA Corporation
+2023-12-15,CDNS.US,0.03233,Cadence Design Systems Inc
+2023-12-15,NXPI.US,0.02476,NXP Semiconductors NV
+2023-12-15,MCHP.US,0.02115,Microchip Technology Inc
+2023-12-15,STM.US,0.02063,STMicroelectronics NV ADR
+2023-12-15,MRVL.US,0.01999,Marvell Technology Group Ltd
+2023-12-15,ON.US,0.01524,ON Semiconductor Corporation
+2023-12-15,MPWR.US,0.01245,Monolithic Power Systems Inc
+2023-12-15,SWKS.US,0.00741,Skyworks Solutions Inc
+2023-12-15,ENTG.US,0.00731,Entegris Inc
+2023-12-15,TER.US,0.00689,Teradyne Inc
+2023-12-15,QRVO.US,0.00443,Qorvo Inc
+2024-03-15,NVDA.US,0.20000,NVIDIA Corporation
+2024-03-15,TSM.US,0.11204,Taiwan Semiconductor Manufacturing
+2024-03-15,AVGO.US,0.08796,Broadcom Inc
+2024-03-15,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2024-03-15,AMD.US,0.05000,Advanced Micro Devices Inc
+2024-03-15,INTC.US,0.04500,Intel Corporation
+2024-03-15,QCOM.US,0.04500,Qualcomm Incorporated
+2024-03-15,AMAT.US,0.04500,Applied Materials Inc
+2024-03-15,TXN.US,0.04500,Texas Instruments Incorporated
+2024-03-15,LRCX.US,0.04292,Lam Research Corp
+2024-03-15,MU.US,0.03476,Micron Technology Inc
+2024-03-15,KLAC.US,0.03223,KLA Corporation
+2024-03-15,ADI.US,0.03207,Analog Devices Inc
+2024-03-15,SNPS.US,0.02949,Synopsys Inc
+2024-03-15,CDNS.US,0.02816,Cadence Design Systems Inc
+2024-03-15,MRVL.US,0.02321,Marvell Technology Group Ltd
+2024-03-15,NXPI.US,0.02162,NXP Semiconductors NV
+2024-03-15,MCHP.US,0.01587,Microchip Technology Inc
+2024-03-15,STM.US,0.01460,STMicroelectronics NV ADR
+2024-03-15,MPWR.US,0.01182,Monolithic Power Systems Inc
+2024-03-15,ON.US,0.01128,ON Semiconductor Corporation
+2024-03-15,ENTG.US,0.00696,Entegris Inc
+2024-03-15,TER.US,0.00572,Teradyne Inc
+2024-03-15,SWKS.US,0.00556,Skyworks Solutions Inc
+2024-03-15,QRVO.US,0.00372,Qorvo Inc
+2024-06-21,NVDA.US,0.20000,NVIDIA Corporation
+2024-06-21,TSM.US,0.11245,Taiwan Semiconductor Manufacturing
+2024-06-21,AVGO.US,0.08755,Broadcom Inc
+2024-06-21,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2024-06-21,AMD.US,0.05000,Advanced Micro Devices Inc
+2024-06-21,QCOM.US,0.04500,Qualcomm Incorporated
+2024-06-21,AMAT.US,0.04500,Applied Materials Inc
+2024-06-21,TXN.US,0.04500,Texas Instruments Incorporated
+2024-06-21,MU.US,0.04500,Micron Technology Inc
+2024-06-21,LRCX.US,0.04153,Lam Research Corp
+2024-06-21,INTC.US,0.03971,Intel Corporation
+2024-06-21,ADI.US,0.03619,Analog Devices Inc
+2024-06-21,KLAC.US,0.03422,KLA Corporation
+2024-06-21,SNPS.US,0.02793,Synopsys Inc
+2024-06-21,CDNS.US,0.02595,Cadence Design Systems Inc
+2024-06-21,NXPI.US,0.02230,NXP Semiconductors NV
+2024-06-21,MRVL.US,0.01930,Marvell Technology Group Ltd
+2024-06-21,MCHP.US,0.01567,Microchip Technology Inc
+2024-06-21,STM.US,0.01296,STMicroelectronics NV ADR
+2024-06-21,MPWR.US,0.01214,Monolithic Power Systems Inc
+2024-06-21,ON.US,0.01012,ON Semiconductor Corporation
+2024-06-21,TER.US,0.00735,Teradyne Inc
+2024-06-21,ENTG.US,0.00636,Entegris Inc
+2024-06-21,SWKS.US,0.00504,Skyworks Solutions Inc
+2024-06-21,QRVO.US,0.00322,Qorvo Inc
+2024-09-20,NVDA.US,0.20000,NVIDIA Corporation
+2024-09-20,TSM.US,0.10750,Taiwan Semiconductor Manufacturing
+2024-09-20,AVGO.US,0.09250,Broadcom Inc
+2024-09-20,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2024-09-20,AMD.US,0.05000,Advanced Micro Devices Inc
+2024-09-20,QCOM.US,0.04500,Qualcomm Incorporated
+2024-09-20,TXN.US,0.04500,Texas Instruments Incorporated
+2024-09-20,AMAT.US,0.04500,Applied Materials Inc
+2024-09-20,ADI.US,0.04180,Analog Devices Inc
+2024-09-20,MU.US,0.03793,Micron Technology Inc
+2024-09-20,KLAC.US,0.03776,KLA Corporation
+2024-09-20,LRCX.US,0.03746,Lam Research Corp
+2024-09-20,INTC.US,0.03122,Intel Corporation
+2024-09-20,SNPS.US,0.02794,Synopsys Inc
+2024-09-20,CDNS.US,0.02698,Cadence Design Systems Inc
+2024-09-20,MRVL.US,0.02413,Marvell Technology Group Ltd
+2024-09-20,NXPI.US,0.02225,NXP Semiconductors NV
+2024-09-20,MPWR.US,0.01632,Monolithic Power Systems Inc
+2024-09-20,MCHP.US,0.01566,Microchip Technology Inc
+2024-09-20,ON.US,0.01139,ON Semiconductor Corporation
+2024-09-20,STM.US,0.00991,STMicroelectronics NV ADR
+2024-09-20,TER.US,0.00801,Teradyne Inc
+2024-09-20,ENTG.US,0.00626,Entegris Inc
+2024-09-20,SWKS.US,0.00612,Skyworks Solutions Inc
+2024-09-20,QRVO.US,0.00385,Qorvo Inc
+2024-12-20,NVDA.US,0.20000,NVIDIA Corporation
+2024-12-20,TSM.US,0.10832,Taiwan Semiconductor Manufacturing
+2024-12-20,AVGO.US,0.09168,Broadcom Inc
+2024-12-20,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2024-12-20,AMD.US,0.05000,Advanced Micro Devices Inc
+2024-12-20,QCOM.US,0.04500,Qualcomm Incorporated
+2024-12-20,TXN.US,0.04500,Texas Instruments Incorporated
+2024-12-20,AMAT.US,0.04500,Applied Materials Inc
+2024-12-20,MU.US,0.04225,Micron Technology Inc
+2024-12-20,ADI.US,0.03986,Analog Devices Inc
+2024-12-20,LRCX.US,0.03755,Lam Research Corp
+2024-12-20,MRVL.US,0.03548,Marvell Technology Group Ltd
+2024-12-20,KLAC.US,0.03220,KLA Corporation
+2024-12-20,INTC.US,0.03178,Intel Corporation
+2024-12-20,CDNS.US,0.03113,Cadence Design Systems Inc
+2024-12-20,SNPS.US,0.02942,Synopsys Inc
+2024-12-20,NXPI.US,0.02085,NXP Semiconductors NV
+2024-12-20,MCHP.US,0.01227,Microchip Technology Inc
+2024-12-20,MPWR.US,0.01124,Monolithic Power Systems Inc
+2024-12-20,ON.US,0.01080,ON Semiconductor Corporation
+2024-12-20,STM.US,0.00907,STMicroelectronics NV ADR
+2024-12-20,TER.US,0.00727,Teradyne Inc
+2024-12-20,ENTG.US,0.00610,Entegris Inc
+2024-12-20,SWKS.US,0.00531,Skyworks Solutions Inc
+2024-12-20,QRVO.US,0.00241,Qorvo Inc
+2025-03-21,NVDA.US,0.20000,NVIDIA Corporation
+2025-03-21,AVGO.US,0.10102,Broadcom Inc
+2025-03-21,TSM.US,0.09898,Taiwan Semiconductor Manufacturing
+2025-03-21,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2025-03-21,QCOM.US,0.05000,Qualcomm Incorporated
+2025-03-21,AMD.US,0.04500,Advanced Micro Devices Inc
+2025-03-21,TXN.US,0.04500,Texas Instruments Incorporated
+2025-03-21,AMAT.US,0.04500,Applied Materials Inc
+2025-03-21,MU.US,0.04451,Micron Technology Inc
+2025-03-21,ADI.US,0.04274,Analog Devices Inc
+2025-03-21,LRCX.US,0.04102,Lam Research Corp
+2025-03-21,KLAC.US,0.03793,KLA Corporation
+2025-03-21,INTC.US,0.03704,Intel Corporation
+2025-03-21,SNPS.US,0.02798,Synopsys Inc
+2025-03-21,CDNS.US,0.02721,Cadence Design Systems Inc
+2025-03-21,MRVL.US,0.02508,Marvell Technology Group Ltd
+2025-03-21,NXPI.US,0.02186,NXP Semiconductors NV
+2025-03-21,MPWR.US,0.01173,Monolithic Power Systems Inc
+2025-03-21,MCHP.US,0.01157,Microchip Technology Inc
+2025-03-21,STM.US,0.00954,STMicroelectronics NV ADR
+2025-03-21,ON.US,0.00763,ON Semiconductor Corporation
+2025-03-21,ENTG.US,0.00600,Entegris Inc
+2025-03-21,TER.US,0.00587,Teradyne Inc
+2025-03-21,SWKS.US,0.00454,Skyworks Solutions Inc
+2025-03-21,QRVO.US,0.00273,Qorvo Inc
+2025-06-20,NVDA.US,0.20000,NVIDIA Corporation
+2025-06-20,AVGO.US,0.10483,Broadcom Inc
+2025-06-20,TSM.US,0.09517,Taiwan Semiconductor Manufacturing
+2025-06-20,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2025-06-20,AMD.US,0.05000,Advanced Micro Devices Inc
+2025-06-20,TXN.US,0.04500,Texas Instruments Incorporated
+2025-06-20,QCOM.US,0.04500,Qualcomm Incorporated
+2025-06-20,AMAT.US,0.04500,Applied Materials Inc
+2025-06-20,MU.US,0.04500,Micron Technology Inc
+2025-06-20,LRCX.US,0.04245,Lam Research Corp
+2025-06-20,KLAC.US,0.04212,KLA Corporation
+2025-06-20,ADI.US,0.04202,Analog Devices Inc
+2025-06-20,INTC.US,0.03254,Intel Corporation
+2025-06-20,CDNS.US,0.03046,Cadence Design Systems Inc
+2025-06-20,SNPS.US,0.02834,Synopsys Inc
+2025-06-20,MRVL.US,0.02140,Marvell Technology Group Ltd
+2025-06-20,NXPI.US,0.02009,NXP Semiconductors NV
+2025-06-20,MCHP.US,0.01355,Microchip Technology Inc
+2025-06-20,MPWR.US,0.01254,Monolithic Power Systems Inc
+2025-06-20,STM.US,0.01011,STMicroelectronics NV ADR
+2025-06-20,ON.US,0.00790,ON Semiconductor Corporation
+2025-06-20,TER.US,0.00509,Teradyne Inc
+2025-06-20,ENTG.US,0.00432,Entegris Inc
+2025-06-20,SWKS.US,0.00419,Skyworks Solutions Inc
+2025-06-20,QRVO.US,0.00286,Qorvo Inc
+2025-09-19,NVDA.US,0.20000,NVIDIA Corporation
+2025-09-19,AVGO.US,0.11381,Broadcom Inc
+2025-09-19,TSM.US,0.08619,Taiwan Semiconductor Manufacturing
+2025-09-19,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2025-09-19,AMD.US,0.05000,Advanced Micro Devices Inc
+2025-09-19,QCOM.US,0.04500,Qualcomm Incorporated
+2025-09-19,TXN.US,0.04500,Texas Instruments Incorporated
+2025-09-19,MU.US,0.04500,Micron Technology Inc
+2025-09-19,LRCX.US,0.04500,Lam Research Corp
+2025-09-19,AMAT.US,0.04500,Applied Materials Inc
+2025-09-19,KLAC.US,0.04299,KLA Corporation
+2025-09-19,ADI.US,0.04277,Analog Devices Inc
+2025-09-19,INTC.US,0.03758,Intel Corporation
+2025-09-19,CDNS.US,0.03208,Cadence Design Systems Inc
+2025-09-19,SNPS.US,0.02102,Synopsys Inc
+2025-09-19,MRVL.US,0.02040,Marvell Technology Group Ltd
+2025-09-19,NXPI.US,0.01933,NXP Semiconductors NV
+2025-09-19,MPWR.US,0.01426,Monolithic Power Systems Inc
+2025-09-19,MCHP.US,0.01212,Microchip Technology Inc
+2025-09-19,STM.US,0.00801,STMicroelectronics NV ADR
+2025-09-19,ON.US,0.00693,ON Semiconductor Corporation
+2025-09-19,TER.US,0.00655,Teradyne Inc
+2025-09-19,ENTG.US,0.00419,Entegris Inc
+2025-09-19,SWKS.US,0.00384,Skyworks Solutions Inc
+2025-09-19,QRVO.US,0.00290,Qorvo Inc
+2025-12-19,NVDA.US,0.20000,NVIDIA Corporation
+2025-12-19,AVGO.US,0.11103,Broadcom Inc
+2025-12-19,TSM.US,0.08897,Taiwan Semiconductor Manufacturing
+2025-12-19,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2025-12-19,AMD.US,0.05000,Advanced Micro Devices Inc
+2025-12-19,MU.US,0.04500,Micron Technology Inc
+2025-12-19,AMAT.US,0.04500,Applied Materials Inc
+2025-12-19,LRCX.US,0.04500,Lam Research Corp
+2025-12-19,QCOM.US,0.04500,Qualcomm Incorporated
+2025-12-19,INTC.US,0.04500,Intel Corporation
+2025-12-19,TXN.US,0.04500,Texas Instruments Incorporated
+2025-12-19,KLAC.US,0.04500,KLA Corporation
+2025-12-19,ADI.US,0.04010,Analog Devices Inc
+2025-12-19,CDNS.US,0.02654,Cadence Design Systems Inc
+2025-12-19,MRVL.US,0.02308,Marvell Technology Group Ltd
+2025-12-19,SNPS.US,0.02206,Synopsys Inc
+2025-12-19,NXPI.US,0.01683,NXP Semiconductors NV
+2025-12-19,MPWR.US,0.01349,Monolithic Power Systems Inc
+2025-12-19,MCHP.US,0.01061,Microchip Technology Inc
+2025-12-19,TER.US,0.00931,Teradyne Inc
+2025-12-19,STM.US,0.00693,STMicroelectronics NV ADR
+2025-12-19,ON.US,0.00645,ON Semiconductor Corporation
+2025-12-19,ENTG.US,0.00414,Entegris Inc
+2025-12-19,SWKS.US,0.00306,Skyworks Solutions Inc
+2025-12-19,QRVO.US,0.00241,Qorvo Inc
+2026-03-20,NVDA.US,0.20000,NVIDIA Corporation
+2026-03-20,TSM.US,0.10481,Taiwan Semiconductor Manufacturing
+2026-03-20,AVGO.US,0.09519,Broadcom Inc
+2026-03-20,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2026-03-20,MU.US,0.05000,Micron Technology Inc
+2026-03-20,AMD.US,0.04500,Advanced Micro Devices Inc
+2026-03-20,AMAT.US,0.04500,Applied Materials Inc
+2026-03-20,LRCX.US,0.04500,Lam Research Corp
+2026-03-20,INTC.US,0.04500,Intel Corporation
+2026-03-20,KLAC.US,0.04500,KLA Corporation
+2026-03-20,TXN.US,0.04500,Texas Instruments Incorporated
+2026-03-20,ADI.US,0.04395,Analog Devices Inc
+2026-03-20,QCOM.US,0.04039,Qualcomm Incorporated
+2026-03-20,CDNS.US,0.02241,Cadence Design Systems Inc
+2026-03-20,MRVL.US,0.02180,Marvell Technology Group Ltd
+2026-03-20,SNPS.US,0.01954,Synopsys Inc
+2026-03-20,MPWR.US,0.01470,Monolithic Power Systems Inc
+2026-03-20,NXPI.US,0.01417,NXP Semiconductors NV
+2026-03-20,TER.US,0.01329,Teradyne Inc
+2026-03-20,MCHP.US,0.01002,Microchip Technology Inc
+2026-03-20,STM.US,0.00951,STMicroelectronics NV ADR
+2026-03-20,ON.US,0.00665,ON Semiconductor Corporation
+2026-03-20,ALAB.US,0.00631,"Astera Labs, Inc."
+2026-03-20,ENTG.US,0.00495,Entegris Inc
+2026-03-20,SWKS.US,0.00233,Skyworks Solutions Inc
+2026-06-18,NVDA.US,0.20000,NVIDIA Corporation
+2026-06-18,TSM.US,0.08073,Taiwan Semiconductor Manufacturing
+2026-06-18,AVGO.US,0.06927,Broadcom Inc
+2026-06-18,MU.US,0.05000,Micron Technology Inc
+2026-06-18,AMD.US,0.05000,Advanced Micro Devices Inc
+2026-06-18,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2026-06-18,INTC.US,0.04500,Intel Corporation
+2026-06-18,LRCX.US,0.04500,Lam Research Corp
+2026-06-18,AMAT.US,0.04500,Applied Materials Inc
+2026-06-18,KLAC.US,0.04500,KLA Corporation
+2026-06-18,TXN.US,0.04500,Texas Instruments Incorporated
+2026-06-18,MRVL.US,0.04500,Marvell Technology Group Ltd
+2026-06-18,QCOM.US,0.04500,Qualcomm Incorporated
+2026-06-18,ADI.US,0.04286,Analog Devices Inc
+2026-06-18,CDNS.US,0.02340,Cadence Design Systems Inc
+2026-06-18,SNPS.US,0.01950,Synopsys Inc
+2026-06-18,MPWR.US,0.01610,Monolithic Power Systems Inc
+2026-06-18,NXPI.US,0.01607,NXP Semiconductors NV
+2026-06-18,STM.US,0.01453,STMicroelectronics NV ADR
+2026-06-18,ALAB.US,0.01331,"Astera Labs, Inc."
+2026-06-18,TER.US,0.01216,Teradyne Inc
+2026-06-18,MCHP.US,0.01069,Microchip Technology Inc
+2026-06-18,ON.US,0.00964,ON Semiconductor Corporation
+2026-06-18,ENTG.US,0.00438,Entegris Inc
+2026-06-18,SWKS.US,0.00235,Skyworks Solutions Inc
+2026-09-18,NVDA.US,0.20000,NVIDIA Corporation
+2026-09-18,TSM.US,0.10832,Taiwan Semiconductor Manufacturing
+2026-09-18,AVGO.US,0.08523,Broadcom Inc
+2026-09-18,MU.US,0.05645,Micron Technology Inc
+2026-09-18,AMD.US,0.05000,Advanced Micro Devices Inc
+2026-09-18,ASML.US,0.04500,ASML Holding N.V. New York Registry Shares
+2026-09-18,INTC.US,0.04500,Intel Corporation
+2026-09-18,LRCX.US,0.04500,Lam Research Corp
+2026-09-18,AMAT.US,0.04500,Applied Materials Inc
+2026-09-18,KLAC.US,0.04500,KLA Corporation
+2026-09-18,TXN.US,0.04500,Texas Instruments Incorporated
+2026-09-18,MRVL.US,0.04338,Marvell Technology Group Ltd
+2026-09-18,QCOM.US,0.03897,Qualcomm Incorporated
+2026-09-18,ADI.US,0.03700,Analog Devices Inc
+2026-09-18,CDNS.US,0.01624,Cadence Design Systems Inc
+2026-09-18,SNPS.US,0.01557,Synopsys Inc
+2026-09-18,TER.US,0.01250,Teradyne Inc
+2026-09-18,MPWR.US,0.01225,Monolithic Power Systems Inc
+2026-09-18,NXPI.US,0.01172,NXP Semiconductors NV
+2026-09-18,ALAB.US,0.01132,"Astera Labs, Inc."
+2026-09-18,STM.US,0.00989,STMicroelectronics NV ADR
+2026-09-18,MCHP.US,0.00831,Microchip Technology Inc
+2026-09-18,ON.US,0.00593,ON Semiconductor Corporation
+2026-09-18,ENTG.US,0.00454,Entegris Inc
+2026-09-18,SWKS.US,0.00239,Skyworks Solutions Inc
+2026-12-18,NVDA.US,0.17256,NVIDIA Corporation
+2026-12-18,TSM.US,0.09473,Taiwan Semiconductor Manufacturing
+2026-12-18,AVGO.US,0.08271,Broadcom Inc
+2026-12-18,MU.US,0.05000,Micron Technology Inc
+2026-12-18,AMD.US,0.05000,Advanced Micro Devices Inc
+2026-12-18,ASML.US,0.05000,ASML Holding N.V. New York Registry Shares
+2026-12-18,INTC.US,0.04500,Intel Corporation
+2026-12-18,TXN.US,0.04500,Texas Instruments Incorporated
+2026-12-18,AMAT.US,0.04500,Applied Materials Inc
+2026-12-18,LRCX.US,0.04500,Lam Research Corp
+2026-12-18,KLAC.US,0.04500,KLA Corporation
+2026-12-18,QCOM.US,0.04500,Qualcomm Incorporated
+2026-12-18,ADI.US,0.04500,Analog Devices Inc
+2026-12-18,MRVL.US,0.04016,Marvell Technology Group Ltd
+2026-12-18,SNPS.US,0.02492,Synopsys Inc
+2026-12-18,CDNS.US,0.02432,Cadence Design Systems Inc
+2026-12-18,MPWR.US,0.01892,Monolithic Power Systems Inc
+2026-12-18,NXPI.US,0.01885,NXP Semiconductors NV
+2026-12-18,STM.US,0.01104,STMicroelectronics NV ADR
+2026-12-18,TER.US,0.01020,Teradyne Inc
+2026-12-18,ALAB.US,0.01002,"Astera Labs, Inc."
+2026-12-18,MCHP.US,0.00950,Microchip Technology Inc
+2026-12-18,ON.US,0.00726,ON Semiconductor Corporation
+2026-12-18,ENTG.US,0.00643,Entegris Inc
+2026-12-18,SWKS.US,0.00336,Skyworks Solutions Inc
