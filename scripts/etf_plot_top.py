@@ -16,6 +16,30 @@ N = 20
 REFS = {"SPY.US": "SPDR S&P 500 ETF (SPY)", "QQQ.US": "Invesco QQQ Trust (QQQ)"}
 RF = "BIL.US"
 
+# ---- stocks only: equity share of net assets from EODHD Asset_Allocation (Stock US + Stock non-US);
+# without allocation data fall back on the name. Drops bitcoin trusts, physical metals, bonds, commodities.
+NONEQ = re.compile(r"bitcoin|ether|crypto|gold|silver|platinum|palladium|rhodium|metal|commodit|oil|gas\b|"
+                   r"bond|treasury|gilt|t-bill|money market|income|aggregate|credit|vix|currency|managed futures", re.I)
+def equity_share(sym, name):
+    f = LOCAL / "fund" / f"{sym}.json.gz"
+    if not f.exists():
+        d = bf.api(f"fundamentals/{sym}")
+        if isinstance(d, dict) and d:
+            f.write_bytes(gzip.compress(json.dumps(d).encode()))
+    aa = ((json.load(gzip.open(f)) if f.exists() else {}).get("ETF_Data") or {}).get("Asset_Allocation") or {}
+    def g(k):
+        try: return float((aa.get(k) or {}).get("Net_Assets_%") or 0)
+        except (TypeError, ValueError): return 0.0
+    tot = sum(g(k) for k in aa) if isinstance(aa, dict) else 0
+    # swap-based (synthetic) equity ETFs report 0% stock, so the allocation alone is not enough:
+    # non-equity = name says so, or a real bond/cash book
+    if NONEQ.search(str(name)):
+        return 0.0
+    if tot > 1 and (g("Bond") + g("Cash")) / tot > 0.3:
+        return (g("Stock US") + g("Stock non-US")) / tot * 100
+    return None                                            # treated as equity
+EXCLUDED = {}
+
 groups, need = {}, {}
 for n in (10, 15, 20):
     d = pd.read_csv(REPO / f"data/etf/ranking_unlev_{n}y.csv")
@@ -26,6 +50,10 @@ for n in (10, 15, 20):
         key = re.sub(r"\s+(USD|HKD|EUR|GBP|CAD)$", "", str(r.name).strip()).lower()
         if r.symbol in ("QQQ.MX", "TLV.US", "FSF.TO") or str(r.crosscheck) == "disagree" or key in seen:
             continue
+        eq = equity_share(r.symbol, r.name)
+        if eq is not None and eq < 70:
+            EXCLUDED.setdefault(n, []).append((r.symbol, str(r.name), round(eq), round(r.ann_log_usd, 3)))
+            continue
         seen.add(key); keep.append(r.Index)
         if len(keep) == N:
             break
@@ -34,6 +62,8 @@ for n in (10, 15, 20):
     for r in d.itertuples():
         need[r.symbol] = r
 syms = sorted(set(need) | set(REFS) | {RF})
+for n, x in EXCLUDED.items():
+    print("excluded (non-equity)", n, x)
 
 # ---- local history (to 2026-12-18) + update to today from EODHD (1 credit per symbol, cached)
 by_ex = {}
