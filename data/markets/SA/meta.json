@@ -1,35 +1,35 @@
 {
  "exchange": "SA",
  "market": "Brazil (B3)",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "4fda3d03668141c1",
+ "data_fingerprint": "c4310dbff546d61b",
  "storage_parts": {
-  "eod": 15,
-  "fund": 17
+  "eod": 22,
+  "fund": 18
  },
- "symbols_in_storage": 2028,
- "symbols_in_universe": 507,
- "symbols_priced_in_universe": 507,
- "symbols_with_prices_ending_early": 173,
+ "symbols_in_storage": 2029,
+ "symbols_in_universe": 508,
+ "symbols_priced_in_universe": 508,
+ "symbols_with_prices_ending_early": 174,
  "price_date_first": "1992-10-19",
- "price_date_last": "2026-12-23",
+ "price_date_last": "2026-12-30",
  "fundamentals_fetched": [
   "2026-12-15",
-  "2026-12-24"
+  "2026-12-29"
  ],
- "panel_rows": 72008,
- "clean_panel_rows": 46364,
- "rated_rows": 39409,
+ "panel_rows": 72016,
+ "clean_panel_rows": 46355,
+ "rated_rows": 39478,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-23",
- "live_rated": 185,
- "rated_per_month_2012": 178.6,
- "buffett_rows": 3653,
- "buffett_scored_ok_live": 184,
+ "live_rating_date": "2026-12-30",
+ "live_rated": 178,
+ "rated_per_month_2012": 179.0,
+ "buffett_rows": 3628,
+ "buffett_scored_ok_live": 165,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 100,
  "benchmark": "BOVA11.SA",
@@ -65,21 +65,21 @@
  "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
-   "stock_months": 4213,
+   "stock_months": 4219,
    "avg_names": 23.4,
-   "valuation": 0.962,
+   "valuation": 0.961,
    "growth": 0.978,
    "profitability": 0.996,
    "momentum": 0.973,
    "revisions": 0.589,
-   "r_sue": 0.533,
+   "r_sue": 0.532,
    "r_beats": 0.562,
-   "r_ear": 0.788
+   "r_ear": 0.787
   },
   "small": {
-   "stock_months": 8334,
+   "stock_months": 8329,
    "avg_names": 46.3,
-   "valuation": 0.929,
+   "valuation": 0.93,
    "growth": 0.984,
    "profitability": 0.999,
    "momentum": 0.965,
@@ -101,7 +101,7 @@
    "r_ear": 0.941
   },
   "large": {
-   "stock_months": 2790,
+   "stock_months": 2793,
    "avg_names": 15.5,
    "valuation": 0.897,
    "growth": 0.992,
@@ -113,7 +113,7 @@
    "r_ear": 0.946
   },
   "all": {
-   "stock_months": 21852,
+   "stock_months": 21856,
    "avg_names": 121.4,
    "valuation": 0.923,
    "growth": 0.986,
@@ -126,5 +126,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 38
+ "runtime_s": 43
 }

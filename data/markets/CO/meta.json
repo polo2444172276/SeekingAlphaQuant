@@ -1,23 +1,23 @@
 {
  "exchange": "CO",
  "market": "Copenhagen",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "d505738827a131a1",
+ "data_fingerprint": "a333bb921fbb31e2",
  "storage_parts": {
-  "eod": 10,
-  "fund": 9
+  "eod": 13,
+  "fund": 16
  },
  "symbols_in_storage": 730,
  "symbols_in_universe": 231,
  "symbols_priced_in_universe": 231,
  "symbols_with_prices_ending_early": 95,
  "price_date_first": "1985-01-02",
- "price_date_last": "2026-12-23",
+ "price_date_last": "2026-12-30",
  "fundamentals_fetched": [
   "2026-12-13",
-  "2026-12-23"
+  "2027-01-01"
  ],
  "panel_rows": 37808,
  "clean_panel_rows": 28813,
@@ -25,7 +25,7 @@
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-23",
+ "live_rating_date": "2026-12-30",
  "live_rated": 82,
  "rated_per_month_2012": 79.4,
  "buffett_rows": 1809,
@@ -53,7 +53,7 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 3,
+ "eodhd_credits_this_run": 4,
  "coverage_2012": {
   "micro": {
    "stock_months": 572,
@@ -80,7 +80,7 @@
    "r_ear": 0.943
   },
   "mid": {
-   "stock_months": 2850,
+   "stock_months": 2849,
    "avg_names": 15.8,
    "valuation": 0.949,
    "growth": 0.998,
@@ -92,7 +92,7 @@
    "r_ear": 0.982
   },
   "large": {
-   "stock_months": 1664,
+   "stock_months": 1665,
    "avg_names": 9.2,
    "valuation": 0.983,
    "growth": 0.998,
@@ -117,5 +117,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 29
+ "runtime_s": 47
 }

@@ -1,19 +1,19 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
-universe,kept,3105,,,
-universe,no yearly income statement,459,,,
+universe,kept,3113,,,
+universe,no yearly income statement,458,,,
 universe,fund / investment trust / VCT / ETF / SPAC,176,,,
 universe,not a primary listing (foreign issuer / secondary line),76,,,
 universe,preferred / warrant / right / depositary receipt / note,8,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",2901,388369.0,144692.0,
-panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",292,18638.0,5093.0,WPL.AU WDS.AU ORE_old.AU VAUDA.AU VEA.AU PDIDB.AU TPG.AU ATG_old.AU PDI.AU ATG.AU
-panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",19,2739.0,1274.0,ZIPDC.AU GBM.AU AA2.AU EDO.AU IMR.AU PKO.AU FBR.AU CML.AU VBC.AU TMX.AU
-panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,316,27813.0,8914.0,ASE.AU DCX.AU FEI.AU PDN.AU WBE.AU SYA.AU HYT.AU SPA.AU SCL.AU ACF.AU
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",2907,389048.0,144581.0,
+panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",295,18776.0,5181.0,WPL.AU WDS.AU ORE_old.AU VAUDA.AU VEA.AU PDIDB.AU TPG.AU ATG_old.AU PDI.AU ATG.AU
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",16,2670.0,1408.0,ATM.AU GBM.AU AA2.AU EDO.AU IMR.AU FBR.AU CML.AU VBC.AU KSN.AU EDE.AU
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,316,27250.0,8447.0,ASE.AU DCX.AU FEI.AU PDN.AU WBE.AU SYA.AU HYT.AU SPA.AU SCL.AU ACF.AU
 panel,market cap > $1.5tn (no listing here is that large),3,94.0,94.0,ASE.AU DCX.AU WBE.AU
-panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),270,8174.0,8174.0,WBE.AU ASE.AU KAI.AU WBCPF.AU SYA.AU KRM.AU NEM.AU PUR.AU ONX.AU PRX.AU
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),273,7763.0,7763.0,WBE.AU ASE.AU KAI.AU WBCPF.AU SYA.AU KRM.AU NEM.AU PUR.AU ONX.AU PRX.AU
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
 panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
-panel,no market cap (no share count),658,41861.0,0.0,
-panel,close < $0.05,1643,114789.0,11575.0,WBE.AU SYT.AU 88E.AU IXR.AU WOO.AU IMU.AU SPX.AU PRX.AU TD1.AU THB.AU
-panel,market cap not within 1%-100x total assets or > $10tn,406,5513.0,2998.0,ONX.AU AUL.AU APT.AU SYT.AU PG1.AU GGP.AU PME.AU PCH.AU CGA.AU TNR.AU
-panel,R6 market cap inconsistent with price history and volume,709,6413.0,2236.0,APT.AU AMC.AU ERA.AU CIM.AU MGR.AU SXL.AU CMW.AU BLY.AU ZIP.AU EVN.AU
+panel,no market cap (no share count),658,41857.0,0.0,
+panel,close < $0.05,1652,115478.0,11670.0,WBE.AU SYT.AU 88E.AU IXR.AU WOO.AU IMU.AU PRX.AU TD1.AU THB.AU CGB.AU
+panel,market cap not within 1%-100x total assets or > $10tn,405,5596.0,3041.0,ONX.AU AUL.AU APT.AU SYT.AU PG1.AU GGP.AU PME.AU PCH.AU CGA.AU TNR.AU
+panel,R6 market cap inconsistent with price history and volume,711,6489.0,2269.0,APT.AU AMC.AU ERA.AU CIM.AU MGR.AU SXL.AU DUB.AU CMW.AU BLY.AU ZIP.AU
 panel,"second share class (same CIK and month, less traded)",1,241.0,228.0,CQE.AU

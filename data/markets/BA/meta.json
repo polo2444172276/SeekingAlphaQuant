@@ -1,12 +1,12 @@
 {
  "exchange": "BA",
  "market": "Buenos Aires",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "7fc9413f531d5b24",
+ "data_fingerprint": "90050490f8e774df",
  "storage_parts": {
-  "eod": 11,
+  "eod": 16,
   "fund": 3
  },
  "symbols_in_storage": 224,
@@ -14,20 +14,20 @@
  "symbols_priced_in_universe": 112,
  "symbols_with_prices_ending_early": 29,
  "price_date_first": "1994-08-01",
- "price_date_last": "2026-12-24",
+ "price_date_last": "2026-12-30",
  "fundamentals_fetched": [
   "2026-12-15",
   "2026-12-18"
  ],
- "panel_rows": 13674,
- "clean_panel_rows": 6219,
- "rated_rows": 4585,
+ "panel_rows": 13672,
+ "clean_panel_rows": 6258,
+ "rated_rows": 4624,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-24",
+ "live_rating_date": "2026-12-30",
  "live_rated": 44,
- "rated_per_month_2012": 35.3,
+ "rated_per_month_2012": 35.6,
  "buffett_rows": 273,
  "buffett_scored_ok_live": 41,
  "buffett_rebalance_month": 4,
@@ -80,16 +80,16 @@
    "r_ear": 0.631
   },
   "mid": {
-   "stock_months": 237,
+   "stock_months": 236,
    "avg_names": 3.6,
    "valuation": 0.987,
    "growth": 0.987,
    "profitability": 0.907,
    "momentum": 0.992,
-   "revisions": 0.768,
-   "r_sue": 0.764,
-   "r_beats": 0.726,
-   "r_ear": 0.755
+   "revisions": 0.767,
+   "r_sue": 0.763,
+   "r_beats": 0.725,
+   "r_ear": 0.754
   },
   "large": {
    "stock_months": 6,
@@ -104,18 +104,18 @@
    "r_ear": 1.0
   },
   "all": {
-   "stock_months": 435,
+   "stock_months": 434,
    "avg_names": 4.1,
    "valuation": 0.993,
    "growth": 0.97,
    "profitability": 0.931,
    "momentum": 0.995,
-   "revisions": 0.667,
+   "revisions": 0.666,
    "r_sue": 0.664,
-   "r_beats": 0.63,
-   "r_ear": 0.69
+   "r_beats": 0.629,
+   "r_ear": 0.689
   }
  },
  "n_variants": 35,
- "runtime_s": 14
+ "runtime_s": 19
 }

@@ -3,10 +3,10 @@
  "market": "LU",
  "status": "skipped",
  "reason": "only 0 common stocks with statements after the universe rules (minimum 50)",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "899cf8a09122831b",
- "symbols_in_storage": 6,
+ "data_fingerprint": "4ec247508e5bd5a7",
+ "symbols_in_storage": 7,
  "symbols_in_universe": 0
 }

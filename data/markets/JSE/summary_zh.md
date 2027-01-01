@@ -1,6 +1,6 @@
 # Johannesburg(JSE):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange JSE`,运行日期 2026-12-30,代码版本 `a0f0dd9`。价格 1988-04-07 至 2026-12-28;实时评级日 2026-12-28。基准 Satrix 40 (STX40.JSE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange JSE`,运行日期 2027-01-01,代码版本 `ccefd5b`。价格 1988-04-07 至 2026-12-31;实时评级日 2026-12-31。基准 Satrix 40 (STX40.JSE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -8,7 +8,7 @@
 - 小盘 $300m-$2bn:Strong Buy 7.8%、前 20 名 5.6%、AP 仿制 1.6%、Strong Sell -1.6%;同组等权 6.7%,基准 11.5%。Strong Buy 相对同组 +1.1%/年,Strong Sell 相对同组 -8.2%/年。
 - 中盘 $2bn-$10bn:Strong Buy 17.0%、前 20 名 10.6%、AP 仿制 24.1%、Strong Sell 7.5%;同组等权 10.9%,基准 11.5%。Strong Buy 相对同组 +6.1%/年,Strong Sell 相对同组 -3.4%/年。
 - 大盘 >$10bn:Strong Buy 8.3%、前 20 名 7.7%、AP 仿制 15.1%、Strong Sell 8.8%;同组等权 7.7%,基准 11.5%。Strong Buy 相对同组 +0.6%/年,Strong Sell 相对同组 +1.2%/年。
-- 全部 (>= $50m):Strong Buy 17.0%、前 20 名 9.8%、AP 仿制 17.7%、Strong Sell -7.3%;同组等权 9.7%,基准 11.5%。Strong Buy 相对同组 +7.3%/年,Strong Sell 相对同组 -17.0%/年。
+- 全部 (>= $50m):Strong Buy 17.0%、前 20 名 9.9%、AP 仿制 17.7%、Strong Sell -7.3%;同组等权 9.7%,基准 11.5%。Strong Buy 相对同组 +7.3%/年,Strong Sell 相对同组 -17.0%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 7.7%,相对基准 -3.9%,平均 12 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 10.7%,相对基准 -0.9%,平均 8 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 10.7%,相对基准 -0.9%,平均 8 只。
@@ -18,7 +18,7 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 个,其中有价格 308 个;价格序列在最新日前结束(退市/停牌)的 131 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 137.7 只,最新一期 123 只。
+Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 个,其中有价格 308 个;价格序列在最新日前结束(退市/停牌)的 131 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 137.7 只,最新一期 122 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 �
 | universe | fund / investment trust / VCT / ETF / SPAC | 36 |  |
 | universe | no yearly income statement | 28 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 1 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 294 | 48338 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 294 | 48337 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 22 | 1298 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 8 | 871 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 9 | 908 |
@@ -36,10 +36,10 @@ Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 �
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 84 | 3340 |
-| panel | close < $0.05 | 82 | 4361 |
+| panel | close < $0.05 | 82 | 4360 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 24 | 530 |
 | panel | R6 market cap inconsistent with price history and volume | 36 | 327 |
-| panel | second share class (same CIK and month, less traded) | 8 | 1084 |
+| panel | second share class (same CIK and month, less traded) | 8 | 1085 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
 
@@ -93,7 +93,7 @@ Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 �
 | AP 池 (>= $500m) | 同组等权 | 54 | 10.3% | 9.6% | -1.9% | +0.0% | -2.2% | -0.47 | 0.77 | -35% | 0.7 |
 | AP 池 (>= $500m) | 同组市值加权 | 54 | 10.9% | 10.6% | -1.0% | +1.0% | -1.3% | -0.30 | 0.91 | -33% | 0.4 |
 | 全部 (>= $50m) | Strong Buy 等权 | 4 | 23.6% | 17.0% | +5.5% | +7.3% | +5.1% | 0.54 | 1.34 | -45% | 5.6 |
-| 全部 (>= $50m) | 前 20 名 | 20 | 13.0% | 9.8% | -1.7% | +0.1% | -3.8% | -0.82 | 0.80 | -32% | 2.8 |
+| 全部 (>= $50m) | 前 20 名 | 20 | 13.0% | 9.9% | -1.7% | +0.1% | -3.8% | -0.81 | 0.80 | -32% | 2.8 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 4 | 19.7% | 17.7% | +6.2% | +8.0% | +5.0% | 0.83 | 1.01 | -34% | 1.7 |
 | 全部 (>= $50m) | AP 仿制 (不限期) | 13 | 11.0% | 10.3% | -1.2% | +0.6% | -2.5% | -0.49 | 0.87 | -41% | 0.6 |
 | 全部 (>= $50m) | Strong Sell | 2 | 0.5% | -7.3% | -18.9% | -17.0% | -4.8% | -0.42 | 0.98 | -83% | 5.9 |
@@ -150,7 +150,7 @@ Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 �
 | 最大 N 家中质量≥7,市值加权 | 23 | 5.3% | 11.5% | -6.2% | -5.7% | -5.2% | -0.99 | 0.77 | -29% | 0.32 |
 | 基准:最大 N 家市值加权 | 100 | 9.4% | 11.5% | -2.2% | -1.6% | -1.4% | -0.30 | 0.86 | -34% | 0.11 |
 | 基准:最大 N 家等权 | 100 | 11.0% | 11.5% | -0.5% | +0.0% | -2.0% | -0.47 | 0.67 | -38% | 0.19 |
-| 基准:全部(≥$1 亿)等权 | 125 | 10.8% | 11.5% | -0.8% | +0.0% | -1.7% | -0.40 | 0.60 | -38% | 0.19 |
+| 基准:全部(≥$1 亿)等权 | 125 | 10.8% | 11.5% | -0.8% | +0.0% | -1.7% | -0.39 | 0.60 | -38% | 0.19 |
 
 **2018-latest**
 
@@ -167,55 +167,55 @@ Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 �
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-28,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-31,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | MTN.JSE | MTN Group Ltd | Communication Services | large | 23,402 | Strong Buy | B- | A | A | B | C+ |
-| 2 | ANG.JSE | AngloGold Ashanti Ltd | Basic Materials | large | 38,469 | Strong Buy | C- | B+ | A+ | C+ | A+ |
-| 3 | QLT.JSE | Quilter PLC | Financial Services | mid | 3,380 | Strong Buy | A | A+ | C- | B+ | C+ |
-| 4 | VOD.JSE | Vodacom Group Ltd | Communication Services | large | 21,978 | Strong Buy | D+ | B+ | A+ | A | C+ |
-| 5 | SOL.JSE | Sasol Ltd | Basic Materials | mid | 6,849 | Strong Buy | A+ | C+ | B- | B+ | C+ |
-| 6 | GND.JSE | Grindrod | Industrials | small | 1,161 | Buy | C- | A | B+ | A | C+ |
-| 7 | SRE.JSE | Sirius Real Estate Ltd | Real Estate | mid | 2,006 | Buy | C | A- | A | B | C+ |
-| 8 | SNT.JSE | Santam | Financial Services | mid | 3,112 | Buy | C | B+ | B- | A | C+ |
-| 9 | ADH.JSE | Advtech | Consumer Defensive | small | 1,901 | Buy | F | B+ | A+ | A+ | C+ |
-| 10 | IMP.JSE | Impala Platinum Holdings Ltd | Basic Materials | mid | 9,393 | Buy | B+ | A+ | B | C- | C+ |
-| 11 | GFI.JSE | Gold Fields Ltd | Basic Materials | large | 32,753 | Buy | D+ | B+ | A+ | B+ | C+ |
-| 12 | TKG.JSE | Telkom | Communication Services | mid | 2,117 | Buy | B- | C | B+ | A | C+ |
-| 13 | OMN.JSE | Omnia Holdings Limited | Industrials | small | 1,126 | Buy | C+ | B | B- | A- | C+ |
-| 14 | HAR.JSE | Harmony Gold Mining Co. Ltd. | Basic Materials | mid | 8,890 | Buy | B | B | A | C | C+ |
-| 15 | PAN.JSE | Pan African Resources PLC | Basic Materials | mid | 2,498 | Buy | B- | A+ | A- | D+ | C+ |
-| 16 | CPI.JSE | Capitec Bank Holdings Ltd | Financial Services | large | 30,114 | Buy | D- | A- | A+ | B- | C+ |
-| 17 | DSY.JSE | Discovery Holdings Ltd | Financial Services | large | 11,511 | Hold | C | B- | B | A- | C+ |
-| 18 | SBK.JSE | Standard Bank Group Ltd | Financial Services | large | 26,753 | Hold | A- | A- | B- | C- | C+ |
-| 19 | NPH.JSE | Northam Platinum Holdings Lt | Basic Materials | mid | 5,790 | Hold | C+ | A | B | C+ | C+ |
-| 20 | NTC.JSE | Netcare | Healthcare | small | 1,272 | Hold | C | B- | B | B+ | C+ |
+| 1 | MTN.JSE | MTN Group Ltd | Communication Services | large | 23,123 | Strong Buy | C+ | A | A | B | C+ |
+| 2 | QLT.JSE | Quilter PLC | Financial Services | mid | 3,365 | Strong Buy | A | A+ | C- | B+ | C+ |
+| 3 | VOD.JSE | Vodacom Group Ltd | Communication Services | large | 21,579 | Strong Buy | D+ | B+ | A+ | A+ | C+ |
+| 4 | GND.JSE | Grindrod | Industrials | small | 1,164 | Strong Buy | C- | A | B+ | A | C+ |
+| 5 | IMP.JSE | Impala Platinum Holdings Ltd | Basic Materials | mid | 9,897 | Strong Buy | B+ | A+ | B | C | C+ |
+| 6 | HAR.JSE | Harmony Gold Mining Co. Ltd. | Basic Materials | mid | 9,009 | Buy | A- | B | A | C | C+ |
+| 7 | ADH.JSE | Advtech | Consumer Defensive | small | 1,935 | Buy | F | B+ | A+ | A+ | C+ |
+| 8 | GFI.JSE | Gold Fields Ltd | Basic Materials | large | 33,020 | Buy | D+ | B+ | A+ | B+ | C+ |
+| 9 | SRE.JSE | Sirius Real Estate Ltd | Real Estate | small | 1,955 | Buy | C | A- | A- | B- | C+ |
+| 10 | SNT.JSE | Santam | Financial Services | mid | 3,126 | Buy | C | B+ | B- | A | C+ |
+| 11 | ANG.JSE | AngloGold Ashanti Ltd | Basic Materials | large | 38,492 | Buy | C- | B | A+ | C- | A+ |
+| 12 | TKG.JSE | Telkom | Communication Services | mid | 2,112 | Buy | B- | C | B+ | A | C+ |
+| 13 | PAN.JSE | Pan African Resources PLC | Basic Materials | mid | 2,500 | Buy | B | A+ | A- | D+ | C+ |
+| 14 | OMN.JSE | Omnia Holdings Limited | Industrials | small | 1,151 | Buy | C+ | B | B- | A- | C+ |
+| 15 | CPI.JSE | Capitec Bank Holdings Ltd | Financial Services | large | 29,974 | Buy | D- | A | A+ | B- | C+ |
+| 16 | DRD.JSE | DRDGOLD Limited | Basic Materials | mid | 2,016 | Buy | C+ | B+ | B+ | B- | C+ |
+| 17 | RDF.JSE | Redefine Properties Ltd | Real Estate | mid | 2,316 | Buy | B- | B+ | A | C | C+ |
+| 18 | NPH.JSE | Northam Platinum Holdings Lt | Basic Materials | mid | 6,050 | Hold | C | A | B | C+ | C+ |
+| 19 | SBK.JSE | Standard Bank Group Ltd | Financial Services | large | 26,774 | Hold | A- | A- | B- | C- | C+ |
+| 20 | FTB.JSE | Fairvest Limited | Real Estate | small | 856 | Hold | F | A+ | A | B- | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | KIO.JSE | Kumba Iron Ore Ltd | cyclical | 3,692 | 8.99 | 1.00 | 9.99 | 是 | 是 |
-| 2 | HDC.JSE | Hudaco | general | 297 | 8.94 | 1.00 | 9.94 |  | 是 |
-| 3 | MRP.JSE | Mr Price Group Ltd | general | 2,431 | 8.93 | 1.00 | 9.93 | 是 | 是 |
-| 4 | AVI.JSE | Avi Ltd | general | 1,656 | 8.81 | 1.00 | 9.81 | 是 | 是 |
-| 5 | EXX.JSE | Exxaro Resources Ltd | cyclical | 2,612 | 9.00 | 0.60 | 9.60 | 是 | 是 |
-| 6 | CLS.JSE | Clicks | general | 2,868 | 8.54 | 0.97 | 9.51 |  | 是 |
+| 1 | KIO.JSE | Kumba Iron Ore Ltd | cyclical | 3,707 | 8.99 | 1.00 | 9.99 | 是 | 是 |
+| 2 | HDC.JSE | Hudaco | general | 299 | 8.94 | 1.00 | 9.94 |  | 是 |
+| 3 | MRP.JSE | Mr Price Group Ltd | general | 2,446 | 8.93 | 1.00 | 9.93 | 是 | 是 |
+| 4 | AVI.JSE | Avi Ltd | general | 1,654 | 8.81 | 1.00 | 9.81 | 是 | 是 |
+| 5 | CLS.JSE | Clicks | general | 2,857 | 8.70 | 1.00 | 9.70 |  | 是 |
+| 6 | EXX.JSE | Exxaro Resources Ltd | cyclical | 2,717 | 9.00 | 0.57 | 9.57 | 是 | 是 |
 | 7 | FTH.JSE | Frontier Transport Holdings  | general | 106 | 8.04 | 1.00 | 9.04 |  |  |
-| 8 | CMH.JSE | Combined Motor Holdings Limi | general | 138 | 8.00 | 1.00 | 9.00 |  |  |
-| 9 | TRU.JSE | Truworths International Ltd | general | 962 | 7.70 | 1.00 | 8.70 | 是 | 是 |
-| 10 | VAL.JSE | Valterra Platinum Limited | cyclical | 16,983 | 8.07 | 0.59 | 8.66 |  | 是 |
-| 11 | CSB.JSE | Cashbil | general | 125 | 7.61 | 1.00 | 8.61 |  |  |
-| 12 | NY1.JSE | Ninety One Ltd | general | 1,874 | 7.50 | 1.00 | 8.50 | 是 | 是 |
-| 13 | JSE.JSE | JSE Limited | general | 698 | 7.50 | 1.00 | 8.50 | 是 | 是 |
-| 14 | ACS.JSE | Acsion Ltd | general | 324 | 7.26 | 1.00 | 8.26 |  | 是 |
-| 15 | WBO.JSE | Wilson Bayly Holmes  Ovcon L | cyclical | 435 | 7.61 | 0.60 | 8.21 | 是 | 是 |
-| 16 | THA.JSE | Tharisa plc | cyclical | 353 | 7.20 | 1.00 | 8.20 |  | 是 |
-| 17 | SSW.JSE | Sibanye Stillwater Ltd | cyclical | 6,265 | 8.06 | 0.10 | 8.16 |  |  |
-| 18 | ANG.JSE | AngloGold Ashanti Ltd | cyclical | 38,469 | 8.10 | 0.00 | 8.10 |  |  |
-| 19 | VOD.JSE | Vodacom Group Ltd | general | 21,978 | 7.73 | 0.37 | 8.10 |  |  |
-| 20 | OMN.JSE | Omnia Holdings Limited | general | 1,126 | 7.03 | 1.00 | 8.03 | 是 | 是 |
+| 8 | TRU.JSE | Truworths International Ltd | general | 969 | 7.70 | 1.00 | 8.70 | 是 | 是 |
+| 9 | VAL.JSE | Valterra Platinum Limited | cyclical | 17,565 | 8.07 | 0.57 | 8.64 |  | 是 |
+| 10 | CSB.JSE | Cashbil | general | 119 | 7.61 | 1.00 | 8.61 |  |  |
+| 11 | NY1.JSE | Ninety One Ltd | general | 1,898 | 7.50 | 1.00 | 8.50 | 是 | 是 |
+| 12 | JSE.JSE | JSE Limited | general | 690 | 7.50 | 1.00 | 8.50 | 是 | 是 |
+| 13 | ACS.JSE | Acsion Ltd | general | 335 | 7.26 | 1.00 | 8.26 |  | 是 |
+| 14 | WBO.JSE | Wilson Bayly Holmes  Ovcon L | cyclical | 433 | 7.61 | 0.62 | 8.23 | 是 | 是 |
+| 15 | THA.JSE | Tharisa plc | cyclical | 345 | 7.20 | 1.00 | 8.20 |  | 是 |
+| 16 | SSW.JSE | Sibanye Stillwater Ltd | cyclical | 6,433 | 8.06 | 0.10 | 8.16 |  |  |
+| 17 | VOD.JSE | Vodacom Group Ltd | general | 21,579 | 7.73 | 0.41 | 8.14 |  |  |
+| 18 | ANG.JSE | AngloGold Ashanti Ltd | cyclical | 38,492 | 8.10 | 0.00 | 8.10 |  |  |
+| 19 | OMN.JSE | Omnia Holdings Limited | general | 1,151 | 7.03 | 1.00 | 8.03 | 是 | 是 |
+| 20 | LEW.JSE | Lewis Group Limited | general | 272 | 7.96 | 0.00 | 7.96 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
@@ -240,7 +240,7 @@ Storage 中 481 个代码(EODHD 普通股,含退市),通过股票池规则 308 �
 | 景气度 全部 (>= $50m) 前 20 名 | TGA.JSE DRD.JSE IMP.JSE CPI.JSE APN.JSE | 172% | -1.7% | -3.5% | +0.1% | -1.7% |
 | 景气度 全部 (>= $50m) AP 仿制 (12 个月) | KIO.JSE CPI.JSE MTN.JSE AMS.JSE CFR.JSE | 92% | +6.2% | -2.7% | +8.0% | -0.9% |
 | 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | TKG.JSE PAN.JSE AVI.JSE CLH.JSE KST.JSE |  | -3.9% | -7.2% | -3.1% | -6.5% |
-| 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | KIO.JSE VOD.JSE CLH.JSE JSE.JSE TKG.JSE | 209% | -0.9% | -12.9% | -0.3% | -12.3% |
+| 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | KIO.JSE VOD.JSE CLH.JSE JSE.JSE TKG.JSE | 209% | -0.9% | -12.9% | -0.3% | -12.4% |
 | 巴菲特 放宽大盘版,单只上限 5% | KIO.JSE JSE.JSE TKG.JSE CLH.JSE KST.JSE | 561% | -0.9% | -9.8% | -0.3% | -9.3% |
 
 ## 6. 多重检验

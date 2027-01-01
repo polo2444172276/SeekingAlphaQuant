@@ -1,12 +1,12 @@
 {
  "exchange": "JK",
  "market": "Indonesia (IDX)",
- "run_date": "2026-12-30",
- "git_sha": "a0f0dd9",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "1fae01d1d67287ce",
+ "data_fingerprint": "718ef1cf3a31a870",
  "storage_parts": {
-  "eod": 12,
+  "eod": 15,
   "fund": 9
  },
  "symbols_in_storage": 1018,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 982,
  "symbols_with_prices_ending_early": 71,
  "price_date_first": "1989-09-19",
- "price_date_last": "2026-12-28",
+ "price_date_last": "2026-12-30",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-19"
  ],
  "panel_rows": 145865,
- "clean_panel_rows": 38708,
- "rated_rows": 35235,
+ "clean_panel_rows": 38682,
+ "rated_rows": 35216,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-28",
- "live_rated": 157,
- "rated_per_month_2012": 167.1,
+ "live_rating_date": "2026-12-30",
+ "live_rated": 155,
+ "rated_per_month_2012": 167.0,
  "buffett_rows": 7022,
- "buffett_scored_ok_live": 136,
+ "buffett_scored_ok_live": 134,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 100,
  "benchmark": "JKSE.INDX",
@@ -111,5 +111,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 59
+ "runtime_s": 63
 }

@@ -1,12 +1,12 @@
 {
  "exchange": "WAR",
  "market": "Warsaw",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "417d96624cf985f1",
+ "data_fingerprint": "dff50b349c0d1453",
  "storage_parts": {
-  "eod": 12,
+  "eod": 15,
   "fund": 7
  },
  "symbols_in_storage": 1009,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 720,
  "symbols_with_prices_ending_early": 166,
  "price_date_first": "1995-01-03",
- "price_date_last": "2026-12-23",
+ "price_date_last": "2026-12-30",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-14"
  ],
- "panel_rows": 94895,
- "clean_panel_rows": 79312,
- "rated_rows": 33230,
+ "panel_rows": 94883,
+ "clean_panel_rows": 79334,
+ "rated_rows": 33244,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-23",
- "live_rated": 177,
- "rated_per_month_2012": 154.3,
- "buffett_rows": 3074,
- "buffett_scored_ok_live": 345,
+ "live_rating_date": "2026-12-30",
+ "live_rated": 178,
+ "rated_per_month_2012": 154.4,
+ "buffett_rows": 3066,
+ "buffett_scored_ok_live": 342,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 60,
  "benchmark": "ETFBW20TR.WAR",
@@ -50,7 +50,7 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 3,
+ "eodhd_credits_this_run": 4,
  "coverage_2012": {
   "micro": {
    "stock_months": 1327,
@@ -114,5 +114,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 35
+ "runtime_s": 40
 }

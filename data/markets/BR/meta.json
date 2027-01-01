@@ -1,23 +1,23 @@
 {
  "exchange": "BR",
  "market": "Brussels",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "299d89524873c5f8",
+ "data_fingerprint": "b1233e0e20d3614d",
  "storage_parts": {
-  "eod": 7,
-  "fund": 4
+  "eod": 11,
+  "fund": 10
  },
  "symbols_in_storage": 244,
  "symbols_in_universe": 168,
  "symbols_priced_in_universe": 168,
  "symbols_with_prices_ending_early": 63,
  "price_date_first": "1987-01-02",
- "price_date_last": "2026-12-24",
+ "price_date_last": "2026-12-31",
  "fundamentals_fetched": [
   "2026-12-13",
-  "2026-12-19"
+  "2027-01-01"
  ],
  "panel_rows": 29394,
  "clean_panel_rows": 22464,
@@ -25,7 +25,7 @@
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-24",
+ "live_rating_date": "2026-12-31",
  "live_rated": 74,
  "rated_per_month_2012": 79.6,
  "buffett_rows": 1377,
@@ -117,5 +117,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 28
+ "runtime_s": 36
 }

@@ -1,505 +1,487 @@
 rating_date,symbol,name,isin,sector,industry,branch,status,market_cap,adv_usd,vol_1y,quality_score,value_score,total_score,quality_passed,expected_return,owner_yield,median_op_margin,median_rotic,ten_year_yield,stmt_currency,latest_fy,in_topn,S0_pass,large_q7_v05_pass
-2026-12-24,VCI.V,Vitreous Glass Inc,CA92852B1013,Industrials,Waste Management,general,ok,2.92466e+07,2309.41,0.33114,8.97,0.69,9.66,8,0.0802606,0.0725191,0.333328,1.07963,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,TTZ.V,Total Telcom Inc,CA89151N1096,Technology,Communication Equipment,general,ok,8.24104e+06,3039.7,0.829024,8.31,1,9.31,7,0.109098,0.0590981,0.213089,0.529138,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,RX.V,Biosyent Inc.,CA0906901081,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,1.44675e+08,44100,0.314258,9,0.24,9.24,9,0.052277,0.0278074,0.257138,1.4363,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,FBF.V,Fab-Form Industries Ltd.,CA3027351053,Basic Materials,Building Materials,cyclical,ok,6.7161e+06,346.16,0.366018,8.1,1,9.1,4,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,SSA.V,Spectra Inc.,CA84757D1006,Consumer Cyclical,Auto Parts,cyclical,ok,1.6321e+06,0,0.544369,8.1,1,9.1,4,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,IQ.V,AirIQ Inc,CA0091204036,Technology,Software - Application,general,ok,8.41641e+06,277.826,0.660235,8.09,0.39,8.48,6,0.0617187,0.0243357,0.139365,0.590452,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,IEI.V,Imperial Equities Inc.,CA4527371096,Real Estate,Real Estate Services,general,ok,2.80042e+07,0,0.282537,7,0.85,7.85,7,0.0905919,0.063567,0.71568,0.0576077,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,WBE.V,Westbond Enterprises Corp,CA95712L1022,Basic Materials,Paper & Paper Products,cyclical,ok,4.96752e+06,0,0.655246,6.58,1,7.58,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,CTZ.V,NamSys Inc,CA6300001071,Technology,Software - Application,cyclical,ok,2.28305e+07,2384.36,0.425917,7.1,0.31,7.41,3,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,ATY.V,Atico Mining Corporation,CA0475591099,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.56554e+07,8518.32,0.871126,6.3,1,7.3,3,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,DSY.V,Destiny Media Technologies Inc,,Technology,Software - Application,cyclical,ok,2.41884e+06,0,1.74709,6.3,1,7.3,3,,,,,0.037013,USD,2025-08-31,False,False,False
-2026-12-24,JTC.V,JEMTEC Inc,CA4759012038,Technology,Scientific & Technical Instruments,cyclical,ok,1.75355e+06,0,1.0756,6.3,1,7.3,3,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,BCF.V,Builders Capital Mortgage Corp,CA12008G1019,Financial Services,Mortgage Finance,bank,ok,2.21087e+07,3442.33,0.274473,6.16,1,7.16,3,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,IRO.V,Inter Rock Minerals Inc,CA4583541079,Consumer Defensive,Packaged Foods,general,ok,2.73421e+07,0,0.401462,6.14,1,7.14,5,0.130229,0.0802289,0.0427414,0.413233,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,HME.V,Hemisphere Energy Corporation,CA4236301020,Energy,Oil & Gas E&P,cyclical,ok,1.50612e+08,149418,0.321908,6.3,0.7,7,3,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,BRM.V,BioRem Inc.,CA09068G1046,Industrials,Pollution & Treatment Controls,cyclical,ok,5.77379e+07,29367.3,0.494594,6.9,0,6.9,3,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GUF.V,Gulf & Pacific Equities Corp,CA4019151030,Real Estate,Real Estate Services,general,ok,9.2548e+06,0,0.28546,6.73,0.04,6.77,5,0.0398459,0.0452841,0.385571,0.03864,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,IVX.V,Inventronics Ltd,CA4612082095,Industrials,Metal Fabrication,cyclical,ok,2.30932e+06,0,0.645437,5.71,1,6.71,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,OGN.V,Orogen Royalties Inc,CA68707R1038,Basic Materials,Gold,cyclical,ok,1.65581e+08,39829.9,0.715275,6.3,0.3,6.6,3,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,CAF.V,Canaf Investments Inc,CA13682P1027,Basic Materials,Coking Coal,cyclical,ok,1.15726e+07,681.493,0.347048,5.6,0.7,6.3,2,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,BQE.V,BQE Water Inc,CA0556402059,Industrials,Waste Management,cyclical,ok,6.41868e+07,14117.9,0.399111,6.24,0,6.24,2,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AFCC-H.V,Automotive Finco Corp,,Financial Services,Credit Services,general,ok,1.36795e+07,1158.69,0.446255,6.16,0,6.16,5,,,0.709145,0.0580247,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CMI.V,C-Com Satellite Systems Inc.,CA1250091008,Technology,Communication Equipment,cyclical,ok,1.85681e+07,8179.66,0.525889,5.15,1,6.15,2,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,THX.V,Thor Explorations Ltd.,CA8851491040,Basic Materials,Gold,cyclical,ok,4.5944e+08,221247,0.599176,5.4,0.7,6.1,2,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,MMY.V,Monument Mining Limited,CA61531Y1051,Basic Materials,Gold,cyclical,ok,1.74647e+08,105998,0.632213,5.4,0.7,6.1,2,,,,,0.037013,USD,2026-06-30,True,False,False
-2026-12-24,NXG.V,NexgenRX Inc.,CA65337X1042,Healthcare,Health Information Services,general,ok,1.2269e+07,3032.04,0.706329,5,1,6,5,0.15967,0.15967,0.0394708,0.0367892,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,FDI.V,Findev Inc,,Financial Services,Mortgage Finance,bank,ok,5.792e+06,0,0.518534,5.49,0.5,5.99,3,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,REKO.V,Reko International Group Inc,CA75941H1064,Industrials,Specialty Industrial Machinery,cyclical,ok,2.38972e+07,0,0.547433,5.11,0.71,5.82,2,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,FP.V,FP Newspapers Inc,CA3025862010,Communication Services,Publishing,general,ok,3.46489e+06,0,0.611136,5,0.73,5.73,5,0.0829311,0.0329311,-0.12656,-0.0317342,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NLH.V,Nova Leap Health Corp,CA66980G1090,Healthcare,Medical Care Facilities,general,ok,2.8125e+07,1771.54,0.74741,5.55,0.16,5.71,4,0.0469628,0.0469628,0.0255528,0.130152,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,GQC.V,GoldQuest Mining Corp.,CA38144C1005,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.58128e+08,7850.7,1.44746,5.4,0.3,5.7,2,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,MOO.V,Mooncor Oil & Gas Corp,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.80602e+07,3675.3,0.622404,5.4,0.3,5.7,2,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,TMG.V,Thermal Energy International Inc.,CA88346B1031,Industrials,Pollution & Treatment Controls,cyclical,ok,1.43036e+07,5412.21,0.650286,5.52,0,5.52,2,,,,,0.037013,CAD,2026-05-31,False,False,False
-2026-12-24,MON.V,Montero Mining and Exploration Ltd,CA6126483032,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.26183e+06,316.645,1.06025,4.5,1,5.5,2,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AFM.V,Alphamin Res,MU0456S00006,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.09533e+09,438179,0.582356,5.4,0.05,5.45,2,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,NSE.V,New Stratus Energy Inc,,Energy,Oil & Gas E&P,cyclical,ok,4.32455e+07,28267.2,0.699619,5.4,0,5.4,2,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PTC.V,Petrox Resources Corp,,Energy,Oil & Gas E&P,cyclical,ok,989221,98.4627,1.57527,5.4,0,5.4,3,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,HMT.V,Halmont Properties Corporation,CA40637F1036,Real Estate,Real Estate Services,general,ok,1.71372e+08,0,0.66935,5.3,0,5.3,4,0.00392408,0.00392408,0.769002,0.046482,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,ZOMD.V,Zoomd Technologies Ltd,CA98981L1004,Communication Services,Internet Content & Information,general,ok,1.97665e+07,18065.8,0.787203,5.27,0,5.27,4,,,-0.0466721,-0.722982,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,XL.V,XXL Energy Corp,CA98418B1058,Energy,Oil & Gas E&P,cyclical,ok,707925,0,0.55018,4.5,0.7,5.2,2,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,BLM.V,BluMetric Environmental Inc,CA0964271096,Industrials,Waste Management,cyclical,ok,2.68338e+07,10350.7,0.709277,4.66,0.3,4.96,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,RET-A.V,Reitmans (Canada) Limited,CA7594042052,Consumer Cyclical,Apparel Retail,cyclical,ok,7.24821e+07,15162.1,0.294271,4.05,0.78,4.83,2,,,,,0.037013,CAD,2026-01-31,False,False,False
-2026-12-24,UFC.V,Urbanfund Corp,CA9169101024,Real Estate,Real Estate - Diversified,general,ok,3.42331e+07,299.787,0.38818,4.08,0.69,4.77,3,0.0806473,0.0306473,0.393603,0.0333891,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,EOG.V,Eco Atlantic Oil & Gas Ltd,CA27887W1005,Energy,Oil & Gas E&P,cyclical,ok,1.88205e+08,22914.9,0.76036,4.5,0,4.5,2,,,,,0.037013,USD,2026-03-31,True,False,False
-2026-12-24,KTN.V,Kootenay Silver Inc,CA5005837037,Basic Materials,Silver,cyclical,ok,5.09612e+07,72263.3,0.86362,4.5,0,4.5,2,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GSI.V,Gatekeeper Systems Inc,CA36734X1042,Industrials,Security & Protection Services,general,ok,1.18368e+08,103984,0.581054,4.45,0,4.45,3,0.00757598,0.00757598,0.0472765,0.0747181,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,TPL.V,Tethys Petroleum Ltd,KYG876361257,Energy,Oil & Gas E&P,cyclical,ok,6.72877e+07,75.2954,1.26414,4.45,0,4.45,2,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,KDOZ.V,Kidoz Inc.,,Communication Services,Advertising Agencies,general,ok,7.78114e+06,733.433,0.846441,4.41,0,4.41,3,0.0107573,0.0107573,-0.122749,-1.12329,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,INX.V,In-Touch Survey Systems Ltd.,CA46118C1059,Technology,Software - Application,cyclical,ok,9.2747e+06,854.743,0.947051,3.6,0.63,4.23,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,RW.V,Renoworks Software Inc,CA7598871027,Technology,Software - Application,general,ok,3.99543e+06,5268.71,0.843125,4,0,4,4,-0.0492607,-0.0492607,-0.0832394,-inf,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MCM-A.V,Matachewan Consolidated Mines Limited,,Energy,Oil & Gas E&P,cyclical,ok,2.66365e+06,0,1.71656,3.93,0,3.93,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AEP.V,Atlas Engineered Products Ltd,CA0493041085,Industrials,Building Products & Equipment,cyclical,ok,2.94138e+07,15437.7,0.441209,3.6,0.3,3.9,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,VTX.V,Vertex Resource Group Ltd,CA92536G1046,Industrials,Waste Management,cyclical,ok,1.83542e+07,279.743,0.70287,2.89,1,3.89,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,BEW.V,Bewhere Holdings Inc,CA08825T1021,Technology,Communication Equipment,general,ok,3.94809e+07,5831.91,0.338208,3.81,0,3.81,3,0.00539984,0.00539984,0.023869,-0.00124505,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,DE.V,Decisive Dividend Corp,CA24345T1003,Industrials,Conglomerates,cyclical,ok,1.10325e+08,35745.5,0.251283,3.73,0.07,3.8,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AWI.V,Advent Wireless Inc,CA0076421019,Consumer Cyclical,Specialty Retail,general,ok,3.91096e+06,0,0.604599,3.8,0,3.8,3,-0.00679362,-0.00679362,-0.0534567,-0.0469347,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GSKR.V,Goldsky Resources Corp.,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.83926e+08,297271,0.677024,3.6,0,3.6,2,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,ALV.V,Alvopetro Energy,CA02255Q2099,Energy,Oil & Gas E&P,cyclical,ok,2.31577e+08,249175,0.358333,3.6,0,3.6,2,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,ZNG.V,Group Eleven Resources Corp,CA39944P1018,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.1451e+08,35335.2,0.864679,3.6,0,3.6,2,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PPP.V,Prospector Metals Corp,CA74359L1058,Basic Materials,Gold,cyclical,ok,5.80415e+07,131253,0.826608,3.6,0,3.6,2,,,,,0.037013,CAD,2026-05-31,False,False,False
-2026-12-24,KDK.V,Kodiak Copper Corp,CA50012K1066,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.70026e+07,21202.6,0.679079,3.6,0,3.6,2,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,VCU.V,Vizsla Copper Corp,CA92858X1078,Basic Materials,Copper,cyclical,ok,3.54909e+07,91246.9,0.844312,3.6,0,3.6,2,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,FFOX.V,Firefox Gold Corp,,Basic Materials,Gold,cyclical,ok,1.39396e+07,10666.5,0.930927,3.6,0,3.6,2,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MOX.V,Morien Resources Corp,CA61763R2081,Energy,Thermal Coal,cyclical,ok,7.97183e+06,703.803,0.696973,3.6,0,3.6,2,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MET.V,Metalore Resources Ltd,CA5913071034,Energy,Oil & Gas E&P,cyclical,ok,2.78442e+06,0,0.511795,3.6,0,3.6,2,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,DTEA.V,DAVIDsTEA Inc.,,Consumer Defensive,Packaged Foods,general,ok,2.77392e+07,5485.69,0.769677,3.54,0,3.54,3,-0.0235524,-0.0235524,-0.036305,-0.149151,0.037013,CAD,2026-01-31,False,False,False
-2026-12-24,PKT.V,Parkit Enterprise Inc,CA70137X1069,Real Estate,Real Estate Services,general,ok,7.56215e+07,3404.63,2.81588,3.5,0,3.5,3,0.0280729,0.0280729,-0.717576,-0.0243129,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MPH.V,Medicure Inc,CA58469E4085,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,4.67846e+07,18741.1,0.936001,3.5,0,3.5,3,-0.0320017,0.0179983,-0.0407452,-0.420897,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,TLA.V,Titan Logix Corp.,CA88831E1097,Industrials,Specialty Industrial Machinery,general,ok,9.34037e+06,1258.41,0.467263,3.5,0,3.5,3,-0.221487,-0.221487,-0.118046,-0.168918,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,NWX.V,Newport Exploration,CA6518531034,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.25669e+06,289.33,0.864092,2.78,0.7,3.48,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,CFY.V,CF Energy Corp,CA12529J1057,Utilities,Utilities - Regulated Gas,general,ok,3.90437e+06,0,0.651335,3.44,0,3.44,2,-0.147009,-0.147009,0.151676,0.063973,0.037013,CNY,2025-12-31,False,False,False
-2026-12-24,ENW.V,EnWave Corporation,CA29410K1084,Industrials,Specialty Industrial Machinery,general,ok,1.82087e+07,5200.96,0.926394,3.34,0,3.34,2,-0.0892397,-0.0892397,-0.130485,-0.274353,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,APL.V,Appulse Corp,CA03833A1049,Industrials,Pollution & Treatment Controls,general,ok,2.78141e+06,0,0.656098,3.27,0,3.27,2,-0.000240883,-0.000240883,0.0383138,0.0374626,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,XX.V,Avante Logixx Inc,CA05351B3074,Industrials,Security & Protection Services,general,ok,3.15842e+07,2821.84,0.450991,3.21,0,3.21,3,-0.0145311,-0.0145311,-0.0193205,-0.121305,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,NCI.V,NTG Clarity Networks Inc.,CA62940V2030,Technology,Software - Application,general,ok,1.21351e+07,7510.72,0.8461,3.18,0,3.18,2,-0.03018,-0.03018,0.0863678,0.32971,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NUG.V,Nulegacy Gold Corporation,CA67053L1085,Basic Materials,Gold,cyclical,ok,444049,0,0.758396,3.03,0,3.03,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,ROK.V,ROK Resources Inc,CA77544C1041,Energy,Oil & Gas E&P,cyclical,ok,3.89239e+07,90336.4,0.66694,2.68,0.33,3.01,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,WRLG.V,West Red Lake Gold Mines Ltd.,,Basic Materials,Gold,cyclical,ok,9.82991e+07,267963,0.662295,2.7,0.3,3,1,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,ALTU.V,Altura Energy Corp.,,Energy,Oil & Gas E&P,cyclical,ok,7.51311e+06,5118.12,1.2486,2.7,0.3,3,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,NBVA.V,Nubeva Technologies Ltd,CA67021Y1097,Technology,Software - Infrastructure,general,ok,7.33856e+06,1123.51,1.20317,3,0,3,3,-0.247396,-0.247396,-1.72112,-20.6413,0.037013,USD,2026-04-30,False,False,False
-2026-12-24,VXL.V,Vaxil Bio Ltd,CA92243L1076,Healthcare,Biotechnology,general,ok,305534,0,0.74953,3,0,3,3,,,,-inf,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NVI.V,Novra Technologies Inc,CA67010X1042,Technology,Communication Equipment,general,ok,3.02582e+06,58.5631,1.34327,2.99,0,2.99,2,-0.0314333,0.0185667,-0.0856265,-0.667409,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MCS.V,McChip Resources Inc,CA5799031052,Energy,Oil & Gas E&P,cyclical,ok,2.82558e+06,0,0.890837,2.8,0,2.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,BZ.V,Benz Mining Corp,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.78783e+08,108609,0.963103,2.7,0,2.7,1,,,,,0.037013,CAD,2026-04-30,True,False,False
-2026-12-24,MKO.V,Mako Mining Corp,CA56089A4000,Basic Materials,Gold,cyclical,ok,7.08659e+08,521680,0.544882,2.7,0,2.7,1,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,AMX.V,Amex Gold Mining Inc.,CA03114B1022,Basic Materials,Gold,cyclical,ok,4.06079e+08,237888,0.641604,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,SLI.V,Standard Lithium Ltd,CA8536061010,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.66682e+08,268813,0.717654,2.7,0,2.7,1,,,,,0.037013,USD,2026-06-30,True,False,False
-2026-12-24,CAD.V,Colonial Coal International Corp,CA1956151098,Basic Materials,Coking Coal,cyclical,ok,2.5859e+08,155212,0.623371,2.7,0,2.7,1,,,,,0.037013,CAD,2026-07-31,True,False,False
-2026-12-24,KRY.V,Koryx Copper Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.55943e+08,152807,0.672199,2.7,0,2.7,1,,,,,0.037013,CAD,2025-08-31,True,False,False
-2026-12-24,PCU.V,Pecoy Copper Corp.,,Basic Materials,Gold,cyclical,ok,2.55589e+08,177249,0.692477,2.7,0,2.7,1,,,,,0.037013,CAD,2025-10-31,True,False,False
-2026-12-24,TTS.V,Tintina Mines Limited,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.42677e+08,33375.1,1.37351,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,SVRS.V,Silver Storm Mining Ltd.,CA82825J1093,Basic Materials,Silver,cyclical,ok,2.39809e+08,250650,0.964155,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,QTWO.V,Q2 Metals Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.3258e+08,210312,0.663813,2.7,0,2.7,1,,,,,0.037013,CAD,2026-02-28,True,False,False
-2026-12-24,RECO.V,Reconnaissance Energy Africa Ltd,CA75624R1082,Energy,Oil & Gas E&P,cyclical,ok,1.76609e+08,64808.4,0.733364,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,True,False,False
-2026-12-24,RVG.V,Revival Gold Inc,CA76151P1018,Basic Materials,Gold,cyclical,ok,1.53986e+08,83343.7,0.747099,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,True,False,False
-2026-12-24,ANDC.V,Andina Copper Corporation,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.53979e+08,154410,0.847646,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,CAMB.V,Cambria Gold Mines Inc.,,Basic Materials,Gold,cyclical,ok,1.51032e+08,225349,1.0639,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,AHR.V,Amarc Resources Ltd.,CA0229121094,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.38591e+08,38043,0.607144,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,True,False,False
-2026-12-24,LRA.V,Lara Exploration Ltd.,CA5166831092,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.38321e+08,5885.59,0.481608,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,SEI.V,Sintana Energy Inc,CA82938H1073,Energy,Oil & Gas E&P,cyclical,ok,1.32846e+08,34376,0.541516,2.7,0,2.7,1,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,MKA.V,Mkango Resources Ltd,CA60686A4090,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.31102e+08,4956.25,0.820048,2.7,0,2.7,1,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,GOT.V,Goliath Resources Ltd,CA38171A2092,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.2775e+08,191137,0.651923,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,True,False,False
-2026-12-24,TUF.V,Honey Badger Silver Inc,CA4383401011,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.25291e+08,307293,1.17299,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,GSVR.V,Guanajuato Silver Company Ltd,CA40066W1068,Basic Materials,Silver,cyclical,ok,1.21616e+08,247252,0.901378,2.7,0,2.7,1,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,HHH.V,Helius Minerals Limited,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.21157e+08,29655.9,0.743881,2.7,0,2.7,1,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,SSV.V,Southern Silver Exploration Corp.,CA8438142033,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.18515e+08,169960,1.02379,2.7,0,2.7,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,LCX.V,Lycos Energy Inc.,,Energy,Oil & Gas E&P,cyclical,ok,1.1844e+08,209531,0.602348,2.7,0,2.7,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,CGNT.V,Copper Giant Resources Corp.,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.16721e+08,380385,0.971936,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MGM.V,Maple Gold Mines Ltd,CA5651271077,Basic Materials,Gold,cyclical,ok,1.08681e+08,77475.2,0.752121,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,BRAU.V,Big Ridge Gold Corp,CA08949R1073,Basic Materials,Gold,cyclical,ok,1.08196e+08,51493.4,0.917437,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,PNPN.V,Power Metallic Mines Inc.,CA7393011092,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.03443e+08,169213,0.693359,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AAG.V,Aftermath Silver Ltd,CA00831V2057,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.77423e+07,168683,0.895492,2.7,0,2.7,1,,,,,0.037013,CAD,2026-05-31,False,False,False
-2026-12-24,MGG.V,Minaurum Silver Inc.,CA60252Q1019,Basic Materials,Silver,cyclical,ok,8.91228e+07,40143.6,1.04797,2.7,0,2.7,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,NIM.V,Nicola Mining Inc,CA65405R1047,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.00104e+07,20027.9,0.519231,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GRSL.V,GR Silver Mining Ltd,CA36258E1025,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.32984e+07,82996.5,1.03623,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AUMB.V,1911 Gold Corp,CA65442J1075,Basic Materials,Gold,cyclical,ok,7.29448e+07,198019,0.871086,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SURG.V,Surge Copper Corp,CA86881M1041,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.04449e+07,94525.7,0.927298,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,TNR.V,TNR Gold Corp.,CA87262G1046,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.41821e+07,42917,0.913308,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AZS.V,Arizona Gold & Silver Inc.,CA0405821087,Basic Materials,Other Precious Metals & Mining,cyclical,ok,6.37527e+07,12850.4,0.856004,2.7,0,2.7,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,AFE.V,Africa Energy Corp,CA00830W1059,Energy,Oil & Gas E&P,cyclical,ok,5.3208e+07,0,1.24434,2.7,0,2.7,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,IPT.V,IMPACT Silver Corp.,CA45257A1021,Basic Materials,Silver,cyclical,ok,5.23925e+07,51585,0.837853,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PGE.V,Stillwater Critical Minerals Corp,CA86074L1031,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.22729e+07,44953.1,1.03448,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,KC.V,Kutcho Copper Corp,CA5013771053,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.89362e+07,13384.1,1.1052,2.7,0,2.7,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,SGO.V,Sonoro Gold Corp,CA83571A1021,Basic Materials,Other Precious Metals & Mining,cyclical,ok,4.75071e+07,14470.3,0.749288,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,EDG.V,Endurance Gold Corp,CA29267M1086,Basic Materials,Gold,cyclical,ok,4.74378e+07,5703.63,0.963096,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GSR.V,Gold Strike Resources Corp.,CA38074C1041,Basic Materials,Gold,cyclical,ok,4.56928e+07,21370.3,0.815776,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,HAN.V,Hannan Metals Ltd,CA4105841064,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.50075e+07,14191.4,0.928776,2.7,0,2.7,1,,,,,0.037013,CAD,2026-05-31,False,False,False
-2026-12-24,LI.V,American Lithium Corp,CA0272592092,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.0105e+07,19896.8,0.721536,2.7,0,2.7,1,,,,,0.037013,CAD,2026-02-28,False,False,False
-2026-12-24,PEAK.V,Sun Peak Metals Corp,CA86687M1005,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.43834e+07,6126.47,0.6966,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SME.V,Sama Resources Inc.,CA79586X1033,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.43114e+07,15355.4,1.02932,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PGZ.V,Pan Global Resources Inc,CA69806A1084,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.42731e+07,14134.5,0.735592,2.7,0,2.7,1,,,,,0.037013,CAD,2026-01-31,False,False,False
-2026-12-24,ETL.V,E3 Lithium Ltd.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.24548e+07,37218.6,0.573705,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,RK.V,Rockhaven Resources Ltd,CA77340P1018,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.18751e+07,3051.91,1.0754,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,IVS.V,Inventus Mining Corp,CA4612172003,Basic Materials,Gold,cyclical,ok,3.15043e+07,8922.16,0.686872,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NVRO.V,NVRO Metals Limited,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.14024e+07,12735.1,0.837489,2.7,0,2.7,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,RPX.V,Red Pine Exploration Inc,CA75686Y7028,Basic Materials,Gold,cyclical,ok,3.11924e+07,34887.6,0.866941,2.7,0,2.7,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,TGOL.V,Thunder Gold Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.05782e+07,23309.5,1.18549,2.7,0,2.7,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,PHNM.V,Phenom Resources Corp,CA71743P1071,Basic Materials,Gold,cyclical,ok,2.96928e+07,6928.23,1.11425,2.7,0,2.7,1,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,NMI.V,Namibia Critical Metals Inc,CA62988F1027,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.84553e+07,1335.45,1.2672,2.7,0,2.7,1,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,EMO.V,Emerita Resources Corp,CA29102L4064,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.6884e+07,46356,0.999319,2.7,0,2.7,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,GUN.V,Gunpoint Exploration Ltd,CA4030691071,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.58356e+07,0,0.847534,2.7,0,2.7,1,,,,,0.037013,CAD,2024-12-31,False,False,False
-2026-12-24,DAU.V,Desert Gold Ventures Inc,CA25039N4084,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.49491e+07,9290.45,0.962751,2.7,0,2.7,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,HPQ.V,HPQ Silicon Inc.,CA40444R1001,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.46642e+07,17183.7,0.844604,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,VML.V,Viscount Mining Corp.,CA92834X1069,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.29541e+07,10423.7,1.03841,2.7,0,2.7,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,STS.V,South Star Mining Corp,CA8404352004,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.27539e+07,2976.85,0.88912,2.7,0,2.7,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,DEFN.V,Defense Metals Corp,CA2446331035,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.20391e+07,24571.7,0.775354,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,RAK.V,Rackla Metals Inc,CA7500802029,Basic Materials,Gold,cyclical,ok,2.16241e+07,18145.2,0.982993,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,DEF.V,Defiance Silver Corp,CA2447672080,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.09995e+07,24396.1,0.954792,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,LEM.V,Leading Edge Materials Corp,CA52171T1003,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.06836e+07,2835.43,0.92986,2.7,0,2.7,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,IGO.V,Independence Gold Corp,CA45344A1075,Basic Materials,Gold,cyclical,ok,2.05895e+07,12259,0.848118,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CGD.V,Carlin Gold Corporation,CA1422401002,Basic Materials,Gold,cyclical,ok,2.03172e+07,11213.4,1.18151,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,BBB.V,Brixton Metals Corporation,CA11120Q3026,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.9575e+07,24082.3,0.839287,2.7,0,2.7,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,MGRO.V,MustGrow Biologics Corp.,,Basic Materials,Agricultural Inputs,cyclical,ok,1.86619e+07,7765.19,0.832929,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SAG.V,Sterling Metals Corp,CA85941M1041,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.83793e+07,13362.8,0.827014,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,QZM.V,Quartz Mountain Resources Ltd,CA74773L3011,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.80915e+07,2281.17,0.823645,2.7,0,2.7,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,CDA.V,Canuc Resources Corp,CA1389093040,Energy,Oil & Gas E&P,cyclical,ok,1.62906e+07,3210.51,0.76334,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AMM.V,Almaden Minerals Ltd.,,Basic Materials,Gold,cyclical,ok,1.62804e+07,1669.4,0.997871,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,ANOR.V,AnorTech Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.61635e+07,3318.23,1.66254,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,CDB.V,Cordoba Minerals Corp,CA21852Q6022,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.59821e+07,0,3.20059,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PRG.V,Precipitate Gold Corp,CA74019D1050,Basic Materials,Gold,cyclical,ok,1.55224e+07,1610.72,1.66795,2.7,0,2.7,1,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,DLTA.V,Delta Resources Ltd,CA24780P1009,Basic Materials,Gold,cyclical,ok,1.53872e+07,6990.97,0.887814,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PJX.V,PJX Resources Inc,CA72585A1093,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.43347e+07,1835.85,0.995147,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CEC.V,Compliance Energy Corp.,,Energy,Oil & Gas E&P,cyclical,ok,1.42614e+07,5483.74,1.54603,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MN.V,Manganese X Energy Corp,CA5626783008,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.36241e+07,2007.88,0.954091,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,ALGR.V,Algo Grande Copper Corp.,,Basic Materials,Gold,cyclical,ok,1.36168e+07,25650.6,1.0374,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,COR.V,Camino Minerals Corporation,CA1380502080,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.30693e+07,12186.7,0.88266,2.7,0,2.7,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,VIPR.V,Silver Viper Minerals Corp,CA8283341029,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.27208e+07,11360.9,0.918475,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GZD.V,Grizzly Discoveries Inc,CA3986921037,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.22366e+07,1713.32,1.98366,2.7,0,2.7,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,TWO.V,T2 Metals Corp.,,Basic Materials,Copper,cyclical,ok,1.13815e+07,4589.19,0.992974,2.7,0,2.7,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,RYO.V,Rio Silver Inc,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.11619e+07,12174.5,1.18794,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,BVA.V,Bravada Gold Corporation,CA10567D2041,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.10203e+07,8404.78,1.27937,2.7,0,2.7,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,PTU.V,Purepoint Uranium Group Inc,CA7462341032,Energy,Uranium,cyclical,ok,1.06442e+07,8929.39,0.745138,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,WIL.V,Wilton Resources Inc,CA97263A1057,Energy,Oil & Gas E&P,cyclical,ok,9.76158e+06,5838.01,1.16565,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CCMC.V,Core Critical Metals Corp.,,Basic Materials,Gold,cyclical,ok,9.71327e+06,1380.28,2.1042,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,GMV.V,GMV Minerals Inc,CA3620M15016,Basic Materials,Gold,cyclical,ok,9.40603e+06,4990.94,1.02056,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,PER.V,Peruvian Metals Corp,CA7156971086,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.28394e+06,2789.14,1.36589,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,VZZ.V,Val-d'Or Mining Corporation,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.1709e+06,2342.52,1.39592,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CN.V,Condor Resources Inc,CA20676U1049,Basic Materials,Other Precious Metals & Mining,cyclical,ok,8.47411e+06,941.193,1.08416,2.7,0,2.7,1,,,,,0.037013,CAD,2026-02-28,False,False,False
-2026-12-24,NTH.V,Nord Precious Metals Mining Inc.,,Basic Materials,Silver,cyclical,ok,7.67618e+06,6966.57,0.738151,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,NAR.V,North Arrow Minerals Inc,CA6572802024,Basic Materials,Other Precious Metals & Mining,cyclical,ok,7.50546e+06,2262.35,1.19963,2.7,0,2.7,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,STRM.V,Storm Exploration Inc.,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,7.07445e+06,7150.24,1.0759,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,JZR.V,Jazz Resources Inc,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.3376e+06,6045.94,0.90957,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,CPAU.V,Copaur Minerals Inc,CA2172051039,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.30127e+06,1293.27,1.09091,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,TBK.V,Trailbreaker Resources Ltd,CA89279P1018,Basic Materials,Gold,cyclical,ok,5.9522e+06,1905.74,1.21897,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,WRR.V,Walker River Resources Corp.,CA9317781040,Basic Materials,Gold,cyclical,ok,5.65194e+06,2352.98,1.09651,2.7,0,2.7,1,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,AMCO.V,Americore Resources Corp.,CA03090L1085,Basic Materials,Silver,cyclical,ok,5.36684e+06,1476.12,1.25312,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,OTMC.V,Oreterra Metals Corp.,,Basic Materials,Gold,cyclical,ok,4.84685e+06,4480.08,2.62806,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,WGF.V,Wescan Goldfields Inc,CA95081V2021,Basic Materials,Gold,cyclical,ok,4.57007e+06,1715.06,1.54436,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,DMCU.V,Domestic Metals Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.51245e+06,3878.76,1.25496,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SDR.V,Stroud Resources Ltd,CA8634433053,Energy,Oil & Gas E&P,cyclical,ok,4.43567e+06,583.191,1.44494,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,TES.V,Tesoro Minerals Corp.,CA88160V1022,Basic Materials,Gold,cyclical,ok,4.33412e+06,0,1.06915,2.7,0,2.7,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,TTG.V,Trident Gold Corp.,,Energy,Oil & Gas E&P,cyclical,ok,3.8898e+06,1196.5,1.71941,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,TG.V,Trifecta Gold Ltd,CA89615V1013,Basic Materials,Gold,cyclical,ok,3.8127e+06,2061.91,0.776563,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MAX.V,Max Resource Corp,CA57772U3073,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.48287e+06,1287.29,1.09072,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,URZ.V,Urz Energy Corp,,Energy,Uranium,cyclical,ok,3.28514e+06,683.236,1.15876,2.7,0,2.7,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,CPL.V,Copper Lake Resources Ltd,CA21750Y1034,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.20603e+06,1026.6,4.44839,2.7,0,2.7,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,MQM.V,Metalquest Mining Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.1405e+06,969.08,1.52212,2.7,0,2.7,1,,,,,0.037013,CAD,2026-01-31,False,False,False
-2026-12-24,CLV.V,Canoe Mining Ventures Corp,,Basic Materials,Gold,cyclical,ok,2.98173e+06,0,0.800201,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,ADZ.V,Adamera Minerals Corp.,CA00547Y1051,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.85721e+06,1274.1,1.47575,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SKEL.V,Skeleton Coast Uranium Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.82317e+06,928.306,1.0165,2.7,0,2.7,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,PE.V,Pure Energy Minerals Ltd,CA74624B7007,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.32147e+06,247.499,1.57743,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,NCP.V,Nickel Creek Platinum Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.2858e+06,1019.63,1.52498,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MUR.V,Murchison Minerals Ltd,CA6264262099,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.10017e+06,94.555,1.02054,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,KIP.V,Kiplin Metals Inc,CA4972522052,Basic Materials,Gold,cyclical,ok,1.74205e+06,70.7638,1.16766,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CTA.V,Centaurus Energy Inc,CA15138B1085,Energy,Oil & Gas E&P,cyclical,ok,1.14805e+06,0,1.90202,2.7,0,2.7,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,TCCM.V,Three Crowns Critical Metals Inc.,,Basic Materials,Gold,cyclical,ok,800825,146.408,4.70367,2.7,0,2.7,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PAT.V,Patriot One Technologies Inc,,Energy,Uranium,cyclical,ok,708209,36.6019,3.14956,2.7,0,2.7,1,,,,,0.037013,CAD,2025-07-31,False,False,False
-2026-12-24,ENRG.V,New Energy Metals Corp,CA6438442023,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,476021,0,1.39407,2.7,0,2.7,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,KYS-H.V,Kaymus Resources Inc,,Energy,Oil & Gas E&P,cyclical,ok,355124,0,2.16658,2.7,0,2.7,1,,,,,0.037013,CAD,2025-07-31,False,False,False
-2026-12-24,COV.V,Covalon Technologies Ltd.,CA22282D3022,Healthcare,Medical Instruments & Supplies,general,ok,9.47335e+07,45008.5,0.595281,2.69,0,2.69,2,-0.0166359,-0.0166359,-0.0629686,-0.443667,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,XGC.V,Xali Gold Corp,CA98387F1036,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.2457e+07,3264.54,0.974748,2.55,0,2.55,1,,,,,0.037013,USD,2026-03-31,False,False,False
-2026-12-24,STE.V,Starr Peak Exploration Ltd,CA85562P1053,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.43165e+06,2154.29,0.71036,2.52,0,2.52,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,VUX.V,Vital Energy Inc,CA92847K1093,Energy,Oil & Gas E&P,cyclical,ok,5.76568e+06,0,1.24921,2.52,0,2.52,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PWER.V,Global Power Solutions Corp.,CA37893J1003,Industrials,Engineering & Construction,general,ok,2.18638e+06,508.941,1.19796,2.51,0,2.51,2,-0.118506,-0.118506,-0.167334,-0.351785,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,AMT.V,AmeriTrust Financial Technologies Inc.,,Technology,Software - Application,general,ok,9.05265e+07,88076,1.18896,2.5,0,2.5,2,-0.110118,-0.110118,-4.01652,-16.4045,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,ONE.V,01 Quantum Inc.,CA67088Q1063,Technology,Software - Application,general,ok,2.93148e+07,14339.1,1.01803,2.5,0,2.5,2,-0.0156522,-0.0156522,-0.932956,-inf,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,CTEK.V,CLEANTEK Industries Inc,CA18453K2083,Industrials,Specialty Industrial Machinery,general,ok,1.73901e+07,6757.76,0.815169,2.5,0,2.5,2,-0.0239442,-0.0239442,-0.397241,-0.229489,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PINK.V,Perimeter Medical Imaging AI Inc,CA71385D1078,Healthcare,Medical Devices,general,ok,1.39063e+07,11573.2,1.41043,2.5,0,2.5,2,-1.37796,-1.37796,-40.2944,-inf,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,LQWD.V,LQwD FinTech Corp,CA50213W1077,Technology,Software - Application,general,ok,1.32994e+07,2958.31,1.02722,2.5,0,2.5,2,-0.477291,-0.477291,-230.677,-1.78492,0.037013,CAD,2026-02-28,False,False,False
-2026-12-24,ADYA.V,Adya Inc,CA00783P2061,Communication Services,Telecom Services,general,ok,6.09127e+06,0,1.10084,2.5,0,2.5,2,-0.0361579,-0.0361579,-0.081188,-inf,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,DAR.V,Darelle Online Solutions Inc,,Communication Services,Internet Content & Information,general,ok,4.10004e+06,0,1.54051,2.5,0,2.5,2,-0.00863061,-0.00863061,-3.1017,-inf,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,THRM.V,Therma Bright Inc,CA8834261080,Healthcare,Medical Devices,general,ok,3.78489e+06,283.927,1.41386,2.5,0,2.5,2,-0.364219,-0.364219,-50.742,-inf,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,RCT.V,Rochester Resources Ltd,CA77174P3007,Basic Materials,Gold,cyclical,ok,2.84711e+06,0,2.1867,1.8,0.7,2.5,1,,,,,0.037013,CAD,2026-05-31,False,False,False
-2026-12-24,CVW.V,CVW Sustainable Royalties Inc.,CA12670M1059,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.04813e+08,15399,0.660841,2.49,0,2.49,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AXL.V,Arrow Exploration Corp,CA04274P1053,Energy,Oil & Gas E&P,cyclical,ok,9.51187e+07,240048,0.689401,2.45,0,2.45,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,OMI.V,Orosur Mining Inc,CA6871961059,Basic Materials,Gold,cyclical,ok,4.33338e+07,16862.9,1.05533,2.38,0,2.38,1,,,,,0.037013,USD,2026-05-31,False,False,False
-2026-12-24,DB.V,Decibel Cannabis Company Inc,CA2434371001,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,4.21675e+07,19155.7,0.639385,2.38,0,2.38,2,-0.0190746,-0.0190746,-0.00900083,-0.0820844,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GSD.V,Devonian Health Group Inc,CA2518341078,Healthcare,Biotechnology,general,ok,1.24943e+07,899.362,5.98053,2.38,0,2.38,2,-0.160101,-0.160101,-1.27053,-1.42746,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,JG.V,Japan Gold Corp,CA4710821071,Basic Materials,Gold,cyclical,ok,2.82369e+07,6734.76,1.10925,2.35,0,2.35,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,QST.V,Questor Technology Inc.,CA7479461013,Industrials,Pollution & Treatment Controls,general,ok,2.7108e+06,1216.58,1.02443,2.35,0,2.35,1,-4.13525,-4.13525,-0.215326,-0.217679,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,QYOU.V,Qyou Media Inc,CA77584B1076,Communication Services,Entertainment,general,ok,1.05325e+07,3125.74,0.887656,2.23,0,2.23,2,-0.500723,-0.500723,-0.849544,-4.28954,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MENE.V,Mene Inc,CA58680T1012,Consumer Cyclical,Luxury Goods,general,ok,3.09815e+07,1810.53,0.881814,2.2,0,2.2,2,0.0107923,0.0107923,-0.0509076,-0.121887,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CMU.V,Comet Industries Ltd,,Real Estate,Real Estate Services,general,ok,1.58776e+07,0,0.427424,2.19,0,2.19,1,-0.0253019,-0.0253019,-0.20044,-0.0725397,0.037013,CAD,2026-01-31,False,False,False
-2026-12-24,LIO.V,Lion One Metals Limited,CA5362161047,Basic Materials,Gold,cyclical,ok,5.08669e+07,32097.8,1.12106,2.08,0,2.08,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,OML.V,Omni-Lite Industries Canada Inc.,CA6819761066,Industrials,Metal Fabrication,general,ok,4.26363e+07,20998.4,0.661114,2.08,0,2.08,2,0.0280164,0.00308258,-0.017764,-0.0237474,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,TRO.V,Taranis Resources Inc,CA87609B1076,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.30414e+06,17.4295,0.856423,2.07,0,2.07,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,TWR.V,Tower Resources Ltd,CA89185T1066,Basic Materials,Gold,cyclical,ok,1.47098e+07,4835.99,0.78833,2.06,0,2.06,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,QNC.V,Quantum eMotion Corp.,CA74767K1030,Technology,Software - Infrastructure,general,ok,3.18188e+08,603032,1.09782,2,0,2,2,-0.00966741,-0.00966741,-986.626,-11.3628,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,RSS.V,Resaas Services Inc,CA76083V1013,Technology,Software - Application,general,ok,2.49003e+07,6259.8,0.658037,2,0,2,2,-0.0393496,-0.0393496,-4.64391,-inf,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,ADK.V,Diagnos Inc,CA2524423068,Healthcare,Health Information Services,general,ok,2.36655e+07,42875.2,0.709879,2,0,2,2,-0.0882006,-0.0882006,-8.48821,-26.3549,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,VM.V,Voyageur Pharmaceuticals Ltd,CA92918C1014,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,2.02833e+07,5169.67,0.952448,2,0,2,2,-0.0743455,-0.0743455,-302.316,-1.807,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,NKW-H.V,Oceanic Wind Energy Inc.,,Utilities,Utilities - Renewable,general,ok,4.56624e+06,310.245,2.12816,2,0,2,2,-0.0582844,-0.0582844,,-inf,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,DHB.V,Delivra Health Brands Inc.,,Consumer Defensive,Packaged Foods,general,ok,1.85258e+06,117.823,1.10398,2,0,2,2,-0.646969,-0.646969,-0.951284,-0.764749,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,GPUS.V,Alset AI Ventures Inc.,,Technology,Software - Application,general,ok,1.82569e+06,5470.85,1.58045,2,0,2,2,-1.12321,-1.12321,-24.9007,-inf,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,TAJ.V,Tajiri Resources Corp,,Basic Materials,Gold,cyclical,ok,1.90661e+07,6059.36,0.752074,1.92,0,1.92,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,NCX.V,NorthIsle Copper and Gold Inc,CA66644R1038,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.81149e+08,897995,0.675219,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,FDR.V,Founders Metals Inc.,CA3505901056,Basic Materials,Gold,cyclical,ok,6.16685e+08,740038,0.721919,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,True,False,False
-2026-12-24,GRZ.V,Gold Reserve Inc,CA38068N3067,Basic Materials,Gold,cyclical,ok,4.43888e+08,20753.3,0.849778,1.8,0,1.8,1,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,BYN.V,Banyan Gold Corp,CA06683K1066,Basic Materials,Gold,cyclical,ok,4.11026e+08,494300,0.749918,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,True,False,False
-2026-12-24,ALDE.V,Aldebaran Resources Inc,CA01408J3029,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.10378e+08,240601,0.75166,1.8,0,1.8,1,,,,,0.037013,CAD,2026-06-30,True,False,False
-2026-12-24,REG.V,Regulus Resources Inc,CA75915M1077,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.07002e+08,83380.3,0.465268,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,True,False,False
-2026-12-24,SLG.V,San Lorenzo Gold Corp,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.04369e+08,435843,1.13874,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,TAU.V,Thesis Gold Inc,CA8839301097,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.92912e+08,431413,0.669616,1.8,0,1.8,1,,,,,0.037013,CAD,2026-02-28,True,False,False
-2026-12-24,ITR.V,Integra Resources Corp,CA45826T5098,Basic Materials,Gold,cyclical,ok,3.32439e+08,525622,0.65177,1.8,0,1.8,1,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,RDS.V,Ressources Minieres Radisson Inc,CA76125W5054,Basic Materials,Gold,cyclical,ok,3.10495e+08,293267,0.726218,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,SIG.V,Sitka Gold Corp.,,Basic Materials,Gold,cyclical,ok,2.74207e+08,171073,0.648568,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,CDPR.V,Cerro de Pasco Resources Inc.,CA1568281051,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.65269e+08,163338,0.734798,1.8,0,1.8,1,,,,,0.037013,USD,2026-03-31,True,False,False
-2026-12-24,CBR.V,Cabral Gold Inc,CA1271061022,Basic Materials,Gold,cyclical,ok,2.53076e+08,254802,0.675154,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,MOON.V,Blue Moon Metals Inc.,CA09570Q1037,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.37639e+08,795118,0.838641,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,LA.V,Los Andes Copper Limited,CA5443122000,Basic Materials,Copper,cyclical,ok,2.34756e+08,10806.3,0.604771,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,True,False,False
-2026-12-24,GAL.V,Galantas Gold Corp,CA36315W3012,Basic Materials,Gold,cyclical,ok,2.20834e+08,146161,1.11836,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,UCU.V,Ucore Rare Metals Inc,CA90348V3011,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.17594e+08,361359,1.02101,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,SALT.V,Atlas Salt Inc,CA04943J1003,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.00133e+08,172914,0.70466,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,CUU.V,Copper Fox Metals Inc.,CA21749Q1046,Basic Materials,Copper,cyclical,ok,1.88087e+08,20578,0.830928,1.8,0,1.8,1,,,,,0.037013,CAD,2025-10-31,True,False,False
-2026-12-24,WGO.V,White Gold Corp,CA9638101068,Basic Materials,Gold,cyclical,ok,1.8609e+08,258960,0.764812,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,MLP.V,Millennial Potash Corp.,CA60041F1018,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.64742e+08,319005,0.860265,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,True,False,False
-2026-12-24,BMM.V,Black Mammoth Metals Corp,CA09215W1014,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.48193e+08,19860.5,0.802484,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,DBG.V,Doubleview Gold Corp,CA25862T1003,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.44661e+08,159275,0.957526,1.8,0,1.8,1,,,,,0.037013,CAD,2026-02-28,True,False,False
-2026-12-24,TUD.V,Tudor Gold Corp,CA89901P1071,Basic Materials,Gold,cyclical,ok,1.33741e+08,160713,0.727702,1.8,0,1.8,1,,,,,0.037013,CAD,2026-03-31,True,False,False
-2026-12-24,GG.V,Golconda Gold Ltd.,CA36316B1085,Basic Materials,Gold,cyclical,ok,1.29993e+08,110423,0.835845,1.8,0,1.8,1,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,KTO.V,K2 Gold Corporation,CA50117M1068,Basic Materials,Gold,cyclical,ok,1.13152e+08,28770.2,0.682353,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SCOT.V,Scottie Resources Corp,CA81012R5024,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.06747e+08,48862.6,0.736967,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,NEXG.V,NeXGold Mining Corp,CA65345V1085,Basic Materials,Gold,cyclical,ok,1.01883e+08,294477,0.936525,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CKG.V,Chesapeake Gold Corp.,CA1651841027,Basic Materials,Other Precious Metals & Mining,cyclical,ok,9.98824e+07,47482.5,1.03759,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GLAD.V,Gladiator Metals Corp,CA37653W1014,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.94649e+07,97108.8,0.996871,1.8,0,1.8,1,,,,,0.037013,CAD,2026-02-28,False,False,False
-2026-12-24,SVE.V,Silver One Resources Inc,CA8280621092,Basic Materials,Silver,cyclical,ok,9.47576e+07,56182.9,1.02039,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AGX.V,Silver X Mining Corp,CA8283411079,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.54898e+07,246849,0.893465,1.8,0,1.8,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,SPA.V,Spanish Mountain Gold Ltd,CA8464811097,Basic Materials,Gold,cyclical,ok,8.29148e+07,47552.2,0.837995,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NRC.V,NMC Resource Corporation,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.68413e+07,27974.5,0.785591,1.8,0,1.8,1,,,,,0.037013,CAD,2026-05-31,False,False,False
-2026-12-24,GWM.V,Galway Metals Inc.,CA3645852086,Basic Materials,Gold,cyclical,ok,7.57858e+07,145750,0.873896,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,WPG.V,West Point Gold Corp.,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,7.05797e+07,86045.2,0.920338,1.8,0,1.8,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,GPH.V,Graphite One Inc,CA38871F1027,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.92836e+07,22911.4,0.68636,1.8,0,1.8,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,SOI.V,Sirios Resources Inc.,CA8299085081,Basic Materials,Gold,cyclical,ok,6.8642e+07,44109,0.710309,1.8,0,1.8,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,OCO.V,Oroco Resource Corp,CA6870331007,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.70384e+07,38375.6,1.02675,1.8,0,1.8,1,,,,,0.037013,CAD,2026-05-31,False,False,False
-2026-12-24,ARIC.V,Awale Resources Ltd,CA05455R2081,Basic Materials,Gold,cyclical,ok,6.64285e+07,31159.3,0.734324,1.8,0,1.8,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,MSR.V,Minsud Resources Corp,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.29066e+07,0,0.788475,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,APGO.V,Apollo Silver Corp,CA03770A1093,Basic Materials,Silver,cyclical,ok,6.26208e+07,127876,0.916242,1.8,0,1.8,1,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,NILI.V,Surge Battery Metals Inc,CA86882X1096,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.21787e+07,205459,0.776924,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,HI.V,Highland Copper Company Inc.,CA43004Y1016,Basic Materials,Copper,cyclical,ok,6.18265e+07,5289.16,0.751278,1.8,0,1.8,1,,,,,0.037013,USD,2026-06-30,False,False,False
-2026-12-24,VUL.V,Vulcan Minerals Inc.,CA9289451044,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.7509e+07,5155.65,0.921282,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,WVM.V,West Vault Mining,CA95640X1033,Basic Materials,Gold,cyclical,ok,5.70897e+07,1321.85,0.761885,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SRL.V,Salazar Resources Limited,CA7940071045,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.64834e+07,8925.99,0.855963,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NCAU.V,Newcore Gold Ltd,CA65118M1032,Basic Materials,Gold,cyclical,ok,5.45031e+07,24722,0.824153,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SHL.V,Homeland Nickel Inc.,CA85290C1032,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.16418e+07,35420.9,1.26049,1.8,0,1.8,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,FPX.V,FPX Nickel Corp,CA3025911023,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.06578e+07,7675.25,0.722588,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MMA.V,Midnight Sun Mining Corp,CA5980151057,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.06397e+07,67583.9,0.794222,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,WHN.V,Westhaven Ventures Inc,CA9603501060,Basic Materials,Gold,cyclical,ok,5.01758e+07,35299.8,0.756822,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PWM.V,Power Metals Corp,CA73929Q1072,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.86783e+07,29421,0.672714,1.8,0,1.8,1,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,ECR.V,Cartier Resources Inc,CA1467721082,Basic Materials,Gold,cyclical,ok,4.82134e+07,23581.8,0.72521,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,TIG.V,Triumph Gold Corp,CA8968121043,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.74458e+07,94891.4,0.831055,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,YGT.V,Gold Terra Resource Corp,CA38076F1053,Basic Materials,Gold,cyclical,ok,4.71713e+07,18278,0.790871,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CRE.V,Critical Elements Lithium Corporation,CA22675W1077,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.57389e+07,12204.1,0.690866,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,CANX.V,CANEX Metals Inc,CA13751X1015,Basic Materials,Gold,cyclical,ok,4.55e+07,44096.6,0.963967,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,SYH.V,Skyharbour Resources Ltd,CA8308166096,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.50722e+07,76123,0.79905,1.8,0,1.8,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,FL.V,Frontier Lithium Inc,CA35910P1099,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.4546e+07,22706.3,0.545804,1.8,0,1.8,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,TUO.V,Teuton Resources Corp.,CA88162H2000,Basic Materials,Other Precious Metals & Mining,cyclical,ok,4.38286e+07,7325.79,0.733839,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AVN.V,Avanti Energy Inc,CA0534984087,Energy,Oil & Gas E&P,cyclical,ok,4.35885e+07,24685,1.02167,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CCCM.V,C3 Metals Inc,CA22945L1058,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.19445e+07,16029.6,0.868404,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,BKM.V,Pacific Booker Minerals Inc.,CA69403R1082,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.05832e+07,21718.5,1.04061,1.8,0,1.8,1,,,,,0.037013,CAD,2026-01-31,False,False,False
-2026-12-24,TSG.V,Tristar Gold,CA89678B1094,Basic Materials,Gold,cyclical,ok,4.05007e+07,16698.9,0.953156,1.8,0,1.8,1,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,YARR.V,Pirate Gold Corp.,CA7242551041,Basic Materials,Gold,cyclical,ok,3.89e+07,15774.9,0.96446,1.8,0,1.8,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,CVV.V,CanAlaska Uranium Ltd,CA13709C1005,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.6181e+07,51692.7,0.861731,1.8,0,1.8,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,FAN.V,First Atlantic Nickel & Cobalt Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.61581e+07,71225.1,1.04672,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,BRW.V,Brunswick Exploration Inc,CA1170881041,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.54381e+07,35620.3,1.23354,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,RGC.V,Heliostar Metals Ltd,,Basic Materials,Gold,cyclical,ok,3.43653e+07,3547.95,0.768043,1.8,0,1.8,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,DMX.V,District Metals Corp,CA2548481043,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.39496e+07,43211,1.18386,1.8,0,1.8,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,AZT.V,Aztec Minerals Corp,CA0548271000,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.34901e+07,19400,0.840728,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NEXM.V,NexMetals Mining Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.20628e+07,79266.9,0.723036,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,WMK.V,Whitemud Resources Inc,CA9654241046,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.20597e+07,0,1.21769,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,RYR.V,Royal Road Minerals Ltd,JE00BWH5YF45,Basic Materials,Gold,cyclical,ok,3.13575e+07,4735.6,0.902873,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,OCI.V,Orecap Invest Corp.,,Basic Materials,Gold,cyclical,ok,3.02985e+07,5386.76,0.830656,1.8,0,1.8,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,RCK.V,Rock Tech Lithium Inc,CA77273P2017,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.02625e+07,12590.5,0.783102,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CTM.V,Canterra Minerals Corporation,CA1381342007,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.99797e+07,11688.6,0.873897,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,LITH.V,Lithium Chile Inc,CA53681G1090,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.95833e+07,13684.2,0.897736,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NKG.V,Nevada King Gold Corp,CA6413531071,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.9389e+07,8410.08,0.970677,1.8,0,1.8,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,GFG.V,GFG Resources Inc,CA36165F1018,Basic Materials,Gold,cyclical,ok,2.9118e+07,4803.57,0.525185,1.8,0,1.8,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,RDU.V,Radius Gold Inc.,CA7504681007,Basic Materials,Gold,cyclical,ok,2.82367e+07,65775.1,1.10906,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AZM.V,Azimut Exploration Inc.,CA3019501012,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.70229e+07,21747.5,0.637715,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,MD.V,Midland Exploration Inc,CA59751U1003,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.69731e+07,6399.22,0.556229,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,ESK.V,Eskay Mining Corp,CA2964371066,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.64928e+07,8100.18,1.04057,1.8,0,1.8,1,,,,,0.037013,CAD,2026-02-28,False,False,False
-2026-12-24,GPG.V,Grande Portage Resources Ltd,CA38655P2017,Basic Materials,Gold,cyclical,ok,2.62888e+07,6940.43,0.987604,1.8,0,1.8,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,GRDM.V,Grid Metals Corp,CA39814L1076,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.52505e+07,9790.98,0.742844,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MMG.V,Metallic Minerals Corp,CA59126M1068,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.51392e+07,10610.7,0.811648,1.8,0,1.8,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,TK.V,Tinka Resources Limited,CA8875221001,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.47106e+07,8744.48,0.722671,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,RRI.V,Riverside Resources Inc,CA76927D1015,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.37817e+07,5404.54,0.923315,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,GLDC.V,Cassiar Gold Corp,CA1482391069,Basic Materials,Gold,cyclical,ok,2.36639e+07,23939.2,0.929431,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,GLB.V,Goldbank Mining Corp,CA38076A2056,Basic Materials,Gold,cyclical,ok,2.34803e+07,0,1.05239,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,VAU.V,Viva Gold Corp,CA92852M1077,Basic Materials,Gold,cyclical,ok,2.3398e+07,3146.24,0.787635,1.8,0,1.8,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,LMS.V,Less Mess Storage Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.27311e+07,4743.36,0.764023,1.8,0,1.8,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,B.V,BCM Resources Corp,CA07329N1087,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.25133e+07,46618.9,1.83128,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,SRC.V,Stakeholder Gold Corp,CA85255R3018,Basic Materials,Gold,cyclical,ok,2.18939e+07,6434.97,0.570133,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,FOR.V,Fortune Bay Corp,CA34964F1099,Basic Materials,Gold,cyclical,ok,2.1759e+07,11385.3,0.786649,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AUAU.V,A2 Gold Corp,CA01750B1058,Basic Materials,Gold,cyclical,ok,2.05211e+07,12943.1,0.81132,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,SEVA.V,Seva Mining Corp.,,Basic Materials,Gold,cyclical,ok,1.98724e+07,7754.38,1.04623,1.8,0,1.8,1,,,,,0.037013,CAD,2026-01-31,False,False,False
-2026-12-24,NPR.V,North Peak Resources Ltd,,Basic Materials,Gold,cyclical,ok,1.94055e+07,6408.83,0.683895,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MUN.V,Mundoro Capital Inc,CA6261351077,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.80464e+07,2389.24,0.804517,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SMN.V,Sun Summit Minerals Corp,CA86687V1004,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.79637e+07,13767.9,0.933293,1.8,0,1.8,1,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,SMD.V,Strategic Metals Ltd,CA8627591073,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.76173e+07,2279.08,0.777567,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,FCI.V,First Canadian Graphite Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.74461e+07,17763.4,1.19312,1.8,0,1.8,1,,,,,0.037013,CAD,2026-02-28,False,False,False
-2026-12-24,VCG.V,Visionary Copper and Gold Mines Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.72668e+07,7802.49,1.02281,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,DEC.V,Decade Resources Ltd,CA2427792056,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.68886e+07,25518.9,1.66786,1.8,0,1.8,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,DEX.V,Almadex Minerals Ltd,CA02028L1076,Basic Materials,Gold,cyclical,ok,1.66708e+07,4050.01,0.750162,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,KNG.V,Kingsmen Resources Ltd,CA49639T2011,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.64013e+07,13903.5,0.92668,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,BEX.V,Benton Resources Inc,CA0832981090,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.52688e+07,4358.94,0.920295,1.8,0,1.8,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,NBM.V,Neo Battery Materials Ord Shs,CA62908A1003,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.48792e+07,8953.53,0.889326,1.8,0,1.8,1,,,,,0.037013,CAD,2026-02-28,False,False,False
-2026-12-24,HMR.V,Homerun Resources Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.48719e+07,11843.9,0.773786,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,EPL.V,Eagle Plains Resources Ltd.,CA2699062022,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.44732e+07,2003,0.81935,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CBG.V,Chibougamau Independent Mines Inc,CA1671012039,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.29163e+07,183.881,0.787881,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CVB.V,Compass Gold Corp,CA20451T4054,Basic Materials,Gold,cyclical,ok,1.29035e+07,402.97,1.13816,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,EMNT.V,Eminent Gold Corp,CA2913411054,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.27569e+07,6532.58,1.06282,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,HPL.V,Horizon Petroleum Ltd,CA44053J2011,Energy,Oil & Gas E&P,cyclical,ok,1.232e+07,14658.6,1.30297,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,COCO.V,Coast Copper Corp,CA1903401091,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.20648e+07,11475.7,1.14817,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PNTR.V,Pantera Silver Corp,CA69867T1030,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.19196e+07,1246.56,1.20177,1.8,0,1.8,1,,,,,0.037013,CAD,2026-05-31,False,False,False
-2026-12-24,VRR.V,VR Resources Ltd,CA91831M1059,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.13537e+07,23071,1.90832,1.8,0,1.8,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,PUMA.V,Puma Exploration Inc,CA74588S2029,Basic Materials,Gold,cyclical,ok,1.12979e+07,5061.53,0.967017,1.8,0,1.8,1,,,,,0.037013,CAD,2026-02-28,False,False,False
-2026-12-24,HWY.V,Highway 50 Gold Corp,CA4312481035,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.12454e+07,1847.53,0.847676,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MTT.V,Magna Terra Minerals Inc,CA5592712007,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.81787e+06,6208.39,0.959995,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,JUGR.V,Juggernaut Exploration Ltd,CA48132D2005,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.73879e+06,27464,0.876974,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,MCI.V,Minnova Corp,CA6042501008,Basic Materials,Gold,cyclical,ok,9.58426e+06,11122.8,1.0251,1.8,0,1.8,1,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,GRG.V,Golden Arrow Resources Corp,CA38080W1023,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.2165e+06,1795.59,1.24491,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,DME.V,Desert Mountain Energy Corp,CA25043D1078,Energy,Oil & Gas E&P,cyclical,ok,8.97203e+06,2886.32,1.05674,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,BTT.V,Bitterroot Resources Ltd,CA0919012074,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.8377e+06,3620.46,1.35477,1.8,0,1.8,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,GGL.V,GGL Resources Corp,CA36171B3002,Basic Materials,Other Precious Metals & Mining,cyclical,ok,8.73071e+06,0,2.11183,1.8,0,1.8,1,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,RLYG.V,Riley Gold Corp,CA76666D1069,Basic Materials,Other Precious Metals & Mining,cyclical,ok,8.68642e+06,439.223,1.27941,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GDP.V,Golden Pursuit Resources Ltd,CA38117L2021,Basic Materials,Other Precious Metals & Mining,cyclical,ok,7.88091e+06,0,1.07505,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,BEA.V,Belmont Resources Inc,CA0804995029,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.851e+06,1978.25,1.86736,1.8,0,1.8,1,,,,,0.037013,CAD,2026-01-31,False,False,False
-2026-12-24,LXM.V,Lux Metals Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.53075e+06,6425.91,1.26003,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,W.V,Spartan Metals Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.64975e+06,11541.9,0.933288,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,FTUR.V,Future Fuels Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.50312e+06,7120.65,1.30511,1.8,0,1.8,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,BAT.V,Batero Gold Corp,CA0705051021,Basic Materials,Other Precious Metals & Mining,cyclical,ok,6.42423e+06,31.3731,1.17023,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,SNG.V,Silver Range Resources Ltd,CA82809P1053,Basic Materials,Other Precious Metals & Mining,cyclical,ok,6.21533e+06,621.71,0.950709,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,KORE.V,Kore Mining Ltd,CA50067K1003,Basic Materials,Gold,cyclical,ok,6.01384e+06,216.126,1.26729,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CPI.V,Carlton Precious Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.87752e+06,881.933,1.35816,1.8,0,1.8,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,SAE.V,Sable Resources Ltd,CA7857133069,Basic Materials,Other Precious Metals & Mining,cyclical,ok,5.6931e+06,4712.35,1.01385,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,LPK.V,Lupaka Gold Corp.,CA5504351019,Basic Materials,Gold,cyclical,ok,5.2601e+06,87.1475,1.34216,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NAM.V,New Age Metals Inc,CA64157G1019,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.10953e+06,5065.71,0.98065,1.8,0,1.8,1,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,FMN.V,Fidelity Minerals Corp,CA31622P2061,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.66571e+06,91.5833,1.38299,1.8,0,1.8,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,DYG.V,Dynasty Gold Corp,CA2681322061,Basic Materials,Gold,cyclical,ok,4.60076e+06,5107.89,0.95111,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,IMR.V,iMetal Resources Inc,CA45250A3073,Basic Materials,Gold,cyclical,ok,4.14768e+06,5082.63,1.178,1.8,0,1.8,1,,,,,0.037013,CAD,2026-05-31,False,False,False
-2026-12-24,VIZ.V,Visionary Gold Corp,CA92838A1021,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.74499e+06,1645.34,1.08313,1.8,0,1.8,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,CLIC.V,Comet Lithium Corporation,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.52136e+06,1273.22,0.87295,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SCLT.V,Searchlight Resources Inc,CA81222L1058,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.34044e+06,4993.55,1.51607,1.8,0,1.8,1,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,OBUL.V,One Bullion Limited,,Basic Materials,Gold,cyclical,ok,3.22214e+06,1355.32,1.15888,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,VGD.V,Visible Gold Mines Inc,CA92834E3068,Basic Materials,Gold,cyclical,ok,3.21596e+06,97.6052,0.893723,1.8,0,1.8,1,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,OPW.V,Opawica Explorations Inc,CA6834766009,Basic Materials,Gold,cyclical,ok,3.15628e+06,4174.19,1.20395,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,AUEN.V,Golden Sky Minerals Corp,CA38118M1005,Basic Materials,Gold,cyclical,ok,2.62618e+06,1212.92,0.975317,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NL.V,Northern Lion Gold Corp,CA6653783036,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.32866e+06,0,1.42075,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,VLI.V,Vision Lithium Inc,CA92837C1095,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.22572e+06,714.958,3.63774,1.8,0,1.8,1,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,LKY.V,Lucky Minerals Inc,CA5495464060,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.19856e+06,0,2.96569,1.8,0,1.8,1,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,AVG.V,Avidian Gold Corp,CA05369E4004,Basic Materials,Gold,cyclical,ok,1.19051e+06,220.483,0.906736,1.8,0,1.8,1,,,,,0.037013,USD,2026-06-30,False,False,False
-2026-12-24,LTX.V,Labrador Technologies Inc,CA50544R2072,Energy,Oil & Gas E&P,cyclical,ok,1.03206e+06,0,1.89266,1.8,0,1.8,1,,,,,0.037013,CAD,2025-10-31,False,False,False
-2026-12-24,JDN.V,Jayden Resources Inc,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,958742,0,3.42454,1.8,0,1.8,1,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SUGR.V,Sucro Limited,CA8650013094,Consumer Defensive,Confectioners,general,ok,1.5958e+08,7349.23,0.687807,1.66,0,1.66,1,-0.116158,-0.116158,0.0830094,0.0281045,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,PNG.V,Kraken Robotics Inc,CA50077N1024,Technology,Scientific & Technical Instruments,general,ok,8.977e+08,2.62571e+06,0.743499,1.62,0,1.62,1,-0.0108416,-0.0108416,-0.14419,-0.393835,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,AXE.V,Acceleware Ltd,CA00433V1085,Technology,Software - Application,general,ok,7.98292e+06,0,1.29875,1.58,0,1.58,1,-0.129287,-0.129287,-2.17193,-inf,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SMY.V,Search Minerals Inc,CA8122181057,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.33073e+06,1220.94,1.31592,1.52,0,1.52,0,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,EQ.V,EQ Inc.,CA26884V1076,Communication Services,Advertising Agencies,general,ok,4.60935e+07,8111.69,0.167125,1.5,0,1.5,1,-0.034762,-0.034762,-0.218681,-3.9434,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,TLT.V,Theralase Technologies Inc.,CA88337V1004,Healthcare,Medical Devices,general,ok,3.9955e+07,8784.47,0.884686,1.5,0,1.5,1,-0.0776328,-0.0776328,-4.43019,-3.19523,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,DMGI.V,Dmg Blockchain Solutions Inc,CA23345B2003,Financial Services,Capital Markets,general,ok,3.96681e+07,35834,0.963222,1.5,0,1.5,1,-11.2041,-11.2041,-0.429984,-0.159917,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,VITA.V,Vitalist Inc.,,Technology,Information Technology Services,general,ok,2.97896e+07,231.812,1.06038,1.5,0,1.5,1,-0.10558,-0.10558,-1.07664,-inf,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,SPOT.V,Goldspot Discoveries Corp,CA38155A1003,Technology,Information Technology Services,general,ok,2.50955e+07,6870.15,0.888063,1.5,0,1.5,1,,,-0.930657,-9.14429,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MYID.V,Reklaim Ltd,CA7594021007,Technology,Software - Application,general,ok,2.33099e+07,9939.35,1.14323,1.5,0,1.5,1,-0.0608025,-0.0608025,-0.439694,-41.4001,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,YES.V,CHAR Technologies Ltd,CA15957L1040,Industrials,Waste Management,general,ok,1.52243e+07,7221.75,0.597404,1.5,0,1.5,1,-0.368055,-0.368055,-2.54007,-2.81191,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,CNO.V,California Nanotechnologies Corp,CA1304921010,Industrials,Metal Fabrication,general,ok,1.47885e+07,3317.88,0.873797,1.5,0,1.5,1,-0.00608709,-0.00608709,0.0160831,0.02275,0.037013,USD,2026-02-28,False,False,False
-2026-12-24,ASG.V,Aurora Spine Corp,CA05206X1087,Healthcare,Medical Devices,general,ok,4.72744e+06,111.549,1.0997,1.5,0,1.5,1,-0.179301,-0.179301,-0.108938,-0.310271,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,RIWI.V,Riwi Corp,CA7496011007,Technology,Software - Application,general,ok,1.677e+06,418.308,1.31761,1.5,0,1.5,1,-0.251898,-0.251898,-0.12694,-1.05346,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,ZDC.V,Zedcor Energy,CA98923V1094,Industrials,Security & Protection Services,general,ok,4.57574e+08,701511,0.577156,1.46,0,1.46,1,-0.0207113,-0.0207113,0.0437698,0.00972324,0.037013,CAD,2025-12-31,True,False,False
-2026-12-24,INEO.V,INEO Tech Corp,CA45674Q1028,Communication Services,Advertising Agencies,general,ok,2.14646e+06,1121.55,1.96649,1.42,0,1.42,1,-0.772557,-0.772557,-2.11679,-9.61597,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,HITI.V,High Tide Inc,CA42981E4013,Healthcare,Pharmaceutical Retailers,general,ok,2.00412e+08,113377,0.390923,1.35,0,1.35,1,0.00607128,0.00607128,-0.0322465,-0.261914,0.037013,CAD,2025-10-31,True,False,False
-2026-12-24,OGO.V,Organto Foods Incorporated,CA68621J1049,Consumer Defensive,Food Distribution,general,ok,4.63226e+07,9497.26,0.935608,1.26,0,1.26,1,-0.0887453,-0.0887453,-0.234673,-inf,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,KEEK.V,Personas Social Incorporated,,Communication Services,Internet Content & Information,general,ok,3.58205e+06,0,1.41879,1.23,0,1.23,1,-0.122159,-0.122159,-0.693888,-inf,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,ENA.V,Enablence Technologies Inc,CA2924833023,Technology,Communication Equipment,general,ok,8.94405e+07,16223.4,1.78962,1,0,1,1,-0.0782283,-0.0782283,-2.76163,-inf,0.037013,USD,2026-06-30,False,False,False
-2026-12-24,ZEN.V,ZEN Graphene Solutions Ltd,CA98942X1024,Basic Materials,Specialty Chemicals,general,ok,4.22641e+07,23403.6,0.956374,1,0,1,1,-0.196414,-0.196414,-129.716,-0.627146,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,WEB.V,Westbridge Energy Corporation,,Utilities,Utilities - Renewable,general,ok,1.83341e+07,4935.69,0.536624,1,0,1,1,-1.78074,-1.78074,-24.5165,-4.48828,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,YTY.V,Wi2Wi Corporation,CA9774861095,Technology,Communication Equipment,general,ok,1.72755e+07,15190.3,1.12381,1,0,1,1,-0.0151154,-0.0151154,-0.117218,-0.131474,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,MKT.V,DeepMarkit Corp,CA24380K3038,Technology,Software - Infrastructure,general,ok,8.83586e+06,9339.77,1.00423,1,0,1,1,-0.187827,-0.187827,-83.4483,-inf,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,EGT.V,Eguana Technologies Inc,CA2823651054,Industrials,Electrical Equipment & Parts,general,ok,3.43505e+06,0,0.722536,1,0,1,1,-0.229399,-0.229399,-1.89139,-inf,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,RML.V,Rusoro Mining Ltd,CA7822271028,Basic Materials,Gold,cyclical,ok,4.94659e+08,28557.4,0.553066,0.9,0,0.9,0,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,SGML.V,Sigma Lithium Resources Corp,CA8265991023,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.54255e+08,292942,1.05303,0.9,0,0.9,0,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,FISH.V,Sailfish Royalty Corp,VGG7777C1023,Basic Materials,Gold,cyclical,ok,4.46042e+08,24659.3,0.598972,0.9,0,0.9,0,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,FEO.V,Oceanic Iron Ore Corp,CA67524Q1321,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.01709e+07,22959.9,0.696623,0.9,0,0.9,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,PGDC.V,Patagonia Gold Corp,CA70289T1012,Basic Materials,Other Precious Metals & Mining,cyclical,ok,7.36878e+07,13940.1,1.38212,0.9,0,0.9,0,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,SOMA.V,Soma Gold Corp,CA83445W1086,Basic Materials,Gold,cyclical,ok,3.33567e+07,49028.1,0.877748,0.9,0,0.9,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,JEV.V,Jericho Oil Corp,CA4763391063,Energy,Oil & Gas E&P,cyclical,ok,3.01154e+07,1532.92,1.17828,0.9,0,0.9,0,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,ZNX.V,ZincX Resources Corp,CA98959V1067,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.6679e+07,18769.5,1.02998,0.9,0,0.9,0,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,PLAN.V,Progressive Planet Solutions Inc,CA74337Q2009,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.53174e+07,9842.26,0.528665,0.9,0,0.9,0,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,GTC.V,Getty Copper Inc.,CA3742711045,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.09869e+07,20311.6,1.62098,0.9,0,0.9,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,ARU.V,Aurania Resources Ltd,BMG069741020,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.05599e+07,7130.38,1.09531,0.9,0,0.9,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,WHY.V,West High Yield Resources Ltd,CA9532641086,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.74793e+07,8332.35,0.778048,0.9,0,0.9,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,FHYD.V,First Hydrogen Corp,CA32057N1042,Consumer Cyclical,Auto Manufacturers,cyclical,ok,1.73418e+07,1700.42,1.01911,0.9,0,0.9,0,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,GMA.V,Geomega Resources Inc,CA37252J1057,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.68952e+07,5670.86,0.66046,0.9,0,0.9,0,,,,,0.037013,CAD,2026-05-31,False,False,False
-2026-12-24,QGR.V,Q-Gold Resources Ltd,CA7472695047,Basic Materials,Gold,cyclical,ok,1.48808e+07,15713,1.26183,0.9,0,0.9,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,CEQ.V,Criterium Energy Ltd.,,Energy,Oil & Gas E&P,cyclical,ok,1.17336e+07,4457.77,1.03578,0.9,0,0.9,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,BAU.V,Blue Star Gold Corp,CA09607B2021,Basic Materials,Gold,cyclical,ok,1.116e+07,1542.86,1.09174,0.9,0,0.9,0,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,SF.V,Safi Silver Corp.,,Basic Materials,Silver,cyclical,ok,9.27227e+06,3663.68,0.855331,0.9,0,0.9,0,,,,,0.037013,USD,2026-03-31,False,False,False
-2026-12-24,GIII.V,ReGen III Corp,CA75888V1004,Energy,Oil & Gas Refining & Marketing,cyclical,ok,8.62956e+06,2748.28,0.932557,0.9,0,0.9,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,AUQ.V,AuQ Gold Mining Inc,CA05153F1009,Basic Materials,Gold,cyclical,ok,4.59055e+06,662.321,0.813156,0.9,0,0.9,0,,,,,0.037013,CAD,2026-02-28,False,False,False
-2026-12-24,TGX.V,True North Gems Inc,CA89784R4026,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.75898e+06,0,1.2978,0.9,0,0.9,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,ASL.V,Argentum Silver Corp,CA04014D2068,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.41751e+06,0,1.30622,0.9,0,0.9,0,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,WCE.V,WesCan Energy Corp,CA9508121071,Energy,Oil & Gas E&P,cyclical,ok,3.30449e+06,331.16,1.20985,0.9,0,0.9,0,,,,,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,NXS.V,Nexus Gold Corp,CA65341L2030,Basic Materials,Gold,cyclical,ok,2.34302e+06,445.62,1.08311,0.9,0,0.9,0,,,,,0.037013,CAD,2026-01-31,False,False,False
-2026-12-24,SKK.V,Strikewell Energy Corp,CA86332H1001,Energy,Oil & Gas E&P,cyclical,ok,691665,0,0.0426443,0.9,0,0.9,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GGO.V,Galleon Gold Corp,CA36381N4093,Basic Materials,Gold,cyclical,ok,1.17329e+08,142549,0.695604,0.8,0,0.8,0,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,HFC.V,Hampton Financial Corp,CA40915Q1028,Financial Services,Capital Markets,bank,ok,8.55217e+06,0,0.568628,0.78,0,0.78,0,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,SDI.V,Stampede Drilling Inc,CA8528131045,Energy,Oil & Gas Drilling,cyclical,ok,3.45794e+07,7255.03,0.624175,0.75,0,0.75,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NVX.V,NV Gold Corp,CA67090W2085,Basic Materials,Gold,cyclical,ok,2.22869e+07,6839.68,1.41352,0.66,0,0.66,0,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,CD.V,Cantex Mine Development Corp,CA1381173048,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.80608e+07,5583.02,0.889549,0.53,0,0.53,0,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,NSCI.V,Nanalysis Scientific Corp,CA63000Y1034,Technology,Scientific & Technical Instruments,general,ok,1.74859e+07,2262.38,0.78895,0.5,0,0.5,0,-0.24202,-0.24202,-0.0749803,-0.618492,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,RE.V,RE Royalties Ltd,CA75527Q1081,Utilities,Utilities - Renewable,general,ok,6.67538e+06,1690.31,0.747131,0.5,0,0.5,0,-0.211214,-0.211214,-0.192623,-0.0742301,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,NXLV.V,NexLiving Communities Inc,CA65344P1027,Real Estate,Real Estate Services,cyclical,ok,4.71085e+07,7397.64,0.396364,0.45,0,0.45,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,ANK.V,Angkor Resources Corp,CA03476T1057,Basic Materials,Gold,cyclical,ok,3.37717e+07,7664.45,0.849637,0.42,0,0.42,0,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,LUCA.V,Luca Mining Corp.,CA54929M1068,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.55151e+08,543988,0.6444,0.41,0,0.41,0,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,LPS.V,Legend Power Systems Inc,CA5249372080,Industrials,Electrical Equipment & Parts,general,ok,8.68183e+06,2161.95,1.15398,0.08,0,0.08,0,-0.281413,-0.281413,-1.8532,-3.19279,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,PML.V,Panoro Minerals Ltd.,CA69863Q1037,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.65919e+08,172250,0.843899,0,0,0,0,,,,,0.037013,USD,2025-12-31,True,False,False
-2026-12-24,CNC.V,Canada Nickel Company Inc,CA13515Q1037,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.38519e+08,248444,0.630779,0,0,0,0,,,,,0.037013,CAD,2025-10-31,True,False,False
-2026-12-24,PPX.V,PPX Mining Corp,CA69354U1003,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.27277e+08,1514.62,0.821141,0,0,0,0,,,,,0.037013,CAD,2025-09-30,True,False,False
-2026-12-24,ASE.V,Asante Gold Corporation,,Basic Materials,Gold,cyclical,ok,1.01203e+08,140482,1.29077,0,0,0,0,,,,,0.037013,CAD,2026-01-31,False,False,False
-2026-12-24,FPC.V,Falco Resources Ltd,CA30606C1086,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.45368e+07,68379.4,0.674457,0,0,0,0,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,EU.V,enCore Energy Corp.,CA29259W7008,Energy,Uranium,cyclical,ok,8.34156e+07,212397,0.984036,0,0,0,0,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,AEC.V,Anfield Resources Inc,CA03464C1068,Energy,Uranium,cyclical,ok,4.10577e+07,50823,0.806322,0,0,0,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,OGW.V,Ongwe Minerals Inc.,,Basic Materials,Gold,cyclical,ok,3.57537e+07,21241.7,1.29942,0,0,0,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,GIP.V,Green Impact Partners Inc,CA39306L1022,Industrials,Waste Management,general,ok,3.46474e+07,0,0.194488,0,0,0,0,-0.305946,-0.305946,-0.0256956,-0.0734361,0.037013,CAD,2024-12-31,False,False,False
-2026-12-24,OYL.V,CGX Energy Inc.,CA1254055066,Energy,Oil & Gas E&P,cyclical,ok,3.30441e+07,1544.62,1.15588,0,0,0,0,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,GSP.V,Gensource Potash Corporation,CA37252X1042,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.00144e+07,3751.18,1.0184,0,0,0,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,DAN.V,Arianne Phosphate Inc,CA04035D1024,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.68709e+07,12090.5,0.815619,0,0,0,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,MRZ.V,Mirasol Resources Ltd,CA6046801081,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.66774e+07,1662.77,0.831084,0,0,0,0,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,GRB.V,Greenbriar Sustainable Living Inc.,CA39364R1082,Utilities,Utilities - Renewable,general,ok,1.60762e+07,374.734,1.04931,0,0,0,0,-0.0760628,-0.0760628,-0.816345,-0.492753,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,LOD.V,Lode Gold Resources Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.80365e+06,6789.84,1.00607,0,0,0,0,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,LMG.V,Lincoln Mining Corp,CA53359R1064,Basic Materials,Gold,cyclical,ok,7.42477e+06,1505.91,1.09886,0,0,0,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,DWS.V,Diamond Estates Wines & Spirits Inc,CA2525938015,Consumer Defensive,Beverages - Wineries & Distilleries,general,ok,6.66906e+06,730.122,0.574422,0,0,0,0,-0.0687478,-0.0687478,-0.0606892,-0.0465715,0.037013,CAD,2026-03-31,False,False,False
-2026-12-24,VRY.V,Petro-Victory Energy Corp,VGG7041T1396,Energy,Oil & Gas E&P,cyclical,ok,6.3307e+06,0,1.07812,0,0,0,0,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,TSD.V,Tsodilo Resources Limited,CA8985301008,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.88746e+06,0,1.6522,0,0,0,0,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,VCV.V,Vatic Ventures Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.73879e+06,3614.88,1.53902,0,0,0,0,,,,,0.037013,CAD,2026-02-28,False,False,False
-2026-12-24,CBI.V,Colibri Resource Corp,CA1941683080,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.52658e+06,2668.8,1.30305,0,0,0,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,KS.V,Klondike Silver Corp,CA4987222060,Basic Materials,Silver,cyclical,ok,2.43697e+06,0,0.974946,0,0,0,0,,,,,0.037013,CAD,2025-05-31,False,False,False
-2026-12-24,AB-H.V,Asbestos Corporation Limited,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.78011e+06,0,0,0,0,0,0,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SCAN.V,Liberty Defense Holdings Ltd,CA53044R2063,Industrials,Security & Protection Services,general,ok,1.73044e+06,1972.18,1.09582,0,0,0,0,-1.81608,-1.81608,-6.0998,-36.0899,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,RMO.V,Rainy Mountain Royalty Corp,CA75101U4000,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.6471e+06,0,1.40457,0,0,0,0,,,,,0.037013,CAD,2026-04-30,False,False,False
-2026-12-24,ROCK.V,Rockridge Resources Ltd,CA8959801009,Basic Materials,Other Industrial Metals & Mining,general,insufficient_history,1.20759e+08,88478.8,0.860259,,,,,,,,,0.037013,CAD,2025-07-31,True,False,False
-2026-12-24,HAM.V,Highwood Asset Management Ltd,CA43127Q1000,Energy,Oil & Gas E&P,general,insufficient_history,5.42028e+07,22100.6,0.425892,,,,,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,BPAG.V,BP Silver Corp.,,Basic Materials,Silver,general,insufficient_history,3.37131e+07,26665.3,0.99657,,,,,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,NDA.V,Neptune Digital Assets Corp,CA64073L1013,Financial Services,Capital Markets,general,insufficient_history,3.26502e+07,24438.9,0.944338,,,,,,,,,0.037013,CAD,2025-08-31,False,False,False
-2026-12-24,NRX.V,NurExone Biologic Inc.,,Healthcare,Biotechnology,general,insufficient_history,2.65853e+07,2876.56,0.703909,,,,,,,,,0.037013,USD,2025-12-31,False,False,False
-2026-12-24,FRED.V,Fredonia Mining Inc,CA3560631077,Basic Materials,Other Precious Metals & Mining,general,insufficient_history,2.49557e+07,42194.8,0.924686,,,,,,,,,0.037013,USD,2025-09-30,False,False,False
-2026-12-24,ROMJ.V,Rubicon Organics Inc,CA78112W1005,Healthcare,Drug Manufacturers - Specialty & Generic,general,insufficient_history,1.6728e+07,13512.7,0.545977,,,,,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SNAG.V,Silver North Resources Ltd.,,Basic Materials,Other Precious Metals & Mining,general,insufficient_history,1.21968e+07,10424.6,0.929735,,,,,,,,,0.037013,CAD,2025-09-30,False,False,False
-2026-12-24,ELEC.V,Electric Royalties Ltd,CA28500L1094,Basic Materials,Other Industrial Metals & Mining,general,insufficient_history,1.0492e+07,964.796,0.820429,,,,,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,WSK.V,Wildsky Resources Inc,CA96813P1099,Basic Materials,Gold,general,insufficient_history,6.66597e+06,0,1.19057,,,,,,,,,0.037013,CAD,2025-11-30,False,False,False
-2026-12-24,CRG.V,Crossroads Gold Corp.,,Basic Materials,Gold,general,insufficient_history,6.14688e+06,4722.96,1.08231,,,,,,,,,0.037013,CAD,2026-07-31,False,False,False
-2026-12-24,ZCC-H.V,Zena Mining Corp,,Basic Materials,Other Industrial Metals & Mining,general,insufficient_history,3.13753e+06,0,0.984714,,,,,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,SILV.V,Silver Valley Metals Corp,CA8283301007,Basic Materials,Other Industrial Metals & Mining,general,insufficient_history,2.0055e+06,2194.23,1.32906,,,,,,,,,0.037013,CAD,2026-06-30,False,False,False
-2026-12-24,UNO-H.V,Northern Uranium Corp,,Energy,Uranium,general,insufficient_history,1.00985e+06,0,1.57296,,,,,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,DIG-H.V,District Mines Ltd,,Energy,Oil & Gas E&P,general,insufficient_history,988466,0,1.20644,,,,,,,,,0.037013,CAD,2025-12-31,False,False,False
-2026-12-24,WCU.V,World Copper Ltd,CA9814482027,Basic Materials,Copper,general,insufficient_history,783158,357.779,2.85171,,,,,,,,,0.037013,CAD,2025-12-31,False,False,False
+2026-12-31,VCI.V,Vitreous Glass Inc,CA92852B1013,Industrials,Waste Management,general,ok,2.92497e+07,2309.65,0.33114,8.97,0.68,9.65,8,0.0802606,0.0725191,0.333328,1.07963,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,TTZ.V,Total Telcom Inc,CA89151N1096,Technology,Communication Equipment,general,ok,8.33451e+06,3040.02,0.833142,8.31,1,9.31,7,0.108127,0.0581275,0.213089,0.529138,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,RX.V,Biosyent Inc.,CA0906901081,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,1.43243e+08,44104.6,0.314012,9,0.23,9.23,9,0.0526018,0.0281323,0.257138,1.4363,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,FBF.V,Fab-Form Industries Ltd.,CA3027351053,Basic Materials,Building Materials,cyclical,ok,6.65283e+06,346.196,0.370956,8.1,1,9.1,4,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,SSA.V,Spectra Inc.,CA84757D1006,Consumer Cyclical,Auto Parts,cyclical,ok,1.58693e+06,0,0.545101,8.1,1,9.1,4,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,IQ.V,AirIQ Inc,CA0091204036,Technology,Software - Application,general,ok,8.62773e+06,263.562,0.661159,8.09,0.37,8.46,6,0.061039,0.023656,0.139365,0.590452,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,IEI.V,Imperial Equities Inc.,CA4527371096,Real Estate,Real Estate Services,general,ok,2.96546e+07,0,0.288086,7,0.83,7.83,7,0.0896051,0.0625802,0.71568,0.0576077,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,WBE.V,Westbond Enterprises Corp,CA95712L1022,Basic Materials,Paper & Paper Products,cyclical,ok,4.96804e+06,0,0.646686,6.58,1,7.58,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,CTZ.V,NamSys Inc,CA6300001071,Technology,Software - Application,cyclical,ok,2.32167e+07,3340.54,0.41666,7.1,0.29,7.39,3,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,ATY.V,Atico Mining Corporation,CA0475591099,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.63333e+07,7929.86,0.859818,6.3,1,7.3,3,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,DSY.V,Destiny Media Technologies Inc,,Technology,Software - Application,cyclical,ok,2.4191e+06,0,1.74709,6.3,1,7.3,3,,,,,0.038288,USD,2025-08-31,False,False,False
+2026-12-31,BCF.V,Builders Capital Mortgage Corp,CA12008G1019,Financial Services,Mortgage Finance,bank,ok,2.13448e+07,3442.69,0.275712,6.16,1,7.16,3,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,IRO.V,Inter Rock Minerals Inc,CA4583541079,Consumer Defensive,Packaged Foods,general,ok,2.92401e+07,0,0.404429,6.14,1,7.14,5,0.123678,0.0736776,0.0427414,0.413233,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,HME.V,Hemisphere Energy Corporation,CA4236301020,Energy,Oil & Gas E&P,cyclical,ok,1.56007e+08,149434,0.322418,6.3,0.7,7,3,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,BRM.V,BioRem Inc.,CA09068G1046,Industrials,Pollution & Treatment Controls,cyclical,ok,5.9779e+07,27824.6,0.495091,6.9,0,6.9,3,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GUF.V,Gulf & Pacific Equities Corp,CA4019151030,Real Estate,Real Estate Services,general,ok,9.25577e+06,0,0.28546,6.73,0.03,6.76,5,0.0398459,0.0452841,0.385571,0.03864,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,IVX.V,Inventronics Ltd,CA4612082095,Industrials,Metal Fabrication,cyclical,ok,2.24164e+06,0,0.646086,5.71,1,6.71,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,OGN.V,Orogen Royalties Inc,CA68707R1038,Basic Materials,Gold,cyclical,ok,1.72084e+08,34566.3,0.716732,6.3,0.3,6.6,3,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,JTC.V,JEMTEC Inc,CA4759012038,Technology,Scientific & Technical Instruments,cyclical,ok,1.69528e+06,0,1.04131,6.3,0.3,6.6,3,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,CAF.V,Canaf Investments Inc,CA13682P1027,Basic Materials,Coking Coal,cyclical,ok,1.15738e+07,791.382,0.349481,5.6,0.7,6.3,2,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,ZOMD.V,Zoomd Technologies Ltd,CA98981L1004,Communication Services,Internet Content & Information,general,ok,2.22845e+07,18067.7,0.790778,5.27,1,6.27,4,2.95513,2.95513,-0.0466721,-0.722982,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,BQE.V,BQE Water Inc,CA0556402059,Industrials,Waste Management,cyclical,ok,6.3735e+07,14224,0.398838,6.24,0,6.24,2,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AFCC-H.V,Automotive Finco Corp,,Financial Services,Credit Services,general,ok,1.28518e+07,1307.7,0.457421,6.16,0,6.16,5,,,0.709145,0.0580247,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CMI.V,C-Com Satellite Systems Inc.,CA1250091008,Technology,Communication Equipment,cyclical,ok,1.70963e+07,8180.52,0.532623,5.15,1,6.15,2,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,THX.V,Thor Explorations Ltd.,CA8851491040,Basic Materials,Gold,cyclical,ok,4.6877e+08,217257,0.595808,5.4,0.7,6.1,2,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,MMY.V,Monument Mining Limited,CA61531Y1051,Basic Materials,Gold,cyclical,ok,1.69813e+08,102064,0.63198,5.4,0.7,6.1,2,,,,,0.038288,USD,2026-06-30,True,False,False
+2026-12-31,NXG.V,NexgenRX Inc.,CA65337X1042,Healthcare,Health Information Services,general,ok,1.22703e+07,3590.85,0.702609,5,1,6,5,0.15967,0.15967,0.0394708,0.0367892,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,FDI.V,Findev Inc,,Financial Services,Mortgage Finance,bank,ok,5.49299e+06,0,0.521141,5.49,0.5,5.99,3,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,REKO.V,Reko International Group Inc,CA75941H1064,Industrials,Specialty Industrial Machinery,cyclical,ok,2.29437e+07,0,0.548448,5.11,0.75,5.86,2,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,NLH.V,Nova Leap Health Corp,CA66980G1090,Healthcare,Medical Care Facilities,general,ok,2.68778e+07,1771.73,0.748047,5.55,0.17,5.72,4,0.0490314,0.0490314,0.0255528,0.130152,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,GQC.V,GoldQuest Mining Corp.,CA38144C1005,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.74227e+08,7536.47,1.4517,5.4,0.3,5.7,2,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,MOO.V,Mooncor Oil & Gas Corp,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.9371e+07,3505.44,0.619854,5.4,0.3,5.7,2,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,FP.V,FP Newspapers Inc,CA3025862010,Communication Services,Publishing,general,ok,3.85028e+06,0,0.62629,5,0.66,5.66,5,0.0791164,0.0291164,-0.12656,-0.0317342,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,TMG.V,Thermal Energy International Inc.,CA88346B1031,Industrials,Pollution & Treatment Controls,cyclical,ok,1.49012e+07,5080.88,0.645446,5.52,0,5.52,2,,,,,0.038288,CAD,2026-05-31,False,False,False
+2026-12-31,MON.V,Montero Mining and Exploration Ltd,CA6126483032,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.81561e+06,316.678,1.08583,4.5,1,5.5,2,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AFM.V,Alphamin Res,MU0456S00006,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.09544e+09,465082,0.584473,5.4,0.05,5.45,2,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,NSE.V,New Stratus Energy Inc,,Energy,Oil & Gas E&P,cyclical,ok,4.37649e+07,32360.9,0.704438,5.4,0,5.4,2,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,PTC.V,Petrox Resources Corp,,Energy,Oil & Gas E&P,cyclical,ok,847992,92.4976,1.5825,5.4,0,5.4,3,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,BLM.V,BluMetric Environmental Inc,CA0964271096,Industrials,Waste Management,cyclical,ok,2.64532e+07,11655.3,0.705844,4.66,0.3,4.96,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,RET-A.V,Reitmans (Canada) Limited,CA7594042052,Consumer Cyclical,Apparel Retail,cyclical,ok,7.70202e+07,14612.7,0.295507,4.05,0.78,4.83,2,,,,,0.038288,CAD,2026-01-31,False,False,False
+2026-12-31,UFC.V,Urbanfund Corp,CA9169101024,Real Estate,Real Estate - Diversified,general,ok,3.42366e+07,299.819,0.38818,4.08,0.69,4.77,3,0.0806473,0.0306473,0.393603,0.0333891,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,EOG.V,Eco Atlantic Oil & Gas Ltd,CA27887W1005,Energy,Oil & Gas E&P,cyclical,ok,1.97082e+08,23145.3,0.746794,4.5,0,4.5,2,,,,,0.038288,USD,2026-03-31,True,False,False
+2026-12-31,KTN.V,Kootenay Silver Inc,CA5005837037,Basic Materials,Silver,cyclical,ok,4.4506e+07,72270.8,0.855195,4.5,0,4.5,2,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GSI.V,Gatekeeper Systems Inc,CA36734X1042,Industrials,Security & Protection Services,general,ok,1.14512e+08,103995,0.573441,4.45,0,4.45,3,0.00785505,0.00785505,0.0472765,0.0747181,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,TPL.V,Tethys Petroleum Ltd,KYG876361257,Energy,Oil & Gas E&P,cyclical,ok,6.48624e+07,114.698,1.27646,4.45,0,4.45,2,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,KDOZ.V,Kidoz Inc.,,Communication Services,Advertising Agencies,general,ok,8.69748e+06,814.147,0.834305,4.41,0,4.41,3,0.00843861,0.00843861,-0.122749,-1.12329,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,INX.V,In-Touch Survey Systems Ltd.,CA46118C1059,Technology,Software - Application,cyclical,ok,9.81081e+06,966.392,0.952543,3.6,0.53,4.13,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,RW.V,Renoworks Software Inc,CA7598871027,Technology,Software - Application,general,ok,4.28127e+06,4461.02,0.847574,4,0,4,4,-0.0449662,-0.0449662,-0.0832394,-inf,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,ID.V,Identillect Technologies Corp,CA45168X1006,Technology,Software - Application,general,ok,2.49962e+06,0,1.41825,4,0,4,4,-0.130167,-0.130167,-0.871484,-inf,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,AEP.V,Atlas Engineered Products Ltd,CA0493041085,Industrials,Building Products & Equipment,cyclical,ok,2.78123e+07,17200.2,0.444169,3.6,0.3,3.9,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,VTX.V,Vertex Resource Group Ltd,CA92536G1046,Industrials,Waste Management,cyclical,ok,1.56222e+07,315.507,0.690997,2.89,1,3.89,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,BEW.V,Bewhere Holdings Inc,CA08825T1021,Technology,Communication Equipment,general,ok,4.28889e+07,5539.67,0.343978,3.81,0,3.81,3,0.00494298,0.00494298,0.023869,-0.00124505,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,DE.V,Decisive Dividend Corp,CA24345T1003,Industrials,Conglomerates,cyclical,ok,1.13911e+08,35749.2,0.253208,3.73,0.07,3.8,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GSKR.V,Goldsky Resources Corp.,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.67272e+08,287953,0.678647,3.6,0,3.6,2,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,ALV.V,Alvopetro Energy,CA02255Q2099,Energy,Oil & Gas E&P,cyclical,ok,2.24892e+08,267548,0.356342,3.6,0,3.6,2,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,ZNG.V,Group Eleven Resources Corp,CA39944P1018,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.10573e+08,32232.3,0.857456,3.6,0,3.6,2,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,PPP.V,Prospector Metals Corp,CA74359L1058,Basic Materials,Gold,cyclical,ok,5.34948e+07,136796,0.828787,3.6,0,3.6,2,,,,,0.038288,CAD,2026-05-31,False,False,False
+2026-12-31,VCU.V,Vizsla Copper Corp,CA92858X1078,Basic Materials,Copper,cyclical,ok,3.99315e+07,84754.6,0.839931,3.6,0,3.6,2,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,KDK.V,Kodiak Copper Corp,CA50012K1066,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.45854e+07,21104.4,0.671492,3.6,0,3.6,2,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,FFOX.V,Firefox Gold Corp,,Basic Materials,Gold,cyclical,ok,1.27212e+07,10667.6,0.93351,3.6,0,3.6,2,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MOX.V,Morien Resources Corp,CA61763R2081,Energy,Thermal Coal,cyclical,ok,8.81189e+06,812.648,0.70426,3.6,0,3.6,2,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MET.V,Metalore Resources Ltd,CA5913071034,Energy,Oil & Gas E&P,cyclical,ok,2.78471e+06,0,0.511795,3.6,0,3.6,2,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,DTEA.V,DAVIDsTEA Inc.,,Consumer Defensive,Packaged Foods,general,ok,2.66751e+07,5486.26,0.769945,3.54,0,3.54,3,-0.0246607,-0.0246607,-0.036305,-0.149151,0.038288,CAD,2026-01-31,False,False,False
+2026-12-31,PKT.V,Parkit Enterprise Inc,CA70137X1069,Real Estate,Real Estate Services,general,ok,7.76526e+07,3920.95,2.81574,3.5,0,3.5,3,0.0277419,0.0277419,-0.717576,-0.0243129,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MPH.V,Medicure Inc,CA58469E4085,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,4.03132e+07,18743,0.938372,3.5,0,3.5,3,-0.0289551,0.0210449,-0.0407452,-0.420897,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NWX.V,Newport Exploration,CA6518531034,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.72967e+06,329.452,0.872705,2.78,0.7,3.48,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,CFY.V,CF Energy Corp,CA12529J1057,Utilities,Utilities - Regulated Gas,general,ok,3.90478e+06,0,0.651335,3.44,0,3.44,2,-0.147006,-0.147006,0.151676,0.063973,0.038288,CNY,2025-12-31,False,False,False
+2026-12-31,ENW.V,EnWave Corporation,CA29410K1084,Industrials,Specialty Industrial Machinery,general,ok,1.65551e+07,4783.85,0.930785,3.34,0,3.34,2,-0.0996022,-0.0996022,-0.130485,-0.274353,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,XX.V,Avante Logixx Inc,CA05351B3074,Industrials,Security & Protection Services,general,ok,3.02869e+07,3084.86,0.452152,3.21,0,3.21,3,-0.0152352,-0.0152352,-0.0193205,-0.121305,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,NCI.V,NTG Clarity Networks Inc.,CA62940V2030,Technology,Software - Application,general,ok,1.08491e+07,8027.65,0.846154,3.18,0,3.18,2,-0.0343317,-0.0343317,0.0863678,0.32971,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,ROK.V,ROK Resources Inc,CA77544C1041,Energy,Oil & Gas E&P,cyclical,ok,3.66381e+07,88226.2,0.670415,2.68,0.39,3.07,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NUG.V,Nulegacy Gold Corporation,CA67053L1085,Basic Materials,Gold,cyclical,ok,444095,0,0.758396,3.03,0,3.03,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,WRLG.V,West Red Lake Gold Mines Ltd.,,Basic Materials,Gold,cyclical,ok,9.68636e+07,261268,0.665594,2.7,0.3,3,1,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,NBVA.V,Nubeva Technologies Ltd,CA67021Y1097,Technology,Software - Infrastructure,general,ok,6.85004e+06,1123.62,1.19585,3,0,3,3,-0.275055,-0.275055,-1.72112,-20.6413,0.038288,USD,2026-04-30,False,False,False
+2026-12-31,ALTU.V,Altura Energy Corp.,,Energy,Oil & Gas E&P,cyclical,ok,5.182e+06,5149.21,1.28746,2.7,0.3,3,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,VXL.V,Vaxil Bio Ltd,CA92243L1076,Healthcare,Biotechnology,general,ok,305566,0,0.74953,3,0,3,3,,,,-inf,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NVI.V,Novra Technologies Inc,CA67010X1042,Technology,Communication Equipment,general,ok,2.6899e+06,83.3217,1.33428,2.99,0,2.99,2,-0.0301391,0.0198609,-0.0856265,-0.667409,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MCS.V,McChip Resources Inc,CA5799031052,Energy,Oil & Gas E&P,cyclical,ok,2.82587e+06,0,0.890837,2.8,0,2.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,BZ.V,Benz Mining Corp,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.00451e+09,99203.7,0.963006,2.7,0,2.7,1,,,,,0.038288,CAD,2026-04-30,True,False,False
+2026-12-31,MKO.V,Mako Mining Corp,CA56089A4000,Basic Materials,Gold,cyclical,ok,6.83466e+08,530202,0.548617,2.7,0,2.7,1,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,AMX.V,Amex Gold Mining Inc.,CA03114B1022,Basic Materials,Gold,cyclical,ok,3.84806e+08,237913,0.644178,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,PCU.V,Pecoy Copper Corp.,,Basic Materials,Gold,cyclical,ok,2.81908e+08,172586,0.696417,2.7,0,2.7,1,,,,,0.038288,CAD,2025-10-31,True,False,False
+2026-12-31,SLI.V,Standard Lithium Ltd,CA8536061010,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.70151e+08,265768,0.719948,2.7,0,2.7,1,,,,,0.038288,USD,2026-06-30,True,False,False
+2026-12-31,TTS.V,Tintina Mines Limited,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.66831e+08,37229.8,1.37413,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,KRY.V,Koryx Copper Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.58504e+08,152513,0.658971,2.7,0,2.7,1,,,,,0.038288,CAD,2025-08-31,True,False,False
+2026-12-31,CAD.V,Colonial Coal International Corp,CA1956151098,Basic Materials,Coking Coal,cyclical,ok,2.48272e+08,152394,0.597216,2.7,0,2.7,1,,,,,0.038288,CAD,2026-07-31,True,False,False
+2026-12-31,QTWO.V,Q2 Metals Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.32605e+08,196740,0.66825,2.7,0,2.7,1,,,,,0.038288,CAD,2026-02-28,True,False,False
+2026-12-31,SVRS.V,Silver Storm Mining Ltd.,CA82825J1093,Basic Materials,Silver,cyclical,ok,2.23179e+08,228044,0.959535,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,RECO.V,Reconnaissance Energy Africa Ltd,CA75624R1082,Energy,Oil & Gas E&P,cyclical,ok,1.7252e+08,64815.2,0.736314,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,True,False,False
+2026-12-31,ANDC.V,Andina Copper Corporation,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.5207e+08,154427,0.851813,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,RVG.V,Revival Gold Inc,CA76151P1018,Basic Materials,Gold,cyclical,ok,1.5177e+08,82923.6,0.742758,2.7,0,2.7,1,,,,,0.038288,CAD,2026-06-30,True,False,False
+2026-12-31,CAMB.V,Cambria Gold Mines Inc.,,Basic Materials,Gold,cyclical,ok,1.48087e+08,225373,1.0627,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,HHH.V,Helius Minerals Limited,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.46006e+08,29659,0.772724,2.7,0,2.7,1,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,SEI.V,Sintana Energy Inc,CA82938H1073,Energy,Oil & Gas E&P,cyclical,ok,1.42629e+08,34662.7,0.545786,2.7,0,2.7,1,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,LRA.V,Lara Exploration Ltd.,CA5166831092,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.40497e+08,5886.21,0.4822,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,AHR.V,Amarc Resources Ltd.,CA0229121094,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.38606e+08,31165.1,0.607706,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,True,False,False
+2026-12-31,MKA.V,Mkango Resources Ltd,CA60686A4090,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.35972e+08,4135.06,0.840863,2.7,0,2.7,1,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,GOT.V,Goliath Resources Ltd,CA38171A2092,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.26523e+08,179639,0.649303,2.7,0,2.7,1,,,,,0.038288,CAD,2026-06-30,True,False,False
+2026-12-31,CGNT.V,Copper Giant Resources Corp.,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.21666e+08,369443,0.971567,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,TUF.V,Honey Badger Silver Inc,CA4383401011,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.20358e+08,307325,1.16766,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,LCX.V,Lycos Energy Inc.,,Energy,Oil & Gas E&P,cyclical,ok,1.18453e+08,198955,0.598964,2.7,0,2.7,1,,,,,0.038288,CAD,2025-10-31,True,False,False
+2026-12-31,SSV.V,Southern Silver Exploration Corp.,CA8438142033,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.15654e+08,172861,1.01898,2.7,0,2.7,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,GSVR.V,Guanajuato Silver Company Ltd,CA40066W1068,Basic Materials,Silver,cyclical,ok,1.13696e+08,236052,0.904218,2.7,0,2.7,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,PNPN.V,Power Metallic Mines Inc.,CA7393011092,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.03454e+08,163307,0.684253,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MGM.V,Maple Gold Mines Ltd,CA5651271077,Basic Materials,Gold,cyclical,ok,1.02482e+08,77483.3,0.757052,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,BRAU.V,Big Ridge Gold Corp,CA08949R1073,Basic Materials,Gold,cyclical,ok,9.93737e+07,49596.6,0.920626,2.7,0,2.7,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,AAG.V,Aftermath Silver Ltd,CA00831V2057,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.82157e+07,171495,0.90034,2.7,0,2.7,1,,,,,0.038288,CAD,2026-05-31,False,False,False
+2026-12-31,NIM.V,Nicola Mining Inc,CA65405R1047,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.48198e+07,20030,0.524438,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SURG.V,Surge Copper Corp,CA86881M1041,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.85813e+07,94535.6,0.944359,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,MGG.V,Minaurum Silver Inc.,CA60252Q1019,Basic Materials,Silver,cyclical,ok,7.20259e+07,39101.9,1.05082,2.7,0,2.7,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,GRSL.V,GR Silver Mining Ltd,CA36258E1025,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.79422e+07,80750.1,1.03775,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AUMB.V,1911 Gold Corp,CA65442J1075,Basic Materials,Gold,cyclical,ok,6.75707e+07,198039,0.870785,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AZS.V,Arizona Gold & Silver Inc.,CA0405821087,Basic Materials,Other Precious Metals & Mining,cyclical,ok,6.29722e+07,13992.1,0.854828,2.7,0,2.7,1,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,TNR.V,TNR Gold Corp.,CA87262G1046,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.24997e+07,42921.5,0.91201,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AFE.V,Africa Energy Corp,CA00830W1059,Energy,Oil & Gas E&P,cyclical,ok,5.49874e+07,67.9822,1.24376,2.7,0,2.7,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,PGE.V,Stillwater Critical Minerals Corp,CA86074L1031,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.11893e+07,43529.8,1.04513,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,KC.V,Kutcho Copper Corp,CA5013771053,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.08733e+07,13385.5,1.10423,2.7,0,2.7,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,GSR.V,Gold Strike Resources Corp.,CA38074C1041,Basic Materials,Gold,cyclical,ok,4.95057e+07,19339.4,0.825104,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,SGO.V,Sonoro Gold Corp,CA83571A1021,Basic Materials,Other Precious Metals & Mining,cyclical,ok,4.90447e+07,14287.6,0.720036,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,IPT.V,IMPACT Silver Corp.,CA45257A1021,Basic Materials,Silver,cyclical,ok,4.50866e+07,49237.9,0.841167,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NVRO.V,NVRO Metals Limited,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,4.43374e+07,12736.4,0.872328,2.7,0,2.7,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,EDG.V,Endurance Gold Corp,CA29267M1086,Basic Materials,Gold,cyclical,ok,4.18612e+07,5835.31,0.966053,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,LI.V,American Lithium Corp,CA0272592092,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.01092e+07,20265,0.723926,2.7,0,2.7,1,,,,,0.038288,CAD,2026-02-28,False,False,False
+2026-12-31,HAN.V,Hannan Metals Ltd,CA4105841064,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.84374e+07,10962.8,0.932809,2.7,0,2.7,1,,,,,0.038288,CAD,2026-05-31,False,False,False
+2026-12-31,RK.V,Rockhaven Resources Ltd,CA77340P1018,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.64325e+07,3381.68,1.0999,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SME.V,Sama Resources Inc.,CA79586X1033,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.4315e+07,14976.3,1.02604,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,PGZ.V,Pan Global Resources Inc,CA69806A1084,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.42767e+07,13751,0.729731,2.7,0,2.7,1,,,,,0.038288,CAD,2026-01-31,False,False,False
+2026-12-31,PEAK.V,Sun Peak Metals Corp,CA86687M1005,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.26677e+07,5151.65,0.716995,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,ETL.V,E3 Lithium Ltd.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.12334e+07,35989.4,0.573184,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,RPX.V,Red Pine Exploration Inc,CA75686Y7028,Basic Materials,Gold,cyclical,ok,3.11957e+07,34891.2,0.869994,2.7,0,2.7,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,EMO.V,Emerita Resources Corp,CA29102L4064,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.10233e+07,46644.5,1.00356,2.7,0,2.7,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,IVS.V,Inventus Mining Corp,CA4612172003,Basic Materials,Gold,cyclical,ok,3.07392e+07,8923.09,0.685229,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,TGOL.V,Thunder Gold Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.94487e+07,22534.5,1.18619,2.7,0,2.7,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,PHNM.V,Phenom Resources Corp,CA71743P1071,Basic Materials,Gold,cyclical,ok,2.92319e+07,6787.76,1.1093,2.7,0,2.7,1,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,DAU.V,Desert Gold Ventures Inc,CA25039N4084,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.61398e+07,9944.05,0.956673,2.7,0,2.7,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,NMI.V,Namibia Critical Metals Inc,CA62988F1027,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.6019e+07,1547.55,1.2969,2.7,0,2.7,1,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,HPQ.V,HPQ Silicon Inc.,CA40444R1001,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.46668e+07,16656.7,0.846384,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MGRO.V,MustGrow Biologics Corp.,,Basic Materials,Agricultural Inputs,cyclical,ok,2.25931e+07,7672.05,0.854338,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,STS.V,South Star Mining Corp,CA8404352004,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.17669e+07,2977.16,0.885103,2.7,0,2.7,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,LEM.V,Leading Edge Materials Corp,CA52171T1003,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.15851e+07,2969.08,0.934514,2.7,0,2.7,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,DEF.V,Defiance Silver Corp,CA2447672080,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.10017e+07,23916.8,0.945586,2.7,0,2.7,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,RAK.V,Rackla Metals Inc,CA7500802029,Basic Materials,Gold,cyclical,ok,2.09903e+07,18038.8,0.982441,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,VML.V,Viscount Mining Corp.,CA92834X1069,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.08695e+07,10534.6,1.02464,2.7,0,2.7,1,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,BBB.V,Brixton Metals Corporation,CA11120Q3026,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.98347e+07,24533.1,0.836159,2.7,0,2.7,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,IGO.V,Independence Gold Corp,CA45344A1075,Basic Materials,Gold,cyclical,ok,1.96964e+07,11173,0.838967,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CDA.V,Canuc Resources Corp,CA1389093040,Energy,Oil & Gas E&P,cyclical,ok,1.85924e+07,3210.85,0.755765,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,ANOR.V,AnorTech Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.82737e+07,3182.61,1.6647,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,CDB.V,Cordoba Minerals Corp,CA21852Q6022,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.80242e+07,0,3.2033,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CGD.V,Carlin Gold Corporation,CA1422401002,Basic Materials,Gold,cyclical,ok,1.79748e+07,11214.6,1.18399,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AMM.V,Almaden Minerals Ltd.,,Basic Materials,Gold,cyclical,ok,1.77187e+07,1604.38,0.99671,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SAG.V,Sterling Metals Corp,CA85941M1041,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.73786e+07,14521,0.824994,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,QZM.V,Quartz Mountain Resources Ltd,CA74773L3011,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.70595e+07,2396.81,0.823482,2.7,0,2.7,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,PRG.V,Precipitate Gold Corp,CA74019D1050,Basic Materials,Gold,cyclical,ok,1.48491e+07,1858.88,1.66392,2.7,0,2.7,1,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,DLTA.V,Delta Resources Ltd,CA24780P1009,Basic Materials,Gold,cyclical,ok,1.48189e+07,6923.72,0.885132,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,LME.V,Laurion Mineral Exploration Inc,CA5193221010,Basic Materials,Gold,cyclical,ok,1.47797e+07,5034.17,0.650485,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CEC.V,Compliance Energy Corp.,,Energy,Oil & Gas E&P,cyclical,ok,1.46591e+07,6384.56,1.56328,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GZD.V,Grizzly Discoveries Inc,CA3986921037,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.38696e+07,1758.47,1.9854,2.7,0,2.7,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,VIPR.V,Silver Viper Minerals Corp,CA8283341029,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.37823e+07,10858.7,0.905489,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,PJX.V,PJX Resources Inc,CA72585A1093,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.36846e+07,1895.66,0.997051,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CCMC.V,Core Critical Metals Corp.,,Basic Materials,Gold,cyclical,ok,1.3581e+07,1354.27,2.10416,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,ALGR.V,Algo Grande Copper Corp.,,Basic Materials,Gold,cyclical,ok,1.34617e+07,25675.3,1.00862,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MN.V,Manganese X Energy Corp,CA5626783008,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.2774e+07,2189.37,0.950353,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,RYO.V,Rio Silver Inc,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.22262e+07,11715.4,1.18032,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,COR.V,Camino Minerals Corporation,CA1380502080,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.2137e+07,12245.2,0.878148,2.7,0,2.7,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,PTU.V,Purepoint Uranium Group Inc,CA7462341032,Energy,Uranium,cyclical,ok,1.17658e+07,8546.53,0.802478,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,TWO.V,T2 Metals Corp.,,Basic Materials,Copper,cyclical,ok,1.09449e+07,5405.45,0.991419,2.7,0,2.7,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,VZZ.V,Val-d'Or Mining Corporation,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.07005e+07,1541.28,1.41092,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,BVA.V,Bravada Gold Corporation,CA10567D2041,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.04202e+07,7464.13,1.26973,2.7,0,2.7,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,PER.V,Peruvian Metals Corp,CA7156971086,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.03166e+07,2789.43,1.3521,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,WIL.V,Wilton Resources Inc,CA97263A1057,Energy,Oil & Gas E&P,cyclical,ok,9.76261e+06,5434.21,1.17084,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GMV.V,GMV Minerals Inc,CA3620M15016,Basic Materials,Gold,cyclical,ok,9.40701e+06,5416.78,1.01901,2.7,0,2.7,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,USCU.V,US Copper Corp,CA91735T1075,Basic Materials,Copper,cyclical,ok,9.24379e+06,2673.96,1.43364,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CN.V,Condor Resources Inc,CA20676U1049,Basic Materials,Other Precious Metals & Mining,cyclical,ok,9.00468e+06,753.033,1.07904,2.7,0,2.7,1,,,,,0.038288,CAD,2026-02-28,False,False,False
+2026-12-31,NAR.V,North Arrow Minerals Inc,CA6572802024,Basic Materials,Other Precious Metals & Mining,cyclical,ok,7.99579e+06,2126.62,1.20914,2.7,0,2.7,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,NTH.V,Nord Precious Metals Mining Inc.,,Basic Materials,Silver,cyclical,ok,7.67698e+06,6967.3,0.738912,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,STRM.V,Storm Exploration Inc.,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,7.66479e+06,6372.43,1.07332,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,WRR.V,Walker River Resources Corp.,CA9317781040,Basic Materials,Gold,cyclical,ok,6.73956e+06,2389.83,1.09607,2.7,0,2.7,1,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,OTMC.V,Oreterra Metals Corp.,,Basic Materials,Gold,cyclical,ok,5.96598e+06,4368.99,2.63171,2.7,0,2.7,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,WGF.V,Wescan Goldfields Inc,CA95081V2021,Basic Materials,Gold,cyclical,ok,5.37711e+06,2035.98,1.54942,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,JZR.V,Jazz Resources Inc,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.18585e+06,6104.1,0.927179,2.7,0,2.7,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,TBK.V,Trailbreaker Resources Ltd,CA89279P1018,Basic Materials,Gold,cyclical,ok,5.10242e+06,1905.94,1.23104,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AMCO.V,Americore Resources Corp.,CA03090L1085,Basic Materials,Silver,cyclical,ok,5.00958e+06,1394.44,1.26409,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SDR.V,Stroud Resources Ltd,CA8634433053,Energy,Oil & Gas E&P,cyclical,ok,4.21433e+06,613.582,1.45799,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,DMCU.V,Domestic Metals Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.76077e+06,3156.81,1.2513,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MAX.V,Max Resource Corp,CA57772U3073,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.67675e+06,1025.31,1.10919,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,TG.V,Trifecta Gold Ltd,CA89615V1013,Basic Materials,Gold,cyclical,ok,3.61241e+06,2062.13,0.785962,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,TTG.V,Trident Gold Corp.,,Energy,Oil & Gas E&P,cyclical,ok,3.48071e+06,1196.63,1.71979,2.7,0,2.7,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,TES.V,Tesoro Minerals Corp.,CA88160V1022,Basic Materials,Gold,cyclical,ok,3.46766e+06,0,1.0927,2.7,0,2.7,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,MINE.V,Inomin Mines Inc,CA45782J1075,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.35791e+06,1547.26,1.30912,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,CPL.V,Copper Lake Resources Ltd,CA21750Y1034,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.20636e+06,1349.18,4.43905,2.7,0,2.7,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,MQM.V,Metalquest Mining Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.16731e+06,978.943,1.52032,2.7,0,2.7,1,,,,,0.038288,CAD,2026-01-31,False,False,False
+2026-12-31,ADZ.V,Adamera Minerals Corp.,CA00547Y1051,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.0361e+06,1274.23,1.47427,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SKEL.V,Skeleton Coast Uranium Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.82347e+06,928.403,1.02014,2.7,0,2.7,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,URZ.V,Urz Energy Corp,,Energy,Uranium,cyclical,ok,2.76758e+06,739.088,1.15528,2.7,0,2.7,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,MUR.V,Murchison Minerals Ltd,CA6264262099,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.31767e+06,127.249,1.02003,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NCP.V,Nickel Creek Platinum Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.26145e+06,981.383,1.52565,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,PE.V,Pure Energy Minerals Ltd,CA74624B7007,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.19952e+06,264.607,1.57957,2.7,0,2.7,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,BEAR.V,Big Bear Gold Corp.,,Basic Materials,Gold,cyclical,ok,1.92478e+06,306.791,1.60475,2.7,0,2.7,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,KIP.V,Kiplin Metals Inc,CA4972522052,Basic Materials,Gold,cyclical,ok,1.30668e+06,70.7712,1.2151,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GEL.V,Tangelo Games Corp,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.13417e+06,348.644,1.30345,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CTA.V,Centaurus Energy Inc,CA15138B1085,Energy,Oil & Gas E&P,cyclical,ok,1.09423e+06,0,1.9026,2.7,0,2.7,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,TCCM.V,Three Crowns Critical Metals Inc.,,Basic Materials,Gold,cyclical,ok,632297,146.423,4.70702,2.7,0,2.7,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,ENRG.V,New Energy Metals Corp,CA6438442023,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,620962,0,1.48862,2.7,0,2.7,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,PAT.V,Patriot One Technologies Inc,,Energy,Uranium,cyclical,ok,495798,73.9088,3.16373,2.7,0,2.7,1,,,,,0.038288,CAD,2025-07-31,False,False,False
+2026-12-31,COV.V,Covalon Technologies Ltd.,CA22282D3022,Healthcare,Medical Instruments & Supplies,general,ok,1.01291e+08,48792.1,0.589895,2.69,0,2.69,2,-0.0154357,-0.0154357,-0.0629686,-0.443667,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,TLA.V,Titan Logix Corp.,CA88831E1097,Industrials,Specialty Industrial Machinery,general,ok,9.34135e+06,1258.54,0.467263,2.62,0,2.62,2,-0.144015,-0.144015,-0.118046,-0.168918,0.038288,CAD,2026-08-31,False,False,False
+2026-12-31,XGC.V,Xali Gold Corp,CA98387F1036,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.12773e+07,3090.57,0.964413,2.55,0,2.55,1,,,,,0.038288,USD,2026-03-31,False,False,False
+2026-12-31,STE.V,Starr Peak Exploration Ltd,CA85562P1053,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.91727e+06,2163.23,0.746249,2.52,0,2.52,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,VUX.V,Vital Energy Inc,CA92847K1093,Energy,Oil & Gas E&P,cyclical,ok,6.34291e+06,0,1.3626,2.52,0,2.52,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,ROI.V,Route1 Inc,CA77929Q4051,Technology,Software - Application,general,ok,2.45122e+06,254.497,1.41061,2.41,0.11,2.52,2,0.0452988,0.0452988,-0.0261715,-0.149061,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,PWER.V,Global Power Solutions Corp.,CA37893J1003,Industrials,Engineering & Construction,general,ok,1.66599e+06,543.857,1.23284,2.51,0,2.51,2,-0.157755,-0.157755,-0.167334,-0.351785,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,AMT.V,AmeriTrust Financial Technologies Inc.,,Technology,Software - Application,general,ok,9.44723e+07,81921.6,1.16115,2.5,0,2.5,2,-0.104739,-0.104739,-4.01652,-16.4045,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,ONE.V,01 Quantum Inc.,CA67088Q1063,Technology,Software - Application,general,ok,2.81756e+07,14340.6,1.00635,2.5,0,2.5,2,-0.0163358,-0.0163358,-0.932956,-inf,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,CTEK.V,CLEANTEK Industries Inc,CA18453K2083,Industrials,Specialty Industrial Machinery,general,ok,1.76093e+07,6758.47,0.805893,2.5,0,2.5,2,-0.0237303,-0.0237303,-0.397241,-0.229489,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,PINK.V,Perimeter Medical Imaging AI Inc,CA71385D1078,Healthcare,Medical Devices,general,ok,1.2303e+07,10807.8,1.40864,2.5,0,2.5,2,-1.59989,-1.59989,-40.2944,-inf,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,LQWD.V,LQwD FinTech Corp,CA50213W1077,Technology,Software - Application,general,ok,9.35563e+06,3108.88,1.04808,2.5,0,2.5,2,-0.739676,-0.739676,-230.677,-1.78492,0.038288,CAD,2026-02-28,False,False,False
+2026-12-31,DAR.V,Darelle Online Solutions Inc,,Communication Services,Internet Content & Information,general,ok,4.10047e+06,0,1.54051,2.5,0,2.5,2,-0.00863061,-0.00863061,-3.1017,-inf,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,CVW.V,CVW Sustainable Royalties Inc.,CA12670M1059,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.02808e+08,18070,0.658831,2.49,0,2.49,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AXL.V,Arrow Exploration Corp,CA04274P1053,Energy,Oil & Gas E&P,cyclical,ok,9.61407e+07,225956,0.690572,2.45,0,2.45,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,OMI.V,Orosur Mining Inc,CA6871961059,Basic Materials,Gold,cyclical,ok,4.61343e+07,15850.6,1.05646,2.38,0,2.38,1,,,,,0.038288,USD,2026-05-31,False,False,False
+2026-12-31,DB.V,Decibel Cannabis Company Inc,CA2434371001,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,3.78187e+07,17680.2,0.641779,2.38,0,2.38,2,-0.0203847,-0.0203847,-0.00900083,-0.0820844,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GSD.V,Devonian Health Group Inc,CA2518341078,Healthcare,Biotechnology,general,ok,1.24956e+07,899.456,5.98053,2.38,0,2.38,2,-0.160101,-0.160101,-1.27053,-1.42746,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,JG.V,Japan Gold Corp,CA4710821071,Basic Materials,Gold,cyclical,ok,2.59807e+07,6364.52,1.11282,2.35,0,2.35,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,QST.V,Questor Technology Inc.,CA7479461013,Industrials,Pollution & Treatment Controls,general,ok,2.61426e+06,1216.71,1.02726,2.35,0,2.35,1,-5.59514,-5.59514,-0.215326,-0.217679,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,QYOU.V,Qyou Media Inc,CA77584B1076,Communication Services,Entertainment,general,ok,9.9888e+06,3126.07,0.876604,2.23,0,2.23,2,-0.53727,-0.53727,-0.849544,-4.28954,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MENE.V,Mene Inc,CA58680T1012,Consumer Cyclical,Luxury Goods,general,ok,3.00734e+07,1810.72,0.882338,2.2,0,2.2,2,0.0112174,0.0112174,-0.0509076,-0.121887,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CMU.V,Comet Industries Ltd,,Real Estate,Real Estate Services,general,ok,1.58792e+07,0,0.427424,2.19,0,2.19,1,-0.0253019,-0.0253019,-0.20044,-0.0725397,0.038288,CAD,2026-01-31,False,False,False
+2026-12-31,LIO.V,Lion One Metals Limited,CA5362161047,Basic Materials,Gold,cyclical,ok,4.48873e+07,32368.6,1.12314,2.08,0,2.08,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,OML.V,Omni-Lite Industries Canada Inc.,CA6819761066,Industrials,Metal Fabrication,general,ok,3.98355e+07,19187,0.657853,2.08,0,2.08,2,0.0282213,0.00328749,-0.017764,-0.0237474,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,TRO.V,Taranis Resources Inc,CA87609B1076,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.0354e+06,45.3214,0.969963,2.07,0,2.07,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NVX.V,NV Gold Corp,CA67090W2085,Basic Materials,Gold,cyclical,ok,2.25342e+07,6555.48,1.42185,2.06,0,2.06,1,,,,,0.038288,CAD,2026-08-31,False,False,False
+2026-12-31,TWR.V,Tower Resources Ltd,CA89185T1066,Basic Materials,Gold,cyclical,ok,1.59373e+07,4455.45,0.800595,2.06,0,2.06,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,QNC.V,Quantum eMotion Corp.,CA74767K1030,Technology,Software - Infrastructure,general,ok,2.92213e+08,596288,1.09521,2,0,2,2,-0.0106115,-0.0106115,-986.626,-11.3628,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,RSS.V,Resaas Services Inc,CA76083V1013,Technology,Software - Application,general,ok,2.4024e+07,5904.67,0.659259,2,0,2,2,-0.0407591,-0.0407591,-4.64391,-inf,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,ADK.V,Diagnos Inc,CA2524423068,Healthcare,Health Information Services,general,ok,2.15548e+07,42670.5,0.703022,2,0,2,2,-0.0969971,-0.0969971,-8.48821,-26.3549,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,VM.V,Voyageur Pharmaceuticals Ltd,CA92918C1014,Healthcare,Drug Manufacturers - Specialty & Generic,general,ok,2.02854e+07,5170.21,0.949483,2,0,2,2,-0.0743455,-0.0743455,-302.316,-1.807,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,DHB.V,Delivra Health Brands Inc.,,Consumer Defensive,Packaged Foods,general,ok,1.85278e+06,130.735,1.1105,2,0,2,2,-0.646969,-0.646969,-0.951284,-0.764749,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,TAJ.V,Tajiri Resources Corp,,Basic Materials,Gold,cyclical,ok,1.8453e+07,4790.13,0.74744,1.92,0,1.92,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,NCX.V,NorthIsle Copper and Gold Inc,CA66644R1038,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.88196e+08,884562,0.680709,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,FDR.V,Founders Metals Inc.,CA3505901056,Basic Materials,Gold,cyclical,ok,5.55317e+08,690123,0.724445,1.8,0,1.8,1,,,,,0.038288,CAD,2025-08-31,True,False,False
+2026-12-31,GRZ.V,Gold Reserve Inc,CA38068N3067,Basic Materials,Gold,cyclical,ok,4.56324e+08,20755.5,0.845787,1.8,0,1.8,1,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,ALDE.V,Aldebaran Resources Inc,CA01408J3029,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.31811e+08,238182,0.754171,1.8,0,1.8,1,,,,,0.038288,CAD,2026-06-30,True,False,False
+2026-12-31,REG.V,Regulus Resources Inc,CA75915M1077,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.06169e+08,83389,0.463128,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,True,False,False
+2026-12-31,SLG.V,San Lorenzo Gold Corp,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.9605e+08,455645,1.12935,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,BYN.V,Banyan Gold Corp,CA06683K1066,Basic Materials,Gold,cyclical,ok,3.89911e+08,410969,0.752245,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,True,False,False
+2026-12-31,TAU.V,Thesis Gold Inc,CA8839301097,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.67538e+08,427478,0.670537,1.8,0,1.8,1,,,,,0.038288,CAD,2026-02-28,True,False,False
+2026-12-31,ITR.V,Integra Resources Corp,CA45826T5098,Basic Materials,Gold,cyclical,ok,3.07241e+08,525677,0.651639,1.8,0,1.8,1,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,RDS.V,Ressources Minieres Radisson Inc,CA76125W5054,Basic Materials,Gold,cyclical,ok,3.04317e+08,259021,0.721806,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,SIG.V,Sitka Gold Corp.,,Basic Materials,Gold,cyclical,ok,2.7725e+08,166377,0.648031,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,CBR.V,Cabral Gold Inc,CA1271061022,Basic Materials,Gold,cyclical,ok,2.56293e+08,251033,0.673706,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,CDPR.V,Cerro de Pasco Resources Inc.,CA1568281051,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.51334e+08,195034,0.736767,1.8,0,1.8,1,,,,,0.038288,USD,2026-03-31,True,False,False
+2026-12-31,MOON.V,Blue Moon Metals Inc.,CA09570Q1037,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.44245e+08,766256,0.843071,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,LA.V,Los Andes Copper Limited,CA5443122000,Basic Materials,Copper,cyclical,ok,2.3457e+08,11326.2,0.605085,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,True,False,False
+2026-12-31,UCU.V,Ucore Rare Metals Inc,CA90348V3011,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.31448e+08,377329,1.02667,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,SALT.V,Atlas Salt Inc,CA04943J1003,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.97543e+08,187246,0.702915,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,CUU.V,Copper Fox Metals Inc.,CA21749Q1046,Basic Materials,Copper,cyclical,ok,1.92196e+08,20580.1,0.821978,1.8,0,1.8,1,,,,,0.038288,CAD,2025-10-31,True,False,False
+2026-12-31,WGO.V,White Gold Corp,CA9638101068,Basic Materials,Gold,cyclical,ok,1.7047e+08,258987,0.774144,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,MLP.V,Millennial Potash Corp.,CA60041F1018,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.59937e+08,299863,0.85843,1.8,0,1.8,1,,,,,0.038288,CAD,2026-08-31,True,False,False
+2026-12-31,BMM.V,Black Mammoth Metals Corp,CA09215W1014,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.48208e+08,20739.1,0.796691,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,DBG.V,Doubleview Gold Corp,CA25862T1003,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.381e+08,151708,0.959359,1.8,0,1.8,1,,,,,0.038288,CAD,2026-02-28,True,False,False
+2026-12-31,TUD.V,Tudor Gold Corp,CA89901P1071,Basic Materials,Gold,cyclical,ok,1.28003e+08,159017,0.73018,1.8,0,1.8,1,,,,,0.038288,CAD,2026-03-31,True,False,False
+2026-12-31,GG.V,Golconda Gold Ltd.,CA36316B1085,Basic Materials,Gold,cyclical,ok,1.22454e+08,122649,0.837051,1.8,0,1.8,1,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,KTO.V,K2 Gold Corporation,CA50117M1068,Basic Materials,Gold,cyclical,ok,1.13164e+08,28401.4,0.681571,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SCOT.V,Scottie Resources Corp,CA81012R5024,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.03555e+08,48867.7,0.736376,1.8,0,1.8,1,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,GLAD.V,Gladiator Metals Corp,CA37653W1014,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.0103e+08,97037.4,0.99812,1.8,0,1.8,1,,,,,0.038288,CAD,2026-02-28,False,False,False
+2026-12-31,CKG.V,Chesapeake Gold Corp.,CA1651841027,Basic Materials,Other Precious Metals & Mining,cyclical,ok,9.74564e+07,46230.3,1.03684,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NEXG.V,NeXGold Mining Corp,CA65345V1085,Basic Materials,Gold,cyclical,ok,9.65311e+07,283234,0.942196,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SVE.V,Silver One Resources Inc,CA8280621092,Basic Materials,Silver,cyclical,ok,8.12293e+07,56188.8,1.02143,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SPA.V,Spanish Mountain Gold Ltd,CA8464811097,Basic Materials,Gold,cyclical,ok,7.9238e+07,45176.1,0.844785,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AGX.V,Silver X Mining Corp,CA8283411079,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.84577e+07,242885,0.886088,1.8,0,1.8,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,NRC.V,NMC Resource Corporation,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,7.46845e+07,27703.2,0.786505,1.8,0,1.8,1,,,,,0.038288,CAD,2026-05-31,False,False,False
+2026-12-31,GWM.V,Galway Metals Inc.,CA3645852086,Basic Materials,Gold,cyclical,ok,7.10566e+07,120451,0.870907,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,WPG.V,West Point Gold Corp.,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,6.76862e+07,73324.5,0.917058,1.8,0,1.8,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,SOI.V,Sirios Resources Inc.,CA8299085081,Basic Materials,Gold,cyclical,ok,6.76823e+07,44113.7,0.707881,1.8,0,1.8,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,ARIC.V,Awale Resources Ltd,CA05455R2081,Basic Materials,Gold,cyclical,ok,6.73846e+07,31162.5,0.735092,1.8,0,1.8,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,HI.V,Highland Copper Company Inc.,CA43004Y1016,Basic Materials,Copper,cyclical,ok,6.69857e+07,5289.71,0.760633,1.8,0,1.8,1,,,,,0.038288,USD,2026-06-30,False,False,False
+2026-12-31,GPH.V,Graphite One Inc,CA38871F1027,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.49145e+07,24875.9,0.689513,1.8,0,1.8,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,SRL.V,Salazar Resources Limited,CA7940071045,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.29717e+07,9005.72,0.859763,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,OCO.V,Oroco Resource Corp,CA6870331007,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.24999e+07,38379.6,1.02389,1.8,0,1.8,1,,,,,0.038288,CAD,2026-05-31,False,False,False
+2026-12-31,APGO.V,Apollo Silver Corp,CA03770A1093,Basic Materials,Silver,cyclical,ok,6.21863e+07,135587,0.931297,1.8,0,1.8,1,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,VUL.V,Vulcan Minerals Inc.,CA9289451044,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.34391e+07,5836.01,0.923124,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,WVM.V,West Vault Mining,CA95640X1033,Basic Materials,Gold,cyclical,ok,5.26414e+07,1321.99,0.768636,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MMA.V,Midnight Sun Mining Corp,CA5980151057,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.21568e+07,64796.9,0.793093,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NCAU.V,Newcore Gold Ltd,CA65118M1032,Basic Materials,Gold,cyclical,ok,5.12383e+07,23964.6,0.826367,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,WHN.V,Westhaven Ventures Inc,CA9603501060,Basic Materials,Gold,cyclical,ok,4.83563e+07,31473.6,0.749033,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SHL.V,Homeland Nickel Inc.,CA85290C1032,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.72088e+07,33349.6,1.26206,1.8,0,1.8,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,ECR.V,Cartier Resources Inc,CA1467721082,Basic Materials,Gold,cyclical,ok,4.6663e+07,22289.4,0.723728,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,PWM.V,Power Metals Corp,CA73929Q1072,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.56407e+07,30708.4,0.672893,1.8,0,1.8,1,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,TIG.V,Triumph Gold Corp,CA8968121043,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.54315e+07,89043.7,0.819132,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,YGT.V,Gold Terra Resource Corp,CA38076F1053,Basic Materials,Gold,cyclical,ok,4.54289e+07,18279.9,0.792585,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CANX.V,CANEX Metals Inc,CA13751X1015,Basic Materials,Gold,cyclical,ok,4.47464e+07,41377.4,0.963015,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,FPX.V,FPX Nickel Corp,CA3025911023,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.40549e+07,7676.06,0.730401,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SYH.V,Skyharbour Resources Ltd,CA8308166096,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.35489e+07,74539.5,0.799369,1.8,0,1.8,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,TUO.V,Teuton Resources Corp.,CA88162H2000,Basic Materials,Other Precious Metals & Mining,cyclical,ok,4.25808e+07,7027.44,0.726871,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,YARR.V,Pirate Gold Corp.,CA7242551041,Basic Materials,Gold,cyclical,ok,4.24408e+07,14914.6,0.965962,1.8,0,1.8,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,FL.V,Frontier Lithium Inc,CA35910P1099,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.19301e+07,24009,0.553467,1.8,0,1.8,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,AVN.V,Avanti Energy Inc,CA0534984087,Energy,Oil & Gas E&P,cyclical,ok,4.13459e+07,22718.9,1.01985,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CCCM.V,C3 Metals Inc,CA22945L1058,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.1075e+07,14976.6,0.868397,1.8,0,1.8,1,,,,,0.038288,CAD,2026-08-31,False,False,False
+2026-12-31,FAN.V,First Atlantic Nickel & Cobalt Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.08113e+07,70741.6,1.05749,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,BKM.V,Pacific Booker Minerals Inc.,CA69403R1082,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.05875e+07,21720.8,1.04061,1.8,0,1.8,1,,,,,0.038288,CAD,2026-01-31,False,False,False
+2026-12-31,CRE.V,Critical Elements Lithium Corporation,CA22675W1077,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.93235e+07,12401.7,0.721746,1.8,0,1.8,1,,,,,0.038288,CAD,2026-08-31,False,False,False
+2026-12-31,TSG.V,Tristar Gold,CA89678B1094,Basic Materials,Gold,cyclical,ok,3.91082e+07,14896.8,0.953736,1.8,0,1.8,1,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,CVV.V,CanAlaska Uranium Ltd,CA13709C1005,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.69547e+07,51698.1,0.864258,1.8,0,1.8,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,RYR.V,Royal Road Minerals Ltd,JE00BWH5YF45,Basic Materials,Gold,cyclical,ok,3.58408e+07,4736.1,0.910948,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,FUU.V,Fission 3.0 Corp,CA3381242096,Energy,Uranium,cyclical,ok,3.46313e+07,39502.2,0.931741,1.8,0,1.8,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,BRW.V,Brunswick Exploration Inc,CA1170881041,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.34728e+07,33979.9,1.2259,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,WMK.V,Whitemud Resources Inc,CA9654241046,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.32962e+07,0,1.21489,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,RGC.V,Heliostar Metals Ltd,,Basic Materials,Gold,cyclical,ok,3.23171e+07,2471.22,0.755774,1.8,0,1.8,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,AZT.V,Aztec Minerals Corp,CA0548271000,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.21539e+07,14345.8,0.838737,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,OCI.V,Orecap Invest Corp.,,Basic Materials,Gold,cyclical,ok,3.11674e+07,6570.04,0.836779,1.8,0,1.8,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,RCK.V,Rock Tech Lithium Inc,CA77273P2017,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.02657e+07,12995.9,0.786261,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NKG.V,Nevada King Gold Corp,CA6413531071,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.00919e+07,8410.96,0.974402,1.8,0,1.8,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,RDU.V,Radius Gold Inc.,CA7504681007,Basic Materials,Gold,cyclical,ok,2.98533e+07,69892.3,1.10903,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NEXM.V,NexMetals Mining Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.85861e+07,79275.2,0.750837,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GFG.V,GFG Resources Inc,CA36165F1018,Basic Materials,Gold,cyclical,ok,2.80425e+07,4311.81,0.524288,1.8,0,1.8,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,DMX.V,District Metals Corp,CA2548481043,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.79614e+07,42526.3,1.1909,1.8,0,1.8,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,GPG.V,Grande Portage Resources Ltd,CA38655P2017,Basic Materials,Gold,cyclical,ok,2.76061e+07,6823.16,0.984806,1.8,0,1.8,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,AZM.V,Azimut Exploration Inc.,CA3019501012,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.73767e+07,20549.8,0.645295,1.8,0,1.8,1,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,CTM.V,Canterra Minerals Corporation,CA1381342007,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.72571e+07,11689.8,0.871983,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,LITH.V,Lithium Chile Inc,CA53681G1090,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.72506e+07,15767.8,0.898835,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MMG.V,Metallic Minerals Corp,CA59126M1068,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.68758e+07,10611.8,0.800099,1.8,0,1.8,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,MD.V,Midland Exploration Inc,CA59751U1003,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.61058e+07,7158,0.557105,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,ESK.V,Eskay Mining Corp,CA2964371066,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.58493e+07,8140.78,1.03693,1.8,0,1.8,1,,,,,0.038288,CAD,2026-02-28,False,False,False
+2026-12-31,GRDM.V,Grid Metals Corp,CA39814L1076,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.52531e+07,9486.91,0.741992,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GLDC.V,Cassiar Gold Corp,CA1482391069,Basic Materials,Gold,cyclical,ok,2.46953e+07,21830.6,0.936164,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,B.V,BCM Resources Corp,CA07329N1087,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.46946e+07,40387.3,1.83591,1.8,0,1.8,1,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,GLB.V,Goldbank Mining Corp,CA38076A2056,Basic Materials,Gold,cyclical,ok,2.34828e+07,0,1.05239,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,TK.V,Tinka Resources Limited,CA8875221001,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.2848e+07,8745.39,0.725089,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,RRI.V,Riverside Resources Inc,CA76927D1015,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.28068e+07,4915.63,0.926695,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,SEVA.V,Seva Mining Corp.,,Basic Materials,Gold,cyclical,ok,2.27972e+07,6309.79,1.0602,1.8,0,1.8,1,,,,,0.038288,CAD,2026-01-31,False,False,False
+2026-12-31,SRC.V,Stakeholder Gold Corp,CA85255R3018,Basic Materials,Gold,cyclical,ok,2.22465e+07,5799.05,0.603618,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AUAU.V,A2 Gold Corp,CA01750B1058,Basic Materials,Gold,cyclical,ok,2.16227e+07,13747.9,0.830676,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,LMS.V,Less Mess Storage Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.12824e+07,4158.56,0.764908,1.8,0,1.8,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,FOR.V,Fortune Bay Corp,CA34964F1099,Basic Materials,Gold,cyclical,ok,2.02776e+07,11313.3,0.787164,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NPR.V,North Peak Resources Ltd,,Basic Materials,Gold,cyclical,ok,1.94075e+07,6409.5,0.678263,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,VAU.V,Viva Gold Corp,CA92852M1077,Basic Materials,Gold,cyclical,ok,1.92003e+07,3295.01,0.784498,1.8,0,1.8,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,SMN.V,Sun Summit Minerals Corp,CA86687V1004,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.90884e+07,13769.3,0.932283,1.8,0,1.8,1,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,MUN.V,Mundoro Capital Inc,CA6261351077,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.80483e+07,2909.29,0.806376,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SMD.V,Strategic Metals Ltd,CA8627591073,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.76192e+07,2279.32,0.789478,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,FCI.V,First Canadian Graphite Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.74479e+07,15785.5,1.19674,1.8,0,1.8,1,,,,,0.038288,CAD,2026-02-28,False,False,False
+2026-12-31,DEX.V,Almadex Minerals Ltd,CA02028L1076,Basic Materials,Gold,cyclical,ok,1.68919e+07,3612.9,0.745289,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,DEC.V,Decade Resources Ltd,CA2427792056,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.64653e+07,23243.6,1.65799,1.8,0,1.8,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,BEX.V,Benton Resources Inc,CA0832981090,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.62884e+07,4359.4,0.926444,1.8,0,1.8,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,VCG.V,Visionary Copper and Gold Mines Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.61388e+07,7318.37,1.02529,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,HMR.V,Homerun Resources Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.40622e+07,11845.1,0.773152,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,KNG.V,Kingsmen Resources Ltd,CA49639T2011,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.39908e+07,14124.6,0.930699,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SGC.V,Solstice Gold Corp,CA83438X1050,Basic Materials,Gold,cyclical,ok,1.39045e+07,3759.92,1.29852,1.8,0,1.8,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,NBM.V,Neo Battery Materials Ord Shs,CA62908A1003,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.32273e+07,7316.62,0.879801,1.8,0,1.8,1,,,,,0.038288,CAD,2026-02-28,False,False,False
+2026-12-31,CBG.V,Chibougamau Independent Mines Inc,CA1671012039,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.29177e+07,183.9,0.786996,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,PNTR.V,Pantera Silver Corp,CA69867T1030,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.28939e+07,2112.87,1.20116,1.8,0,1.8,1,,,,,0.038288,CAD,2026-05-31,False,False,False
+2026-12-31,EPL.V,Eagle Plains Resources Ltd.,CA2699062022,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.24643e+07,2155.21,0.833021,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CVB.V,Compass Gold Corp,CA20451T4054,Basic Materials,Gold,cyclical,ok,1.23672e+07,486.682,1.1358,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,COCO.V,Coast Copper Corp,CA1903401091,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.17718e+07,12953.7,1.13825,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,HPL.V,Horizon Petroleum Ltd,CA44053J2011,Energy,Oil & Gas E&P,cyclical,ok,1.14715e+07,14270.5,1.30019,1.8,0,1.8,1,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,VRR.V,VR Resources Ltd,CA91831M1059,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.13549e+07,21708.4,1.9087,1.8,0,1.8,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,MTT.V,Magna Terra Minerals Inc,CA5592712007,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.13295e+07,6209.04,0.968223,1.8,0,1.8,1,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,PUMA.V,Puma Exploration Inc,CA74588S2029,Basic Materials,Gold,cyclical,ok,1.12991e+07,4682.4,0.960926,1.8,0,1.8,1,,,,,0.038288,CAD,2026-02-28,False,False,False
+2026-12-31,EMNT.V,Eminent Gold Corp,CA2913411054,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.07285e+07,6250,1.06433,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,W.V,Spartan Metals Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.0554e+07,11543.1,0.974044,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MCI.V,Minnova Corp,CA6042501008,Basic Materials,Gold,cyclical,ok,1.03226e+07,11124,0.979291,1.8,0,1.8,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,HWY.V,Highway 50 Gold Corp,CA4312481035,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.68457e+06,1502.58,0.857374,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GRG.V,Golden Arrow Resources Corp,CA38080W1023,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.21746e+06,1717.33,1.24491,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,JUGR.V,Juggernaut Exploration Ltd,CA48132D2005,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.18325e+06,25711.2,0.873916,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,CGM.V,Canadian Goldfields Discovery Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.77681e+06,8966.67,1.23784,1.8,0,1.8,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,GGL.V,GGL Resources Corp,CA36171B3002,Basic Materials,Other Precious Metals & Mining,cyclical,ok,8.73163e+06,0,2.10921,1.8,0,1.8,1,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,RLYG.V,Riley Gold Corp,CA76666D1069,Basic Materials,Other Precious Metals & Mining,cyclical,ok,8.68733e+06,439.269,1.27941,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,BTT.V,Bitterroot Resources Ltd,CA0919012074,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.39669e+06,3620.83,1.36,1.8,0,1.8,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,DME.V,Desert Mountain Energy Corp,CA25043D1078,Energy,Oil & Gas E&P,cyclical,ok,7.89622e+06,3063.73,1.06997,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,GDP.V,Golden Pursuit Resources Ltd,CA38117L2021,Basic Materials,Other Precious Metals & Mining,cyclical,ok,7.88174e+06,0,1.07505,1.8,0,1.8,1,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,LXM.V,Lux Metals Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,6.99357e+06,6871.32,1.25874,1.8,0,1.8,1,,,,,0.038288,CAD,2026-08-31,False,False,False
+2026-12-31,SNG.V,Silver Range Resources Ltd,CA82809P1053,Basic Materials,Other Precious Metals & Mining,cyclical,ok,6.21598e+06,621.775,0.94949,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SAE.V,Sable Resources Ltd,CA7857133069,Basic Materials,Other Precious Metals & Mining,cyclical,ok,5.80534e+06,4712.84,1.01484,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,FTUR.V,Future Fuels Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.52823e+06,7121.39,1.30781,1.8,0,1.8,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,LPK.V,Lupaka Gold Corp.,CA5504351019,Basic Materials,Gold,cyclical,ok,5.44853e+06,101.102,1.34261,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,KORE.V,Kore Mining Ltd,CA50067K1003,Basic Materials,Gold,cyclical,ok,5.15526e+06,279.25,1.26727,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CPI.V,Carlton Precious Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.95001e+06,1056.34,1.35394,1.8,0,1.8,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,AUX.V,AUX Resources Corporation,CA67053Y1007,Basic Materials,Gold,cyclical,ok,4.71427e+06,6790.51,0.985913,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,DYG.V,Dynasty Gold Corp,CA2681322061,Basic Materials,Gold,cyclical,ok,4.60124e+06,4778.62,0.954566,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NAM.V,New Age Metals Inc,CA64157G1019,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.59905e+06,5230.09,0.972842,1.8,0,1.8,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,IMR.V,iMetal Resources Inc,CA45250A3073,Basic Materials,Gold,cyclical,ok,3.98857e+06,5083.16,1.1553,1.8,0,1.8,1,,,,,0.038288,CAD,2026-05-31,False,False,False
+2026-12-31,FMN.V,Fidelity Minerals Corp,CA31622P2061,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.83295e+06,92.4819,1.4185,1.8,0,1.8,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,OBUL.V,One Bullion Limited,,Basic Materials,Gold,cyclical,ok,3.50269e+06,1355.46,1.08042,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SCLT.V,Searchlight Resources Inc,CA81222L1058,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.34079e+06,4729.99,1.51347,1.8,0,1.8,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,VIZ.V,Visionary Gold Corp,CA92838A1021,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.12115e+06,1767.54,1.07973,1.8,0,1.8,1,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,CLIC.V,Comet Lithium Corporation,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,3.10741e+06,1273.36,0.901714,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,VGD.V,Visible Gold Mines Inc,CA92834E3068,Basic Materials,Gold,cyclical,ok,3.07645e+06,212.662,0.88886,1.8,0,1.8,1,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,OPW.V,Opawica Explorations Inc,CA6834766009,Basic Materials,Gold,cyclical,ok,2.88212e+06,4780.89,1.20354,1.8,0,1.8,1,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,CATX.V,Catalyst One Exploration Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.85826e+06,0,1.40422,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,AUEN.V,Golden Sky Minerals Corp,CA38118M1005,Basic Materials,Gold,cyclical,ok,2.457e+06,1213.05,0.976246,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SVG.V,Silver Grail Resources Ltd,CA82772U1075,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.43629e+06,69.7253,1.66741,1.8,0,1.8,1,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,NL.V,Northern Lion Gold Corp,CA6653783036,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.56608e+06,0,1.43067,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,VLI.V,Vision Lithium Inc,CA92837C1095,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.43016e+06,715.033,3.63972,1.8,0,1.8,1,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,GBML.V,Global Battery Metals Ltd,CA37958K1093,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.3464e+06,97.6154,1.28687,1.8,0,1.8,1,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,AVG.V,Avidian Gold Corp,CA05369E4004,Basic Materials,Gold,cyclical,ok,1.19063e+06,220.506,0.906736,1.8,0,1.8,1,,,,,0.038288,USD,2026-06-30,False,False,False
+2026-12-31,JDN.V,Jayden Resources Inc,,Basic Materials,Other Precious Metals & Mining,cyclical,ok,958842,0,3.41737,1.8,0,1.8,1,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,LTX.V,Labrador Technologies Inc,CA50544R2072,Energy,Oil & Gas E&P,cyclical,ok,903143,0,1.89746,1.8,0,1.8,1,,,,,0.038288,CAD,2025-10-31,False,False,False
+2026-12-31,SUGR.V,Sucro Limited,CA8650013094,Consumer Defensive,Confectioners,general,ok,1.51997e+08,7396.46,0.690448,1.66,0,1.66,1,-0.117922,-0.117922,0.0830094,0.0281045,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,PNG.V,Kraken Robotics Inc,CA50077N1024,Technology,Scientific & Technical Instruments,general,ok,8.46197e+08,2.53102e+06,0.744871,1.62,0,1.62,1,-0.0115508,-0.0115508,-0.14419,-0.393835,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,AXE.V,Acceleware Ltd,CA00433V1085,Technology,Software - Application,general,ok,8.48274e+06,20.9176,1.29594,1.58,0,1.58,1,-0.123207,-0.123207,-2.17193,-inf,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SMY.V,Search Minerals Inc,CA8122181057,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,5.73769e+06,1267,1.33797,1.52,0,1.52,0,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,EQ.V,EQ Inc.,CA26884V1076,Communication Services,Advertising Agencies,general,ok,4.65836e+07,8192.72,0.161538,1.5,0,1.5,1,-0.0344076,-0.0344076,-0.218681,-3.9434,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,TLT.V,Theralase Technologies Inc.,CA88337V1004,Healthcare,Medical Devices,general,ok,4.31138e+07,8619.44,0.883464,1.5,0,1.5,1,-0.0719775,-0.0719775,-4.43019,-3.19523,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,DMGI.V,Dmg Blockchain Solutions Inc,CA23345B2003,Financial Services,Capital Markets,general,ok,3.11317e+07,37317.1,0.998726,1.5,0,1.5,1,,,-0.429984,-0.159917,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,VITA.V,Vitalist Inc.,,Technology,Information Technology Services,general,ok,2.93272e+07,388.021,1.0601,1.5,0,1.5,1,-0.10691,-0.10691,-1.07664,-inf,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,SPOT.V,Goldspot Discoveries Corp,CA38155A1003,Technology,Information Technology Services,general,ok,2.50982e+07,6587.05,0.893293,1.5,0,1.5,1,,,-0.930657,-9.14429,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MYID.V,Reklaim Ltd,CA7594021007,Technology,Software - Application,general,ok,2.20408e+07,11745.2,1.17787,1.5,0,1.5,1,-0.0642989,-0.0642989,-0.439694,-41.4001,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,YES.V,CHAR Technologies Ltd,CA15957L1040,Industrials,Waste Management,general,ok,1.52259e+07,6664.57,0.585552,1.5,0,1.5,1,-0.368055,-0.368055,-2.54007,-2.81191,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,CNO.V,California Nanotechnologies Corp,CA1304921010,Industrials,Metal Fabrication,general,ok,1.479e+07,4452.85,0.87438,1.5,0,1.5,1,-0.0060865,-0.0060865,0.0160831,0.02275,0.038288,USD,2026-02-28,False,False,False
+2026-12-31,ASG.V,Aurora Spine Corp,CA05206X1087,Healthcare,Medical Devices,general,ok,3.93994e+06,174.313,1.114,1.5,0,1.5,1,-0.200744,-0.200744,-0.108938,-0.310271,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,RIWI.V,Riwi Corp,CA7496011007,Technology,Software - Application,general,ok,1.67717e+06,418.352,1.31761,1.5,0,1.5,1,-0.251882,-0.251882,-0.12694,-1.05346,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,ZDC.V,Zedcor Energy,CA98923V1094,Industrials,Security & Protection Services,general,ok,4.43468e+08,677494,0.570561,1.46,0,1.46,1,-0.0213201,-0.0213201,0.0437698,0.00972324,0.038288,CAD,2025-12-31,True,False,False
+2026-12-31,INEO.V,INEO Tech Corp,CA45674Q1028,Communication Services,Advertising Agencies,general,ok,2.46868e+06,1706.61,1.97259,1.42,0,1.42,1,-0.694185,-0.694185,-2.11679,-9.61597,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,HITI.V,High Tide Inc,CA42981E4013,Healthcare,Pharmaceutical Retailers,general,ok,1.99774e+08,112742,0.386843,1.35,0,1.35,1,0.00608606,0.00608606,-0.0322465,-0.261914,0.038288,CAD,2025-10-31,True,False,False
+2026-12-31,OGO.V,Organto Foods Incorporated,CA68621J1049,Consumer Defensive,Food Distribution,general,ok,5.49311e+07,11176.1,0.940057,1.26,0,1.26,1,-0.0735754,-0.0735754,-0.234673,-inf,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,ENA.V,Enablence Technologies Inc,CA2924833023,Technology,Communication Equipment,general,ok,8.94499e+07,16225.1,1.78962,1,0,1,1,-0.0782235,-0.0782235,-2.76163,-inf,0.038288,USD,2026-06-30,False,False,False
+2026-12-31,ZEN.V,ZEN Graphene Solutions Ltd,CA98942X1024,Basic Materials,Specialty Chemicals,general,ok,3.9154e+07,23406.1,0.956571,1,0,1,1,-0.21187,-0.21187,-129.716,-0.627146,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,YTY.V,Wi2Wi Corporation,CA9774861095,Technology,Communication Equipment,general,ok,1.79684e+07,13631.1,1.10313,1,0,1,1,-0.0146517,-0.0146517,-0.117218,-0.131474,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,WEB.V,Westbridge Energy Corporation,,Utilities,Utilities - Renewable,general,ok,1.65024e+07,5450.43,0.544528,1,0,1,1,-2.42696,-2.42696,-24.5165,-4.48828,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MKT.V,DeepMarkit Corp,CA24380K3038,Technology,Software - Infrastructure,general,ok,8.34585e+06,9340.75,1.00675,1,0,1,1,-0.201641,-0.201641,-83.4483,-inf,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,RML.V,Rusoro Mining Ltd,CA7822271028,Basic Materials,Gold,cyclical,ok,4.9471e+08,28560.4,0.554259,0.9,0,0.9,0,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,SGML.V,Sigma Lithium Resources Corp,CA8265991023,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.53518e+08,265570,1.05563,0.9,0,0.9,0,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,FISH.V,Sailfish Royalty Corp,VGG7777C1023,Basic Materials,Gold,cyclical,ok,4.28825e+08,23121.3,0.594851,0.9,0,0.9,0,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,FEO.V,Oceanic Iron Ore Corp,CA67524Q1321,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.38238e+07,22124.8,0.708421,0.9,0,0.9,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,PGDC.V,Patagonia Gold Corp,CA70289T1012,Basic Materials,Other Precious Metals & Mining,cyclical,ok,6.71448e+07,14575.4,1.35294,0.9,0,0.9,0,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,SOMA.V,Soma Gold Corp,CA83445W1086,Basic Materials,Gold,cyclical,ok,3.28307e+07,39085.2,0.876785,0.9,0,0.9,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CEQ.V,Criterium Energy Ltd.,,Energy,Oil & Gas E&P,cyclical,ok,2.73814e+07,5156.18,1.33853,0.9,0,0.9,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,JEV.V,Jericho Oil Corp,CA4763391063,Energy,Oil & Gas E&P,cyclical,ok,2.67721e+07,1385.43,1.17651,0.9,0,0.9,0,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,PLAN.V,Progressive Planet Solutions Inc,CA74337Q2009,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.53201e+07,9843.29,0.530396,0.9,0,0.9,0,,,,,0.038288,CAD,2026-04-30,False,False,False
+2026-12-31,ZNX.V,ZincX Resources Corp,CA98959V1067,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.40136e+07,16642,1.03575,0.9,0,0.9,0,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,ARU.V,Aurania Resources Ltd,BMG069741020,Basic Materials,Other Precious Metals & Mining,cyclical,ok,2.00947e+07,7603.89,1.0843,0.9,0,0.9,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GTC.V,Getty Copper Inc.,CA3742711045,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.97093e+07,19952.9,1.6225,0.9,0,0.9,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,WHY.V,West High Yield Resources Ltd,CA9532641086,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.78973e+07,8744.6,0.778612,0.9,0,0.9,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GMA.V,Geomega Resources Inc,CA37252J1057,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.57316e+07,5671.45,0.659865,0.9,0,0.9,0,,,,,0.038288,CAD,2026-05-31,False,False,False
+2026-12-31,QGR.V,Q-Gold Resources Ltd,CA7472695047,Basic Materials,Gold,cyclical,ok,1.55588e+07,13756.1,1.25785,0.9,0,0.9,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,FHYD.V,First Hydrogen Corp,CA32057N1042,Consumer Cyclical,Auto Manufacturers,cyclical,ok,1.31683e+07,1649,1.0509,0.9,0,0.9,0,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,BAU.V,Blue Star Gold Corp,CA09607B2021,Basic Materials,Gold,cyclical,ok,1.11612e+07,1477.13,1.05077,0.9,0,0.9,0,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,GIII.V,ReGen III Corp,CA75888V1004,Energy,Oil & Gas Refining & Marketing,cyclical,ok,9.70927e+06,2748.57,0.941183,0.9,0,0.9,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SF.V,Safi Silver Corp.,,Basic Materials,Silver,cyclical,ok,9.17562e+06,5222.94,0.85728,0.9,0,0.9,0,,,,,0.038288,USD,2026-03-31,False,False,False
+2026-12-31,AUQ.V,AuQ Gold Mining Inc,CA05153F1009,Basic Materials,Gold,cyclical,ok,4.74934e+06,791.382,0.813975,0.9,0,0.9,0,,,,,0.038288,CAD,2026-02-28,False,False,False
+2026-12-31,EMN.V,Euro Manganese Inc,CA29872T2092,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,4.23621e+06,1957.54,1.70522,0.9,0,0.9,0,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,WCE.V,WesCan Energy Corp,CA9508121071,Energy,Oil & Gas E&P,cyclical,ok,3.13959e+06,313.764,1.21508,0.9,0,0.9,0,,,,,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,NXS.V,Nexus Gold Corp,CA65341L2030,Basic Materials,Gold,cyclical,ok,2.34327e+06,445.667,1.0841,0.9,0,0.9,0,,,,,0.038288,CAD,2026-01-31,False,False,False
+2026-12-31,SKK.V,Strikewell Energy Corp,CA86332H1001,Energy,Oil & Gas E&P,cyclical,ok,691737,0,0.0426443,0.9,0,0.9,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GGO.V,Galleon Gold Corp,CA36381N4093,Basic Materials,Gold,cyclical,ok,1.16395e+08,140332,0.696325,0.8,0,0.8,0,,,,,0.038288,CAD,2025-11-30,False,False,False
+2026-12-31,HFC.V,Hampton Financial Corp,CA40915Q1028,Financial Services,Capital Markets,bank,ok,8.55307e+06,0,0.569823,0.78,0,0.78,0,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,SDI.V,Stampede Drilling Inc,CA8528131045,Energy,Oil & Gas Drilling,cyclical,ok,3.59131e+07,7516.21,0.618409,0.75,0,0.75,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CD.V,Cantex Mine Development Corp,CA1381173048,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.74791e+07,5583.6,0.888889,0.53,0,0.53,0,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,NSCI.V,Nanalysis Scientific Corp,CA63000Y1034,Technology,Scientific & Technical Instruments,general,ok,1.60305e+07,2262.61,0.790986,0.5,0,0.5,0,-0.259677,-0.259677,-0.0749803,-0.618492,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,RE.V,RE Royalties Ltd,CA75527Q1081,Utilities,Utilities - Renewable,general,ok,6.82781e+06,1805.11,0.746035,0.5,0,0.5,0,-0.210111,-0.210111,-0.192623,-0.0742301,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,NXLV.V,NexLiving Communities Inc,CA65344P1027,Real Estate,Real Estate Services,cyclical,ok,4.94229e+07,6844.23,0.397362,0.45,0,0.45,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,ANK.V,Angkor Resources Corp,CA03476T1057,Basic Materials,Gold,cyclical,ok,3.66498e+07,6981.94,0.851005,0.42,0,0.42,0,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,LUCA.V,Luca Mining Corp.,CA54929M1068,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.70881e+08,496430,0.655354,0.41,0,0.41,0,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,PML.V,Panoro Minerals Ltd.,CA69863Q1037,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.85331e+08,170494,0.841204,0,0,0,0,,,,,0.038288,USD,2025-12-31,True,False,False
+2026-12-31,CNC.V,Canada Nickel Company Inc,CA13515Q1037,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,1.33466e+08,241925,0.628302,0,0,0,0,,,,,0.038288,CAD,2025-10-31,True,False,False
+2026-12-31,PPX.V,PPX Mining Corp,CA69354U1003,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.13892e+08,1579.22,0.854613,0,0,0,0,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,FPC.V,Falco Resources Ltd,CA30606C1086,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,9.07168e+07,62817.4,0.676055,0,0,0,0,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,ASE.V,Asante Gold Corporation,,Basic Materials,Gold,cyclical,ok,8.53993e+07,142161,1.29636,0,0,0,0,,,,,0.038288,CAD,2026-01-31,False,False,False
+2026-12-31,EU.V,enCore Energy Corp.,CA29259W7008,Energy,Uranium,cyclical,ok,7.23011e+07,206532,0.992236,0,0,0,0,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,AEC.V,Anfield Resources Inc,CA03464C1068,Energy,Uranium,cyclical,ok,3.98464e+07,49300.6,0.807216,0,0,0,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,OYL.V,CGX Energy Inc.,CA1254055066,Energy,Oil & Gas E&P,cyclical,ok,3.65884e+07,1581.98,1.15111,0,0,0,0,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,OGW.V,Ongwe Minerals Inc.,,Basic Materials,Gold,cyclical,ok,3.40943e+07,22053.9,1.30049,0,0,0,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GSP.V,Gensource Potash Corporation,CA37252X1042,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,3.33529e+07,3949.94,1.02697,0,0,0,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,DAN.V,Arianne Phosphate Inc,CA04035D1024,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.61474e+07,12091.8,0.808801,0,0,0,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,GRB.V,Greenbriar Sustainable Living Inc.,CA39364R1082,Utilities,Utilities - Renewable,general,ok,1.73147e+07,407.893,1.06567,0,0,0,0,-0.0720435,-0.0720435,-0.816345,-0.492753,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MRZ.V,Mirasol Resources Ltd,CA6046801081,Basic Materials,Other Precious Metals & Mining,cyclical,ok,1.51348e+07,1662.95,0.833662,0,0,0,0,,,,,0.038288,CAD,2026-06-30,False,False,False
+2026-12-31,LOD.V,Lode Gold Resources Inc.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,8.3853e+06,6790.55,1.00099,0,0,0,0,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,LMG.V,Lincoln Mining Corp,CA53359R1064,Basic Materials,Gold,cyclical,ok,7.72658e+06,1882.58,1.10144,0,0,0,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,VRY.V,Petro-Victory Energy Corp,VGG7041T1396,Energy,Oil & Gas E&P,cyclical,ok,6.8482e+06,0,1.08298,0,0,0,0,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,DWS.V,Diamond Estates Wines & Spirits Inc,CA2525938015,Consumer Defensive,Beverages - Wineries & Distilleries,general,ok,5.24052e+06,886.208,0.596302,0,0,0,0,-0.0746134,-0.0746134,-0.0606892,-0.0465715,0.038288,CAD,2026-03-31,False,False,False
+2026-12-31,CBI.V,Colibri Resource Corp,CA1941683080,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.90587e+06,2705.69,1.27506,0,0,0,0,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,VCV.V,Vatic Ventures Corp.,,Basic Materials,Other Industrial Metals & Mining,cyclical,ok,2.59491e+06,3433.97,1.54016,0,0,0,0,,,,,0.038288,CAD,2026-02-28,False,False,False
+2026-12-31,SCAN.V,Liberty Defense Holdings Ltd,CA53044R2063,Industrials,Security & Protection Services,general,ok,1.64072e+06,2158.35,1.09744,0,0,0,0,-1.8471,-1.8471,-6.0998,-36.0899,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,ROCK.V,Rockridge Resources Ltd,CA8959801009,Basic Materials,Other Industrial Metals & Mining,general,insufficient_history,1.21911e+08,84789.4,0.858567,,,,,,,,,0.038288,CAD,2025-07-31,True,False,False
+2026-12-31,HAM.V,Highwood Asset Management Ltd,CA43127Q1000,Energy,Oil & Gas E&P,general,insufficient_history,5.33357e+07,21473.5,0.425994,,,,,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,BPAG.V,BP Silver Corp.,,Basic Materials,Silver,general,insufficient_history,3.50653e+07,26668.1,0.993926,,,,,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,NDA.V,Neptune Digital Assets Corp,CA64073L1013,Financial Services,Capital Markets,general,insufficient_history,2.84553e+07,25208.9,0.949081,,,,,,,,,0.038288,CAD,2025-08-31,False,False,False
+2026-12-31,NRX.V,NurExone Biologic Inc.,,Healthcare,Biotechnology,general,insufficient_history,2.52587e+07,2972.04,0.712052,,,,,,,,,0.038288,USD,2025-12-31,False,False,False
+2026-12-31,FRED.V,Fredonia Mining Inc,CA3560631077,Basic Materials,Other Precious Metals & Mining,general,insufficient_history,2.48249e+07,42199.2,0.925724,,,,,,,,,0.038288,USD,2025-09-30,False,False,False
+2026-12-31,ROMJ.V,Rubicon Organics Inc,CA78112W1005,Healthcare,Drug Manufacturers - Specialty & Generic,general,insufficient_history,1.77139e+07,14449.9,0.548315,,,,,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,SNAG.V,Silver North Resources Ltd.,,Basic Materials,Other Precious Metals & Mining,general,insufficient_history,1.05931e+07,10425.7,0.932091,,,,,,,,,0.038288,CAD,2025-09-30,False,False,False
+2026-12-31,ELEC.V,Electric Royalties Ltd,CA28500L1094,Basic Materials,Other Industrial Metals & Mining,general,insufficient_history,9.53917e+06,964.897,0.822224,,,,,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,CRG.V,Crossroads Gold Corp.,,Basic Materials,Gold,general,insufficient_history,6.37521e+06,4819.76,1.0852,,,,,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,ZCC-H.V,Zena Mining Corp,,Basic Materials,Other Industrial Metals & Mining,general,insufficient_history,3.13785e+06,0,0.984714,,,,,,,,,0.038288,CAD,2025-12-31,False,False,False
+2026-12-31,MUSH.V,Good Shroom Co Inc,CA88338U1012,Healthcare,Drug Manufacturers - Specialty & Generic,general,insufficient_history,2.88243e+06,437.143,0.842509,,,,,,,,,0.038288,CAD,2026-07-31,False,False,False
+2026-12-31,GHL.V,Goldhills Holding Ltd,CA38150G1028,Basic Materials,Other Industrial Metals & Mining,general,insufficient_history,2.08335e+06,0,1.0024,,,,,,,,,0.038288,CAD,2025-07-31,False,False,False
+2026-12-31,WCU.V,World Copper Ltd,CA9814482027,Basic Materials,Copper,general,insufficient_history,875386,357.816,2.67884,,,,,,,,,0.038288,CAD,2025-12-31,False,False,False

@@ -3,10 +3,10 @@
  "market": "ZSE",
  "status": "skipped",
  "reason": "only 0 common stocks with statements after the universe rules (minimum 50)",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "dea3b69ab7725088",
+ "data_fingerprint": "f38a211757844b4e",
  "symbols_in_storage": 57,
  "symbols_in_universe": 0
 }

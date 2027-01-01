@@ -1,35 +1,35 @@
 {
  "exchange": "KAR",
  "market": "Pakistan (PSX)",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "a68e389304ee3c9e",
+ "data_fingerprint": "58a62d4bd9269af4",
  "storage_parts": {
-  "eod": 16,
-  "fund": 18
+  "eod": 20,
+  "fund": 20
  },
- "symbols_in_storage": 1984,
+ "symbols_in_storage": 2006,
  "symbols_in_universe": 111,
  "symbols_priced_in_universe": 111,
- "symbols_with_prices_ending_early": 10,
+ "symbols_with_prices_ending_early": 11,
  "price_date_first": "1995-04-03",
- "price_date_last": "2026-12-24",
+ "price_date_last": "2026-12-31",
  "fundamentals_fetched": [
   "2026-12-14",
-  "2026-12-18"
+  "2026-12-30"
  ],
  "panel_rows": 12806,
- "clean_panel_rows": 10420,
- "rated_rows": 8372,
+ "clean_panel_rows": 10419,
+ "rated_rows": 8371,
  "rating_months": 121,
  "first_rating_month": "2016-10",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-24",
- "live_rated": 75,
+ "live_rating_date": "2026-12-31",
+ "live_rated": 74,
  "rated_per_month_2012": 73.4,
  "buffett_rows": 235,
- "buffett_scored_ok_live": 86,
+ "buffett_scored_ok_live": 85,
  "buffett_rebalance_month": 10,
  "buffett_large_n": 100,
  "benchmark": "KSE100.INDX",
@@ -47,7 +47,7 @@
   "interim": 45,
   "annual": 120
  },
- "eodhd_credits_this_run": 3,
+ "eodhd_credits_this_run": 2,
  "coverage_2012": {
   "micro": {
    "stock_months": 1858,
@@ -62,27 +62,27 @@
    "r_ear": 0.945
   },
   "small": {
-   "stock_months": 435,
+   "stock_months": 436,
    "avg_names": 4.7,
    "valuation": 0.947,
-   "growth": 0.885,
+   "growth": 0.883,
    "profitability": 0.922,
    "momentum": 1.0,
-   "revisions": 0.446,
-   "r_sue": 0.352,
-   "r_beats": 0.444,
+   "revisions": 0.445,
+   "r_sue": 0.351,
+   "r_beats": 0.443,
    "r_ear": 0.952
   },
   "mid": {
-   "stock_months": 156,
+   "stock_months": 155,
    "avg_names": 2.7,
-   "valuation": 0.731,
-   "growth": 0.756,
-   "profitability": 0.673,
+   "valuation": 0.729,
+   "growth": 0.761,
+   "profitability": 0.671,
    "momentum": 1.0,
-   "revisions": 0.192,
-   "r_sue": 0.186,
-   "r_beats": 0.192,
+   "revisions": 0.194,
+   "r_sue": 0.187,
+   "r_beats": 0.194,
    "r_ear": 0.942
   },
   "all": {
@@ -99,5 +99,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 12
+ "runtime_s": 14
 }

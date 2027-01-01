@@ -1,35 +1,35 @@
 {
  "exchange": "KLSE",
  "market": "Malaysia (Bursa)",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "4319bc63c1dfe2a2",
+ "data_fingerprint": "07055a91afe6a1b1",
  "storage_parts": {
-  "eod": 16,
-  "fund": 19
+  "eod": 23,
+  "fund": 21
  },
  "symbols_in_storage": 1291,
  "symbols_in_universe": 1139,
  "symbols_priced_in_universe": 1139,
  "symbols_with_prices_ending_early": 91,
  "price_date_first": "1984-01-04",
- "price_date_last": "2026-12-24",
+ "price_date_last": "2026-12-31",
  "fundamentals_fetched": [
   "2026-12-15",
-  "2026-12-28"
+  "2027-01-01"
  ],
- "panel_rows": 157584,
- "clean_panel_rows": 107469,
- "rated_rows": 66578,
+ "panel_rows": 157557,
+ "clean_panel_rows": 107333,
+ "rated_rows": 66494,
  "rating_months": 256,
  "first_rating_month": "2005-07",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-24",
- "live_rated": 428,
- "rated_per_month_2012": 335.6,
- "buffett_rows": 5106,
- "buffett_scored_ok_live": 516,
+ "live_rating_date": "2026-12-31",
+ "live_rated": 429,
+ "rated_per_month_2012": 335.2,
+ "buffett_rows": 5084,
+ "buffett_scored_ok_live": 505,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 100,
  "benchmark": "0820EA.KLSE",
@@ -56,7 +56,7 @@
  "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
-   "stock_months": 9151,
+   "stock_months": 9145,
    "avg_names": 50.8,
    "valuation": 0.944,
    "growth": 0.937,
@@ -68,15 +68,15 @@
    "r_ear": 0.957
   },
   "small": {
-   "stock_months": 4161,
+   "stock_months": 4159,
    "avg_names": 23.1,
-   "valuation": 0.946,
+   "valuation": 0.945,
    "growth": 0.966,
    "profitability": 0.996,
    "momentum": 0.982,
    "revisions": 0.184,
    "r_sue": 0.155,
-   "r_beats": 0.171,
+   "r_beats": 0.17,
    "r_ear": 0.985
   },
   "mid": {
@@ -92,9 +92,9 @@
    "r_ear": 0.984
   },
   "large": {
-   "stock_months": 1421,
+   "stock_months": 1422,
    "avg_names": 7.9,
-   "valuation": 0.83,
+   "valuation": 0.831,
    "growth": 0.962,
    "profitability": 0.992,
    "momentum": 0.999,
@@ -104,13 +104,13 @@
    "r_ear": 0.994
   },
   "all": {
-   "stock_months": 19698,
+   "stock_months": 19691,
    "avg_names": 109.4,
    "valuation": 0.933,
    "growth": 0.953,
    "profitability": 0.994,
    "momentum": 0.966,
-   "revisions": 0.223,
+   "revisions": 0.224,
    "r_sue": 0.191,
    "r_beats": 0.215,
    "r_ear": 0.972

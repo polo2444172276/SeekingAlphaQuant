@@ -1,12 +1,12 @@
 {
  "exchange": "AT",
  "market": "Athens",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "9e567976138fef30",
+ "data_fingerprint": "414a9189ccff4518",
  "storage_parts": {
-  "eod": 9,
+  "eod": 13,
   "fund": 4
  },
  "symbols_in_storage": 227,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 188,
  "symbols_with_prices_ending_early": 61,
  "price_date_first": "1986-01-02",
- "price_date_last": "2026-12-23",
+ "price_date_last": "2026-12-31",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-28"
  ],
- "panel_rows": 25409,
- "clean_panel_rows": 18117,
- "rated_rows": 10173,
+ "panel_rows": 25402,
+ "clean_panel_rows": 18115,
+ "rated_rows": 10172,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-23",
- "live_rated": 69,
+ "live_rating_date": "2026-12-31",
+ "live_rated": 68,
  "rated_per_month_2012": 47.0,
- "buffett_rows": 762,
- "buffett_scored_ok_live": 84,
+ "buffett_rows": 761,
+ "buffett_scored_ok_live": 83,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 60,
  "benchmark": "ATG.INDX",
@@ -77,7 +77,7 @@
    "r_ear": 0.37
   },
   "small": {
-   "stock_months": 625,
+   "stock_months": 624,
    "avg_names": 3.6,
    "valuation": 0.678,
    "growth": 0.957,
@@ -86,7 +86,7 @@
    "revisions": 0.341,
    "r_sue": 0.171,
    "r_beats": 0.322,
-   "r_ear": 0.541
+   "r_ear": 0.542
   },
   "mid": {
    "stock_months": 1130,
@@ -95,17 +95,17 @@
    "growth": 0.977,
    "profitability": 0.956,
    "momentum": 0.988,
-   "revisions": 0.623,
-   "r_sue": 0.492,
-   "r_beats": 0.611,
-   "r_ear": 0.687
+   "revisions": 0.622,
+   "r_sue": 0.491,
+   "r_beats": 0.61,
+   "r_ear": 0.686
   },
   "large": {
-   "stock_months": 88,
+   "stock_months": 89,
    "avg_names": 2.2,
    "valuation": 1.0,
-   "growth": 0.909,
-   "profitability": 0.932,
+   "growth": 0.91,
+   "profitability": 0.933,
    "momentum": 1.0,
    "revisions": 1.0,
    "r_sue": 1.0,

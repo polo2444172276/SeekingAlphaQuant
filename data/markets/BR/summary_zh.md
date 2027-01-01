@@ -1,6 +1,6 @@
 # Brussels(BR):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange BR`,运行日期 2026-12-28,代码版本 `c79fd06`。价格 1987-01-02 至 2026-12-24;实时评级日 2026-12-24。基准 Lyxor BEL 20 TR (BEL.BR)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange BR`,运行日期 2027-01-01,代码版本 `ccefd5b`。价格 1987-01-02 至 2026-12-31;实时评级日 2026-12-31。基准 Lyxor BEL 20 TR (BEL.BR)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -64,7 +64,7 @@ Storage 中 244 个代码(EODHD 普通股,含退市),通过股票池规则 168 �
 | 微盘 $50m-$300m | 同组等权 | 2 | -17.6% | -24.4% | -33.5% | +0.0% | -24.2% | -2.95 | 0.92 | -99% | 3.5 |
 | 微盘 $50m-$300m | 同组市值加权 | 2 | -16.2% | -23.2% | -32.2% | +1.3% | -23.6% | -2.90 | 0.94 | -99% | 3.5 |
 | 小盘 $300m-$2bn | Strong Buy 等权 | 6 | 5.6% | -0.5% | -9.5% | -1.5% | -6.9% | -1.60 | 0.79 | -46% | 3.8 |
-| 小盘 $300m-$2bn | 前 20 名 | 8 | 5.4% | 1.0% | -8.0% | -0.0% | -3.0% | -0.88 | 0.88 | -40% | 2.7 |
+| 小盘 $300m-$2bn | 前 20 名 | 8 | 5.4% | 1.0% | -8.0% | +0.0% | -3.0% | -0.88 | 0.88 | -40% | 2.7 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 1 | 8.0% | 6.8% | -2.2% | +5.8% | -0.2% | -0.05 | 0.90 | -50% | 0.8 |
 | 小盘 $300m-$2bn | AP 仿制 (不限期) | 3 | 6.5% | 5.5% | -3.5% | +4.5% | -1.4% | -0.44 | 0.82 | -27% | 0.7 |
 | 小盘 $300m-$2bn | Strong Sell | 0 | -1.5% | -4.1% | -13.2% | -5.2% | -9.1% | -1.39 | 1.11 | -86% | 1.7 |
@@ -85,7 +85,7 @@ Storage 中 244 个代码(EODHD 普通股,含退市),通过股票池规则 168 �
 | 大盘 >$10bn | 同组等权 | 5 | 13.7% | 12.4% | +3.4% | +0.0% | +1.6% | 0.47 | 1.00 | -34% | 1.1 |
 | 大盘 >$10bn | 同组市值加权 | 5 | 9.0% | 8.7% | -0.3% | -3.7% | -2.7% | -0.64 | 1.13 | -54% | 0.3 |
 | AP 池 (>= $500m) | Strong Buy 等权 | 4 | 19.8% | 12.7% | +3.7% | +3.0% | -0.4% | -0.08 | 0.58 | -53% | 5.2 |
-| AP 池 (>= $500m) | 前 20 名 | 20 | 10.3% | 8.5% | -0.5% | -1.3% | +0.4% | 0.15 | 0.82 | -21% | 1.3 |
+| AP 池 (>= $500m) | 前 20 名 | 20 | 10.3% | 8.5% | -0.6% | -1.3% | +0.4% | 0.14 | 0.82 | -21% | 1.3 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 2 | 17.1% | 15.0% | +6.0% | +5.3% | +6.3% | 1.35 | 0.77 | -34% | 1.5 |
 | AP 池 (>= $500m) | AP 仿制 (不限期) | 7 | 8.2% | 7.3% | -1.7% | -2.4% | +0.2% | 0.06 | 0.81 | -28% | 0.6 |
 | AP 池 (>= $500m) | Strong Sell | 0 | 1.1% | -1.6% | -10.6% | -11.3% | -2.4% | -0.28 | 1.36 | -87% | 2.0 |
@@ -124,7 +124,7 @@ Storage 中 244 个代码(EODHD 普通股,含退市),通过股票池规则 168 �
 | 大盘 >$10bn | Strong Sell | 0 | 5.8% | 5.6% | -0.7% | -2.7% | -0.4% | -0.14 | 1.00 | -29% | 0.2 |
 | 大盘 >$10bn | 同组等权 | 5 | 9.6% | 8.3% | +2.0% | +0.0% | -0.7% | -0.16 | 0.99 | -34% | 1.2 |
 | AP 池 (>= $500m) | Strong Buy 等权 | 3 | 17.3% | 10.3% | +4.1% | +1.9% | -1.1% | -0.15 | 0.54 | -53% | 5.0 |
-| AP 池 (>= $500m) | 前 20 名 | 20 | 8.1% | 6.2% | -0.1% | -2.3% | +1.0% | 0.30 | 0.82 | -21% | 1.3 |
+| AP 池 (>= $500m) | 前 20 名 | 20 | 8.0% | 6.1% | -0.1% | -2.3% | +0.9% | 0.30 | 0.82 | -21% | 1.3 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 2 | 19.7% | 17.7% | +11.5% | +9.3% | +12.7% | 1.74 | 0.73 | -34% | 1.4 |
 | AP 池 (>= $500m) | Strong Sell | 0 | -4.4% | -7.0% | -13.3% | -15.5% | -3.5% | -0.26 | 1.32 | -83% | 1.9 |
 | AP 池 (>= $500m) | 同组等权 | 25 | 9.6% | 8.4% | +2.2% | +0.0% | +3.9% | 1.42 | 0.87 | -22% | 0.8 |
@@ -166,55 +166,55 @@ Storage 中 244 个代码(EODHD 普通股,含退市),通过股票池规则 168 �
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-24,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-31,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | CMBT.BR | CMB.TECH NV | Energy | mid | 5,957 | Strong Buy | C+ | A+ | A+ | A+ | A |
-| 2 | AGS.BR | ageas SA/NV | Financial Services | large | 16,334 | Strong Buy | A+ | A | A+ | A- | C+ |
-| 3 | ARGX.BR | Argen-X | Healthcare | large | 75,604 | Strong Buy | D | A+ | A | A+ | B+ |
-| 4 | ABI.BR | Anheuser Busch Inbev SA NV | Consumer Defensive | large | 148,767 | Buy | B+ | B | B | B | B+ |
-| 5 | AED.BR | Aedifica | Real Estate | mid | 6,713 | Buy | C+ | A+ | B+ | C+ | C+ |
-| 6 | MONT.BR | Montea C.V.A. | Real Estate | small | 1,843 | Buy | C+ | C+ | A+ | B+ | C+ |
-| 7 | UCB.BR | UCB SA | Healthcare | large | 60,810 | Buy | D | B | A- | A | C+ |
-| 8 | FAGR.BR | Fagron NV | Healthcare | mid | 2,096 | Hold | C- | B- | B | A- | C+ |
-| 9 | ELI.BR | Elia Group SA/NV | Utilities | large | 16,895 | Hold | C- | B+ | B- | B+ | C+ |
-| 10 | LOTB.BR | Lotus Bakeries | Consumer Defensive | large | 12,832 | Hold | F | B- | B+ | A+ | C+ |
-| 11 | UMI.BR | Umicore S.A. | Industrials | mid | 4,686 | Hold | A+ | B+ | C | C- | C+ |
-| 12 | SHUR.BR | Shurgard Self Storage SA | Real Estate | mid | 2,752 | Hold | B | C | B+ | B- | C+ |
-| 13 | DEME.BR | DEME Group NV | Industrials | mid | 4,981 | Hold | B | C+ | B- | B- | C+ |
-| 14 | PROX.BR | Proximus NV | Communication Services | mid | 2,450 | Hold | B+ | F | C- | B | A+ |
-| 15 | XIOR.BR | Xior Student Housing NV | Real Estate | small | 1,315 | Hold | C+ | B+ | C+ | C+ | C+ |
-| 16 | GIMB.BR | GIMV NV | Financial Services | mid | 2,080 | Hold | C+ | F | B+ | A- | C+ |
-| 17 | VGP.BR | VGP NV | Real Estate | small | 1,944 | Hold | C+ | B+ | B | D | C+ |
-| 18 | BEKB.BR | NV Bekaert SA | Industrials | mid | 2,502 | Hold | B | D | C | A | C+ |
-| 19 | DIE.BR | D'Ieteren Group SA | Consumer Cyclical | mid | 9,873 | Hold | D+ | B- | B- | B | C+ |
-| 20 | WDP.BR | Warehouses de Pauw Comm VA | Real Estate | mid | 5,450 | Hold | C- | B | B+ | C | C+ |
+| 1 | CMBT.BR | CMB.TECH NV | Energy | mid | 6,473 | Strong Buy | C+ | A+ | A+ | A+ | A |
+| 2 | AGS.BR | ageas SA/NV | Financial Services | large | 16,336 | Strong Buy | A+ | A | A+ | A- | C+ |
+| 3 | ABI.BR | Anheuser Busch Inbev SA NV | Consumer Defensive | large | 146,914 | Strong Buy | A- | B | B | B+ | B+ |
+| 4 | ARGX.BR | Argen-X | Healthcare | large | 75,628 | Buy | D | A+ | A | A+ | B+ |
+| 5 | AED.BR | Aedifica | Real Estate | mid | 6,630 | Buy | C+ | A+ | B+ | C+ | C+ |
+| 6 | MONT.BR | Montea C.V.A. | Real Estate | small | 1,827 | Buy | C+ | C+ | A+ | B | C+ |
+| 7 | UCB.BR | UCB SA | Healthcare | large | 61,327 | Buy | D | B | A- | A | C+ |
+| 8 | ELI.BR | Elia Group SA/NV | Utilities | large | 16,921 | Buy | C- | B+ | B- | B+ | C+ |
+| 9 | UMI.BR | Umicore S.A. | Industrials | mid | 4,738 | Hold | A | B+ | C | C | C+ |
+| 10 | LOTB.BR | Lotus Bakeries | Consumer Defensive | large | 12,877 | Hold | F | B- | B+ | A+ | C+ |
+| 11 | FAGR.BR | Fagron NV | Healthcare | mid | 2,087 | Hold | C- | B- | B | A- | C+ |
+| 12 | DEME.BR | DEME Group NV | Industrials | mid | 5,016 | Hold | B | C+ | B- | B- | C+ |
+| 13 | PROX.BR | Proximus NV | Communication Services | mid | 2,462 | Hold | B+ | F | C- | B | A+ |
+| 14 | XIOR.BR | Xior Student Housing NV | Real Estate | small | 1,309 | Hold | C+ | B+ | C+ | C+ | C+ |
+| 15 | SHUR.BR | Shurgard Self Storage SA | Real Estate | mid | 2,642 | Hold | B | C | B+ | C | C+ |
+| 16 | WDP.BR | Warehouses de Pauw Comm VA | Real Estate | mid | 5,411 | Hold | C- | B | B+ | C+ | C+ |
+| 17 | VGP.BR | VGP NV | Real Estate | small | 1,913 | Hold | B- | B+ | B | D | C+ |
+| 18 | GIMB.BR | GIMV NV | Financial Services | mid | 2,095 | Hold | C+ | F | B+ | A- | C+ |
+| 19 | BEKB.BR | NV Bekaert SA | Industrials | mid | 2,488 | Hold | B | D | C | A | C+ |
+| 20 | SOF.BR | Sofina Société Anonyme | Financial Services | large | 11,410 | Hold | D- | C | B- | A | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | PAY.BR | Payton Planar Magnetics Ltd | general | 144 | 8.91 | 1.00 | 9.91 |  |  |
-| 2 | VAN.BR | Van de Velde NV | general | 386 | 8.45 | 1.00 | 9.45 |  | 是 |
-| 3 | SOLB.BR | Solvay SA | cyclical | 2,887 | 8.01 | 0.99 | 9.00 | 是 | 是 |
-| 4 | EVS.BR | EVS Broadcast Equipment SA | general | 236 | 8.00 | 1.00 | 9.00 |  | 是 |
-| 5 | UCB.BR | UCB SA | general | 60,810 | 8.74 | 0.17 | 8.91 |  |  |
-| 6 | BAR.BR | Barco NV | general | 472 | 7.80 | 1.00 | 8.80 | 是 | 是 |
-| 7 | MOUR.BR | Moury Construct SA | general | 264 | 7.71 | 1.00 | 8.71 |  | 是 |
-| 8 | BEKB.BR | NV Bekaert SA | general | 2,502 | 7.66 | 1.00 | 8.66 | 是 | 是 |
-| 9 | TESB.BR | Tessenderlo | cyclical | 985 | 7.51 | 1.00 | 8.51 | 是 | 是 |
-| 10 | TITC.BR | Titan Cement International S | cyclical | 3,362 | 8.19 | 0.27 | 8.46 | 是 |  |
+| 1 | PAY.BR | Payton Planar Magnetics Ltd | general | 149 | 8.91 | 1.00 | 9.91 |  |  |
+| 2 | VAN.BR | Van de Velde NV | general | 390 | 8.45 | 1.00 | 9.45 |  | 是 |
+| 3 | SOLB.BR | Solvay SA | cyclical | 2,861 | 8.01 | 0.99 | 9.00 | 是 | 是 |
+| 4 | EVS.BR | EVS Broadcast Equipment SA | general | 237 | 8.00 | 1.00 | 9.00 |  | 是 |
+| 5 | UCB.BR | UCB SA | general | 61,327 | 8.74 | 0.16 | 8.90 |  |  |
+| 6 | BAR.BR | Barco NV | general | 469 | 7.80 | 1.00 | 8.80 | 是 | 是 |
+| 7 | MOUR.BR | Moury Construct SA | general | 277 | 7.71 | 1.00 | 8.71 |  | 是 |
+| 8 | BEKB.BR | NV Bekaert SA | general | 2,488 | 7.66 | 1.00 | 8.66 | 是 | 是 |
+| 9 | TESB.BR | Tessenderlo | cyclical | 990 | 7.51 | 1.00 | 8.51 | 是 | 是 |
+| 10 | TITC.BR | Titan Cement International S | cyclical | 3,304 | 8.19 | 0.28 | 8.47 | 是 |  |
 | 11 | ECONB.BR | Econocom Group SA/NV | general | 221 | 7.03 | 1.00 | 8.03 |  | 是 |
-| 12 | FAGR.BR | Fagron NV | general | 2,096 | 7.75 | 0.20 | 7.95 | 是 |  |
-| 13 | COLR.BR | Colruyt Group NV | general | 4,735 | 6.92 | 1.00 | 7.92 |  |  |
-| 14 | DECB.BR | Deceuninck | general | 363 | 6.84 | 1.00 | 7.84 |  |  |
-| 15 | MELE.BR | Melexis NV | general | 2,455 | 7.71 | 0.00 | 7.71 |  |  |
-| 16 | COMB.BR | Compagnie du Bois Sauvage SA | general | 504 | 6.58 | 0.94 | 7.52 |  |  |
-| 17 | LOTB.BR | Lotus Bakeries | general | 12,832 | 7.49 | 0.00 | 7.49 | 是 |  |
-| 18 | JEN.BR | Jensen-Group NV | general | 752 | 6.96 | 0.52 | 7.48 |  |  |
-| 19 | ABI.BR | Anheuser Busch Inbev SA NV | general | 148,767 | 7.27 | 0.17 | 7.44 |  |  |
-| 20 | SIP.BR | Sipef NV | general | 1,243 | 6.37 | 1.00 | 7.37 |  |  |
+| 12 | FAGR.BR | Fagron NV | general | 2,087 | 7.75 | 0.19 | 7.94 | 是 |  |
+| 13 | COLR.BR | Colruyt Group NV | general | 4,710 | 6.92 | 1.00 | 7.92 |  |  |
+| 14 | DECB.BR | Deceuninck | general | 378 | 6.84 | 1.00 | 7.84 |  |  |
+| 15 | MELE.BR | Melexis NV | general | 2,449 | 7.71 | 0.00 | 7.71 |  |  |
+| 16 | COMB.BR | Compagnie du Bois Sauvage SA | general | 497 | 6.58 | 0.95 | 7.53 |  |  |
+| 17 | LOTB.BR | Lotus Bakeries | general | 12,877 | 7.49 | 0.00 | 7.49 | 是 |  |
+| 18 | JEN.BR | Jensen-Group NV | general | 779 | 6.96 | 0.50 | 7.46 |  |  |
+| 19 | ABI.BR | Anheuser Busch Inbev SA NV | general | 146,914 | 7.27 | 0.17 | 7.44 |  |  |
+| 20 | SIP.BR | Sipef NV | general | 1,262 | 6.37 | 1.00 | 7.37 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
@@ -224,7 +224,7 @@ Storage 中 244 个代码(EODHD 普通股,含退市),通过股票池规则 168 �
 | 景气度 微盘 $50m-$300m 前 20 名 | CYAD.BR FAGR.BR CMBT.BR IBAB.BR CFEB.BR |  | -33.5% | -40.7% | -0.0% | -7.3% |
 | 景气度 微盘 $50m-$300m AP 仿制 (12 个月) | SIP.BR |  | -1.2% | +0.0% | +32.3% | +33.5% |
 | 景气度 小盘 $300m-$2bn Strong Buy 等权 | SOLB.BR KIN.BR PROX.BR WDP.BR VGP.BR |  | -9.5% | -14.3% | -1.5% | -6.3% |
-| 景气度 小盘 $300m-$2bn 前 20 名 | KIN.BR CMBT.BR SOLB.BR VGP.BR AGFB.BR |  | -8.0% | -11.9% | -0.0% | -3.9% |
+| 景气度 小盘 $300m-$2bn 前 20 名 | KIN.BR CMBT.BR SOLB.BR VGP.BR AGFB.BR |  | -8.0% | -11.9% | +0.0% | -3.9% |
 | 景气度 小盘 $300m-$2bn AP 仿制 (12 个月) | SOLB.BR MELE.BR BPOST.BR GIMB.BR WDP.BR | 46285% | -2.2% | -8.3% | +5.8% | -0.3% |
 | 景气度 中盘 $2bn-$10bn Strong Buy 等权 | CMBT.BR SOLB.BR UMI.BR DEME.BR AGS.BR | 72% | +7.7% | -2.9% | +7.4% | -3.2% |
 | 景气度 中盘 $2bn-$10bn 前 20 名 | AGS.BR ARGX.BR DIE.BR SOF.BR SOLB.BR | 210% | +0.2% | -3.2% | -0.0% | -3.4% |
@@ -233,10 +233,10 @@ Storage 中 244 个代码(EODHD 普通股,含退市),通过股票池规则 168 �
 | 景气度 大盘 >$10bn 前 20 名 | KBC.BR UCB.BR ARGX.BR ABI.BR ELI.BR | 150% | +3.4% | -14.1% | +0.0% | -17.5% |
 | 景气度 大盘 >$10bn AP 仿制 (12 个月) | KBC.BR ABI.BR PROX.BR UCB.BR AGS.BR |  | -3.9% | +0.0% | -7.3% | -3.4% |
 | 景气度 AP 池 (>= $500m) Strong Buy 等权 | SOLB.BR DEME.BR KBC.BR UMI.BR SOF.BR | 89% | +3.7% | -6.3% | +3.0% | -7.0% |
-| 景气度 AP 池 (>= $500m) 前 20 名 | SOLB.BR KBC.BR DIE.BR UCB.BR ELI.BR | 258% | -0.5% | -2.3% | -1.3% | -3.0% |
+| 景气度 AP 池 (>= $500m) 前 20 名 | SOLB.BR KBC.BR DIE.BR UCB.BR ELI.BR | 263% | -0.6% | -2.3% | -1.3% | -3.0% |
 | 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | SOLB.BR SOF.BR VGP.BR BPOST.BR AGS.BR | 139% | +6.0% | -9.0% | +5.3% | -9.7% |
 | 景气度 全部 (>= $50m) Strong Buy 等权 | SOLB.BR DEME.BR WDP.BR KBC.BR UMI.BR | 104% | +1.9% | -8.2% | +4.5% | -5.6% |
-| 景气度 全部 (>= $50m) 前 20 名 | SOLB.BR KBC.BR DIE.BR ELI.BR AGS.BR | 708% | -1.9% | -5.8% | +0.7% | -3.2% |
+| 景气度 全部 (>= $50m) 前 20 名 | SOLB.BR KBC.BR DIE.BR ELI.BR AGS.BR | 724% | -1.9% | -5.8% | +0.7% | -3.2% |
 | 景气度 全部 (>= $50m) AP 仿制 (12 个月) | SOLB.BR SOF.BR BPOST.BR VGP.BR AGS.BR | 180% | +3.3% | -9.5% | +5.9% | -6.9% |
 | 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | SOLB.BR LOTB.BR SOF.BR MELE.BR DIE.BR | 542% | +0.7% | -13.0% | +0.6% | -13.1% |
 | 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | UCB.BR UMI.BR SOF.BR LOTB.BR PROX.BR | 287% | +1.2% | -8.4% | -0.1% | -9.6% |

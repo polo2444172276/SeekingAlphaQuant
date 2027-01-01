@@ -1,34 +1,34 @@
 {
  "exchange": "SN",
  "market": "Santiago",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "40172a055b805ed7",
+ "data_fingerprint": "11e08df0ba1b54a9",
  "storage_parts": {
-  "eod": 9,
+  "eod": 13,
   "fund": 3
  },
  "symbols_in_storage": 258,
  "symbols_in_universe": 163,
  "symbols_priced_in_universe": 163,
- "symbols_with_prices_ending_early": 69,
+ "symbols_with_prices_ending_early": 70,
  "price_date_first": "1993-09-27",
- "price_date_last": "2026-12-24",
+ "price_date_last": "2026-12-30",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-14"
  ],
- "panel_rows": 14778,
- "clean_panel_rows": 7546,
- "rated_rows": 7081,
+ "panel_rows": 14775,
+ "clean_panel_rows": 7545,
+ "rated_rows": 7080,
  "rating_months": 235,
  "first_rating_month": "2007-04",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-24",
- "live_rated": 57,
+ "live_rating_date": "2026-12-30",
+ "live_rated": 56,
  "rated_per_month_2012": 38.9,
- "buffett_rows": 297,
+ "buffett_rows": 296,
  "buffett_scored_ok_live": 46,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 40,
@@ -75,16 +75,16 @@
    "r_ear": 0.981
   },
   "mid": {
-   "stock_months": 1199,
+   "stock_months": 1198,
    "avg_names": 7.6,
    "valuation": 0.936,
    "growth": 0.941,
    "profitability": 0.957,
    "momentum": 0.991,
-   "revisions": 0.879,
-   "r_sue": 0.782,
-   "r_beats": 0.87,
-   "r_ear": 0.992
+   "revisions": 0.88,
+   "r_sue": 0.783,
+   "r_beats": 0.871,
+   "r_ear": 0.993
   },
   "large": {
    "stock_months": 468,
@@ -99,7 +99,7 @@
    "r_ear": 0.996
   },
   "all": {
-   "stock_months": 2113,
+   "stock_months": 2112,
    "avg_names": 11.7,
    "valuation": 0.941,
    "growth": 0.948,
@@ -112,5 +112,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 17
+ "runtime_s": 20
 }

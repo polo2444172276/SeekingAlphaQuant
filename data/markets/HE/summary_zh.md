@@ -1,6 +1,6 @@
 # Helsinki(HE):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange HE`,运行日期 2026-12-28,代码版本 `c79fd06`。价格 1988-01-06 至 2026-12-23;实时评级日 2026-12-23。基准 Seligson OMX Helsinki 25 (SLGOMXH25.HE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange HE`,运行日期 2027-01-01,代码版本 `ccefd5b`。价格 1988-01-06 至 2026-12-30;实时评级日 2026-12-30。基准 Seligson OMX Helsinki 25 (SLGOMXH25.HE)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,15 +18,15 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 292 个代码(EODHD 普通股,含退市),通过股票池规则 274 个,其中有价格 274 个;价格序列在最新日前结束(退市/停牌)的 83 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 102.5 只,最新一期 125 只。
+Storage 中 293 个代码(EODHD 普通股,含退市),通过股票池规则 274 个,其中有价格 274 个;价格序列在最新日前结束(退市/停牌)的 83 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 102.5 只,最新一期 125 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
 | universe | kept | 274 |  |
-| universe | no yearly income statement | 10 |  |
+| universe | no yearly income statement | 11 |  |
 | universe | not a primary listing (foreign issuer / secondary line) | 6 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 2 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 264 | 35114 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 264 | 35113 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 51 | 3544 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 1 | 268 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 7 | 698 |
@@ -44,7 +44,7 @@ Storage 中 292 个代码(EODHD 普通股,含退市),通过股票池规则 274 �
 
 | 组 | 月均股票数 | 估值 | 成长 | 盈利 | 动量 | 修正 | SUE | 超预期次数 | 财报日反应 |
 |---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | 4.1 | 92% | 95% | 98% | 95% | 74% | 67% | 72% | 88% |
+| 微盘 $50m-$300m | 4.1 | 92% | 95% | 98% | 95% | 74% | 66% | 72% | 88% |
 | 小盘 $300m-$2bn | 7.8 | 89% | 98% | 100% | 97% | 95% | 83% | 94% | 98% |
 | 中盘 $2bn-$10bn | 12.8 | 97% | 100% | 100% | 100% | 98% | 95% | 98% | 100% |
 | 大盘 >$10bn | 7.0 | 100% | 100% | 100% | 100% | 99% | 99% | 99% | 100% |
@@ -166,55 +166,55 @@ Storage 中 292 个代码(EODHD 普通股,含退市),通过股票池规则 274 �
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-23,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-30,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | FIA1S.HE | Finnair Oyj | Industrials | small | 1,299 | Strong Buy | A+ | A+ | C | A | A |
-| 2 | PUUILO.HE | Puuilo Oyj | Consumer Cyclical | small | 1,526 | Strong Buy | C+ | A+ | A+ | B+ | B+ |
-| 3 | ORNBV.HE | Orion Oyj B | Healthcare | large | 15,923 | Strong Buy | C- | A+ | A+ | A+ | B+ |
-| 4 | BITTI.HE | Bittium Oyj | Technology | small | 1,446 | Strong Buy | D | A+ | A | B+ | A- |
-| 5 | NESTE.HE | Neste Oil Oyj | Energy | large | 17,976 | Buy | A+ | A | B+ | D | B+ |
-| 6 | VAIAS.HE | Vaisala Oyj A | Technology | mid | 2,383 | Buy | C- | B | A- | A- | A- |
-| 7 | SOSI1.HE | Sotkamo Silver AB | Basic Materials | micro | 88 | Buy | A | A+ | A | D | C+ |
-| 8 | GOFORE.HE | Gofore Oyj | Technology | micro | 232 | Buy | B | A | C+ | B+ | C+ |
-| 9 | TIETO.HE | TietoEVRY Corp | Technology | mid | 2,236 | Buy | A- | C | B+ | B | B- |
-| 10 | TYRES.HE | Nokian Renkaat Oyj | Consumer Cyclical | mid | 2,084 | Hold | C+ | B+ | C- | B+ | B+ |
-| 11 | VALMT.HE | Valmet Oyj | Industrials | mid | 5,676 | Hold | C+ | B | C+ | B | C+ |
-| 12 | HUH1V.HE | Huhtamaki Oyj | Consumer Cyclical | mid | 3,000 | Hold | A- | C- | C+ | C+ | B |
-| 13 | PAMPALO.HE | Endomines Finland Oyj | Basic Materials | micro | 272 | Hold | C+ | A | A | F | C |
-| 14 | QTCOM.HE | Qt Group Oyj | Technology | small | 801 | Hold | D | C+ | B- | B | A- |
-| 15 | KALMAR.HE | Kalmar | Industrials | mid | 2,508 | Hold | B- | B- | A- | D+ | B- |
-| 16 | NDA-FI.HE | Nordea Bank Abp | Financial Services | large | 57,583 | Hold | C | C | B+ | B | C+ |
-| 17 | KESKOB.HE | Kesko Oyj | Consumer Defensive | large | 11,174 | Hold | C+ | C+ | C | A+ | C |
-| 18 | SAMPO.HE | Sampo Oyj A | Financial Services | large | 29,811 | Hold | D+ | D+ | B | A- | B |
-| 19 | KNEBV.HE | KONE Oyj | Industrials | large | 33,557 | Hold | D | C+ | A+ | B- | C |
-| 20 | EXEL.HE | Exel Composites Oyj | Basic Materials | micro | 123 | Hold | F | C | D | A+ | A+ |
+| 1 | FIA1S.HE | Finnair Oyj | Industrials | small | 1,303 | Strong Buy | A+ | A+ | C | A | A |
+| 2 | ORNBV.HE | Orion Oyj B | Healthcare | large | 15,791 | Strong Buy | C- | A+ | A+ | A+ | B+ |
+| 3 | PUUILO.HE | Puuilo Oyj | Consumer Cyclical | small | 1,535 | Strong Buy | C+ | A+ | A+ | B+ | B+ |
+| 4 | NESTE.HE | Neste Oil Oyj | Energy | large | 18,474 | Strong Buy | A+ | A | B+ | D+ | B+ |
+| 5 | BITTI.HE | Bittium Oyj | Technology | small | 1,439 | Buy | D | A+ | A | B+ | A- |
+| 6 | VAIAS.HE | Vaisala Oyj A | Technology | mid | 2,442 | Buy | D+ | B | A- | A | B+ |
+| 7 | SOSI1.HE | Sotkamo Silver AB | Basic Materials | micro | 89 | Buy | A | A+ | A | D | C+ |
+| 8 | GOFORE.HE | Gofore Oyj | Technology | micro | 238 | Buy | B | A | C+ | A- | C+ |
+| 9 | TIETO.HE | TietoEVRY Corp | Technology | mid | 2,277 | Buy | A- | C | B+ | B | B- |
+| 10 | TYRES.HE | Nokian Renkaat Oyj | Consumer Cyclical | mid | 2,082 | Hold | C+ | B+ | C- | B+ | B+ |
+| 11 | VALMT.HE | Valmet Oyj | Industrials | mid | 5,759 | Hold | C+ | B | C+ | B+ | C+ |
+| 12 | HUH1V.HE | Huhtamaki Oyj | Consumer Cyclical | mid | 3,033 | Hold | A- | C- | C+ | B- | B |
+| 13 | PAMPALO.HE | Endomines Finland Oyj | Basic Materials | micro | 266 | Hold | C+ | A | A | F | C |
+| 14 | KALMAR.HE | Kalmar | Industrials | mid | 2,530 | Hold | B- | B- | A- | C- | B- |
+| 15 | QTCOM.HE | Qt Group Oyj | Technology | small | 825 | Hold | D | C+ | B- | B | A- |
+| 16 | KESKOB.HE | Kesko Oyj | Consumer Defensive | large | 11,070 | Hold | C+ | C+ | C | A+ | C |
+| 17 | NDA-FI.HE | Nordea Bank Abp | Financial Services | large | 58,573 | Hold | C | C | B+ | B- | C+ |
+| 18 | KNEBV.HE | KONE Oyj | Industrials | large | 33,595 | Hold | D | C+ | A+ | B- | C |
+| 19 | SAMPO.HE | Sampo Oyj A | Financial Services | large | 30,032 | Hold | D+ | D+ | B | A- | B |
+| 20 | EXEL.HE | Exel Composites Oyj | Basic Materials | micro | 125 | Hold | F | C | D | A+ | A+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | RAIKV.HE | Raisio Oyj | general | 367 | 8.48 | 1.00 | 9.48 |  |  |
-| 2 | RAIVV.HE | Raisio Oyj Vaihto-osake | general | 367 | 8.48 | 1.00 | 9.48 | 是 |  |
-| 3 | MEKKO.HE | Marimekko Oyj | general | 402 | 8.42 | 1.00 | 9.42 | 是 |  |
-| 4 | HARVIA.HE | Harvia Oyj | general | 736 | 8.67 | 0.68 | 9.35 | 是 | 是 |
-| 5 | REG1V.HE | Revenio Group Corporation | general | 327 | 8.33 | 1.00 | 9.33 |  |  |
-| 6 | HIAB.HE | Hiab B | cyclical | 3,424 | 8.59 | 0.70 | 9.29 | 是 | 是 |
-| 7 | PON1V.HE | Ponsse Oyj 1 | cyclical | 556 | 8.64 | 0.54 | 9.18 | 是 | 是 |
-| 8 | EQV1V.HE | eQ Oyj | general | 332 | 8.02 | 0.95 | 8.97 | 是 |  |
-| 9 | VAIAS.HE | Vaisala Oyj A | general | 2,383 | 8.44 | 0.49 | 8.93 | 是 |  |
-| 10 | ORNBV.HE | Orion Oyj B | general | 15,923 | 8.92 | 0.00 | 8.92 |  |  |
-| 11 | ELISA.HE | Elisa Oyj | general | 6,250 | 8.33 | 0.55 | 8.88 |  | 是 |
-| 12 | VERK.HE | Verkkokauppa.com Oyj | cyclical | 155 | 8.04 | 0.74 | 8.78 | 是 |  |
-| 13 | DETEC.HE | Detection Technology OY | general | 114 | 8.00 | 0.78 | 8.78 | 是 |  |
-| 14 | UNITED.HE | United Bankers Oyj | general | 242 | 7.56 | 1.00 | 8.56 |  |  |
-| 15 | ADMCM.HE | Admicom Oyj | general | 147 | 7.51 | 1.00 | 8.51 | 是 |  |
-| 16 | KEMIRA.HE | Kemira Oyj | cyclical | 2,477 | 7.62 | 0.76 | 8.38 | 是 | 是 |
-| 17 | TIETO.HE | TietoEVRY Corp | general | 2,236 | 7.31 | 1.00 | 8.31 | 是 | 是 |
-| 18 | WRT1V.HE | Wartsila Oyj Abp | general | 16,902 | 7.24 | 1.00 | 8.24 |  | 是 |
-| 19 | KNEBV.HE | KONE Oyj | general | 33,557 | 8.08 | 0.15 | 8.23 |  |  |
-| 20 | TAALA.HE | Taaleri Oyj | general | 208 | 7.12 | 1.00 | 8.12 | 是 |  |
+| 1 | RAIKV.HE | Raisio Oyj | general | 369 | 8.48 | 1.00 | 9.48 |  |  |
+| 2 | RAIVV.HE | Raisio Oyj Vaihto-osake | general | 372 | 8.48 | 0.98 | 9.46 | 是 |  |
+| 3 | MEKKO.HE | Marimekko Oyj | general | 407 | 8.42 | 1.00 | 9.42 | 是 |  |
+| 4 | HARVIA.HE | Harvia Oyj | general | 744 | 8.67 | 0.67 | 9.34 | 是 | 是 |
+| 5 | REG1V.HE | Revenio Group Corporation | general | 332 | 8.33 | 1.00 | 9.33 |  |  |
+| 6 | HIAB.HE | Hiab B | cyclical | 3,444 | 8.59 | 0.70 | 9.29 | 是 | 是 |
+| 7 | PON1V.HE | Ponsse Oyj 1 | cyclical | 549 | 8.64 | 0.55 | 9.19 | 是 | 是 |
+| 8 | EQV1V.HE | eQ Oyj | general | 341 | 8.02 | 0.91 | 8.93 | 是 |  |
+| 9 | ORNBV.HE | Orion Oyj B | general | 15,791 | 8.92 | 0.00 | 8.92 |  |  |
+| 10 | VAIAS.HE | Vaisala Oyj A | general | 2,442 | 8.44 | 0.48 | 8.92 | 是 |  |
+| 11 | ELISA.HE | Elisa Oyj | general | 6,233 | 8.33 | 0.56 | 8.89 |  | 是 |
+| 12 | VERK.HE | Verkkokauppa.com Oyj | cyclical | 158 | 8.04 | 0.74 | 8.78 | 是 |  |
+| 13 | DETEC.HE | Detection Technology OY | general | 118 | 8.00 | 0.73 | 8.73 | 是 |  |
+| 14 | UNITED.HE | United Bankers Oyj | general | 250 | 7.56 | 1.00 | 8.56 |  |  |
+| 15 | ADMCM.HE | Admicom Oyj | general | 154 | 7.51 | 1.00 | 8.51 | 是 |  |
+| 16 | KEMIRA.HE | Kemira Oyj | cyclical | 2,465 | 7.62 | 0.75 | 8.37 | 是 | 是 |
+| 17 | TIETO.HE | TietoEVRY Corp | general | 2,277 | 7.31 | 1.00 | 8.31 | 是 | 是 |
+| 18 | WRT1V.HE | Wartsila Oyj Abp | general | 17,083 | 7.24 | 1.00 | 8.24 |  | 是 |
+| 19 | KNEBV.HE | KONE Oyj | general | 33,595 | 8.08 | 0.14 | 8.22 |  |  |
+| 20 | TAALA.HE | Taaleri Oyj | general | 207 | 7.12 | 1.00 | 8.12 | 是 |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

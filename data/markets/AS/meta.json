@@ -1,31 +1,31 @@
 {
  "exchange": "AS",
  "market": "Amsterdam",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "04ae52e55b5bed23",
+ "data_fingerprint": "5b40c7762c046f18",
  "storage_parts": {
-  "eod": 7,
-  "fund": 3
+  "eod": 11,
+  "fund": 10
  },
  "symbols_in_storage": 257,
  "symbols_in_universe": 159,
  "symbols_priced_in_universe": 159,
- "symbols_with_prices_ending_early": 68,
+ "symbols_with_prices_ending_early": 69,
  "price_date_first": "1983-01-04",
- "price_date_last": "2026-12-24",
+ "price_date_last": "2026-12-31",
  "fundamentals_fetched": [
   "2026-12-13",
-  "2026-12-13"
+  "2027-01-01"
  ],
- "panel_rows": 23285,
+ "panel_rows": 23284,
  "clean_panel_rows": 17933,
  "rated_rows": 15214,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-24",
+ "live_rating_date": "2026-12-31",
  "live_rated": 71,
  "rated_per_month_2012": 65.3,
  "buffett_rows": 1095,
@@ -67,24 +67,24 @@
   "small": {
    "stock_months": 2417,
    "avg_names": 13.4,
-   "valuation": 0.84,
+   "valuation": 0.844,
    "growth": 0.961,
    "profitability": 0.892,
    "momentum": 0.993,
    "revisions": 0.677,
-   "r_sue": 0.545,
+   "r_sue": 0.549,
    "r_beats": 0.646,
    "r_ear": 0.845
   },
   "mid": {
    "stock_months": 2337,
    "avg_names": 13.0,
-   "valuation": 0.844,
+   "valuation": 0.866,
    "growth": 0.947,
    "profitability": 0.87,
    "momentum": 0.986,
    "revisions": 0.762,
-   "r_sue": 0.664,
+   "r_sue": 0.685,
    "r_beats": 0.737,
    "r_ear": 0.853
   },
@@ -92,8 +92,8 @@
    "stock_months": 2759,
    "avg_names": 15.3,
    "valuation": 0.878,
-   "growth": 0.973,
-   "profitability": 0.936,
+   "growth": 0.971,
+   "profitability": 0.932,
    "momentum": 0.983,
    "revisions": 0.853,
    "r_sue": 0.771,
@@ -103,16 +103,16 @@
   "all": {
    "stock_months": 8068,
    "avg_names": 44.8,
-   "valuation": 0.858,
-   "growth": 0.96,
-   "profitability": 0.888,
+   "valuation": 0.866,
+   "growth": 0.959,
+   "profitability": 0.886,
    "momentum": 0.987,
    "revisions": 0.744,
-   "r_sue": 0.643,
+   "r_sue": 0.65,
    "r_beats": 0.721,
    "r_ear": 0.86
   }
  },
  "n_variants": 35,
- "runtime_s": 31
+ "runtime_s": 41
 }

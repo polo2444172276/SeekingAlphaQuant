@@ -1,18 +1,18 @@
 stage,rule,symbols,rows,rows_ge_50m,examples
-universe,kept,2830,,,
+universe,kept,2829,,,
 universe,fund / investment trust / VCT / ETF / SPAC,368,,,
 universe,no yearly income statement,315,,,
-universe,not a primary listing (foreign issuer / secondary line),80,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",2728,280017.0,30710.0,
+universe,not a primary listing (foreign issuer / secondary line),81,,,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",2733,281350.0,30937.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",377,9191.0,843.0,ALD.V N.V ABCN.V HVT.V NPR.V FOBI.V SLL.V WMD.V LFST.V NDA.V
-panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",19,2274.0,606.0,BRO.V TTGI.V MTX.V SKP.V XPLR.V ANVL.V ATOM.V PPM.V QTX.V AIR.V
-panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,256,16529.0,2173.0,AKR.V PIPE.V THRM.V ELXR.V NEXM.V CMC.V KWE.V NUG.V SOIL.V ENRG.V
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",13,1663.0,447.0,MTX.V TTGI.V SKP.V ANVL.V ATOM.V PPM.V QTX.V DNTE.V SC-H.V BLDS.V
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,259,16325.0,2128.0,AKR.V PIPE.V THRM.V ELXR.V NEXM.V CMC.V KWE.V NUG.V SOIL.V ENRG.V
 panel,market cap > $1.5tn (no listing here is that large),0,0.0,0.0,
 panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),35,460.0,460.0,RTN.V FO.V KWE.V CGNT.V MRS.V SJR-A.V XRTX.V KUB.V RHC.V LEXI.V
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
 panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
-panel,no market cap (no share count),1252,44087.0,0.0,
-panel,close < $0.05,1533,63260.0,658.0,EMR.V ENA.V KUB.V PTFY.V ICM.V ELE.V FGC.V WRR.V ARJN.V CBIT.V
-panel,market cap not within 1%-100x total assets or > $10tn,444,3954.0,1388.0,MRS.V DASH.V SIM.V KUB.V RHC.V HTC.V BCT.V XRTX.V DTG.V LEXI.V
-panel,R6 market cap inconsistent with price history and volume,725,9101.0,926.0,CGNT.V EMR.V HTC.V AFE.V WRR.V BNKR.V M.V GBRC.V MAI.V EGT.V
+panel,no market cap (no share count),1253,44049.0,0.0,
+panel,close < $0.05,1543,63818.0,665.0,EMR.V ENA.V KUB.V PTFY.V ICM.V ELE.V FGC.V WRR.V ARJN.V CBIT.V
+panel,market cap not within 1%-100x total assets or > $10tn,446,3916.0,1390.0,MRS.V DASH.V SIM.V KUB.V RHC.V HTC.V BCT.V XRTX.V DTG.V LEXI.V
+panel,R6 market cap inconsistent with price history and volume,732,9250.0,945.0,CGNT.V EMR.V HTC.V AFE.V WRR.V BNKR.V M.V GBRC.V MAI.V EGT.V
 panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

@@ -1,14 +1,14 @@
 # Indonesia (IDX)(JK):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange JK`,运行日期 2026-12-30,代码版本 `a0f0dd9`。价格 1989-09-19 至 2026-12-28;实时评级日 2026-12-28。基准 Jakarta Composite (JKSE.INDX, price index; no IDX ETF with history on EODHD)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange JK`,运行日期 2027-01-01,代码版本 `ccefd5b`。价格 1989-09-19 至 2026-12-30;实时评级日 2026-12-30。基准 Jakarta Composite (JKSE.INDX, price index; no IDX ETF with history on EODHD)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
-- 微盘 $50m-$300m:Strong Buy 4.2%、前 20 名 -4.3%、AP 仿制 9.3%、Strong Sell -29.4%;同组等权 -4.3%,基准 2.2%。Strong Buy 相对同组 +8.5%/年,Strong Sell 相对同组 -25.2%/年。
-- 小盘 $300m-$2bn:Strong Buy 22.0%、前 20 名 3.0%、AP 仿制 22.0%、Strong Sell -6.4%;同组等权 1.8%,基准 2.2%。Strong Buy 相对同组 +20.1%/年,Strong Sell 相对同组 -8.2%/年。
-- 中盘 $2bn-$10bn:Strong Buy 1.8%、前 20 名 -0.4%、AP 仿制 0.6%、Strong Sell -1.8%;同组等权 -0.2%,基准 2.2%。Strong Buy 相对同组 +2.0%/年,Strong Sell 相对同组 -1.7%/年。
+- 微盘 $50m-$300m:Strong Buy 3.8%、前 20 名 -4.3%、AP 仿制 9.3%、Strong Sell -29.5%;同组等权 -4.3%,基准 2.2%。Strong Buy 相对同组 +8.1%/年,Strong Sell 相对同组 -25.3%/年。
+- 小盘 $300m-$2bn:Strong Buy 22.0%、前 20 名 3.0%、AP 仿制 22.0%、Strong Sell -7.1%;同组等权 1.8%,基准 2.2%。Strong Buy 相对同组 +20.1%/年,Strong Sell 相对同组 -8.9%/年。
+- 中盘 $2bn-$10bn:Strong Buy 2.0%、前 20 名 -0.4%、AP 仿制 0.6%、Strong Sell -1.8%;同组等权 -0.2%,基准 2.2%。Strong Buy 相对同组 +2.2%/年,Strong Sell 相对同组 -1.7%/年。
 - 大盘 >$10bn:Strong Buy -4.1%、前 20 名 2.5%、AP 仿制 1.9%、Strong Sell 2.6%;同组等权 2.5%,基准 2.2%。Strong Buy 相对同组 -6.7%/年,Strong Sell 相对同组 +0.0%/年。
-- 全部 (>= $50m):Strong Buy 16.1%、前 20 名 5.8%、AP 仿制 8.6%、Strong Sell -16.2%;同组等权 1.4%,基准 2.2%。Strong Buy 相对同组 +14.8%/年,Strong Sell 相对同组 -17.5%/年。
+- 全部 (>= $50m):Strong Buy 16.0%、前 20 名 5.8%、AP 仿制 8.6%、Strong Sell -16.9%;同组等权 1.4%,基准 2.2%。Strong Buy 相对同组 +14.6%/年,Strong Sell 相对同组 -18.3%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 -0.3%,相对基准 -2.5%,平均 12 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 3.2%,相对基准 +1.0%,平均 11 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 4.4%,相对基准 +2.2%,平均 11 只。
@@ -18,24 +18,24 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 1018 个代码(EODHD 普通股,含退市),通过股票池规则 982 个,其中有价格 982 个;价格序列在最新日前结束(退市/停牌)的 71 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 167.1 只,最新一期 157 只。
+Storage 中 1018 个代码(EODHD 普通股,含退市),通过股票池规则 982 个,其中有价格 982 个;价格序列在最新日前结束(退市/停牌)的 71 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 167.0 只,最新一期 155 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
 | universe | kept | 982 |  |
 | universe | no yearly income statement | 36 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 972 | 139146 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 971 | 138912 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 2 | 95 |
-| panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 3 | 615 |
+| panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 4 | 849 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 16 | 1864 |
 | panel | market cap > $1.5tn (no listing here is that large) | 2 | 2 |
 | panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 128 | 4143 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 366 | 17977 |
-| panel | close < $0.05 | 878 | 77856 |
+| panel | close < $0.05 | 877 | 77656 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 98 | 4428 |
-| panel | R6 market cap inconsistent with price history and volume | 30 | 177 |
+| panel | R6 market cap inconsistent with price history and volume | 29 | 169 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
@@ -54,21 +54,21 @@ Storage 中 1018 个代码(EODHD 普通股,含退市),通过股票池规则 982 
 
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | Strong Buy 等权 | 5 | 17.0% | 4.2% | +2.0% | +8.5% | +3.8% | 0.25 | 1.04 | -68% | 5.7 |
+| 微盘 $50m-$300m | Strong Buy 等权 | 5 | 16.5% | 3.8% | +1.6% | +8.1% | +3.4% | 0.22 | 1.05 | -69% | 5.7 |
 | 微盘 $50m-$300m | 前 20 名 | 8 | 3.3% | -4.3% | -6.5% | +0.0% | -12.3% | -1.63 | 0.87 | -82% | 3.9 |
 | 微盘 $50m-$300m | AP 仿制 (12 个月) | 1 | 11.6% | 9.3% | +7.1% | +13.6% | +4.1% | 0.45 | 1.09 | -43% | 1.0 |
 | 微盘 $50m-$300m | AP 仿制 (不限期) | 2 | 10.5% | 8.8% | +6.6% | +13.0% | +2.0% | 0.24 | 0.92 | -70% | 0.8 |
-| 微盘 $50m-$300m | Strong Sell | 0 | -27.4% | -29.4% | -31.6% | -25.2% | -28.7% | -2.34 | 1.17 | -100% | 1.3 |
+| 微盘 $50m-$300m | Strong Sell | 0 | -27.6% | -29.5% | -31.7% | -25.3% | -28.5% | -2.33 | 1.17 | -100% | 1.3 |
 | 微盘 $50m-$300m | 同组等权 | 8 | 3.3% | -4.3% | -6.5% | +0.0% | -12.3% | -1.63 | 0.87 | -82% | 3.9 |
 | 微盘 $50m-$300m | 同组市值加权 | 8 | 3.4% | -4.3% | -6.5% | -0.0% | -12.7% | -1.63 | 0.95 | -83% | 4.0 |
 | 小盘 $300m-$2bn | Strong Buy 等权 | 4 | 29.5% | 22.0% | +19.8% | +20.1% | +14.0% | 1.16 | 1.53 | -60% | 5.6 |
 | 小盘 $300m-$2bn | 前 20 名 | 18 | 6.1% | 3.0% | +0.8% | +1.2% | -3.3% | -0.43 | 1.32 | -49% | 2.8 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 3 | 24.6% | 22.0% | +19.8% | +20.1% | +15.7% | 1.32 | 1.36 | -55% | 2.0 |
 | 小盘 $300m-$2bn | AP 仿制 (不限期) | 6 | 8.9% | 7.7% | +5.5% | +5.9% | +4.2% | 0.49 | 1.16 | -55% | 1.0 |
-| 小盘 $300m-$2bn | Strong Sell | 1 | -2.8% | -6.4% | -8.6% | -8.2% | +4.5% | 0.41 | 1.16 | -90% | 3.5 |
+| 小盘 $300m-$2bn | Strong Sell | 1 | -3.7% | -7.1% | -9.3% | -8.9% | +3.6% | 0.33 | 1.16 | -90% | 3.4 |
 | 小盘 $300m-$2bn | 同组等权 | 20 | 4.6% | 1.8% | -0.4% | +0.0% | -3.1% | -0.41 | 1.29 | -50% | 2.6 |
 | 小盘 $300m-$2bn | 同组市值加权 | 20 | 6.4% | 3.6% | +1.4% | +1.8% | -1.8% | -0.26 | 1.20 | -45% | 2.7 |
-| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | 5.1% | 1.8% | -0.4% | +2.0% | -10.3% | -1.20 | 1.38 | -69% | 5.1 |
+| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | 5.3% | 2.0% | -0.2% | +2.2% | -9.9% | -1.14 | 1.37 | -69% | 5.1 |
 | 中盘 $2bn-$10bn | 前 20 名 | 19 | 0.8% | -0.4% | -2.6% | -0.2% | -6.2% | -0.99 | 1.16 | -40% | 1.9 |
 | 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 3 | 1.7% | 0.6% | -1.6% | +0.7% | -8.4% | -1.01 | 1.30 | -62% | 1.8 |
 | 中盘 $2bn-$10bn | AP 仿制 (不限期) | 10 | 5.5% | 4.9% | +2.7% | +5.1% | -2.6% | -0.39 | 1.04 | -55% | 0.7 |
@@ -82,18 +82,18 @@ Storage 中 1018 个代码(EODHD 普通股,含退市),通过股票池规则 982 
 | 大盘 >$10bn | Strong Sell | 0 | 2.8% | 2.6% | +0.4% | +0.0% | -5.8% | -0.88 | 1.06 | -50% | 0.5 |
 | 大盘 >$10bn | 同组等权 | 7 | 2.9% | 2.5% | +0.3% | +0.0% | -0.9% | -0.13 | 1.17 | -59% | 0.9 |
 | 大盘 >$10bn | 同组市值加权 | 7 | 2.3% | 2.1% | -0.1% | -0.5% | -2.9% | -0.43 | 1.12 | -63% | 0.5 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 5 | 14.2% | 10.0% | +7.8% | +8.2% | -4.6% | -0.58 | 1.33 | -48% | 5.0 |
-| AP 池 (>= $500m) | 前 20 名 | 20 | 5.0% | 2.9% | +0.7% | +1.0% | -5.1% | -0.80 | 1.20 | -44% | 2.6 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 5 | 14.2% | 10.0% | +7.8% | +8.2% | -4.4% | -0.55 | 1.32 | -48% | 5.0 |
+| AP 池 (>= $500m) | 前 20 名 | 20 | 4.9% | 2.8% | +0.6% | +1.0% | -5.2% | -0.81 | 1.20 | -44% | 2.6 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 5 | 9.9% | 8.4% | +6.2% | +6.6% | -4.5% | -0.53 | 1.34 | -53% | 1.7 |
 | AP 池 (>= $500m) | AP 仿制 (不限期) | 13 | 6.7% | 6.1% | +3.9% | +4.2% | -1.9% | -0.27 | 1.11 | -47% | 0.8 |
-| AP 池 (>= $500m) | Strong Sell | 2 | 0.8% | -2.8% | -5.0% | -4.7% | -1.8% | -0.19 | 1.20 | -66% | 4.3 |
+| AP 池 (>= $500m) | Strong Sell | 2 | 0.5% | -3.1% | -5.3% | -4.9% | -2.1% | -0.21 | 1.21 | -66% | 4.3 |
 | AP 池 (>= $500m) | 同组等权 | 48 | 2.9% | 1.8% | -0.4% | +0.0% | -3.5% | -0.53 | 1.19 | -40% | 1.2 |
 | AP 池 (>= $500m) | 同组市值加权 | 48 | 1.1% | 0.9% | -1.3% | -1.0% | -4.6% | -0.74 | 1.12 | -54% | 0.5 |
-| 全部 (>= $50m) | Strong Buy 等权 | 5 | 21.7% | 16.1% | +13.9% | +14.8% | +2.0% | 0.23 | 1.43 | -48% | 5.0 |
+| 全部 (>= $50m) | Strong Buy 等权 | 5 | 21.5% | 16.0% | +13.8% | +14.6% | +2.1% | 0.23 | 1.42 | -48% | 5.0 |
 | 全部 (>= $50m) | 前 20 名 | 20 | 9.1% | 5.8% | +3.6% | +4.4% | -2.7% | -0.39 | 1.24 | -37% | 3.0 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 6 | 10.4% | 8.6% | +6.4% | +7.2% | -3.5% | -0.42 | 1.33 | -49% | 1.8 |
 | 全部 (>= $50m) | AP 仿制 (不限期) | 16 | 7.6% | 6.8% | +4.6% | +5.4% | -1.7% | -0.26 | 1.11 | -46% | 0.8 |
-| 全部 (>= $50m) | Strong Sell | 2 | -11.8% | -16.2% | -18.4% | -17.5% | -16.4% | -1.62 | 1.26 | -95% | 4.9 |
+| 全部 (>= $50m) | Strong Sell | 2 | -12.7% | -16.9% | -19.1% | -18.3% | -17.0% | -1.68 | 1.25 | -95% | 4.8 |
 | 全部 (>= $50m) | 同组等权 | 58 | 3.1% | 1.4% | -0.8% | +0.0% | -4.8% | -0.75 | 1.18 | -44% | 1.4 |
 | 全部 (>= $50m) | 同组市值加权 | 58 | 1.7% | 1.3% | -0.9% | -0.0% | -4.3% | -0.69 | 1.12 | -54% | 0.5 |
 
@@ -101,18 +101,18 @@ Storage 中 1018 个代码(EODHD 普通股,含退市),通过股票池规则 982 
 
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | Strong Buy 等权 | 4 | 11.0% | -1.7% | +0.4% | +10.1% | +13.4% | 0.64 | 0.78 | -67% | 6.0 |
+| 微盘 $50m-$300m | Strong Buy 等权 | 4 | 10.2% | -2.4% | -0.3% | +9.5% | +12.6% | 0.61 | 0.79 | -69% | 5.9 |
 | 微盘 $50m-$300m | 前 20 名 | 9 | -4.4% | -11.8% | -9.7% | +0.0% | -10.5% | -1.03 | 0.77 | -75% | 4.1 |
 | 微盘 $50m-$300m | AP 仿制 (12 个月) | 1 | 8.3% | 5.1% | +7.2% | +16.9% | +10.4% | 0.82 | 1.03 | -43% | 1.5 |
-| 微盘 $50m-$300m | Strong Sell | 0 | -40.8% | -42.9% | -40.8% | -31.1% | -35.8% | -2.07 | 1.24 | -99% | 1.7 |
+| 微盘 $50m-$300m | Strong Sell | 0 | -41.1% | -43.0% | -40.9% | -31.2% | -35.5% | -2.05 | 1.25 | -99% | 1.6 |
 | 微盘 $50m-$300m | 同组等权 | 9 | -4.4% | -11.8% | -9.7% | +0.0% | -10.5% | -1.03 | 0.77 | -75% | 4.1 |
 | 小盘 $300m-$2bn | Strong Buy 等权 | 4 | 31.4% | 24.0% | +26.0% | +29.3% | +26.9% | 2.01 | 1.31 | -60% | 5.5 |
 | 小盘 $300m-$2bn | 前 20 名 | 18 | -0.5% | -3.6% | -1.5% | +1.8% | -3.1% | -0.35 | 1.32 | -49% | 3.0 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 3 | 31.0% | 28.4% | +30.5% | +33.8% | +30.7% | 2.09 | 1.20 | -46% | 1.9 |
-| 小盘 $300m-$2bn | Strong Sell | 1 | -10.1% | -13.5% | -11.4% | -8.2% | +0.4% | 0.03 | 1.31 | -88% | 3.6 |
+| 小盘 $300m-$2bn | Strong Sell | 1 | -11.4% | -14.6% | -12.5% | -9.3% | -1.4% | -0.09 | 1.30 | -88% | 3.4 |
 | 小盘 $300m-$2bn | 同组等权 | 21 | -2.7% | -5.4% | -3.3% | +0.0% | -3.5% | -0.39 | 1.32 | -50% | 2.7 |
-| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | -5.7% | -8.5% | -6.4% | -4.7% | -15.1% | -1.49 | 1.64 | -69% | 4.9 |
-| 中盘 $2bn-$10bn | 前 20 名 | 19 | -3.3% | -4.6% | -2.5% | -0.9% | -5.1% | -0.70 | 1.19 | -39% | 2.2 |
+| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | -5.4% | -8.2% | -6.1% | -4.4% | -14.6% | -1.42 | 1.63 | -69% | 4.9 |
+| 中盘 $2bn-$10bn | 前 20 名 | 19 | -3.3% | -4.7% | -2.6% | -0.9% | -5.1% | -0.71 | 1.19 | -39% | 2.2 |
 | 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 4 | -5.8% | -6.9% | -4.8% | -3.1% | -8.7% | -0.95 | 1.36 | -62% | 1.7 |
 | 中盘 $2bn-$10bn | Strong Sell | 1 | 0.8% | -0.7% | +1.3% | +3.0% | +5.4% | 0.42 | 0.97 | -64% | 2.6 |
 | 中盘 $2bn-$10bn | 同组等权 | 24 | -2.7% | -3.8% | -1.7% | +0.0% | -3.7% | -0.50 | 1.17 | -38% | 1.7 |
@@ -121,15 +121,15 @@ Storage 中 1018 个代码(EODHD 普通股,含退市),通过股票池规则 982 
 | 大盘 >$10bn | AP 仿制 (12 个月) | 0 | 0.9% | 0.7% | +2.8% | +5.2% | +2.0% | 0.32 | 0.99 | -48% | 0.5 |
 | 大盘 >$10bn | Strong Sell | 0 | 0.5% | 0.2% | +2.3% | +4.8% | -3.6% | -0.47 | 1.10 | -50% | 0.6 |
 | 大盘 >$10bn | 同组等权 | 8 | -4.2% | -4.5% | -2.4% | +0.0% | -3.8% | -0.51 | 1.16 | -59% | 0.9 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 5 | 6.5% | 2.7% | +4.7% | +6.0% | -5.1% | -0.58 | 1.32 | -48% | 4.7 |
-| AP 池 (>= $500m) | 前 20 名 | 20 | -1.0% | -3.1% | -1.0% | +0.2% | -6.1% | -0.94 | 1.14 | -44% | 2.6 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 5 | 6.5% | 2.6% | +4.7% | +5.9% | -4.9% | -0.55 | 1.31 | -48% | 4.7 |
+| AP 池 (>= $500m) | 前 20 名 | 20 | -1.1% | -3.1% | -1.0% | +0.2% | -6.1% | -0.95 | 1.14 | -44% | 2.6 |
 | AP 池 (>= $500m) | AP 仿制 (12 个月) | 6 | 8.3% | 6.8% | +8.9% | +10.1% | +0.4% | 0.05 | 1.27 | -53% | 1.6 |
-| AP 池 (>= $500m) | Strong Sell | 2 | 1.4% | -2.3% | -0.3% | +1.0% | +6.7% | 0.51 | 1.26 | -64% | 4.4 |
+| AP 池 (>= $500m) | Strong Sell | 2 | 0.8% | -2.7% | -0.7% | +0.6% | +6.3% | 0.48 | 1.27 | -64% | 4.3 |
 | AP 池 (>= $500m) | 同组等权 | 50 | -2.3% | -3.3% | -1.2% | +0.0% | -2.8% | -0.39 | 1.21 | -40% | 1.2 |
-| 全部 (>= $50m) | Strong Buy 等权 | 5 | 14.4% | 9.2% | +11.3% | +13.8% | +4.0% | 0.39 | 1.36 | -48% | 4.6 |
+| 全部 (>= $50m) | Strong Buy 等权 | 5 | 14.2% | 9.0% | +11.0% | +13.5% | +4.0% | 0.38 | 1.36 | -48% | 4.7 |
 | 全部 (>= $50m) | 前 20 名 | 20 | 5.1% | 1.9% | +4.0% | +6.4% | -0.5% | -0.07 | 1.16 | -37% | 3.1 |
 | 全部 (>= $50m) | AP 仿制 (12 个月) | 7 | 7.2% | 5.4% | +7.5% | +9.9% | +1.4% | 0.17 | 1.23 | -49% | 1.7 |
-| 全部 (>= $50m) | Strong Sell | 2 | -16.0% | -20.4% | -18.3% | -15.9% | -14.5% | -0.99 | 1.37 | -87% | 5.1 |
+| 全部 (>= $50m) | Strong Sell | 2 | -17.5% | -21.6% | -19.5% | -17.0% | -15.9% | -1.09 | 1.36 | -89% | 4.9 |
 | 全部 (>= $50m) | 同组等权 | 62 | -2.8% | -4.6% | -2.5% | +0.0% | -4.4% | -0.60 | 1.19 | -44% | 1.5 |
 
 ## 3. 巴菲特模型
@@ -140,103 +140,103 @@ Storage 中 1018 个代码(EODHD 普通股,含退市),通过股票池规则 982 
 
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 12 | -0.3% | 2.2% | -2.5% | -7.7% | -4.0% | -0.71 | 0.69 | -57% | 0.66 |
+| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 12 | -0.3% | 2.2% | -2.5% | -7.6% | -4.0% | -0.71 | 0.69 | -57% | 0.66 |
 | 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 11 | 3.2% | 2.2% | +1.0% | -1.0% | -1.2% | -0.18 | 0.90 | -51% | 0.45 |
 | 放宽大盘版,单只上限 5% | 11 | 4.4% | 2.2% | +2.2% | +0.3% | -1.4% | -0.22 | 0.89 | -57% | 0.41 |
 | 放宽大盘版,等权 | 11 | 4.4% | 2.2% | +2.2% | +0.3% | -1.4% | -0.22 | 0.89 | -57% | 0.41 |
 | 最大 N 家中质量≥7,市值加权 | 27 | 0.2% | 2.2% | -2.0% | -4.0% | -4.4% | -0.79 | 0.89 | -47% | 0.16 |
 | 基准:最大 N 家市值加权 | 100 | 1.8% | 2.2% | -0.4% | -2.4% | -3.8% | -0.64 | 1.04 | -45% | 0.12 |
 | 基准:最大 N 家等权 | 100 | 4.2% | 2.2% | +2.0% | +0.0% | -2.6% | -0.49 | 0.94 | -38% | 0.29 |
-| 基准:全部(≥$1 亿)等权 | 152 | 7.3% | 2.2% | +5.1% | +0.0% | +0.5% | 0.10 | 0.78 | -33% | 0.29 |
+| 基准:全部(≥$1 亿)等权 | 152 | 7.3% | 2.2% | +5.1% | +0.0% | +0.5% | 0.09 | 0.78 | -33% | 0.29 |
 
 **2018-latest**
 
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 14 | -5.6% | -2.1% | -3.5% | -8.3% | -5.9% | -0.89 | 0.66 | -54% | 0.54 |
+| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 14 | -5.6% | -2.1% | -3.5% | -8.2% | -5.9% | -0.89 | 0.66 | -54% | 0.54 |
 | 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 15 | -3.4% | -2.1% | -1.3% | -2.0% | -7.6% | -1.08 | 0.85 | -48% | 0.43 |
 | 放宽大盘版,单只上限 5% | 15 | 1.4% | -2.1% | +3.5% | +2.8% | -4.8% | -0.74 | 0.86 | -49% | 0.37 |
 | 放宽大盘版,等权 | 15 | 1.4% | -2.1% | +3.5% | +2.8% | -4.8% | -0.74 | 0.86 | -49% | 0.37 |
 | 最大 N 家中质量≥7,市值加权 | 29 | -6.0% | -2.1% | -3.9% | -4.6% | -6.9% | -1.13 | 0.85 | -47% | 0.12 |
 | 基准:最大 N 家市值加权 | 100 | -4.1% | -2.1% | -2.0% | -2.7% | -5.3% | -0.88 | 1.01 | -45% | 0.14 |
 | 基准:最大 N 家等权 | 100 | -1.4% | -2.1% | +0.7% | +0.0% | -2.5% | -0.44 | 0.93 | -38% | 0.30 |
-| 基准:全部(≥$1 亿)等权 | 159 | 2.8% | -2.1% | +4.9% | +0.0% | +1.6% | 0.31 | 0.75 | -33% | 0.31 |
+| 基准:全部(≥$1 亿)等权 | 159 | 2.7% | -2.1% | +4.8% | +0.0% | +1.6% | 0.30 | 0.75 | -33% | 0.31 |
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-28,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-30,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | TINS.JK | Timah Persero Tbk | Basic Materials | small | 1,143 | Strong Buy | A+ | A+ | A+ | B- | C+ |
-| 2 | PTBA.JK | Bukit Asam Tbk PT | Energy | small | 1,798 | Strong Buy | A- | B+ | B | B+ | B+ |
-| 3 | AMMN.JK | PT Amman Mineral Internasion | Basic Materials | large | 14,019 | Strong Buy | C | A+ | A+ | B- | B |
-| 4 | ADRO.JK | PT Alamtri Resources Indones | Energy | mid | 3,717 | Strong Buy | B+ | B+ | B+ | B | C+ |
-| 5 | BMRI.JK | Bank Mandiri Persero Tbk PT | Financial Services | large | 20,101 | Buy | B | B- | B+ | C+ | A+ |
-| 6 | ANTM.JK | PT Antam (Persero) Tbk | Basic Materials | mid | 3,323 | Buy | C+ | B | B+ | B | A- |
-| 7 | ADMR.JK | Adaro Minerals Indonesia Tbk | Basic Materials | mid | 2,272 | Buy | B- | B | A | C- | B+ |
-| 8 | MARK.JK | Mark Dynamics Indonesia Tbk  | Healthcare | micro | 206 | Buy | C- | B+ | A+ | B+ | C+ |
-| 9 | AKRA.JK | Akr Corporindo Tbk | Energy | small | 1,328 | Buy | B- | B | C | B- | A |
-| 10 | INKP.JK | Indah Kiat Pulp & Paper Tbk | Basic Materials | small | 1,706 | Buy | A | D+ | B | C | A+ |
-| 11 | AADI.JK | Adaro Andalan Indonesia Tbk | Energy | mid | 3,832 | Buy | A- | D- | A- | B+ | C+ |
-| 12 | INDF.JK | PT Indofood Sukses Makmur Tb | Consumer Defensive | mid | 3,476 | Hold | A | C | C | A | C+ |
-| 13 | MDKA.JK | Merdeka Copper Gold PT | Basic Materials | mid | 2,383 | Hold | B- | A | B | C- | B- |
-| 14 | ITMG.JK | Indo Tambangraya Megah Tbk | Energy | small | 1,503 | Hold | B+ | C+ | B- | B | C |
-| 15 | ASII.JK | Astra International Tbk | Industrials | large | 12,459 | Hold | C+ | D+ | C- | B+ | A+ |
-| 16 | PGAS.JK | Perusahaan Gas Negara Perser | Utilities | mid | 2,071 | Hold | A- | C- | C | B | B- |
-| 17 | CPIN.JK | Charoen Pokphand Indonesia T | Consumer Defensive | small | 1,894 | Hold | B | B | C+ | F | A- |
-| 18 | ICBP.JK | Indofood Cbp Sukses Makmur T | Consumer Defensive | mid | 4,348 | Hold | C | C- | C+ | B | A- |
-| 19 | BBRI.JK | Bank Rakyat Indonesia Perser | Financial Services | large | 24,350 | Hold | C | C+ | C | C+ | B+ |
-| 20 | UNTR.JK | United Tractors Tbk PT | Basic Materials | mid | 4,680 | Hold | B+ | F | B- | B+ | C |
+| 1 | TINS.JK | Timah Persero Tbk | Basic Materials | small | 1,109 | Strong Buy | A+ | A+ | A+ | B- | C+ |
+| 2 | PTBA.JK | Bukit Asam Tbk PT | Energy | small | 1,739 | Strong Buy | A- | B+ | B | B | B+ |
+| 3 | BMRI.JK | Bank Mandiri Persero Tbk PT | Financial Services | large | 20,496 | Strong Buy | B- | B- | B+ | B | A+ |
+| 4 | ADRO.JK | PT Alamtri Resources Indones | Energy | mid | 3,537 | Strong Buy | A- | B+ | B+ | B | C+ |
+| 5 | ANTM.JK | PT Antam (Persero) Tbk | Basic Materials | mid | 3,264 | Buy | C+ | B | B+ | B | A- |
+| 6 | AMMN.JK | PT Amman Mineral Internasion | Basic Materials | large | 12,552 | Buy | C | A+ | A+ | C | B |
+| 7 | MARK.JK | Mark Dynamics Indonesia Tbk  | Healthcare | micro | 209 | Buy | C- | B+ | A+ | B+ | C+ |
+| 8 | AKRA.JK | Akr Corporindo Tbk | Energy | small | 1,374 | Buy | B- | B | C | B- | A |
+| 9 | INKP.JK | Indah Kiat Pulp & Paper Tbk | Basic Materials | small | 1,695 | Buy | A | D+ | B | C | A+ |
+| 10 | ADMR.JK | Adaro Minerals Indonesia Tbk | Basic Materials | mid | 2,122 | Hold | B | B | A | F | B+ |
+| 11 | AADI.JK | Adaro Andalan Indonesia Tbk | Energy | mid | 3,639 | Hold | A | D- | B+ | B | C+ |
+| 12 | INDF.JK | PT Indofood Sukses Makmur Tb | Consumer Defensive | mid | 3,471 | Hold | A | C | C | A | C+ |
+| 13 | ASII.JK | Astra International Tbk | Industrials | large | 12,154 | Hold | B- | D+ | C | A- | A+ |
+| 14 | ITMG.JK | Indo Tambangraya Megah Tbk | Energy | small | 1,491 | Hold | B+ | C+ | B | B | C |
+| 15 | MDKA.JK | Merdeka Copper Gold PT | Basic Materials | mid | 2,189 | Hold | B- | A | B | D+ | B- |
+| 16 | PGAS.JK | Perusahaan Gas Negara Perser | Utilities | mid | 2,068 | Hold | B+ | C- | C | B+ | B- |
+| 17 | BBRI.JK | Bank Rakyat Indonesia Perser | Financial Services | large | 25,053 | Hold | C+ | C+ | C | B- | B+ |
+| 18 | CPIN.JK | Charoen Pokphand Indonesia T | Consumer Defensive | small | 1,898 | Hold | B+ | B | C | F | A- |
+| 19 | ICBP.JK | Indofood Cbp Sukses Makmur T | Consumer Defensive | mid | 4,420 | Hold | C- | C- | C+ | B- | A- |
+| 20 | BBCA.JK | Bank Central Asia Tbk | Financial Services | large | 40,384 | Hold | C | C+ | A+ | C+ | C |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | ADRO.JK | PT Alamtri Resources Indones | cyclical | 3,717 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 2 | INTP.JK | Indocement Tunggal Prakarsa | cyclical | 1,033 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 3 | MYOH.JK | Samindo Resources Tbk | cyclical | 117 | 9.00 | 1.00 | 10.00 |  |  |
-| 4 | MIKA.JK | Mitra Keluarga Karyasehat Tb | general | 1,032 | 8.93 | 1.00 | 9.93 | 是 | 是 |
-| 5 | ITMG.JK | Indo Tambangraya Megah Tbk | cyclical | 1,503 | 8.82 | 1.00 | 9.82 | 是 | 是 |
-| 6 | UNIC.JK | Unggul Indah Cahaya Tbk | cyclical | 285 | 8.86 | 0.91 | 9.77 |  | 是 |
-| 7 | BSSR.JK | Baramulti Suksessarana Tbk | cyclical | 731 | 8.70 | 1.00 | 9.70 | 是 | 是 |
-| 8 | SMSM.JK | Selamat Sempurna Tbk | cyclical | 532 | 9.00 | 0.62 | 9.62 | 是 | 是 |
-| 9 | ICBP.JK | Indofood Cbp Sukses Makmur T | general | 4,348 | 8.57 | 1.00 | 9.57 | 是 | 是 |
-| 10 | UNTR.JK | United Tractors Tbk PT | cyclical | 4,680 | 8.52 | 1.00 | 9.52 |  | 是 |
-| 11 | TLKM.JK | Telkom Indonesia (Persero) T | general | 11,427 | 8.50 | 1.00 | 9.50 |  | 是 |
-| 12 | ASII.JK | Astra International Tbk | general | 12,459 | 8.45 | 1.00 | 9.45 |  | 是 |
-| 13 | INDF.JK | PT Indofood Sukses Makmur Tb | general | 3,476 | 8.37 | 1.00 | 9.37 | 是 | 是 |
-| 14 | TSPC.JK | Tempo Scan Pacific Tbk | general | 545 | 8.31 | 1.00 | 9.31 |  | 是 |
-| 15 | PTBA.JK | Bukit Asam Tbk PT | cyclical | 1,798 | 8.17 | 1.00 | 9.17 | 是 | 是 |
-| 16 | JRPT.JK | Jaya Real Property Tbk | general | 800 | 8.43 | 0.52 | 8.95 |  | 是 |
-| 17 | STTP.JK | Siantar Top Tbk | general | 584 | 7.92 | 1.00 | 8.92 |  | 是 |
+| 1 | ADRO.JK | PT Alamtri Resources Indones | cyclical | 3,537 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 2 | INTP.JK | Indocement Tunggal Prakarsa | cyclical | 1,057 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 3 | MYOH.JK | Samindo Resources Tbk | cyclical | 116 | 9.00 | 1.00 | 10.00 |  |  |
+| 4 | MIKA.JK | Mitra Keluarga Karyasehat Tb | general | 1,102 | 8.93 | 1.00 | 9.93 | 是 | 是 |
+| 5 | ITMG.JK | Indo Tambangraya Megah Tbk | cyclical | 1,491 | 8.82 | 1.00 | 9.82 | 是 | 是 |
+| 6 | UNIC.JK | Unggul Indah Cahaya Tbk | cyclical | 290 | 8.86 | 0.91 | 9.77 |  | 是 |
+| 7 | BSSR.JK | Baramulti Suksessarana Tbk | cyclical | 715 | 8.70 | 1.00 | 9.70 | 是 | 是 |
+| 8 | SMSM.JK | Selamat Sempurna Tbk | cyclical | 541 | 9.00 | 0.61 | 9.61 | 是 | 是 |
+| 9 | ICBP.JK | Indofood Cbp Sukses Makmur T | general | 4,420 | 8.57 | 1.00 | 9.57 | 是 | 是 |
+| 10 | UNTR.JK | United Tractors Tbk PT | cyclical | 4,518 | 8.52 | 1.00 | 9.52 |  | 是 |
+| 11 | TLKM.JK | Telkom Indonesia (Persero) T | general | 11,611 | 8.50 | 1.00 | 9.50 |  | 是 |
+| 12 | ASII.JK | Astra International Tbk | general | 12,154 | 8.45 | 1.00 | 9.45 |  | 是 |
+| 13 | INDF.JK | PT Indofood Sukses Makmur Tb | general | 3,471 | 8.37 | 1.00 | 9.37 | 是 | 是 |
+| 14 | TSPC.JK | Tempo Scan Pacific Tbk | general | 549 | 8.31 | 1.00 | 9.31 |  | 是 |
+| 15 | PTBA.JK | Bukit Asam Tbk PT | cyclical | 1,739 | 8.17 | 1.00 | 9.17 | 是 | 是 |
+| 16 | JRPT.JK | Jaya Real Property Tbk | general | 805 | 8.43 | 0.50 | 8.93 |  | 是 |
+| 17 | STTP.JK | Siantar Top Tbk | general | 585 | 7.92 | 1.00 | 8.92 |  | 是 |
 | 18 | BRAM.JK | Indo Kordsa Tbk | cyclical | 112 | 7.92 | 1.00 | 8.92 |  |  |
-| 19 | AMRT.JK | Sumber Alfaria Trijaya Tbk | general | 2,353 | 7.90 | 1.00 | 8.90 |  | 是 |
-| 20 | PGAS.JK | Perusahaan Gas Negara Perser | general | 2,071 | 7.77 | 1.00 | 8.77 |  | 是 |
+| 19 | AMRT.JK | Sumber Alfaria Trijaya Tbk | general | 2,357 | 7.90 | 1.00 | 8.90 |  | 是 |
+| 20 | PGAS.JK | Perusahaan Gas Negara Perser | general | 2,068 | 7.77 | 1.00 | 8.77 |  | 是 |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
 | 组合 | 贡献最大的 5 只 | 占超额 | 超额 vs 基准 | 去掉后 | 超额 vs 同组 | 去掉后 |
 |---|---|---|---|---|---|---|
-| 景气度 微盘 $50m-$300m Strong Buy 等权 | WIFI.JK MLIA.JK ADES.JK WIIM.JK ADHI.JK | 104% | +2.0% | -13.4% | +8.5% | -6.9% |
+| 景气度 微盘 $50m-$300m Strong Buy 等权 | WIFI.JK MLIA.JK ADES.JK WIIM.JK ADHI.JK | 106% | +1.6% | -13.7% | +8.1% | -7.3% |
 | 景气度 微盘 $50m-$300m 前 20 名 | ADHI.JK ERAA.JK MINA.JK WIIM.JK SINI.JK | 193% | -6.5% | -14.0% | +0.0% | -7.5% |
 | 景气度 微盘 $50m-$300m AP 仿制 (12 个月) | MLIA.JK MPMX.JK WIIM.JK IPCC.JK LPCK.JK | 103% | +7.1% | -2.8% | +13.6% | +3.6% |
 | 景气度 小盘 $300m-$2bn Strong Buy 等权 | BRPT.JK MAPI.JK PTBA.JK ITMG.JK BTPS.JK | 80% | +19.8% | -1.2% | +20.1% | -0.9% |
 | 景气度 小盘 $300m-$2bn 前 20 名 | AKRA.JK PTBA.JK ITMG.JK TBIG.JK ARTO.JK | 62% | +0.8% | -2.9% | +1.2% | -2.5% |
 | 景气度 小盘 $300m-$2bn AP 仿制 (12 个月) | TBIG.JK TINS.JK BTPS.JK MAPI.JK LPCK.JK | 68% | +19.8% | -0.0% | +20.1% | +0.4% |
-| 景气度 中盘 $2bn-$10bn Strong Buy 等权 | AALI.JK BBNI.JK GGRM.JK MNCN.JK UNTR.JK | 99% | -0.4% | -7.4% | +2.0% | -5.0% |
+| 景气度 中盘 $2bn-$10bn Strong Buy 等权 | AALI.JK BBNI.JK GGRM.JK MNCN.JK UNTR.JK | 99% | -0.2% | -7.4% | +2.2% | -5.0% |
 | 景气度 中盘 $2bn-$10bn 前 20 名 | TPIA.JK BBNI.JK ANTM.JK AADI.JK UNTR.JK |  | -2.6% | -4.8% | -0.2% | -2.5% |
 | 景气度 中盘 $2bn-$10bn AP 仿制 (12 个月) | MNCN.JK BBNI.JK TBIG.JK BTPS.JK TAPG.JK | 270% | -1.6% | -10.0% | +0.7% | -7.6% |
 | 景气度 大盘 >$10bn Strong Buy 等权 | BBCA.JK TLKM.JK BBNI.JK ASII.JK BRPT.JK |  | -6.3% | -10.7% | -6.7% | -11.0% |
 | 景气度 大盘 >$10bn 前 20 名 | BBRI.JK BMRI.JK BBCA.JK TLKM.JK ASII.JK | 346% | +0.3% | -12.1% | +0.0% | -12.4% |
 | 景气度 大盘 >$10bn AP 仿制 (12 个月) | BBRI.JK BBNI.JK GGRM.JK TLKM.JK BBCA.JK | 100% | -0.3% | +0.0% | -0.6% | -0.3% |
-| 景气度 AP 池 (>= $500m) Strong Buy 等权 | BRPT.JK ITMG.JK MAPI.JK BBNI.JK BTPS.JK | 64% | +7.8% | +0.4% | +8.2% | +0.8% |
-| 景气度 AP 池 (>= $500m) 前 20 名 | BRPT.JK ADRO.JK PTBA.JK TBIG.JK INKP.JK | 82% | +0.7% | -1.2% | +1.0% | -0.9% |
+| 景气度 AP 池 (>= $500m) Strong Buy 等权 | BRPT.JK ITMG.JK MAPI.JK BBNI.JK BTPS.JK | 64% | +7.8% | +0.3% | +8.2% | +0.6% |
+| 景气度 AP 池 (>= $500m) 前 20 名 | BRPT.JK ADRO.JK PTBA.JK TBIG.JK INKP.JK | 83% | +0.6% | -1.2% | +1.0% | -0.9% |
 | 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | TINS.JK TBIG.JK TAPG.JK BTPS.JK BRPT.JK | 82% | +6.2% | -2.1% | +6.6% | -1.8% |
-| 景气度 全部 (>= $50m) Strong Buy 等权 | BRPT.JK WIFI.JK ADES.JK ITMG.JK MAPI.JK | 45% | +13.9% | +6.3% | +14.8% | +7.2% |
+| 景气度 全部 (>= $50m) Strong Buy 等权 | BRPT.JK WIFI.JK ADES.JK ITMG.JK MAPI.JK | 46% | +13.8% | +6.2% | +14.6% | +7.0% |
 | 景气度 全部 (>= $50m) 前 20 名 | BRPT.JK ADRO.JK ERAA.JK BBNI.JK ITMG.JK | 35% | +3.6% | +0.4% | +4.4% | +1.3% |
 | 景气度 全部 (>= $50m) AP 仿制 (12 个月) | TINS.JK TBIG.JK LPCK.JK TAPG.JK MLIA.JK | 66% | +6.4% | -0.3% | +7.2% | +0.6% |
-| 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | KLBF.JK MFIN.JK SMSM.JK AALI.JK ACES.JK |  | -2.5% | -7.5% | -7.7% | -12.7% |
+| 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | KLBF.JK MFIN.JK SMSM.JK AALI.JK ACES.JK |  | -2.5% | -7.5% | -7.6% | -12.6% |
 | 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | UNTR.JK TLKM.JK ADRO.JK ASII.JK ITMG.JK | 188% | +1.0% | -8.8% | -1.0% | -10.8% |
 | 巴菲特 放宽大盘版,单只上限 5% | ITMG.JK ADRO.JK PTBA.JK UNTR.JK TLKM.JK | 131% | +2.2% | -5.2% | +0.3% | -7.2% |
 

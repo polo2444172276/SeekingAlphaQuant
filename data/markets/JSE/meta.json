@@ -1,12 +1,12 @@
 {
  "exchange": "JSE",
  "market": "Johannesburg",
- "run_date": "2026-12-30",
- "git_sha": "a0f0dd9",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "18888a96b095e604",
+ "data_fingerprint": "b8d910902c4d0cda",
  "storage_parts": {
-  "eod": 11,
+  "eod": 15,
   "fund": 5
  },
  "symbols_in_storage": 481,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 308,
  "symbols_with_prices_ending_early": 131,
  "price_date_first": "1988-04-07",
- "price_date_last": "2026-12-28",
+ "price_date_last": "2026-12-31",
  "fundamentals_fetched": [
   "2026-12-14",
   "2026-12-19"
  ],
- "panel_rows": 52007,
- "clean_panel_rows": 38696,
- "rated_rows": 32580,
+ "panel_rows": 52006,
+ "clean_panel_rows": 38695,
+ "rated_rows": 32579,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-28",
- "live_rated": 123,
+ "live_rating_date": "2026-12-31",
+ "live_rated": 122,
  "rated_per_month_2012": 137.7,
- "buffett_rows": 2532,
- "buffett_scored_ok_live": 139,
+ "buffett_rows": 2531,
+ "buffett_scored_ok_live": 138,
  "buffett_rebalance_month": 10,
  "buffett_large_n": 100,
  "benchmark": "STX40.JSE",
@@ -56,7 +56,7 @@
   "interim": 90,
   "annual": 120
  },
- "eodhd_credits_this_run": 6,
+ "eodhd_credits_this_run": 4,
  "coverage_2012": {
   "micro": {
    "stock_months": 757,
@@ -71,7 +71,7 @@
    "r_ear": 0.038
   },
   "small": {
-   "stock_months": 3571,
+   "stock_months": 3570,
    "avg_names": 19.8,
    "valuation": 0.843,
    "growth": 0.969,
@@ -85,7 +85,7 @@
   "mid": {
    "stock_months": 5292,
    "avg_names": 29.4,
-   "valuation": 0.82,
+   "valuation": 0.819,
    "growth": 0.975,
    "profitability": 0.964,
    "momentum": 0.991,
@@ -107,7 +107,7 @@
    "r_ear": 0.069
   },
   "all": {
-   "stock_months": 11312,
+   "stock_months": 11311,
    "avg_names": 62.8,
    "valuation": 0.833,
    "growth": 0.972,
@@ -120,5 +120,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 42
+ "runtime_s": 39
 }

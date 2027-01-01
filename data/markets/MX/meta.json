@@ -1,12 +1,12 @@
 {
  "exchange": "MX",
  "market": "Mexico (BMV)",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "7de351a6df358148",
+ "data_fingerprint": "ed73aaa4324ab305",
  "storage_parts": {
-  "eod": 11,
+  "eod": 17,
   "fund": 10
  },
  "symbols_in_storage": 628,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 189,
  "symbols_with_prices_ending_early": 66,
  "price_date_first": "1996-01-02",
- "price_date_last": "2026-12-24",
+ "price_date_last": "2026-12-31",
  "fundamentals_fetched": [
   "2026-12-15",
   "2026-12-25"
  ],
- "panel_rows": 30282,
- "clean_panel_rows": 11803,
- "rated_rows": 11319,
+ "panel_rows": 30267,
+ "clean_panel_rows": 11796,
+ "rated_rows": 11313,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-24",
- "live_rated": 75,
+ "live_rating_date": "2026-12-31",
+ "live_rated": 69,
  "rated_per_month_2012": 61.0,
- "buffett_rows": 1026,
- "buffett_scored_ok_live": 64,
+ "buffett_rows": 1016,
+ "buffett_scored_ok_live": 58,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 50,
  "benchmark": "NAFTRACISHRS.MX",
@@ -118,5 +118,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 25
+ "runtime_s": 28
 }

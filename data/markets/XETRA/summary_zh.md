@@ -1,24 +1,24 @@
 # Germany (XETRA)(XETRA):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange XETRA`,运行日期 2026-12-28,代码版本 `c79fd06`。价格 1991-04-05 至 2026-12-23;实时评级日 2026-12-23。基准 iShares Core DAX (EXS1.XETRA)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange XETRA`,运行日期 2027-01-01,代码版本 `ccefd5b`。价格 1991-04-05 至 2026-12-30;实时评级日 2026-12-30。基准 iShares Core DAX (EXS1.XETRA)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
-- 微盘 $50m-$300m:Strong Buy -6.0%、前 20 名 -2.1%、AP 仿制 18.0%、Strong Sell -12.0%;同组等权 -2.0%,基准 9.0%。Strong Buy 相对同组 -4.0%/年,Strong Sell 相对同组 -10.0%/年。
-- 小盘 $300m-$2bn:Strong Buy 14.9%、前 20 名 9.7%、AP 仿制 23.0%、Strong Sell -5.3%;同组等权 8.8%,基准 9.0%。Strong Buy 相对同组 +6.1%/年,Strong Sell 相对同组 -14.1%/年。
-- 中盘 $2bn-$10bn:Strong Buy -3.4%、前 20 名 8.3%、AP 仿制 3.0%、Strong Sell -0.3%;同组等权 7.1%,基准 9.0%。Strong Buy 相对同组 -10.5%/年,Strong Sell 相对同组 -7.4%/年。
-- 大盘 >$10bn:Strong Buy 8.6%、前 20 名 8.1%、AP 仿制 6.3%、Strong Sell 9.3%;同组等权 8.6%,基准 9.0%。Strong Buy 相对同组 -0.0%/年,Strong Sell 相对同组 +0.8%/年。
-- 全部 (>= $50m):Strong Buy 8.0%、前 20 名 10.0%、AP 仿制 11.5%、Strong Sell -4.1%;同组等权 8.2%,基准 9.0%。Strong Buy 相对同组 -0.2%/年,Strong Sell 相对同组 -12.3%/年。
+- 微盘 $50m-$300m:Strong Buy -7.3%、前 20 名 -3.7%、AP 仿制 18.1%、Strong Sell -12.4%;同组等权 -3.6%,基准 9.0%。Strong Buy 相对同组 -3.7%/年,Strong Sell 相对同组 -8.8%/年。
+- 小盘 $300m-$2bn:Strong Buy 13.6%、前 20 名 9.9%、AP 仿制 22.0%、Strong Sell -4.1%;同组等权 8.8%,基准 9.0%。Strong Buy 相对同组 +4.8%/年,Strong Sell 相对同组 -12.9%/年。
+- 中盘 $2bn-$10bn:Strong Buy -3.2%、前 20 名 8.4%、AP 仿制 2.8%、Strong Sell 0.9%;同组等权 7.1%,基准 9.0%。Strong Buy 相对同组 -10.3%/年,Strong Sell 相对同组 -6.2%/年。
+- 大盘 >$10bn:Strong Buy 8.4%、前 20 名 8.1%、AP 仿制 6.3%、Strong Sell 9.5%;同组等权 8.6%,基准 9.0%。Strong Buy 相对同组 -0.1%/年,Strong Sell 相对同组 +0.9%/年。
+- 全部 (>= $50m):Strong Buy 7.9%、前 20 名 10.0%、AP 仿制 11.7%、Strong Sell -3.8%;同组等权 8.1%,基准 9.0%。Strong Buy 相对同组 -0.2%/年,Strong Sell 相对同组 -11.9%/年。
 - 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权):年化 10.9%,相对基准 +1.9%,平均 24 只。
 - 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权:年化 10.0%,相对基准 +1.0%,平均 28 只。
 - 巴菲特 放宽大盘版,单只上限 5%:年化 8.9%,相对基准 -0.1%,平均 28 只。
-- 因子回归(Ken French Europe 5 factors + momentum (daily, USD)):35 个策略中 |t| > 2 的有 3 个,|t| > 3 的 0 个。
+- 因子回归(Ken French Europe 5 factors + momentum (daily, USD)):35 个策略中 |t| > 2 的有 4 个,|t| > 3 的 0 个。
 
 以上为自动汇总的数字,不是投资建议;读结论前请看第 7 节的数据局限。
 
 ## 1. 股票池与覆盖
 
-Storage 中 1615 个代码(EODHD 普通股,含退市),通过股票池规则 711 个,其中有价格 710 个;价格序列在最新日前结束(退市/停牌)的 299 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 309.7 只,最新一期 272 只。
+Storage 中 1615 个代码(EODHD 普通股,含退市),通过股票池规则 711 个,其中有价格 710 个;价格序列在最新日前结束(退市/停牌)的 302 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 309.6 只,最新一期 270 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
@@ -27,29 +27,29 @@ Storage 中 1615 个代码(EODHD 普通股,含退市),通过股票池规则 711 
 | universe | no yearly income statement | 339 |  |
 | universe | fund / investment trust / VCT / ETF / SPAC | 17 |  |
 | universe | preferred / warrant / right / depositary receipt / note | 7 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 682 | 101671 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 682 | 101678 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 92 | 6552 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 0 | 0 |
-| panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 19 | 1363 |
+| panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 19 | 1349 |
 | panel | market cap > $1.5tn (no listing here is that large) | 0 | 0 |
 | panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 118 | 3796 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
-| panel | no market cap (no share count) | 139 | 5508 |
+| panel | no market cap (no share count) | 139 | 5506 |
 | panel | close < $0.05 | 17 | 223 |
-| panel | market cap not within 1%-100x total assets or > $10tn | 51 | 460 |
-| panel | R6 market cap inconsistent with price history and volume | 94 | 1302 |
+| panel | market cap not within 1%-100x total assets or > $10tn | 50 | 458 |
+| panel | R6 market cap inconsistent with price history and volume | 93 | 1298 |
 | panel | second share class (same CIK and month, less traded) | 6 | 307 |
 
 各因子分数的覆盖率(2012 年后,有流动性的评级股票-月中能计算该分数的比例;缺失时记为中性 0.5):
 
 | 组 | 月均股票数 | 估值 | 成长 | 盈利 | 动量 | 修正 | SUE | 超预期次数 | 财报日反应 |
 |---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | 14.0 | 72% | 97% | 94% | 98% | 32% | 18% | 29% | 73% |
+| 微盘 $50m-$300m | 13.9 | 72% | 97% | 94% | 98% | 33% | 18% | 30% | 73% |
 | 小盘 $300m-$2bn | 37.5 | 85% | 99% | 99% | 99% | 71% | 56% | 69% | 96% |
 | 中盘 $2bn-$10bn | 52.1 | 88% | 99% | 100% | 98% | 90% | 77% | 88% | 97% |
 | 大盘 >$10bn | 40.0 | 92% | 99% | 99% | 99% | 92% | 84% | 91% | 95% |
-| 全部 (>= $50m) | 143.6 | 87% | 99% | 99% | 99% | 80% | 68% | 78% | 94% |
+| 全部 (>= $50m) | 143.5 | 87% | 99% | 99% | 99% | 80% | 68% | 78% | 94% |
 
 ## 2. 景气度模型(SA Quant 式五因子评级):2012 年至今,扣成本
 
@@ -57,83 +57,83 @@ Storage 中 1615 个代码(EODHD 普通股,含退市),通过股票池规则 711 
 
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | Strong Buy 等权 | 6 | 5.1% | -6.0% | -15.1% | -4.0% | -8.0% | -0.85 | 0.91 | -89% | 5.8 |
-| 微盘 $50m-$300m | 前 20 名 | 14 | 4.8% | -2.1% | -11.2% | -0.1% | -7.8% | -1.50 | 0.98 | -77% | 3.7 |
-| 微盘 $50m-$300m | AP 仿制 (12 个月) | 2 | 21.4% | 18.0% | +8.9% | +20.0% | +8.0% | 0.89 | 1.10 | -65% | 1.6 |
-| 微盘 $50m-$300m | AP 仿制 (不限期) | 6 | 14.7% | 13.4% | +4.3% | +15.4% | +5.6% | 1.38 | 0.95 | -35% | 0.8 |
-| 微盘 $50m-$300m | Strong Sell | 2 | -3.6% | -12.0% | -21.0% | -10.0% | -6.2% | -0.63 | 1.01 | -91% | 4.8 |
-| 微盘 $50m-$300m | 同组等权 | 14 | 4.8% | -2.0% | -11.1% | +0.0% | -7.6% | -1.46 | 1.00 | -77% | 3.7 |
-| 微盘 $50m-$300m | 同组市值加权 | 14 | 2.4% | -4.5% | -13.5% | -2.4% | -9.6% | -1.98 | 1.00 | -79% | 3.8 |
-| 小盘 $300m-$2bn | Strong Buy 等权 | 5 | 21.9% | 14.9% | +5.8% | +6.1% | +4.6% | 0.74 | 0.88 | -46% | 6.0 |
-| 小盘 $300m-$2bn | 前 20 名 | 20 | 12.8% | 9.7% | +0.7% | +0.9% | -2.0% | -0.81 | 0.94 | -46% | 2.9 |
-| 小盘 $300m-$2bn | AP 仿制 (12 个月) | 4 | 25.2% | 23.0% | +14.0% | +14.2% | +9.9% | 1.62 | 0.86 | -36% | 1.8 |
-| 小盘 $300m-$2bn | AP 仿制 (不限期) | 14 | 11.3% | 10.6% | +1.5% | +1.8% | -1.5% | -0.61 | 0.85 | -39% | 0.7 |
-| 小盘 $300m-$2bn | Strong Sell | 2 | -0.6% | -5.3% | -14.3% | -14.1% | -1.9% | -0.19 | 0.96 | -82% | 4.8 |
+| 微盘 $50m-$300m | Strong Buy 等权 | 6 | 3.8% | -7.3% | -16.3% | -3.7% | -8.2% | -0.87 | 0.92 | -90% | 5.8 |
+| 微盘 $50m-$300m | 前 20 名 | 14 | 3.1% | -3.7% | -12.8% | -0.1% | -8.4% | -1.64 | 0.98 | -77% | 3.7 |
+| 微盘 $50m-$300m | AP 仿制 (12 个月) | 2 | 21.5% | 18.1% | +9.1% | +21.7% | +8.1% | 0.90 | 1.10 | -65% | 1.5 |
+| 微盘 $50m-$300m | AP 仿制 (不限期) | 6 | 14.7% | 13.4% | +4.3% | +17.0% | +5.6% | 1.38 | 0.95 | -35% | 0.8 |
+| 微盘 $50m-$300m | Strong Sell | 2 | -4.2% | -12.4% | -21.5% | -8.8% | -6.9% | -0.69 | 0.98 | -91% | 4.7 |
+| 微盘 $50m-$300m | 同组等权 | 14 | 3.2% | -3.6% | -12.6% | +0.0% | -8.1% | -1.58 | 1.00 | -77% | 3.7 |
+| 微盘 $50m-$300m | 同组市值加权 | 14 | 1.4% | -5.4% | -14.4% | -1.8% | -9.9% | -2.05 | 1.00 | -80% | 3.8 |
+| 小盘 $300m-$2bn | Strong Buy 等权 | 5 | 20.5% | 13.6% | +4.6% | +4.8% | +2.7% | 0.44 | 0.89 | -46% | 6.0 |
+| 小盘 $300m-$2bn | 前 20 名 | 20 | 12.9% | 9.9% | +0.8% | +1.1% | -1.8% | -0.75 | 0.94 | -46% | 2.9 |
+| 小盘 $300m-$2bn | AP 仿制 (12 个月) | 4 | 24.1% | 22.0% | +12.9% | +13.2% | +8.9% | 1.46 | 0.86 | -36% | 1.9 |
+| 小盘 $300m-$2bn | AP 仿制 (不限期) | 14 | 12.3% | 11.6% | +2.6% | +2.8% | -0.7% | -0.31 | 0.87 | -40% | 0.7 |
+| 小盘 $300m-$2bn | Strong Sell | 2 | 0.7% | -4.1% | -13.1% | -12.9% | -0.8% | -0.08 | 0.95 | -82% | 4.9 |
 | 小盘 $300m-$2bn | 同组等权 | 38 | 10.6% | 8.8% | -0.2% | +0.0% | +0.5% | 0.20 | 1.00 | -44% | 1.8 |
 | 小盘 $300m-$2bn | 同组市值加权 | 38 | 10.5% | 8.6% | -0.4% | -0.2% | -0.2% | -0.11 | 0.99 | -41% | 1.9 |
-| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | -0.6% | -3.4% | -12.4% | -10.5% | -11.2% | -2.46 | 0.86 | -80% | 5.5 |
-| 中盘 $2bn-$10bn | 前 20 名 | 20 | 9.9% | 8.3% | -0.7% | +1.3% | -3.0% | -1.17 | 0.86 | -34% | 2.8 |
-| 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 5 | 3.9% | 3.0% | -6.1% | -4.1% | -6.6% | -1.38 | 0.95 | -49% | 1.8 |
-| 中盘 $2bn-$10bn | AP 仿制 (不限期) | 13 | 9.8% | 9.3% | +0.3% | +2.3% | -0.4% | -0.13 | 0.97 | -39% | 0.7 |
-| 中盘 $2bn-$10bn | Strong Sell | 1 | 1.9% | -0.3% | -9.3% | -7.4% | -2.8% | -0.43 | 1.24 | -65% | 4.1 |
+| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | -0.4% | -3.2% | -12.2% | -10.3% | -11.0% | -2.41 | 0.86 | -80% | 5.5 |
+| 中盘 $2bn-$10bn | 前 20 名 | 20 | 10.0% | 8.4% | -0.7% | +1.3% | -2.9% | -1.14 | 0.85 | -34% | 2.8 |
+| 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 5 | 3.8% | 2.8% | -6.2% | -4.3% | -6.6% | -1.41 | 0.97 | -49% | 1.8 |
+| 中盘 $2bn-$10bn | AP 仿制 (不限期) | 13 | 9.7% | 9.3% | +0.3% | +2.2% | -0.3% | -0.10 | 0.96 | -38% | 0.7 |
+| 中盘 $2bn-$10bn | Strong Sell | 1 | 3.0% | 0.9% | -8.1% | -6.2% | -1.4% | -0.23 | 1.24 | -65% | 4.0 |
 | 中盘 $2bn-$10bn | 同组等权 | 52 | 7.7% | 7.1% | -2.0% | +0.0% | -1.7% | -0.76 | 0.89 | -38% | 1.1 |
 | 中盘 $2bn-$10bn | 同组市值加权 | 52 | 7.4% | 6.8% | -2.2% | -0.2% | -1.9% | -0.88 | 0.90 | -37% | 1.1 |
-| 大盘 >$10bn | Strong Buy 等权 | 4 | 10.4% | 8.6% | -0.5% | -0.0% | -4.7% | -1.24 | 0.87 | -35% | 5.4 |
+| 大盘 >$10bn | Strong Buy 等权 | 4 | 10.2% | 8.4% | -0.6% | -0.1% | -5.1% | -1.33 | 0.88 | -38% | 5.4 |
 | 大盘 >$10bn | 前 20 名 | 20 | 8.8% | 8.1% | -1.0% | -0.5% | -3.4% | -2.01 | 0.96 | -33% | 2.2 |
 | 大盘 >$10bn | AP 仿制 (12 个月) | 4 | 6.8% | 6.3% | -2.7% | -2.3% | -6.6% | -1.81 | 1.01 | -51% | 1.6 |
-| 大盘 >$10bn | AP 仿制 (不限期) | 13 | 6.5% | 6.3% | -2.7% | -2.3% | -4.9% | -2.55 | 0.93 | -40% | 0.6 |
-| 大盘 >$10bn | Strong Sell | 1 | 10.3% | 9.3% | +0.3% | +0.8% | +9.3% | 1.30 | 0.87 | -59% | 2.9 |
+| 大盘 >$10bn | AP 仿制 (不限期) | 13 | 6.5% | 6.3% | -2.7% | -2.2% | -4.9% | -2.53 | 0.93 | -40% | 0.6 |
+| 大盘 >$10bn | Strong Sell | 1 | 10.5% | 9.5% | +0.5% | +0.9% | +9.4% | 1.31 | 0.87 | -60% | 2.8 |
 | 大盘 >$10bn | 同组等权 | 40 | 8.9% | 8.6% | -0.4% | +0.0% | -1.5% | -1.03 | 0.94 | -31% | 0.7 |
 | 大盘 >$10bn | 同组市值加权 | 40 | 8.4% | 8.3% | -0.7% | -0.2% | -1.7% | -1.04 | 1.00 | -30% | 0.3 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 8 | 9.0% | 6.1% | -2.9% | -2.7% | -5.2% | -1.70 | 0.88 | -42% | 4.9 |
-| AP 池 (>= $500m) | 前 20 名 | 20 | 10.1% | 8.0% | -1.1% | -0.8% | -4.5% | -1.99 | 0.86 | -40% | 3.4 |
-| AP 池 (>= $500m) | AP 仿制 (12 个月) | 11 | 10.4% | 9.4% | +0.4% | +0.6% | -2.4% | -0.81 | 0.91 | -40% | 1.6 |
-| AP 池 (>= $500m) | AP 仿制 (不限期) | 34 | 9.4% | 9.0% | -0.1% | +0.2% | -2.1% | -1.22 | 0.92 | -35% | 0.6 |
-| AP 池 (>= $500m) | Strong Sell | 4 | 1.6% | -2.2% | -11.2% | -11.0% | +2.7% | 0.38 | 1.06 | -63% | 5.2 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 8 | 8.9% | 6.1% | -3.0% | -2.7% | -5.4% | -1.71 | 0.89 | -43% | 4.9 |
+| AP 池 (>= $500m) | 前 20 名 | 20 | 9.9% | 7.8% | -1.2% | -1.0% | -4.7% | -2.04 | 0.86 | -40% | 3.4 |
+| AP 池 (>= $500m) | AP 仿制 (12 个月) | 10 | 10.5% | 9.5% | +0.5% | +0.7% | -2.2% | -0.74 | 0.92 | -40% | 1.6 |
+| AP 池 (>= $500m) | AP 仿制 (不限期) | 33 | 9.7% | 9.3% | +0.3% | +0.5% | -1.9% | -1.06 | 0.92 | -36% | 0.6 |
+| AP 池 (>= $500m) | Strong Sell | 4 | 2.4% | -1.5% | -10.5% | -10.3% | +3.3% | 0.45 | 1.06 | -64% | 5.2 |
 | AP 池 (>= $500m) | 同组等权 | 125 | 9.3% | 8.8% | -0.2% | +0.0% | -0.3% | -0.17 | 0.94 | -35% | 0.6 |
 | AP 池 (>= $500m) | 同组市值加权 | 125 | 8.4% | 8.3% | -0.7% | -0.5% | -1.6% | -1.03 | 0.99 | -30% | 0.2 |
-| 全部 (>= $50m) | Strong Buy 等权 | 9 | 11.7% | 8.0% | -1.0% | -0.2% | -3.0% | -0.94 | 0.89 | -36% | 4.7 |
-| 全部 (>= $50m) | 前 20 名 | 20 | 12.8% | 10.0% | +0.9% | +1.7% | -2.7% | -1.12 | 0.87 | -35% | 3.6 |
-| 全部 (>= $50m) | AP 仿制 (12 个月) | 12 | 12.8% | 11.5% | +2.5% | +3.3% | -0.7% | -0.26 | 0.93 | -39% | 1.5 |
-| 全部 (>= $50m) | AP 仿制 (不限期) | 40 | 10.8% | 10.3% | +1.2% | +2.0% | -0.5% | -0.30 | 0.94 | -35% | 0.6 |
-| 全部 (>= $50m) | Strong Sell | 6 | 1.1% | -4.1% | -13.1% | -12.3% | -3.5% | -0.52 | 1.05 | -70% | 5.0 |
-| 全部 (>= $50m) | 同组等权 | 144 | 9.3% | 8.2% | -0.8% | +0.0% | -0.9% | -0.49 | 0.95 | -38% | 0.9 |
-| 全部 (>= $50m) | 同组市值加权 | 144 | 8.4% | 8.4% | -0.7% | +0.1% | -1.6% | -0.99 | 0.99 | -30% | 0.2 |
+| 全部 (>= $50m) | Strong Buy 等权 | 9 | 11.6% | 7.9% | -1.1% | -0.2% | -3.2% | -0.98 | 0.89 | -36% | 4.8 |
+| 全部 (>= $50m) | 前 20 名 | 20 | 12.8% | 10.0% | +0.9% | +1.9% | -2.7% | -1.11 | 0.87 | -35% | 3.6 |
+| 全部 (>= $50m) | AP 仿制 (12 个月) | 12 | 13.0% | 11.7% | +2.7% | +3.6% | -0.5% | -0.18 | 0.94 | -38% | 1.5 |
+| 全部 (>= $50m) | AP 仿制 (不限期) | 40 | 11.2% | 10.6% | +1.6% | +2.6% | -0.1% | -0.08 | 0.93 | -35% | 0.6 |
+| 全部 (>= $50m) | Strong Sell | 6 | 1.4% | -3.8% | -12.9% | -11.9% | -3.3% | -0.48 | 1.04 | -70% | 5.0 |
+| 全部 (>= $50m) | 同组等权 | 144 | 9.1% | 8.1% | -1.0% | +0.0% | -1.0% | -0.53 | 0.95 | -38% | 0.9 |
+| 全部 (>= $50m) | 同组市值加权 | 144 | 8.4% | 8.4% | -0.7% | +0.3% | -1.6% | -0.99 | 0.99 | -30% | 0.2 |
 
 ### 2018 年至今(退市股覆盖较完整的时段)
 
 | 股票池 | 策略 | 持股数 | 年化(毛) | 年化(净) | 超额 vs 基准 | 超额 vs 同组等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 微盘 $50m-$300m | Strong Buy 等权 | 6 | -4.4% | -14.4% | -21.7% | -2.2% | -14.2% | -1.10 | 1.13 | -89% | 5.7 |
-| 微盘 $50m-$300m | 前 20 名 | 13 | -6.3% | -12.7% | -20.1% | -0.6% | -10.4% | -1.43 | 1.12 | -77% | 3.8 |
-| 微盘 $50m-$300m | AP 仿制 (12 个月) | 2 | 0.1% | -2.8% | -10.2% | +9.3% | -9.5% | -1.05 | 1.23 | -64% | 1.6 |
-| 微盘 $50m-$300m | Strong Sell | 2 | -13.0% | -20.3% | -27.6% | -8.1% | -6.9% | -0.49 | 1.18 | -91% | 4.5 |
-| 微盘 $50m-$300m | 同组等权 | 13 | -5.7% | -12.1% | -19.5% | +0.0% | -9.7% | -1.32 | 1.15 | -77% | 3.8 |
-| 小盘 $300m-$2bn | Strong Buy 等权 | 6 | 19.8% | 12.9% | +5.5% | +10.8% | +11.4% | 1.29 | 1.09 | -46% | 6.1 |
-| 小盘 $300m-$2bn | 前 20 名 | 20 | 5.6% | 2.4% | -5.0% | +0.4% | -3.4% | -1.14 | 1.07 | -44% | 3.2 |
+| 微盘 $50m-$300m | Strong Buy 等权 | 6 | -6.1% | -15.9% | -23.2% | -2.3% | -14.1% | -1.10 | 1.15 | -90% | 5.7 |
+| 微盘 $50m-$300m | 前 20 名 | 12 | -7.9% | -14.2% | -21.6% | -0.6% | -10.2% | -1.41 | 1.13 | -77% | 3.8 |
+| 微盘 $50m-$300m | AP 仿制 (12 个月) | 2 | 0.1% | -2.8% | -10.2% | +10.8% | -9.5% | -1.05 | 1.23 | -64% | 1.6 |
+| 微盘 $50m-$300m | Strong Sell | 2 | -13.7% | -20.8% | -28.1% | -7.2% | -7.3% | -0.52 | 1.16 | -91% | 4.5 |
+| 微盘 $50m-$300m | 同组等权 | 13 | -7.2% | -13.6% | -20.9% | +0.0% | -9.4% | -1.30 | 1.16 | -77% | 3.8 |
+| 小盘 $300m-$2bn | Strong Buy 等权 | 6 | 17.9% | 10.9% | +3.6% | +8.9% | +8.3% | 0.97 | 1.10 | -46% | 6.2 |
+| 小盘 $300m-$2bn | 前 20 名 | 20 | 5.7% | 2.5% | -4.8% | +0.5% | -3.3% | -1.09 | 1.07 | -44% | 3.2 |
 | 小盘 $300m-$2bn | AP 仿制 (12 个月) | 4 | 21.9% | 19.6% | +12.2% | +17.6% | +13.8% | 1.68 | 1.18 | -36% | 1.9 |
-| 小盘 $300m-$2bn | Strong Sell | 2 | -13.5% | -17.6% | -24.9% | -19.6% | -12.2% | -0.89 | 1.19 | -82% | 4.8 |
+| 小盘 $300m-$2bn | Strong Sell | 2 | -13.5% | -17.6% | -24.9% | -19.6% | -12.9% | -0.94 | 1.20 | -82% | 4.7 |
 | 小盘 $300m-$2bn | 同组等权 | 38 | 4.0% | 2.0% | -5.3% | +0.0% | -0.3% | -0.08 | 1.15 | -44% | 2.0 |
-| 中盘 $2bn-$10bn | Strong Buy 等权 | 4 | -12.8% | -15.2% | -22.6% | -15.8% | -16.7% | -2.85 | 1.02 | -77% | 5.4 |
-| 中盘 $2bn-$10bn | 前 20 名 | 20 | 4.1% | 2.5% | -4.9% | +1.8% | -4.9% | -1.38 | 1.01 | -34% | 3.1 |
-| 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 5 | -4.8% | -5.7% | -13.0% | -6.3% | -12.1% | -1.89 | 1.11 | -47% | 1.8 |
-| 中盘 $2bn-$10bn | Strong Sell | 1 | -3.4% | -5.1% | -12.5% | -5.8% | -4.7% | -0.60 | 1.46 | -65% | 3.5 |
+| 中盘 $2bn-$10bn | Strong Buy 等权 | 3 | -12.8% | -15.3% | -22.6% | -15.9% | -16.8% | -2.87 | 1.02 | -77% | 5.5 |
+| 中盘 $2bn-$10bn | 前 20 名 | 20 | 4.2% | 2.5% | -4.9% | +1.9% | -4.8% | -1.35 | 1.01 | -34% | 3.1 |
+| 中盘 $2bn-$10bn | AP 仿制 (12 个月) | 5 | -4.9% | -5.8% | -13.2% | -6.5% | -11.9% | -1.84 | 1.12 | -48% | 1.9 |
+| 中盘 $2bn-$10bn | Strong Sell | 1 | -3.6% | -5.3% | -12.6% | -5.9% | -4.9% | -0.62 | 1.46 | -65% | 3.5 |
 | 中盘 $2bn-$10bn | 同组等权 | 56 | 1.3% | 0.6% | -6.7% | +0.0% | -4.2% | -1.47 | 1.03 | -38% | 1.2 |
-| 大盘 >$10bn | Strong Buy 等权 | 4 | 5.5% | 3.9% | -3.5% | -1.7% | -6.4% | -1.19 | 0.84 | -35% | 5.1 |
+| 大盘 >$10bn | Strong Buy 等权 | 4 | 4.9% | 3.3% | -4.1% | -2.3% | -7.2% | -1.33 | 0.84 | -38% | 5.1 |
 | 大盘 >$10bn | 前 20 名 | 20 | 4.9% | 4.1% | -3.2% | -1.4% | -6.0% | -2.53 | 0.97 | -33% | 2.5 |
 | 大盘 >$10bn | AP 仿制 (12 个月) | 5 | 1.4% | 0.9% | -6.5% | -4.7% | -9.7% | -2.36 | 1.07 | -51% | 1.7 |
-| 大盘 >$10bn | Strong Sell | 0 | 14.7% | 13.9% | +6.6% | +8.4% | +16.0% | 1.55 | 0.96 | -59% | 2.1 |
+| 大盘 >$10bn | Strong Sell | 0 | 14.5% | 13.8% | +6.4% | +8.3% | +15.7% | 1.54 | 0.95 | -60% | 1.9 |
 | 大盘 >$10bn | 同组等权 | 45 | 5.8% | 5.5% | -1.8% | +0.0% | -3.1% | -1.65 | 0.95 | -31% | 0.8 |
-| AP 池 (>= $500m) | Strong Buy 等权 | 9 | 1.0% | -1.5% | -8.8% | -5.2% | -7.8% | -1.85 | 1.03 | -42% | 4.7 |
-| AP 池 (>= $500m) | 前 20 名 | 20 | 3.0% | 1.0% | -6.3% | -2.7% | -7.8% | -2.38 | 0.97 | -40% | 3.5 |
-| AP 池 (>= $500m) | AP 仿制 (12 个月) | 12 | 6.5% | 5.5% | -1.8% | +1.8% | -2.8% | -0.69 | 1.05 | -40% | 1.6 |
-| AP 池 (>= $500m) | Strong Sell | 4 | -3.3% | -7.1% | -14.4% | -10.8% | +1.6% | 0.17 | 1.31 | -63% | 5.2 |
+| AP 池 (>= $500m) | Strong Buy 等权 | 9 | 0.5% | -1.9% | -9.3% | -5.6% | -8.5% | -1.99 | 1.03 | -43% | 4.7 |
+| AP 池 (>= $500m) | 前 20 名 | 20 | 2.8% | 0.8% | -6.5% | -2.9% | -7.9% | -2.42 | 0.97 | -40% | 3.5 |
+| AP 池 (>= $500m) | AP 仿制 (12 个月) | 11 | 6.3% | 5.3% | -2.0% | +1.6% | -2.8% | -0.67 | 1.05 | -40% | 1.6 |
+| AP 池 (>= $500m) | Strong Sell | 4 | -3.7% | -7.4% | -14.8% | -11.1% | +0.9% | 0.10 | 1.31 | -64% | 5.2 |
 | AP 池 (>= $500m) | 同组等权 | 134 | 4.2% | 3.7% | -3.6% | +0.0% | -1.7% | -0.81 | 1.05 | -35% | 0.7 |
-| 全部 (>= $50m) | Strong Buy 等权 | 10 | 3.8% | 0.7% | -6.7% | -1.7% | -5.5% | -1.28 | 1.04 | -36% | 4.6 |
-| 全部 (>= $50m) | 前 20 名 | 20 | 5.3% | 2.8% | -4.6% | +0.4% | -5.6% | -1.65 | 0.97 | -35% | 3.6 |
-| 全部 (>= $50m) | AP 仿制 (12 个月) | 13 | 6.2% | 4.9% | -2.4% | +2.6% | -4.1% | -1.17 | 1.06 | -38% | 1.6 |
-| 全部 (>= $50m) | Strong Sell | 6 | -5.0% | -10.0% | -17.4% | -12.4% | -4.2% | -0.40 | 1.26 | -70% | 4.9 |
-| 全部 (>= $50m) | 同组等权 | 152 | 3.3% | 2.4% | -5.0% | +0.0% | -2.7% | -1.18 | 1.07 | -38% | 0.9 |
+| 全部 (>= $50m) | Strong Buy 等权 | 10 | 3.3% | 0.2% | -7.2% | -2.1% | -6.2% | -1.42 | 1.04 | -36% | 4.6 |
+| 全部 (>= $50m) | 前 20 名 | 20 | 5.3% | 2.8% | -4.5% | +0.6% | -5.6% | -1.65 | 0.97 | -35% | 3.6 |
+| 全部 (>= $50m) | AP 仿制 (12 个月) | 13 | 6.0% | 4.8% | -2.6% | +2.5% | -4.0% | -1.13 | 1.06 | -38% | 1.6 |
+| 全部 (>= $50m) | Strong Sell | 6 | -4.9% | -9.9% | -17.3% | -12.2% | -4.3% | -0.41 | 1.25 | -70% | 4.9 |
+| 全部 (>= $50m) | 同组等权 | 152 | 3.2% | 2.3% | -5.1% | +0.0% | -2.6% | -1.17 | 1.07 | -38% | 0.9 |
 
 ## 3. 巴菲特模型
 
@@ -143,14 +143,14 @@ Storage 中 1615 个代码(EODHD 普通股,含退市),通过股票池规则 711 
 
 | 组合 | 平均持股 | 年化(净) | 基准 | 超额 vs 基准 | 超额 vs 同池等权 | 因子 alpha | t | 贝塔 | 最大回撤 | 换手/年 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 24 | 10.9% | 9.0% | +1.9% | +1.1% | +0.8% | 0.35 | 0.78 | -33% | 0.51 |
+| 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | 24 | 10.9% | 9.0% | +1.9% | +1.2% | +0.8% | 0.35 | 0.78 | -33% | 0.51 |
 | 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | 28 | 10.0% | 9.0% | +1.0% | +0.1% | +0.6% | 0.26 | 0.99 | -36% | 0.34 |
 | 放宽大盘版,单只上限 5% | 28 | 8.9% | 9.0% | -0.1% | -1.0% | +0.3% | 0.15 | 0.84 | -33% | 0.40 |
 | 放宽大盘版,等权 | 28 | 8.7% | 9.0% | -0.4% | -1.2% | +0.2% | 0.12 | 0.83 | -32% | 0.41 |
 | 最大 N 家中质量≥7,市值加权 | 43 | 8.6% | 9.0% | -0.5% | -1.3% | +0.7% | 0.35 | 0.97 | -29% | 0.14 |
 | 基准:最大 N 家市值加权 | 160 | 8.3% | 9.0% | -0.7% | -1.6% | -1.6% | -1.03 | 0.98 | -30% | 0.05 |
 | 基准:最大 N 家等权 | 160 | 9.9% | 9.0% | +0.9% | +0.0% | +0.2% | 0.11 | 0.86 | -33% | 0.19 |
-| 基准:全部(≥$1 亿)等权 | 275 | 9.8% | 9.0% | +0.7% | +0.0% | +0.6% | 0.32 | 0.79 | -33% | 0.20 |
+| 基准:全部(≥$1 亿)等权 | 275 | 9.8% | 9.0% | +0.7% | +0.0% | +0.6% | 0.30 | 0.79 | -33% | 0.20 |
 
 **2018-latest**
 
@@ -163,83 +163,83 @@ Storage 中 1615 个代码(EODHD 普通股,含退市),通过股票池规则 711 
 | 最大 N 家中质量≥7,市值加权 | 45 | 5.4% | 7.3% | -1.9% | +1.1% | -0.4% | -0.15 | 0.99 | -29% | 0.15 |
 | 基准:最大 N 家市值加权 | 160 | 5.2% | 7.3% | -2.1% | +0.9% | -3.2% | -1.58 | 1.00 | -30% | 0.05 |
 | 基准:最大 N 家等权 | 160 | 4.3% | 7.3% | -3.0% | +0.0% | -1.6% | -0.71 | 0.96 | -33% | 0.20 |
-| 基准:全部(≥$1 亿)等权 | 298 | 3.1% | 7.3% | -4.3% | +0.0% | -1.6% | -0.67 | 0.88 | -33% | 0.22 |
+| 基准:全部(≥$1 亿)等权 | 298 | 3.1% | 7.3% | -4.2% | +0.0% | -1.6% | -0.66 | 0.88 | -33% | 0.22 |
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-23,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-30,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | SFQ.XETRA | SAF-Holland SE | Consumer Cyclical | small | 1,245 | Strong Buy | B- | B | B+ | A+ | A+ |
-| 2 | NDX1.XETRA | Nordex SE | Industrials | large | 11,343 | Strong Buy | C+ | A+ | B+ | B | A+ |
-| 3 | INH.XETRA | Indus Holding AG | Industrials | small | 897 | Strong Buy | A | B+ | B | B+ | B |
-| 4 | G24.XETRA | Scout24 AG | Communication Services | mid | 6,728 | Strong Buy | D | A+ | A+ | A | A- |
-| 5 | VH2.XETRA | Friedrich Vorwerk Group SE | Industrials | small | 1,813 | Strong Buy | B- | A | A+ | A- | C+ |
-| 6 | FAA.XETRA | Fabasoft AG | Technology | micro | 224 | Strong Buy | B+ | B+ | A- | A+ | C+ |
-| 7 | SPG.XETRA | Springer Nature AG & Co KGaA | Communication Services | mid | 5,308 | Strong Buy | B- | A | A | A+ | C+ |
-| 8 | BFSA.XETRA | Befesa SA | Industrials | small | 1,723 | Strong Buy | C | B | B+ | A+ | A |
-| 9 | WEW.XETRA | Westwing Group AG | Consumer Cyclical | micro | 294 | Strong Buy | B | A+ | A- | B | C+ |
-| 10 | DWNI.XETRA | Deutsche Wohnen SE | Real Estate | mid | 7,292 | Strong Buy | B+ | A+ | A+ | C+ | C+ |
-| 11 | F3C.XETRA | SFC Energy AG | Industrials | small | 387 | Strong Buy | B- | A+ | B+ | B+ | C+ |
-| 12 | SY1.XETRA | Symrise AG | Basic Materials | large | 14,652 | Strong Buy | C+ | A | B+ | A+ | C+ |
-| 13 | FIE.XETRA | Fielmann Aktiengesellschaft | Healthcare | mid | 3,598 | Buy | B+ | A- | A+ | C | C+ |
-| 14 | EVK.XETRA | Evonik Industries AG | Basic Materials | mid | 9,308 | Buy | B+ | B- | C | A | A- |
-| 15 | FRE.XETRA | Fresenius SE & Co. KGaA | Healthcare | large | 31,340 | Buy | B | B+ | C+ | B- | A+ |
-| 16 | HNR1.XETRA | Hannover Rück SE | Financial Services | large | 38,387 | Buy | C | B | A- | B+ | B+ |
-| 17 | EUZ.XETRA | Eckert & Ziegler Strahlen- u | Healthcare | small | 1,140 | Buy | B- | B | A+ | B | C+ |
-| 18 | DTE.XETRA | Deutsche Telekom AG | Communication Services | large | 149,260 | Buy | B | C+ | B+ | B+ | B |
-| 19 | EVD.XETRA | CTS Eventim AG & Co KgaA | Communication Services | mid | 7,763 | Buy | C- | B+ | A- | A | B- |
-| 20 | HBH.XETRA | Hornbach Holding VZO O.N. | Consumer Cyclical | small | 1,712 | Buy | B+ | C+ | B | A | C+ |
+| 1 | SFQ.XETRA | SAF-Holland SE | Consumer Cyclical | small | 1,259 | Strong Buy | B- | B | B+ | A+ | A+ |
+| 2 | INH.XETRA | Indus Holding AG | Industrials | small | 915 | Strong Buy | A | B+ | B | B+ | B |
+| 3 | VH2.XETRA | Friedrich Vorwerk Group SE | Industrials | small | 1,829 | Strong Buy | B- | A | A+ | A | C+ |
+| 4 | G24.XETRA | Scout24 AG | Communication Services | mid | 6,647 | Strong Buy | D | A+ | A+ | A | A- |
+| 5 | FAA.XETRA | Fabasoft AG | Technology | micro | 226 | Strong Buy | B+ | B+ | A- | A | C+ |
+| 6 | NDX1.XETRA | Nordex SE | Industrials | large | 11,467 | Strong Buy | C+ | A+ | A- | B- | A+ |
+| 7 | SPG.XETRA | Springer Nature AG & Co KGaA | Communication Services | mid | 5,320 | Strong Buy | B- | A | A | A+ | C+ |
+| 8 | BFSA.XETRA | Befesa SA | Industrials | small | 1,739 | Strong Buy | C | B | B+ | A+ | A |
+| 9 | WEW.XETRA | Westwing Group AG | Consumer Cyclical | micro | 284 | Strong Buy | B | A+ | A- | B | C+ |
+| 10 | F3C.XETRA | SFC Energy AG | Industrials | small | 386 | Strong Buy | B- | A+ | B+ | A- | C+ |
+| 11 | DWNI.XETRA | Deutsche Wohnen SE | Real Estate | mid | 7,300 | Strong Buy | B+ | A+ | A+ | C+ | C+ |
+| 12 | FIE.XETRA | Fielmann Aktiengesellschaft | Healthcare | mid | 3,655 | Buy | A | A- | A+ | C | C+ |
+| 13 | HNR1.XETRA | Hannover Rück SE | Financial Services | large | 38,805 | Buy | C+ | B | A- | B+ | B+ |
+| 14 | SY1.XETRA | Symrise AG | Basic Materials | large | 14,831 | Buy | C+ | A | B+ | A+ | C+ |
+| 15 | FRE.XETRA | Fresenius SE & Co. KGaA | Healthcare | large | 31,328 | Buy | B | B+ | C+ | B- | A+ |
+| 16 | EVK.XETRA | Evonik Industries AG | Basic Materials | mid | 9,468 | Buy | B+ | B- | C | A- | A- |
+| 17 | EVD.XETRA | CTS Eventim AG & Co KgaA | Communication Services | mid | 7,836 | Buy | C- | B+ | A- | A | B- |
+| 18 | JEN.XETRA | Jenoptik AG | Technology | mid | 2,374 | Buy | B | C+ | B- | B | A+ |
+| 19 | DTE.XETRA | Deutsche Telekom AG | Communication Services | large | 150,605 | Buy | B | C+ | B+ | B | B |
+| 20 | EUZ.XETRA | Eckert & Ziegler Strahlen- u | Healthcare | small | 1,163 | Buy | B- | B | A+ | B | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | FIE.XETRA | Fielmann Aktiengesellschaft | general | 3,598 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 2 | CWC.XETRA | CEWE Stiftung & Co. KGaA | cyclical | 816 | 9.00 | 1.00 | 10.00 | 是 | 是 |
-| 3 | FPE.XETRA | FUCHS SE | general | 5,209 | 8.82 | 1.00 | 9.82 | 是 | 是 |
-| 4 | NEM.XETRA | Nemetschek AG O.N. | general | 6,713 | 8.94 | 0.86 | 9.80 |  | 是 |
-| 5 | STO3.XETRA | Sto SE & Co. KGaA | cyclical | 551 | 8.77 | 1.00 | 9.77 | 是 | 是 |
-| 6 | AOF.XETRA | ATOSS Software SE | general | 1,454 | 9.00 | 0.74 | 9.74 |  | 是 |
-| 7 | RAA.XETRA | RATIONAL Aktiengesellschaft | general | 7,678 | 8.96 | 0.69 | 9.65 | 是 | 是 |
-| 8 | FPE3.XETRA | Fuchs Petrolub SE Preference | general | 6,022 | 8.70 | 0.92 | 9.62 | 是 | 是 |
-| 9 | HEN.XETRA | Henkel AG & Co. KGaA | general | 33,973 | 9.00 | 0.57 | 9.57 | 是 | 是 |
-| 10 | DB1.XETRA | Deutsche Börse AG | general | 62,465 | 8.50 | 0.87 | 9.37 |  | 是 |
-| 11 | MRK.XETRA | Merck KGaA | general | 71,253 | 8.86 | 0.47 | 9.33 |  |  |
-| 12 | PAT.XETRA | Patrizia AG | cyclical | 1,291 | 8.33 | 1.00 | 9.33 | 是 | 是 |
-| 13 | MUM.XETRA | Mensch und Maschine Software | general | 391 | 8.26 | 1.00 | 9.26 | 是 |  |
-| 14 | WSU.XETRA | WashTec AG | general | 410 | 8.25 | 1.00 | 9.25 | 是 | 是 |
-| 15 | FNTN.XETRA | freenet AG | general | 3,465 | 8.31 | 0.92 | 9.23 | 是 | 是 |
-| 16 | KWS.XETRA | KWS SAAT SE & Co. KGaA | cyclical | 2,005 | 9.00 | 0.21 | 9.21 | 是 |  |
-| 17 | AFX.XETRA | Carl Zeiss Meditec AG | general | 3,104 | 8.21 | 0.99 | 9.20 |  | 是 |
-| 18 | MUB.XETRA | Mühlbauer Holding AG | cyclical | 645 | 8.56 | 0.54 | 9.10 |  | 是 |
-| 19 | EUZ.XETRA | Eckert & Ziegler Strahlen- u | general | 1,140 | 8.46 | 0.59 | 9.05 | 是 | 是 |
-| 20 | BC8.XETRA | Bechtle AG | general | 4,958 | 7.97 | 1.00 | 8.97 | 是 | 是 |
+| 1 | FIE.XETRA | Fielmann Aktiengesellschaft | general | 3,655 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 2 | CWC.XETRA | CEWE Stiftung & Co. KGaA | cyclical | 823 | 9.00 | 1.00 | 10.00 | 是 | 是 |
+| 3 | FPE.XETRA | FUCHS SE | general | 5,332 | 8.82 | 1.00 | 9.82 | 是 | 是 |
+| 4 | NEM.XETRA | Nemetschek AG O.N. | general | 6,833 | 8.94 | 0.85 | 9.79 |  | 是 |
+| 5 | STO3.XETRA | Sto SE & Co. KGaA | cyclical | 566 | 8.77 | 1.00 | 9.77 | 是 | 是 |
+| 6 | AOF.XETRA | ATOSS Software SE | general | 1,501 | 9.00 | 0.72 | 9.72 |  | 是 |
+| 7 | RAA.XETRA | RATIONAL Aktiengesellschaft | general | 7,688 | 8.96 | 0.69 | 9.65 | 是 | 是 |
+| 8 | FPE3.XETRA | Fuchs Petrolub SE Preference | general | 6,107 | 8.70 | 0.91 | 9.61 | 是 | 是 |
+| 9 | HEN.XETRA | Henkel AG & Co. KGaA | general | 34,024 | 9.00 | 0.57 | 9.57 | 是 | 是 |
+| 10 | DB1.XETRA | Deutsche Börse AG | general | 62,907 | 8.50 | 0.87 | 9.37 |  | 是 |
+| 11 | PAT.XETRA | Patrizia AG | cyclical | 1,282 | 8.33 | 1.00 | 9.33 | 是 | 是 |
+| 12 | MRK.XETRA | Merck KGaA | general | 71,730 | 8.86 | 0.46 | 9.32 |  |  |
+| 13 | MUM.XETRA | Mensch und Maschine Software | general | 402 | 8.26 | 1.00 | 9.26 | 是 | 是 |
+| 14 | WSU.XETRA | WashTec AG | general | 413 | 8.25 | 1.00 | 9.25 | 是 | 是 |
+| 15 | FNTN.XETRA | freenet AG | general | 3,497 | 8.31 | 0.92 | 9.23 | 是 | 是 |
+| 16 | KWS.XETRA | KWS SAAT SE & Co. KGaA | cyclical | 1,981 | 9.00 | 0.21 | 9.21 | 是 |  |
+| 17 | AFX.XETRA | Carl Zeiss Meditec AG | general | 3,203 | 8.21 | 0.97 | 9.18 |  | 是 |
+| 18 | MUB.XETRA | Mühlbauer Holding AG | cyclical | 647 | 8.56 | 0.53 | 9.09 |  | 是 |
+| 19 | EUZ.XETRA | Eckert & Ziegler Strahlen- u | general | 1,163 | 8.46 | 0.58 | 9.04 | 是 | 是 |
+| 20 | BC8.XETRA | Bechtle AG | general | 5,055 | 7.97 | 0.99 | 8.96 | 是 | 是 |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 
 | 组合 | 贡献最大的 5 只 | 占超额 | 超额 vs 基准 | 去掉后 | 超额 vs 同组 | 去掉后 |
 |---|---|---|---|---|---|---|
-| 景气度 微盘 $50m-$300m Strong Buy 等权 | EUZ.XETRA HXCK.XETRA ADL.XETRA AEIN.XETRA DAM.XETRA | 817% | -15.1% | -21.9% | -4.0% | -10.8% |
-| 景气度 微盘 $50m-$300m 前 20 名 | SNG.XETRA TPE.XETRA LPK.XETRA MUX.XETRA GFT.XETRA |  | -11.2% | -14.8% | -0.1% | -3.8% |
-| 景气度 微盘 $50m-$300m AP 仿制 (12 个月) | ADL.XETRA DR0.XETRA LPK.XETRA GFT.XETRA AEIN.XETRA | 107% | +8.9% | -10.6% | +20.0% | +0.5% |
-| 景气度 小盘 $300m-$2bn Strong Buy 等权 | GYC.XETRA EUZ.XETRA LPK.XETRA VH2.XETRA DUE.XETRA | 81% | +5.8% | -5.8% | +6.1% | -5.6% |
-| 景气度 小盘 $300m-$2bn 前 20 名 | EVT.XETRA MOR.XETRA 1U1.XETRA PAT.XETRA HYQ.XETRA | 55% | +0.7% | -1.4% | +0.9% | -1.2% |
-| 景气度 小盘 $300m-$2bn AP 仿制 (12 个月) | AEIN.XETRA NWO.XETRA ADV.XETRA LPK.XETRA HYQ.XETRA | 59% | +14.0% | +3.9% | +14.2% | +4.2% |
-| 景气度 中盘 $2bn-$10bn Strong Buy 等权 | DUE.XETRA JUN3.XETRA MTX.XETRA PAT.XETRA VBK.XETRA |  | -12.4% | -16.7% | -10.5% | -14.7% |
-| 景气度 中盘 $2bn-$10bn 前 20 名 | AIXA.XETRA NDA.XETRA AG1.XETRA NDX1.XETRA VAR1.XETRA | 208% | -0.7% | -2.4% | +1.3% | -0.4% |
-| 景气度 中盘 $2bn-$10bn AP 仿制 (12 个月) | SY1.XETRA GBF.XETRA KRN.XETRA EVT.XETRA MTX.XETRA |  | -6.1% | -9.0% | -4.1% | -7.1% |
-| 景气度 大盘 >$10bn Strong Buy 等权 | CON.XETRA WDI.XETRA HOT.XETRA DBK.XETRA HLAG.XETRA | 294% | -0.5% | -6.7% | -0.0% | -6.2% |
-| 景气度 大盘 >$10bn 前 20 名 | RHM.XETRA HNR1.XETRA ADS.XETRA TLX.XETRA MUV2.XETRA |  | -1.0% | -3.9% | -0.5% | -3.5% |
+| 景气度 微盘 $50m-$300m Strong Buy 等权 | EUZ.XETRA HXCK.XETRA ADL.XETRA AEIN.XETRA DAM.XETRA | 18055% | -16.3% | -22.9% | -3.7% | -10.3% |
+| 景气度 微盘 $50m-$300m 前 20 名 | TPE.XETRA LPK.XETRA MUX.XETRA GFT.XETRA M12.XETRA |  | -12.8% | -15.7% | -0.1% | -3.0% |
+| 景气度 微盘 $50m-$300m AP 仿制 (12 个月) | ADL.XETRA DR0.XETRA LPK.XETRA GFT.XETRA AEIN.XETRA | 107% | +9.1% | -10.5% | +21.7% | +2.1% |
+| 景气度 小盘 $300m-$2bn Strong Buy 等权 | GYC.XETRA EUZ.XETRA LPK.XETRA VH2.XETRA DUE.XETRA | 87% | +4.6% | -6.9% | +4.8% | -6.7% |
+| 景气度 小盘 $300m-$2bn 前 20 名 | EVT.XETRA MOR.XETRA 1U1.XETRA PAT.XETRA HYQ.XETRA | 53% | +0.8% | -1.3% | +1.1% | -1.0% |
+| 景气度 小盘 $300m-$2bn AP 仿制 (12 个月) | AEIN.XETRA NWO.XETRA ADV.XETRA HYQ.XETRA LPK.XETRA | 60% | +12.9% | +2.7% | +13.2% | +2.9% |
+| 景气度 中盘 $2bn-$10bn Strong Buy 等权 | DUE.XETRA JUN3.XETRA MTX.XETRA PAT.XETRA VBK.XETRA |  | -12.2% | -16.5% | -10.3% | -14.5% |
+| 景气度 中盘 $2bn-$10bn 前 20 名 | AIXA.XETRA AG1.XETRA VAR1.XETRA NDX1.XETRA UTDI.XETRA | 199% | -0.7% | -2.5% | +1.3% | -0.6% |
+| 景气度 中盘 $2bn-$10bn AP 仿制 (12 个月) | GBF.XETRA KRN.XETRA SY1.XETRA EVT.XETRA MTX.XETRA |  | -6.2% | -8.8% | -4.3% | -6.9% |
+| 景气度 大盘 >$10bn Strong Buy 等权 | CON.XETRA WDI.XETRA HOT.XETRA DBK.XETRA HLAG.XETRA | 307% | -0.6% | -6.8% | -0.1% | -6.4% |
+| 景气度 大盘 >$10bn 前 20 名 | RHM.XETRA HNR1.XETRA ADS.XETRA TLX.XETRA MUV2.XETRA |  | -1.0% | -3.9% | -0.5% | -3.4% |
 | 景气度 大盘 >$10bn AP 仿制 (12 个月) | MBG.XETRA HOT.XETRA CON.XETRA CBK.XETRA HLAG.XETRA |  | -2.7% | -7.0% | -2.3% | -6.5% |
-| 景气度 AP 池 (>= $500m) Strong Buy 等权 | DUE.XETRA CON.XETRA HOT.XETRA FTK.XETRA HLAG.XETRA | 797% | -2.9% | -7.4% | -2.7% | -7.2% |
-| 景气度 AP 池 (>= $500m) 前 20 名 | HOT.XETRA HLAG.XETRA RIB.XETRA DUE.XETRA JUN3.XETRA | 166% | -1.1% | -2.7% | -0.8% | -2.5% |
-| 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | ADV.XETRA CON.XETRA ACT.XETRA HOT.XETRA EUZ.XETRA | 123% | +0.4% | -2.4% | +0.6% | -2.2% |
-| 景气度 全部 (>= $50m) Strong Buy 等权 | EUZ.XETRA DUE.XETRA LPK.XETRA FTK.XETRA HOT.XETRA | 124% | -1.0% | -5.0% | -0.2% | -4.2% |
-| 景气度 全部 (>= $50m) 前 20 名 | EUZ.XETRA HOT.XETRA DUE.XETRA HLAG.XETRA NB2.XETRA | 54% | +0.9% | -0.9% | +1.7% | -0.1% |
-| 景气度 全部 (>= $50m) AP 仿制 (12 个月) | DR0.XETRA LPK.XETRA ACX.XETRA ADL.XETRA GFT.XETRA | 69% | +2.5% | -0.0% | +3.3% | +0.8% |
-| 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | NEM.XETRA HNL.XETRA AFX.XETRA STO3.XETRA EUZ.XETRA | 106% | +1.9% | -0.6% | +1.1% | -1.3% |
+| 景气度 AP 池 (>= $500m) Strong Buy 等权 | DUE.XETRA CON.XETRA HOT.XETRA FTK.XETRA HLAG.XETRA | 830% | -3.0% | -7.4% | -2.7% | -7.2% |
+| 景气度 AP 池 (>= $500m) 前 20 名 | HOT.XETRA HLAG.XETRA RIB.XETRA DUE.XETRA JUN3.XETRA | 192% | -1.2% | -2.8% | -1.0% | -2.5% |
+| 景气度 AP 池 (>= $500m) AP 仿制 (12 个月) | ADV.XETRA ACT.XETRA HOT.XETRA EUZ.XETRA CON.XETRA | 114% | +0.5% | -2.3% | +0.7% | -2.1% |
+| 景气度 全部 (>= $50m) Strong Buy 等权 | EUZ.XETRA DUE.XETRA LPK.XETRA FTK.XETRA HOT.XETRA | 128% | -1.1% | -5.1% | -0.2% | -4.2% |
+| 景气度 全部 (>= $50m) 前 20 名 | EUZ.XETRA HOT.XETRA DUE.XETRA HLAG.XETRA NB2.XETRA | 55% | +0.9% | -0.9% | +1.9% | +0.0% |
+| 景气度 全部 (>= $50m) AP 仿制 (12 个月) | DR0.XETRA LPK.XETRA ACX.XETRA ADL.XETRA GFT.XETRA | 65% | +2.7% | +0.2% | +3.6% | +1.1% |
+| 巴菲特 原始筛选 S0(质量≥7、波动≤40%、成交额 $0.1m-$10m,等权) | NEM.XETRA HNL.XETRA AFX.XETRA STO3.XETRA EUZ.XETRA | 106% | +1.9% | -0.6% | +1.2% | -1.3% |
 | 巴菲特 放宽大盘版:最大 N 家中质量≥7 且价值≥0.5,市值加权 | SIE.XETRA MRK.XETRA SAP.XETRA IFX.XETRA HEI.XETRA | 261% | +1.0% | -3.4% | +0.1% | -4.3% |
 | 巴菲特 放宽大盘版,单只上限 5% | NEM.XETRA SRT3.XETRA HLE.XETRA MRK.XETRA SIE.XETRA | 16697% | -0.1% | -2.3% | -1.0% | -3.2% |
 

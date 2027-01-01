@@ -4,16 +4,16 @@ universe,no yearly income statement,964,,,
 universe,not a primary listing (foreign issuer / secondary line),44,,,
 universe,fund / investment trust / VCT / ETF / SPAC,20,,,
 universe,preferred / warrant / right / depositary receipt / note,4,,,
-panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",3061,448615.0,304365.0,
+panel,"panel rows (universe stocks with statements and prices, 2004-09 on)",3064,447903.0,304019.0,
 panel,"same ISIN or company name under two symbols (renamed ticker, old line), less traded",62,4234.0,2028.0,2957_old1.HK 80700.HK 8485.HK 8063.HK 8008.HK 2549.HK 2882.HK 80941.HK 8142.HK 89988.HK
-panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",25,4658.0,2507.0,2723.HK 0876.HK 6656.HK 0928.HK 0689.HK 8206.HK 1680.HK 0989.HK 8455.HK 8392.HK
-panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,184,17119.0,8300.0,0764.HK 0451.HK 0263.HK 0273.HK 0910.HK 8093.HK 8221.HK 8158.HK 8120.HK 1468.HK
+panel,"market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol",31,5515.0,2986.0,3848.HK 0876.HK 6656.HK 0928.HK 1549.HK 0689.HK 2723.HK 8206.HK 1566.HK 1680.HK
+panel,share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment,182,17104.0,8397.0,0764.HK 0451.HK 0263.HK 0273.HK 0910.HK 8093.HK 8221.HK 8158.HK 8120.HK 1468.HK
 panel,market cap > $1.5tn (no listing here is that large),7,174.0,174.0,0328.HK 0445.HK 0764.HK 1469.HK 1492.HK 8075.HK 9939.HK
-panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),413,10653.0,10653.0,1469.HK 9939.HK 8560.HK 0261.HK 0985.HK 2148.HK 1821.HK 2217.HK 1288.HK 0653.HK
+panel,turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated),412,10589.0,10589.0,1469.HK 9939.HK 8560.HK 0261.HK 0985.HK 2148.HK 1821.HK 2217.HK 1288.HK 0653.HK
 panel,fund / ETF / closed-end fund / trust by name or industry,0,0.0,0.0,
 panel,ticker reused after the EODHD delisting date,0,0.0,0.0,
-panel,no market cap (no share count),331,18785.0,0.0,
-panel,close < $0.05,1645,125215.0,40853.0,0764.HK 0381.HK 0653.HK 1250.HK 0204.HK 0263.HK 0607.HK 0910.HK 0136.HK 1282.HK
-panel,market cap not within 1%-100x total assets or > $10tn,155,1185.0,848.0,0764.HK 2148.HK 0653.HK 0136.HK 8346.HK 0985.HK 0204.HK 8293.HK 0456.HK 0286.HK
-panel,R6 market cap inconsistent with price history and volume,390,4588.0,2906.0,0788.HK 2038.HK 0330.HK 1776.HK 0607.HK 0698.HK 0670.HK 0910.HK 1093.HK 0902.HK
+panel,no market cap (no share count),331,18784.0,0.0,
+panel,close < $0.05,1642,124764.0,40741.0,0764.HK 0381.HK 0653.HK 1250.HK 0204.HK 0263.HK 0607.HK 0910.HK 0136.HK 1282.HK
+panel,market cap not within 1%-100x total assets or > $10tn,155,1182.0,845.0,0764.HK 2148.HK 0653.HK 0136.HK 8346.HK 0985.HK 0204.HK 8293.HK 0456.HK 0286.HK
+panel,R6 market cap inconsistent with price history and volume,388,4576.0,2902.0,0788.HK 2038.HK 0330.HK 1776.HK 0607.HK 0698.HK 0670.HK 0910.HK 1093.HK 0902.HK
 panel,"second share class (same CIK and month, less traded)",0,0.0,0.0,

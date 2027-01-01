@@ -1,6 +1,6 @@
 # Pakistan (PSX)(KAR):景气度模型 + 巴菲特模型
 
-自动生成:`scripts/market_models.py --exchange KAR`,运行日期 2026-12-28,代码版本 `c79fd06`。价格 1995-04-03 至 2026-12-24;实时评级日 2026-12-24。基准 KSE-100 (KSE100.INDX; PSX ETFs start 2022)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
+自动生成:`scripts/market_models.py --exchange KAR`,运行日期 2027-01-01,代码版本 `ccefd5b`。价格 1995-04-03 至 2026-12-31;实时评级日 2026-12-31。基准 KSE-100 (KSE100.INDX; PSX ETFs start 2022)(含股息)。所有收益为本地货币总收益(因子回归换算成美元)。方法与假设见脚本文档字符串。
 
 ## 要点(2012 年至今,扣成本)
 
@@ -18,22 +18,22 @@
 
 ## 1. 股票池与覆盖
 
-Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 个,其中有价格 111 个;价格序列在最新日前结束(退市/停牌)的 10 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 73.4 只,最新一期 75 只。
+Storage 中 2006 个代码(EODHD 普通股,含退市),通过股票池规则 111 个,其中有价格 111 个;价格序列在最新日前结束(退市/停牌)的 11 个。评级股票池(清洗后、市值 >= 5000 万美元)2012 年后平均每月 73.4 只,最新一期 74 只。
 
 | 阶段 | 规则 | 代码数 | 行数(股票-月) |
 |---|---|---|---|
-| universe | no yearly income statement | 1873 |  |
+| universe | no yearly income statement | 1895 |  |
 | universe | kept | 111 |  |
-| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 111 | 12508 |
+| panel | panel rows (universe stocks with statements and prices, 2004-09 on) | 111 | 12509 |
 | panel | same ISIN or company name under two symbols (renamed ticker, old line), less traded | 2 | 58 |
 | panel | market cap > 5x off EODHD Highlights.MarketCapitalization on the last date (share-count scale error), whole symbol | 0 | 0 |
 | panel | share-count basis break at a split (> 3x): rows beyond it from the confirmed / longest segment | 1 | 35 |
 | panel | market cap > $1.5tn (no listing here is that large) | 0 | 0 |
-| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 4 | 205 |
+| panel | turnover < 1/10 of the month's median among $1bn+ stocks (market cap likely overstated) | 4 | 204 |
 | panel | fund / ETF / closed-end fund / trust by name or industry | 0 | 0 |
 | panel | ticker reused after the EODHD delisting date | 0 | 0 |
 | panel | no market cap (no share count) | 104 | 1191 |
-| panel | close < $0.05 | 23 | 777 |
+| panel | close < $0.05 | 23 | 779 |
 | panel | market cap not within 1%-100x total assets or > $10tn | 2 | 66 |
 | panel | R6 market cap inconsistent with price history and volume | 7 | 54 |
 | panel | second share class (same CIK and month, less traded) | 0 | 0 |
@@ -43,7 +43,7 @@ Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 
 | 组 | 月均股票数 | 估值 | 成长 | 盈利 | 动量 | 修正 | SUE | 超预期次数 | 财报日反应 |
 |---|---|---|---|---|---|---|---|---|---|
 | 微盘 $50m-$300m | 16.6 | 98% | 93% | 97% | 100% | 50% | 44% | 48% | 94% |
-| 小盘 $300m-$2bn | 4.7 | 95% | 88% | 92% | 100% | 45% | 35% | 44% | 95% |
+| 小盘 $300m-$2bn | 4.7 | 95% | 88% | 92% | 100% | 44% | 35% | 44% | 95% |
 | 中盘 $2bn-$10bn | 2.7 | 73% | 76% | 67% | 100% | 19% | 19% | 19% | 94% |
 | 全部 (>= $50m) | 21.9 | 96% | 91% | 94% | 100% | 47% | 40% | 45% | 95% |
 
@@ -163,55 +163,55 @@ Storage 中 1984 个代码(EODHD 普通股,含退市),通过股票池规则 111 
 
 ## 4. 当前前 20 名
 
-景气度模型(评级日 2026-12-24,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
+景气度模型(评级日 2026-12-31,有流动性的股票,按 quant score;完整名单 `live_ranking.csv`):
 
 | # | 代码 | 名称 | 行业 | 组 | 市值 $m | 评级 | 估值 | 成长 | 盈利 | 动量 | 修正 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | NRL.KAR | National Refinery Ltd | Energy | micro | 120 | Strong Buy | A+ | A+ | C+ | B | C+ |
-| 2 | GHNI.KAR | Ghandhara Industries Ltd | Consumer Cyclical | micro | 175 | Buy | B- | C+ | B+ | A+ | C+ |
-| 3 | ATRL.KAR | Attock Refinery Ltd | Energy | small | 329 | Buy | A+ | C+ | B- | C+ | C+ |
-| 4 | FFC.KAR | Fauji Fertilizer Company Ltd | Basic Materials | mid | 3,095 | Hold | F | C+ | A+ | A+ | C+ |
-| 5 | OGDC.KAR | Oil and Gas Development Co L | Energy | mid | 4,487 | Hold | C+ | C+ | A | C | C+ |
-| 6 | MLCF.KAR | Maple Leaf Cement Factory Lt | Basic Materials | small | 385 | Hold | C- | C+ | B | B | C+ |
-| 7 | PPL.KAR | Pakistan Petroleum Ltd | Energy | mid | 2,029 | Hold | B | C+ | B+ | C- | C+ |
-| 8 | UBL.KAR | United Bank Ltd | Financial Services | mid | 2,758 | Hold | B+ | C+ | B+ | F | C+ |
-| 9 | PSO.KAR | Pakistan State Oil Company L | Energy | small | 600 | Hold | A+ | C- | C- | C+ | C+ |
-| 10 | AICL.KAR | Adamjee Insurance Company Lt | Financial Services | micro | 99 | Hold | A- | C- | D | B- | C+ |
-| 11 | HUBC.KAR | Hub Power Company Ltd | Utilities | small | 1,005 | Hold | C- | F | A- | B+ | C+ |
-| 12 | DGKC.KAR | D G Khan Cement Company Ltd | Basic Materials | small | 313 | Hold | C | C+ | C+ | C+ | C+ |
-| 13 | LUCK.KAR | Lucky Cement Ltd | Basic Materials | mid | 2,203 | Hold | C- | C+ | B | C | C+ |
-| 14 | PAEL.KAR | Pak Elektron Ltd | Consumer Cyclical | micro | 98 | Hold | B | B- | C- | F | C+ |
-| 15 | NML.KAR | Nishat Mills Ltd | Consumer Cyclical | micro | 158 | Hold | B | C+ | D | D+ | C+ |
-| 16 | SNGP.KAR | Sui Northern Gas Pipelines L | Utilities | micro | 189 | Hold | A | F | C- | D- | C+ |
-| 17 | SEARL.KAR | The Searle Company Ltd | Healthcare | micro | 161 | Sell | D- | C+ | C- | D | C+ |
-| 18 | NCPL.KAR | Nishat Chunian Power Ltd | Utilities | micro | 55 | Sell | D+ | C+ | D | F | C+ |
-| 19 | NPL.KAR | Nishat Power Ltd | Utilities | micro | 60 | Sell | D+ | B- | D- | F | C+ |
-| 20 | SSGC.KAR | Sui Southern Gas Co Ltd | Utilities | micro | 75 | Strong Sell | F | C | F | D+ | C+ |
+| 1 | NRL.KAR | National Refinery Ltd | Energy | micro | 118 | Strong Buy | A+ | A+ | C+ | B | C+ |
+| 2 | GHNI.KAR | Ghandhara Industries Ltd | Consumer Cyclical | micro | 171 | Buy | B- | C+ | B+ | A+ | C+ |
+| 3 | ATRL.KAR | Attock Refinery Ltd | Energy | small | 333 | Buy | A+ | C+ | B- | B- | C+ |
+| 4 | FFC.KAR | Fauji Fertilizer Company Ltd | Basic Materials | mid | 3,001 | Hold | F | C+ | A | A+ | C+ |
+| 5 | OGDC.KAR | Oil and Gas Development Co L | Energy | mid | 4,267 | Hold | B- | C+ | A+ | C- | C+ |
+| 6 | MLCF.KAR | Maple Leaf Cement Factory Lt | Basic Materials | small | 376 | Hold | C- | C+ | B | B+ | C+ |
+| 7 | PPL.KAR | Pakistan Petroleum Ltd | Energy | small | 1,943 | Hold | B | C+ | B+ | D+ | C+ |
+| 8 | UBL.KAR | United Bank Ltd | Financial Services | mid | 2,733 | Hold | B+ | C+ | B+ | F | C+ |
+| 9 | HUBC.KAR | Hub Power Company Ltd | Utilities | small | 988 | Hold | D+ | F | A- | B+ | C+ |
+| 10 | DGKC.KAR | D G Khan Cement Company Ltd | Basic Materials | small | 304 | Hold | C | B- | C | C+ | C+ |
+| 11 | PSO.KAR | Pakistan State Oil Company L | Energy | small | 578 | Hold | A+ | C- | C- | C | C+ |
+| 12 | AICL.KAR | Adamjee Insurance Company Lt | Financial Services | micro | 98 | Hold | A- | C- | D | C+ | C+ |
+| 13 | LUCK.KAR | Lucky Cement Ltd | Basic Materials | mid | 2,185 | Hold | C- | C+ | B | C | C+ |
+| 14 | PAEL.KAR | Pak Elektron Ltd | Consumer Cyclical | micro | 93 | Hold | B | B- | C- | F | C+ |
+| 15 | NML.KAR | Nishat Mills Ltd | Consumer Cyclical | micro | 158 | Sell | B | C+ | D- | D | C+ |
+| 16 | SNGP.KAR | Sui Northern Gas Pipelines L | Utilities | micro | 181 | Sell | A | F | D+ | F | C+ |
+| 17 | SEARL.KAR | The Searle Company Ltd | Healthcare | micro | 157 | Sell | D | C+ | C- | D- | C+ |
+| 18 | NCPL.KAR | Nishat Chunian Power Ltd | Utilities | micro | 53 | Sell | D+ | C+ | D | F | C+ |
+| 19 | NPL.KAR | Nishat Power Ltd | Utilities | micro | 59 | Sell | D+ | B- | F | F | C+ |
+| 20 | SSGC.KAR | Sui Southern Gas Co Ltd | Utilities | micro | 71 | Strong Sell | F | C- | F | D+ | C+ |
 
 巴菲特模型(最新价格日的评分,一般 + 周期分支、市值 >= 1 亿美元,按总分;完整名单 `buffett_live.csv`;S0 = 通过原始筛选,大盘版 = 在最大 N 家里且质量≥7、价值≥0.5):
 
 | # | 代码 | 名称 | 分支 | 市值 $m | 质量 | 价值 | 总分 | S0 | 大盘版 |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | INDU.KAR | Indus Motor Company Ltd | cyclical | 528 | 8.74 | 0.34 | 9.08 |  |  |
-| 2 | DCR.KAR | Dolmen City REIT | general | 324 | 8.00 | 1.00 | 9.00 |  | 是 |
-| 3 | OGDC.KAR | Oil and Gas Development Co L | general | 4,487 | 7.92 | 1.00 | 8.92 | 是 | 是 |
-| 4 | EFERT.KAR | Engro Fertilizers Ltd | cyclical | 1,118 | 8.09 | 0.46 | 8.55 | 是 |  |
-| 5 | JDWS.KAR | JDW Sugar Mills Ltd | general | 194 | 7.48 | 1.00 | 8.48 |  | 是 |
-| 6 | FATIMA.KAR | Fatima Fertilizer Company Lt | cyclical | 1,153 | 8.10 | 0.37 | 8.47 |  |  |
-| 7 | HCAR.KAR | Honda Atlas Cars (Pakistan)  | cyclical | 100 | 8.13 | 0.30 | 8.43 |  |  |
-| 8 | HUBC.KAR | Hub Power Company Ltd | general | 1,005 | 8.35 | 0.00 | 8.35 | 是 |  |
-| 9 | POL.KAR | Pakistan Oilfields Ltd | general | 745 | 8.33 | 0.00 | 8.33 | 是 |  |
-| 10 | FFC.KAR | Fauji Fertilizer Company Ltd | cyclical | 3,095 | 7.79 | 0.35 | 8.14 | 是 |  |
-| 11 | PPL.KAR | Pakistan Petroleum Ltd | general | 2,029 | 7.56 | 0.44 | 8.00 | 是 |  |
-| 12 | AGP.KAR | AGP Ltd | general | 153 | 7.00 | 1.00 | 8.00 |  | 是 |
-| 13 | SEARL.KAR | The Searle Company Ltd | general | 161 | 6.89 | 1.00 | 7.89 |  |  |
-| 14 | ATLH.KAR | Atlas Honda Ltd | general | 747 | 7.50 | 0.00 | 7.50 |  |  |
-| 15 | ABOT.KAR | Abbott Laboratories Pakistan | general | 377 | 6.45 | 1.00 | 7.45 |  |  |
-| 16 | LUCK.KAR | Lucky Cement Ltd | general | 2,203 | 6.39 | 1.00 | 7.39 |  |  |
-| 17 | KOHC.KAR | Kohat Cement Company Ltd | general | 301 | 6.23 | 1.00 | 7.23 |  |  |
-| 18 | PSO.KAR | Pakistan State Oil Company L | cyclical | 600 | 7.00 | 0.22 | 7.22 | 是 |  |
-| 19 | ISL.KAR | International Steels Ltd | general | 130 | 6.19 | 1.00 | 7.19 |  |  |
-| 20 | PTC.KAR | Pakistan Telecommunication C | general | 768 | 6.04 | 1.00 | 7.04 |  |  |
+| 1 | INDU.KAR | Indus Motor Company Ltd | cyclical | 520 | 8.74 | 0.33 | 9.07 |  |  |
+| 2 | DCR.KAR | Dolmen City REIT | general | 320 | 8.00 | 1.00 | 9.00 |  | 是 |
+| 3 | OGDC.KAR | Oil and Gas Development Co L | general | 4,267 | 7.92 | 1.00 | 8.92 | 是 | 是 |
+| 4 | EFERT.KAR | Engro Fertilizers Ltd | cyclical | 1,082 | 8.09 | 0.46 | 8.55 | 是 |  |
+| 5 | FATIMA.KAR | Fatima Fertilizer Company Lt | cyclical | 1,104 | 8.10 | 0.38 | 8.48 |  |  |
+| 6 | JDWS.KAR | JDW Sugar Mills Ltd | general | 193 | 7.48 | 1.00 | 8.48 |  | 是 |
+| 7 | HUBC.KAR | Hub Power Company Ltd | general | 988 | 8.35 | 0.00 | 8.35 | 是 |  |
+| 8 | POL.KAR | Pakistan Oilfields Ltd | general | 721 | 8.33 | 0.00 | 8.33 | 是 |  |
+| 9 | FFC.KAR | Fauji Fertilizer Company Ltd | cyclical | 3,001 | 7.79 | 0.35 | 8.14 | 是 |  |
+| 10 | AGP.KAR | AGP Ltd | general | 151 | 7.00 | 1.00 | 8.00 |  | 是 |
+| 11 | PPL.KAR | Pakistan Petroleum Ltd | general | 1,943 | 7.56 | 0.42 | 7.98 | 是 |  |
+| 12 | SEARL.KAR | The Searle Company Ltd | general | 157 | 6.89 | 1.00 | 7.89 |  |  |
+| 13 | ATLH.KAR | Atlas Honda Ltd | general | 731 | 7.50 | 0.02 | 7.52 |  |  |
+| 14 | ABOT.KAR | Abbott Laboratories Pakistan | general | 371 | 6.45 | 1.00 | 7.45 |  |  |
+| 15 | LUCK.KAR | Lucky Cement Ltd | general | 2,185 | 6.39 | 1.00 | 7.39 |  |  |
+| 16 | KOHC.KAR | Kohat Cement Company Ltd | general | 296 | 6.23 | 1.00 | 7.23 |  |  |
+| 17 | PSO.KAR | Pakistan State Oil Company L | cyclical | 578 | 7.00 | 0.22 | 7.22 | 是 |  |
+| 18 | BWCL.KAR | Bestway Cement Ltd | general | 973 | 6.20 | 1.00 | 7.20 |  |  |
+| 19 | ISL.KAR | International Steels Ltd | general | 132 | 6.19 | 1.00 | 7.19 |  |  |
+| 20 | PTC.KAR | Pakistan Telecommunication C | general | 804 | 6.04 | 1.00 | 7.04 |  |  |
 
 ## 5. 去掉贡献最大的 5 只(2012 年至今)
 

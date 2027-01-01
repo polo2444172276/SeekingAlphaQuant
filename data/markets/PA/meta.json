@@ -1,12 +1,12 @@
 {
  "exchange": "PA",
  "market": "Paris",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "4f2a7a82ba0e9b67",
+ "data_fingerprint": "683b56e9df18e05c",
  "storage_parts": {
-  "eod": 16,
+  "eod": 22,
   "fund": 38
  },
  "symbols_in_storage": 1565,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 1065,
  "symbols_with_prices_ending_early": 459,
  "price_date_first": "1985-01-02",
- "price_date_last": "2026-12-24",
+ "price_date_last": "2026-12-31",
  "fundamentals_fetched": [
   "2026-12-10",
   "2026-12-25"
  ],
- "panel_rows": 167873,
- "clean_panel_rows": 124319,
- "rated_rows": 82121,
+ "panel_rows": 167863,
+ "clean_panel_rows": 124312,
+ "rated_rows": 82119,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-24",
- "live_rated": 310,
- "rated_per_month_2012": 343.1,
- "buffett_rows": 7398,
- "buffett_scored_ok_live": 425,
+ "live_rating_date": "2026-12-31",
+ "live_rated": 308,
+ "rated_per_month_2012": 343.0,
+ "buffett_rows": 7392,
+ "buffett_scored_ok_live": 421,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 120,
  "benchmark": "CAC.PA",
@@ -62,10 +62,10 @@
   "interim": 60,
   "annual": 120
  },
- "eodhd_credits_this_run": 2,
+ "eodhd_credits_this_run": 7,
  "coverage_2012": {
   "micro": {
-   "stock_months": 3588,
+   "stock_months": 3590,
    "avg_names": 19.9,
    "valuation": 0.847,
    "growth": 0.955,
@@ -77,9 +77,9 @@
    "r_ear": 0.461
   },
   "small": {
-   "stock_months": 3508,
+   "stock_months": 3505,
    "avg_names": 19.5,
-   "valuation": 0.935,
+   "valuation": 0.936,
    "growth": 0.982,
    "profitability": 0.903,
    "momentum": 0.986,
@@ -113,7 +113,7 @@
    "r_ear": 0.774
   },
   "all": {
-   "stock_months": 23821,
+   "stock_months": 23820,
    "avg_names": 132.3,
    "valuation": 0.889,
    "growth": 0.947,
@@ -121,10 +121,10 @@
    "momentum": 0.992,
    "revisions": 0.562,
    "r_sue": 0.463,
-   "r_beats": 0.536,
+   "r_beats": 0.535,
    "r_ear": 0.71
   }
  },
  "n_variants": 35,
- "runtime_s": 67
+ "runtime_s": 73
 }

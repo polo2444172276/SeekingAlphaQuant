@@ -1,12 +1,12 @@
 {
  "exchange": "TWO",
  "market": "Taiwan (TPEx)",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "2fb4fa5d20c46012",
+ "data_fingerprint": "ab986ccca5a54352",
  "storage_parts": {
-  "eod": 11,
+  "eod": 19,
   "fund": 9
  },
  "symbols_in_storage": 1191,
@@ -14,22 +14,22 @@
  "symbols_priced_in_universe": 1135,
  "symbols_with_prices_ending_early": 74,
  "price_date_first": "1999-08-02",
- "price_date_last": "2026-12-24",
+ "price_date_last": "2026-12-31",
  "fundamentals_fetched": [
   "2026-12-15",
   "2026-12-15"
  ],
- "panel_rows": 116717,
- "clean_panel_rows": 106153,
- "rated_rows": 69177,
+ "panel_rows": 116718,
+ "clean_panel_rows": 106146,
+ "rated_rows": 69184,
  "rating_months": 247,
  "first_rating_month": "2006-04",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-24",
- "live_rated": 608,
- "rated_per_month_2012": 370.5,
- "buffett_rows": 2212,
- "buffett_scored_ok_live": 297,
+ "live_rating_date": "2026-12-31",
+ "live_rated": 615,
+ "rated_per_month_2012": 370.6,
+ "buffett_rows": 2210,
+ "buffett_scored_ok_live": 295,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 50,
  "benchmark": "006201.TWO",
@@ -65,7 +65,7 @@
    "r_ear": 0.551
   },
   "small": {
-   "stock_months": 9531,
+   "stock_months": 9534,
    "avg_names": 53.0,
    "valuation": 0.76,
    "growth": 0.956,
@@ -77,7 +77,7 @@
    "r_ear": 0.747
   },
   "mid": {
-   "stock_months": 1115,
+   "stock_months": 1113,
    "avg_names": 7.1,
    "valuation": 0.875,
    "growth": 0.954,
@@ -101,7 +101,7 @@
    "r_ear": 0.981
   },
   "all": {
-   "stock_months": 37148,
+   "stock_months": 37149,
    "avg_names": 206.4,
    "valuation": 0.803,
    "growth": 0.933,

@@ -1,35 +1,35 @@
 {
  "exchange": "HE",
  "market": "Helsinki",
- "run_date": "2026-12-28",
- "git_sha": "c79fd06",
+ "run_date": "2027-01-01",
+ "git_sha": "ccefd5b",
  "script": "scripts/market_models.py",
- "data_fingerprint": "355ba08f926ee41d",
+ "data_fingerprint": "c1246be83252c339",
  "storage_parts": {
-  "eod": 6,
-  "fund": 3
+  "eod": 12,
+  "fund": 4
  },
- "symbols_in_storage": 292,
+ "symbols_in_storage": 293,
  "symbols_in_universe": 274,
  "symbols_priced_in_universe": 274,
  "symbols_with_prices_ending_early": 83,
  "price_date_first": "1988-01-06",
- "price_date_last": "2026-12-23",
+ "price_date_last": "2026-12-30",
  "fundamentals_fetched": [
   "2026-12-14",
-  "2026-12-14"
+  "2027-01-01"
  ],
- "panel_rows": 40866,
- "clean_panel_rows": 31085,
+ "panel_rows": 40865,
+ "clean_panel_rows": 31084,
  "rated_rows": 23649,
  "rating_months": 262,
  "first_rating_month": "2005-01",
  "last_return_month": "2026-10",
- "live_rating_date": "2026-12-23",
+ "live_rating_date": "2026-12-30",
  "live_rated": 125,
  "rated_per_month_2012": 102.5,
- "buffett_rows": 1853,
- "buffett_scored_ok_live": 121,
+ "buffett_rows": 1852,
+ "buffett_scored_ok_live": 120,
  "buffett_rebalance_month": 4,
  "buffett_large_n": 50,
  "benchmark": "SLGOMXH25.HE",
@@ -51,16 +51,16 @@
  "eodhd_credits_this_run": 3,
  "coverage_2012": {
   "micro": {
-   "stock_months": 664,
+   "stock_months": 662,
    "avg_names": 4.1,
-   "valuation": 0.916,
+   "valuation": 0.915,
    "growth": 0.947,
    "profitability": 0.98,
    "momentum": 0.946,
    "revisions": 0.742,
-   "r_sue": 0.666,
+   "r_sue": 0.665,
    "r_beats": 0.721,
-   "r_ear": 0.88
+   "r_ear": 0.879
   },
   "small": {
    "stock_months": 1398,
@@ -99,7 +99,7 @@
    "r_ear": 1.0
   },
   "all": {
-   "stock_months": 5631,
+   "stock_months": 5629,
    "avg_names": 31.3,
    "valuation": 0.951,
    "growth": 0.986,
@@ -112,5 +112,5 @@
   }
  },
  "n_variants": 35,
- "runtime_s": 38
+ "runtime_s": 40
 }
